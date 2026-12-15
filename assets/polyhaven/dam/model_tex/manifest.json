@@ -1,0 +1,926 @@
+[
+ {
+  "name": "boulder_01_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_01_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_01_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "boulder_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "boulder_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "boulder_02_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_02_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_02_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "boulder_02_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_02_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_02_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "boulder_02_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_02_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_02_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "boulder_03_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_03_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_03_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "boulder_03_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_03_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_03_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "boulder_03_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_03_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_03_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "boulder_04_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_04_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_04_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "boulder_04_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_04_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_04_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "boulder_04_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_04_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/boulder_04_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "celandine_01_diff-celandine_01_alpha",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/celandine_01_diff-celandine_01_alpha.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/celandine_01_diff-celandine_01_alpha.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "celandine_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/celandine_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/celandine_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "celandine_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/celandine_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/celandine_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "dandelion_01_diff-dandelion_01_alpha",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/dandelion_01_diff-dandelion_01_alpha.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/dandelion_01_diff-dandelion_01_alpha.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "dandelion_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/dandelion_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/dandelion_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "dandelion_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/dandelion_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/dandelion_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "fern_02_diff-fern_02_alpha",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fern_02_diff-fern_02_alpha.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fern_02_diff-fern_02_alpha.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "fern_02_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fern_02_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fern_02_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "fern_02_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fern_02_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fern_02_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "fir_sapling_branches_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_branches_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_branches_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "fir_sapling_branches_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_branches_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_branches_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "fir_sapling_branches_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_branches_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_branches_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "fir_sapling_medium_branches_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_branches_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_branches_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "fir_sapling_medium_branches_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_branches_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_branches_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "fir_sapling_medium_branches_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_branches_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_branches_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "fir_sapling_medium_twigs_diff-fir_sapling_medium_twigs_alpha",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_twigs_diff-fir_sapling_medium_twigs_alpha.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_twigs_diff-fir_sapling_medium_twigs_alpha.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "fir_sapling_medium_twigs_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_twigs_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_twigs_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "fir_sapling_medium_twigs_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_twigs_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_twigs_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "fir_sapling_twigs_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_twigs_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_twigs_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "fir_sapling_twigs_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_twigs_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_twigs_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "fir_sapling_twigs_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_twigs_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_twigs_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "grass_bermuda_01_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_bermuda_01_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_bermuda_01_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "grass_bermuda_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_bermuda_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_bermuda_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "grass_bermuda_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_bermuda_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_bermuda_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "grass_medium_02_diff-grass_medium_02_alpha",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_medium_02_diff-grass_medium_02_alpha.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_medium_02_diff-grass_medium_02_alpha.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "grass_medium_02_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_medium_02_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_medium_02_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "grass_medium_02_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_medium_02_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_medium_02_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "island_tree_02_branches_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_branches_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_branches_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "island_tree_02_branches_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_branches_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_branches_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "island_tree_02_branches_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_branches_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_branches_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "island_tree_02_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "island_tree_02_leaves_diff-island_tree_02_leaves_alpha",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_leaves_diff-island_tree_02_leaves_alpha.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_leaves_diff-island_tree_02_leaves_alpha.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "island_tree_02_leaves_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_leaves_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_leaves_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "island_tree_02_leaves_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_leaves_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_leaves_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "island_tree_02_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "island_tree_02_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "moss_01_diff-moss_01_alpha",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/moss_01_diff-moss_01_alpha.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/moss_01_diff-moss_01_alpha.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "moss_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/moss_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/moss_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "moss_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/moss_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/moss_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "mountainside_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/mountainside_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/mountainside_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "mountainside_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/mountainside_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/mountainside_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "mountainside_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/mountainside_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/mountainside_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "namaqualand_boulder_05_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_05_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_05_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "namaqualand_boulder_05_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_05_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_05_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "namaqualand_boulder_05_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_05_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_05_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "namaqualand_boulder_06_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_06_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_06_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "namaqualand_boulder_06_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_06_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_06_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "namaqualand_boulder_06_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_06_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_boulder_06_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "namaqualand_cliff_01_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_cliff_01_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_cliff_01_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "namaqualand_cliff_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_cliff_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_cliff_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "namaqualand_cliff_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_cliff_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_cliff_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "namaqualand_stones_01_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_stones_01_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_stones_01_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "namaqualand_stones_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_stones_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_stones_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "namaqualand_stones_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_stones_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/namaqualand_stones_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "nettle_plant_diff-nettle_plant_alpha",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/nettle_plant_diff-nettle_plant_alpha.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/nettle_plant_diff-nettle_plant_alpha.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "nettle_plant_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/nettle_plant_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/nettle_plant_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "nettle_plant_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/nettle_plant_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/nettle_plant_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "pine_roots_a_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_a_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_a_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "pine_roots_a_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_a_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_a_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "pine_roots_a_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_a_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_a_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "pine_roots_b_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_b_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_b_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "pine_roots_b_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_b_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_b_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "pine_roots_b_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_b_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_roots_b_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "pine_sapling_small_bark_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_bark_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_bark_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "pine_sapling_small_bark_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_bark_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_bark_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "pine_sapling_small_bark_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_bark_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_bark_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "pine_sapling_small_twig_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_twig_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_twig_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "pine_sapling_small_twig_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_twig_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_twig_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "pine_sapling_small_twig_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_twig_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_twig_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "rock_07_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_07_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_07_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "rock_07_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_07_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_07_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "rock_07_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_07_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_07_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "rock_09_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_09_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_09_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "rock_09_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_09_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_09_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "rock_09_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_09_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_09_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "rock_face_01_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_01_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_01_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "rock_face_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "rock_face_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "rock_face_02_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_02_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_02_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "rock_face_02_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_02_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_02_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "rock_face_02_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_02_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_face_02_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "rock_moss_set_01_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_01_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_01_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "rock_moss_set_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "rock_moss_set_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "rock_moss_set_02_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_02_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_02_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "rock_moss_set_02_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_02_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_02_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "rock_moss_set_02_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_02_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/rock_moss_set_02_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "root_cluster_01_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/root_cluster_01_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/root_cluster_01_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "root_cluster_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/root_cluster_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/root_cluster_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "root_cluster_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/root_cluster_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/root_cluster_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "searsia_lucida_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/searsia_lucida_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/searsia_lucida_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "searsia_lucida_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/searsia_lucida_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/searsia_lucida_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "searsia_lucida_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/searsia_lucida_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/searsia_lucida_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "shrub_02_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_02_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_02_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "shrub_02_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_02_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_02_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "shrub_02_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_02_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_02_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "shrub_04_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_04_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_04_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "shrub_04_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_04_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_04_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "shrub_04_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_04_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_04_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "stone_01_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/stone_01_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/stone_01_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "stone_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/stone_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/stone_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "stone_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/stone_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/stone_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "street_lamp_01_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/street_lamp_01_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/street_lamp_01_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "street_lamp_01_metal-street_lamp_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/street_lamp_01_metal-street_lamp_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/street_lamp_01_metal-street_lamp_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "street_lamp_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/street_lamp_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/street_lamp_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "tree_small_02_branch_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_branch_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_branch_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "tree_small_02_branch_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_branch_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_branch_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "tree_small_02_branch_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_branch_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_branch_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "tree_small_02_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "tree_small_02_leaves_diff-tree_small_02_leaves_alpha",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_leaves_diff-tree_small_02_leaves_alpha.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_leaves_diff-tree_small_02_leaves_alpha.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "tree_small_02_leaves_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_leaves_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_leaves_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "tree_small_02_leaves_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_leaves_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_leaves_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "tree_small_02_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "tree_small_02_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "tree_stump_01_diff",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_stump_01_diff.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_stump_01_diff.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "tree_stump_01_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_stump_01_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_stump_01_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "tree_stump_01_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_stump_01_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_stump_01_rough.dds",
+  "srgb": false,
+  "normal": false
+ },
+ {
+  "name": "weed_plant_02_diff-weed_plant_02_alpha",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/weed_plant_02_diff-weed_plant_02_alpha.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/weed_plant_02_diff-weed_plant_02_alpha.dds",
+  "srgb": true,
+  "normal": false
+ },
+ {
+  "name": "weed_plant_02_nor_gl",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/weed_plant_02_nor_gl.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/weed_plant_02_nor_gl.dds",
+  "srgb": false,
+  "normal": true
+ },
+ {
+  "name": "weed_plant_02_rough",
+  "src": "D:/3d shorts/assets/polyhaven/dam/model_tex/weed_plant_02_rough.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/weed_plant_02_rough.dds",
+  "srgb": false,
+  "normal": false
+ }
+]

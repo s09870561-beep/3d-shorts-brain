@@ -1,0 +1,956 @@
+{
+ "impacts": [
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_05",
+   "frame": 20,
+   "x": 0.21,
+   "size": 0.448
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_06",
+   "frame": 18,
+   "x": 0.24,
+   "size": 0.336
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_07",
+   "frame": 23,
+   "x": 0.175,
+   "size": 0.519
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_08",
+   "frame": 20,
+   "x": 0.23,
+   "size": 0.334
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_09",
+   "frame": 28,
+   "x": 0.287,
+   "size": 0.181
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_10",
+   "frame": 26,
+   "x": 0.222,
+   "size": 0.15
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_11",
+   "frame": 23,
+   "x": 0.191,
+   "size": 0.14
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_12",
+   "frame": 27,
+   "x": 0.218,
+   "size": 0.512
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_13",
+   "frame": 25,
+   "x": 0.219,
+   "size": 0.149
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_14",
+   "frame": 25,
+   "x": 0.472,
+   "size": 0.221
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_15",
+   "frame": 30,
+   "x": 0.181,
+   "size": 0.232
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_16",
+   "frame": 28,
+   "x": 0.329,
+   "size": 0.231
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_17",
+   "frame": 26,
+   "x": 0.192,
+   "size": 0.293
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_18",
+   "frame": 28,
+   "x": 0.187,
+   "size": 0.161
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_19",
+   "frame": 28,
+   "x": 0.199,
+   "size": 0.264
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_20",
+   "frame": 31,
+   "x": 0.548,
+   "size": 0.39
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_21",
+   "frame": 2,
+   "x": 0.441,
+   "size": 0.1
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_22",
+   "frame": 36,
+   "x": 0.618,
+   "size": 0.341
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_23",
+   "frame": 2,
+   "x": 0.373,
+   "size": 0.1
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_24",
+   "frame": 36,
+   "x": 0.419,
+   "size": 0.167
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_25",
+   "frame": 2,
+   "x": 0.733,
+   "size": 0.1
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_26",
+   "frame": 28,
+   "x": 0.256,
+   "size": 0.206
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_27",
+   "frame": 30,
+   "x": 0.284,
+   "size": 0.348
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_28",
+   "frame": 2,
+   "x": 0.285,
+   "size": 0.1
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_29",
+   "frame": 2,
+   "x": 0.385,
+   "size": 0.1
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_30",
+   "frame": 33,
+   "x": 0.3,
+   "size": 0.124
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_31",
+   "frame": 2,
+   "x": 0.318,
+   "size": 0.1
+  },
+  {
+   "kind": "clod",
+   "name": "DIG_Clod_32",
+   "frame": 2,
+   "x": 0.254,
+   "size": 0.1
+  },
+  {
+   "kind": "turf",
+   "name": "DIG_Turf_00",
+   "frame": 20,
+   "x": 0.278,
+   "size": 0.334
+  },
+  {
+   "kind": "turf",
+   "name": "DIG_Turf_01",
+   "frame": 19,
+   "x": 0.229,
+   "size": 0.312
+  },
+  {
+   "kind": "turf",
+   "name": "DIG_Turf_02",
+   "frame": 22,
+   "x": 0.209,
+   "size": 0.289
+  },
+  {
+   "kind": "turf",
+   "name": "DIG_Turf_03",
+   "frame": 20,
+   "x": 0.287,
+   "size": 0.299
+  },
+  {
+   "kind": "turf",
+   "name": "DIG_Turf_04",
+   "frame": 20,
+   "x": 0.208,
+   "size": 0.285
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_00",
+   "frame": 951,
+   "x": 0.531,
+   "size": 0.1
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_01",
+   "frame": 967,
+   "x": 0.313,
+   "size": 0.101
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_02",
+   "frame": 951,
+   "x": 0.5,
+   "size": 0.1
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_03",
+   "frame": 951,
+   "x": 0.471,
+   "size": 0.1
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_04",
+   "frame": 951,
+   "x": 0.409,
+   "size": 0.1
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_05",
+   "frame": 951,
+   "x": 0.472,
+   "size": 0.1
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_06",
+   "frame": 951,
+   "x": 0.43,
+   "size": 0.1
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_07",
+   "frame": 951,
+   "x": 0.553,
+   "size": 0.1
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_08",
+   "frame": 951,
+   "x": 0.419,
+   "size": 0.1
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_09",
+   "frame": 951,
+   "x": 0.424,
+   "size": 0.1
+  },
+  {
+   "kind": "sumpchunk",
+   "name": "DIG_SumpChunk_10",
+   "frame": 951,
+   "x": 0.489,
+   "size": 0.1
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_01",
+   "frame": 140,
+   "x": 0.269,
+   "size": 0.69
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_02",
+   "frame": 141,
+   "x": 0.713,
+   "size": 0.331
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_03",
+   "frame": 141,
+   "x": 0.22,
+   "size": 0.323
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_04",
+   "frame": 143,
+   "x": 0.654,
+   "size": 0.186
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_05",
+   "frame": 145,
+   "x": 0.276,
+   "size": 0.788
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_06",
+   "frame": 146,
+   "x": 0.666,
+   "size": 0.457
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_07",
+   "frame": 146,
+   "x": 0.291,
+   "size": 0.279
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_08",
+   "frame": 147,
+   "x": 0.668,
+   "size": 0.318
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_09",
+   "frame": 150,
+   "x": 0.236,
+   "size": 0.7
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_10",
+   "frame": 149,
+   "x": 0.588,
+   "size": 0.23
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_11",
+   "frame": 151,
+   "x": 0.186,
+   "size": 0.241
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_12",
+   "frame": 151,
+   "x": 0.655,
+   "size": 0.259
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_13",
+   "frame": 154,
+   "x": 0.219,
+   "size": 0.787
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_14",
+   "frame": 154,
+   "x": 0.515,
+   "size": 0.277
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_15",
+   "frame": 155,
+   "x": 0.206,
+   "size": 0.475
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_16",
+   "frame": 158,
+   "x": 0.622,
+   "size": 0.121
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_17",
+   "frame": 158,
+   "x": 0.211,
+   "size": 0.447
+  },
+  {
+   "kind": "mudclod",
+   "name": "FX_Mud_Clod_18",
+   "frame": 159,
+   "x": 0.475,
+   "size": 0.435
+  }
+ ],
+ "keys": {
+  "SHG_Decking_Patches": [],
+  "SHG_Flap_09": [
+   1868,
+   1873,
+   1877
+  ],
+  "SHG_Flap_14": [
+   1868,
+   1873,
+   1877
+  ],
+  "SHG_Flap_19": [
+   1868,
+   1873,
+   1877
+  ],
+  "SHG_Flap_21": [
+   1872,
+   1877,
+   1881
+  ],
+  "SHG_Flap_23": [
+   1869,
+   1874,
+   1878
+  ],
+  "SHG_Flap_26": [
+   1873,
+   1878,
+   1882
+  ],
+  "SHG_Flap_29": [
+   1873,
+   1878,
+   1882
+  ],
+  "SHG_Fly_00": [
+   1862,
+   1866,
+   1892
+  ],
+  "SHG_Fly_01": [
+   1862,
+   1866,
+   1892
+  ],
+  "SHG_Fly_02": [
+   1866,
+   1870,
+   1896
+  ],
+  "SHG_Fly_03": [
+   1862,
+   1866,
+   1892
+  ],
+  "SHG_Fly_04": [
+   1868,
+   1872,
+   1898
+  ],
+  "SHG_Fly_05": [
+   1863,
+   1867,
+   1893
+  ],
+  "SHG_Fly_06": [
+   1865,
+   1869,
+   1895
+  ],
+  "SHG_Fly_07": [
+   1863,
+   1867,
+   1893
+  ],
+  "SHG_Fly_08": [
+   1867,
+   1871,
+   1897
+  ],
+  "SHG_Fly_10": [
+   1868,
+   1872,
+   1898
+  ],
+  "SHG_Fly_11": [
+   1862,
+   1866,
+   1892
+  ],
+  "SHG_Fly_12": [
+   1867,
+   1871,
+   1897
+  ],
+  "SHG_Fly_13": [
+   1869,
+   1873,
+   1899
+  ],
+  "SHG_Fly_15": [
+   1870,
+   1874,
+   1900
+  ],
+  "SHG_Fly_16": [
+   1867,
+   1871,
+   1897
+  ],
+  "SHG_Fly_17": [
+   1868,
+   1872,
+   1898
+  ],
+  "SHG_Fly_18": [
+   1871,
+   1875,
+   1901
+  ],
+  "SHG_Fly_20": [
+   1874,
+   1878,
+   1904
+  ],
+  "SHG_Fly_22": [
+   1866,
+   1870,
+   1896
+  ],
+  "SHG_Fly_24": [
+   1875,
+   1879,
+   1905
+  ],
+  "SHG_Fly_25": [
+   1880,
+   1884,
+   1910
+  ],
+  "SHG_Fly_27": [
+   1880,
+   1884,
+   1910
+  ],
+  "SHG_Fly_28": [
+   1877,
+   1881,
+   1907
+  ],
+  "SHG_Torn_Felt": [],
+  "ANCHOR_Couch": [
+   1,
+   1957,
+   1958,
+   1968,
+   1970,
+   1973,
+   1976
+  ],
+  "CHAR_Cat_Sleeping_01": [
+   2048,
+   2070,
+   2092
+  ],
+  "CHAR_Cat_Sleeping_02": [
+   2048,
+   2070,
+   2092
+  ],
+  "Sump_Lid": [
+   1,
+   1035,
+   1036,
+   1046
+  ],
+  "PUMP_DROP": [
+   1,
+   981,
+   982,
+   992,
+   994,
+   997
+  ],
+  "HOUSE_DROP": [
+   1,
+   1198,
+   1199,
+   1211,
+   1214,
+   1218,
+   1222
+  ],
+  "Sump_Check_Valve": [
+   1009,
+   1010,
+   1016
+  ],
+  "Radon_Fan_Housing": [
+   1257,
+   1258,
+   1266
+  ],
+  "Battery_Box": [],
+  "BATTERY_SLIDE": [
+   1,
+   1158,
+   1161,
+   1164,
+   1172
+  ],
+  "Wall_L": [
+   1,
+   197,
+   198,
+   214,
+   270,
+   296,
+   300,
+   369,
+   383
+  ],
+  "Wall_R_Bowed": [
+   1,
+   480
+  ],
+  "Wall_Back": [
+   1,
+   197,
+   198,
+   214,
+   270,
+   296,
+   300,
+   369,
+   383
+  ],
+  "Footing_L": [
+   1,
+   361,
+   373,
+   374
+  ],
+  "Footing_R": [
+   1,
+   361,
+   373,
+   374
+  ],
+  "Footing_Back": [
+   1,
+   361,
+   373,
+   374
+  ],
+  "French_Drain_Pipe": [],
+  "Gravel_Trench_L": [
+   1,
+   813,
+   814,
+   830
+  ],
+  "Backfill_L": [
+   1,
+   879,
+   880,
+   897,
+   903,
+   910
+  ],
+  "Lawn_Backfill_L": [
+   1,
+   879,
+   880,
+   897,
+   903,
+   910
+  ],
+  "Tar_Coat_L": [
+   1,
+   634,
+   635,
+   662
+  ],
+  "COZY_Rug": [
+   1,
+   1950,
+   1961
+  ],
+  "COZY_SideTable": [
+   1,
+   1977,
+   1984
+  ],
+  "COZY_Mug": [
+   1,
+   1984,
+   1989
+  ],
+  "COZY_AccentLamp": [
+   1,
+   1982,
+   1988
+  ],
+  "COZY_Box_A": [
+   1,
+   1990,
+   1997
+  ],
+  "COZY_Box_B": [
+   1,
+   1996,
+   2003
+  ],
+  "COZY_Box_C": [
+   1,
+   1993,
+   2000
+  ],
+  "COZY_Crate": [
+   1,
+   1998,
+   2005
+  ],
+  "COZY_Pillows": [],
+  "STRUCT_BreakerPanel": [
+   1,
+   1396,
+   1404
+  ],
+  "FX_Dust_Burst": [
+   1,
+   499,
+   514
+  ],
+  "STAT_POP": [
+   1,
+   491,
+   499,
+   522,
+   528
+  ],
+  "FX_Rain": [
+   0,
+   18,
+   117,
+   118,
+   126,
+   198,
+   210
+  ],
+  "FX_Radon_Wisp_0": [
+   1,
+   1785,
+   1815,
+   1816
+  ],
+  "Radon_Pipe_Exterior": [],
+  "Radon_Pipe_Interior": [],
+  "Floor_Slab": [
+   1,
+   387,
+   388,
+   402
+  ],
+  "SubSlab_Gravel": [
+   1,
+   379,
+   380,
+   390
+  ],
+  "PROP_JamJar_01": [
+   1,
+   2002,
+   2009
+  ],
+  "PROP_JamJar_02": [
+   1,
+   2004,
+   2011
+  ],
+  "PROP_JamJar_03": [
+   1,
+   2006,
+   2013
+  ],
+  "PROP_JamJar_04": [
+   1,
+   2008,
+   2015
+  ],
+  "PROP_JamJar_05": [
+   1,
+   2010,
+   2017
+  ],
+  "PROP_JamJar_06": [
+   1,
+   2012,
+   2019
+  ],
+  "PROP_JamJar_07": [
+   1,
+   2014,
+   2021
+  ],
+  "PROP_JamJar_08": [
+   1,
+   2016,
+   2023
+  ],
+  "PROP_JamJar_09": [
+   1,
+   2018,
+   2025
+  ],
+  "Rebar_Grid_Back": [
+   1,
+   550,
+   551,
+   561,
+   565
+  ],
+  "Rebar_Grid_L": [
+   1,
+   550,
+   551,
+   561,
+   565
+  ],
+  "Rebar_Grid_R": [
+   1,
+   550,
+   551,
+   561,
+   565
+  ],
+  "LGT_Lightning.energy": [
+   [
+    1,
+    0.0
+   ],
+   [
+    1073,
+    0.0
+   ],
+   [
+    1075,
+    16.0
+   ],
+   [
+    1077,
+    3.0
+   ],
+   [
+    1079,
+    11.0
+   ],
+   [
+    1083,
+    0.0
+   ]
+  ],
+  "LGT_ShopLamp.energy": [
+   [
+    1,
+    0.0
+   ],
+   [
+    1416,
+    0.0
+   ],
+   [
+    1417,
+    137.02
+   ],
+   [
+    1419,
+    27.4
+   ],
+   [
+    1421,
+    123.32
+   ],
+   [
+    1423,
+    47.96
+   ],
+   [
+    1426,
+    137.02
+   ],
+   [
+    1429,
+    95.91
+   ],
+   [
+    1432,
+    137.02
+   ]
+  ],
+  "LGT_Accent_Lamp.energy": [
+   [
+    1,
+    0.0
+   ],
+   [
+    1986,
+    0.0
+   ],
+   [
+    1992,
+    18.0
+   ]
+  ]
+ }
+}

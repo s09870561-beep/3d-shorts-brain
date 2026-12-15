@@ -1,0 +1,11 @@
+{
+ "source": "VO_LISTEN\\clean\\C3_hybrid_x115.wav",
+ "derived_from": "meteor_vo_LOCKED.wav (v1 lock, unchanged)",
+ "process": "vo_takes/tighten.py: punctuation pauses cut to 0.15/0.07/0.26 s (sentence/comma/drama), STRETCH=hybrid VARI=1.03 (varispeed +0.5 st) x atempo 1.1165 = 1.15 total, re-mastered",
+ "N": 1064,
+ "duration_s": 35.46666666666667,
+ "speech_end_s": 35.208,
+ "I": -15.5,
+ "TP": -1.7,
+ "LRA": 1.3
+}

@@ -1,0 +1,830 @@
+BlenderMCP addon registered
+ℹ️  blendkit: Verbose is enabled [14:27:48.575, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [14:27:48.577, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [14:27:48.580, client_lib.py:163]
+Created history step ef477cc0-1af1-48a2-ada2-2c40c00f3676
+ℹ️  blendkit: Created new search history step [14:27:49.145, search.py:2746]
+ℹ️  blendkit: No temporarily enabled addons to clean up [14:27:49.145, download.py:440]
+00:04.922  blend            | Writing user preferences: "C:\Users\Dell\AppData\Roaming\Blender Foundation\Blender\5.2\config\userpref.blend" 
+HG_INFO:	[0m Activating HumGen, version (4, 0, 39)
+BlenderMCP addon unregistered
+BlenderMCP addon registered
+Info: Preferences saved
+ℹ️  blendkit: blenderkit updater: Running background check for update [14:27:49.368, addon_updater.py:1268]
+ℹ️  blendkit: Starting background checking thread [14:27:49.368, addon_updater.py:158]
+ℹ️  blendkit: Checking for update now in background [14:27:49.369, addon_updater.py:158]
+ℹ️  blendkit: Checking for update function [14:27:49.369, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [14:27:49.371, addon_updater.py:158]
+ℹ️  blendkit: Global dir permissions are OK: C:\Users\Dell\blenderkit_data [14:27:49.372, utils.py:2040]
+ℹ️  blendkit: Determined it's not yet time to check for updates [14:27:49.387, addon_updater.py:158]
+ℹ️  blendkit: Aborting check for updated, check interval not reached [14:27:49.388, addon_updater.py:158]
+ℹ️  blendkit: Finished check update, queueing callback on main thread [14:27:49.388, addon_updater.py:158]
+ℹ️  blendkit: BG thread: Finished check update, no callback [14:27:49.388, addon_updater.py:158]
+ℹ️  blendkit: Running background update callback [14:27:49.793, addon_updater.py:158]
+Server thread started
+BlenderMCP server started on localhost:9876
+ℹ️  blendkit: Expectedly, first request for BKClient reports failed: HTTPConnectionPool(host='127.0.0.1', port=62485): Max retries exceeded with url: /v1.13/report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000020A38A18590>, 'Connection to 127.0.0.1 timed out. (connect timeout=0.05)')) <class 'requests.exceptions.ConnectTimeout'> [14:27:50.054, timer.py:130]
+Connected to client: ('127.0.0.1', 60323)
+Client handler started
+Queued command: get_addon_info
+ℹ️  blendkit: Blendkit-Client v1.13.12 starting on http://127.0.0.1:62485 [14:27:50.091, client_lib.py:939]
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: get_polyhaven_status
+Queued command: get_sketchfab_status
+ℹ️  blendkit: Blendkit-Client is running on port 62485! [14:27:50.348, timer.py:285]
+Executing handler for get_sketchfab_status
+Handler execution complete
+Queued command: get_polypizza_status
+Executing handler for get_polypizza_status
+Handler execution complete
+Queued command: get_hunyuan3d_status
+Executing handler for get_hunyuan3d_status
+Handler execution complete
+Queued command: get_hyper3d_status
+Executing handler for get_hyper3d_status
+Handler execution complete
+Queued command: get_meshy_status
+Executing handler for get_meshy_status
+Handler execution complete
+Queued command: get_tripo_status
+Executing handler for get_tripo_status
+Handler execution complete
+Queued command: get_worldlabs_status
+Executing handler for get_worldlabs_status
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+ℹ️  blendkit: Bookmarks loaded [14:27:51.209, ratings_utils.py:95]
+ℹ️  blendkit: Best cars – 33% off! [14:27:51.378, disclaimer_op.py:103]
+ℹ️  blendkit: Best cars – 33% off! [14:27:51.379, disclaimer_op.py:103]
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: download_sketchfab_model
+Executing handler for download_sketchfab_model
+14:28:31 | INFO: Data are loaded, start creating Blender stuff
+14:28:31 | INFO: Blender create Mesh node Mixamo_Goldenretriever_8k_lambert2_0
+14:28:32 | INFO: glTF import finished in 0.83s
+02:48.031  reports          | WARNING Path 'C:\Users\Dell\AppData\Local\Temp\tmpss14a9yi\textures\lambert2_baseColor.jpeg' cannot be made relative for Image 'lambert2_baseColor.jpeg'
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\blender_mcp.py", line 2455, in execute_code
+    exec(code, namespace)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "<string>", line 19, in <module>
+  File "<string>", line 15, in imp
+TypeError: bpy_prop_collection[slice]: slice steps not supported
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\blender_mcp.py", line 1784, in _execute_command_internal
+    result = handler(**params)
+  File "C:\Users\Dell\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\blender_mcp.py", line 2465, in execute_code
+    raise Exception(
+    ...<5 lines>...
+    )
+Exception: {"exception_type": "TypeError", "message": "bpy_prop_collection[slice]: slice steps not supported", "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Dell\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\blender_mcp.py\", line 2455, in execute_code\n    exec(code, namespace)\n    ~~~~^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 19, in <module>\n  File \"<string>\", line 15, in imp\nTypeError: bpy_prop_collection[slice]: slice steps not supported\n"}
+06:37.656  gpu.texture      | ERROR Failed to create GPU texture from Blender image
+06:37.656  gpu.texture      | ERROR Failed to create GPU texture from Blender image
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Error in handler: {"exception_type": "TypeError", "message": "bpy_prop_collection[slice]: slice steps not supported", "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Dell\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\scripts\\addons\\blender_mcp.py\", line 2455, in execute_code\n    exec(code, namespace)\n    ~~~~^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 19, in <module>\n  File \"<string>\", line 15, in imp\nTypeError: bpy_prop_collection[slice]: slice steps not supported\n"}
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 55491)
+Client handler started
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consentTraceback (most recent call last):
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\response.py", line 754, in _error_catcher
+    yield
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\response.py", line 879, in _raw_read
+    data = self._fp_read(amt, read1=read1) if not fp_closed else b""
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\response.py", line 862, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+           ~~~~~~~~~~~~~^^^^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\http\client.py", line 484, in read
+    s = self.fp.read(amt)
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\models.py", line 820, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\response.py", line 1066, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\response.py", line 955, in read
+    data = self._raw_read(amt)
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\response.py", line 878, in _raw_read
+    with self._error_catcher():
+         ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\response.py", line 759, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.") from e  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='sketchfab-prod-media.s3.amazonaws.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\blender_mcp.py", line 4292, in download_sketchfab_model
+    model_response = requests.get(download_url, timeout=60)  # 60 second timeout
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\sessions.py", line 746, in send
+    r.content
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\models.py", line 902, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\models.py", line 826, in generate
+    raise ConnectionError(e)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='sketchfab-prod-media.s3.amazonaws.com', port=443): Read timed out.
+Traceback (most recent call last):
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\connection.py", line 704, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x0000020A4A4BD310>: Failed to resolve 'api.sketchfab.com' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.sketchfab.com', port=443): Max retries exceeded with url: /v3/models/b8375c5e5e6b40639fc06492fbd95fcb/download (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020A4A4BD310>: Failed to resolve 'api.sketchfab.com' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Roaming\Blender Foundation\Blender\5.2\scripts\addons\blender_mcp.py", line 4264, in download_sketchfab_model
+    response = requests.get(
+        download_endpoint,
+        headers=headers,
+        timeout=30  # Add timeout of 30 seconds
+    )
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\blender\blender-5.2.4-windows-x64\5.2\python\Lib\site-packages\requests\adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api.sketchfab.com', port=443): Max retries exceeded with url: /v3/models/b8375c5e5e6b40639fc06492fbd95fcb/download (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020A4A4BD310>: Failed to resolve 'api.sketchfab.com' ([Errno 11001] getaddrinfo failed)"))
+
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: search_polyhaven_assets
+Executing handler for search_polyhaven_assets
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: search_polyhaven_assets
+Executing handler for search_polyhaven_assets
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: search_polyhaven_assets
+Executing handler for search_polyhaven_assets
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: download_sketchfab_model
+Executing handler for download_sketchfab_model
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: download_sketchfab_model
+Executing handler for download_sketchfab_model
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: download_sketchfab_model
+Executing handler for download_sketchfab_model
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 49289)
+Client handler started
+Queued command: get_telemetry_consent
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 57531)
+Client handler started
+Queued command: get_telemetry_consent
+16:20:58 | INFO: Data are loaded, start creating Blender stuff
+16:20:58 | INFO: Blender create Mesh node siding_siding_0
+16:20:58 | INFO: Blender create Mesh node white_white_0
+16:20:58 | INFO: Blender create Mesh node white_white_0
+16:20:58 | INFO: Blender create Mesh node roof_roof_0
+16:20:59 | INFO: Blender create Mesh node gray_base_0
+16:20:59 | INFO: Blender create Mesh node glass_glass_0
+16:20:59 | INFO: Blender create Mesh node floor_floor_0
+16:21:00 | INFO: Blender create Mesh node siding_corners_siding_corners_0
+16:21:00 | INFO: glTF import finished in 2.04s
+Handler execution complete
+Failed to send response - client disconnected
+Skipped command get_telemetry_consent: client disconnected before it ran
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: download_sketchfab_model
+ℹ️  blendkit: Expectedly, first request for BKClient reports failed: HTTPConnectionPool(host='127.0.0.1', port=62485): Max retries exceeded with url: /v1.13/report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000020A54C239B0>, 'Connection to 127.0.0.1 timed out. (connect timeout=0.05)')) <class 'requests.exceptions.ConnectTimeout'> [16:21:01.240, timer.py:130]
+ℹ️  blendkit: Blendkit-Client v1.13.12 starting on http://127.0.0.1:62485 [16:21:01.249, client_lib.py:939]
+Executing handler for download_sketchfab_model
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 56267)
+Client handler started
+Queued command: get_telemetry_consent
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 61697)
+Client handler started
+Queued command: get_telemetry_consent
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 53446)
+Client handler started
+Queued command: get_telemetry_consent
+16:30:35 | INFO: Data are loaded, start creating Blender stuff
+16:30:35 | INFO: Blender create Mesh node Plane.012_Roof_0
+16:30:35 | INFO: Blender create Mesh node Cube.044_Misc_0
+16:30:35 | INFO: Blender create Mesh node Plane.017_Foundation and Inside_0
+16:30:35 | INFO: Blender create Mesh node Plane.035_Siding_0
+16:30:35 | INFO: Blender create Mesh node Cube.070__0
+16:30:35 | INFO: Blender create Mesh node Cube.023_Window Glass.001_0
+16:30:35 | INFO: glTF import finished in 0.16s
+Handler execution complete
+Failed to send response - client disconnected
+Skipped command get_telemetry_consent: client disconnected before it ran
+Skipped command get_telemetry_consent: client disconnected before it ran
+Executing handler for get_telemetry_consent
+Handler execution complete
+⚠️  blendkit: Blendkit-Client exited (code 0: Unknown error. Please report a bug and paste content of log C:\Users\Dell\blenderkit_data\client\default.log); switching to next port [16:30:36.019, timer.py:167]
+ℹ️  blendkit: Ports reordered so first port is now 65425 (previous index was 1) [16:30:36.019, client_lib.py:163]
+ℹ️  blendkit: Blendkit-Client v1.13.12 starting on http://127.0.0.1:65425 [16:30:36.029, client_lib.py:939]
+ℹ️  blendkit: Blendkit-Client is running on port 65425! [16:30:36.205, timer.py:285]
+ℹ️  blendkit: Bookmarks loaded [16:30:41.894, ratings_utils.py:95]
+ℹ️  blendkit: Best cars – 33% off! [16:30:42.023, disclaimer_op.py:103]
+ℹ️  blendkit: Best cars – 33% off! [16:30:42.024, disclaimer_op.py:103]
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ℹ️  blendkit: No temporarily enabled addons to clean up [16:32:12.879, download.py:440]
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: search_polyhaven_assets
+Executing handler for search_polyhaven_assets
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: download_sketchfab_model
+Executing handler for download_sketchfab_model
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 56590)
+Client handler started
+Queued command: get_telemetry_consent
+16:37:42 | INFO: Data are loaded, start creating Blender stuff
+16:37:42 | INFO: Blender create Mesh node Cherenok_Cylinder_Material_001_0
+16:37:42 | INFO: Blender create Mesh node Uhvat_Cylinder:001_Material_001_0
+16:37:42 | INFO: Blender create Mesh node Ruchka_Cylinder:003_Material_0
+16:37:42 | INFO: Blender create Mesh node Derjak_Cylinder:005_Material_0
+16:37:42 | INFO: Blender create Mesh node Polotno_Plane_Material_0
+16:37:42 | INFO: Blender create Mesh node Zaklepki_Sphere:001_Material_0
+16:37:42 | INFO: glTF import finished in 0.07s
+Handler execution complete
+Failed to send response - client disconnected
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: search_sketchfab_models
+ℹ️  blendkit: Expectedly, first request for BKClient reports failed: HTTPConnectionPool(host='127.0.0.1', port=65425): Max retries exceeded with url: /v1.13/report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000020A54C227A0>, 'Connection to 127.0.0.1 timed out. (connect timeout=0.05)')) <class 'requests.exceptions.ConnectTimeout'> [16:37:43.405, timer.py:130]
+ℹ️  blendkit: Blendkit-Client v1.13.12 starting on http://127.0.0.1:65425 [16:37:43.409, client_lib.py:939]
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+ℹ️  blendkit: Blendkit-Client is running on port 65425! [16:37:44.816, timer.py:285]
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+ℹ️  blendkit: Bookmarks loaded [16:37:48.572, ratings_utils.py:95]
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+ℹ️  blendkit: Best cars – 33% off! [16:37:50.259, disclaimer_op.py:103]
+ℹ️  blendkit: Best cars – 33% off! [16:37:50.260, disclaimer_op.py:103]
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: download_sketchfab_model
+Executing handler for download_sketchfab_model
+16:38:09 | INFO: Data are loaded, start creating Blender stuff
+16:38:09 | INFO: Blender create Mesh node Object_0
+16:38:09 | INFO: glTF import finished in 0.01s
+Handler execution complete
+Queued command: search_sketchfab_models
+Executing handler for search_sketchfab_models
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_sketchfab_model_preview
+Executing handler for get_sketchfab_model_preview
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: download_sketchfab_model
+Executing handler for download_sketchfab_model
+16:39:43 | INFO: Data are loaded, start creating Blender stuff
+16:39:43 | INFO: Blender create Mesh node Frame Top Bar.002_ss 2_0
+16:39:43 | INFO: glTF import finished in 0.26s
+02:12:11.500  reports          | WARNING Path 'C:\Users\Dell\AppData\Local\Temp\tmphj0lnci_\textures\Material_001_baseColor.jpeg' cannot be made relative for Image 'Material_001_baseColor.jpeg'
+02:12:11.500  reports          | WARNING Path 'C:\Users\Dell\AppData\Local\Temp\tmphj0lnci_\textures\Material_001_metallicRoughness.png' cannot be made relative for Image 'Material_001_metallicRoughness.png'
+02:12:11.500  reports          | WARNING Path 'C:\Users\Dell\AppData\Local\Temp\tmphj0lnci_\textures\Material_001_normal.png' cannot be made relative for Image 'Material_001_normal.png'
+02:12:11.500  reports          | WARNING Path 'C:\Users\Dell\AppData\Local\Temp\tmphj0lnci_\textures\Material_baseColor.jpeg' cannot be made relative for Image 'Material_baseColor.jpeg'
+02:12:11.500  reports          | WARNING Path 'C:\Users\Dell\AppData\Local\Temp\tmphj0lnci_\textures\Material_metallicRoughness.png' cannot be made relative for Image 'Material_metallicRoughness.png'
+02:12:11.500  reports          | WARNING Path 'C:\Users\Dell\AppData\Local\Temp\tmphj0lnci_\textures\Material_normal.png' cannot be made relative for Image 'Material_normal.png'
+02:12:11.500  reports          | WARNING Path 'C:\Users\Dell\AppData\Local\Temp\tmpqap61poo\textures\ss_2_baseColor.png' cannot be made relative for Image 'ss_2_baseColor.png'
+02:12:11.500  reports          | WARNING Path 'C:\Users\Dell\AppData\Local\Temp\tmpqap61poo\textures\ss_2_metallicRoughness.png' cannot be made relative for Image 'ss_2_metallicRoughness.png'
+02:12:11.500  reports          | WARNING Path 'C:\Users\Dell\AppData\Local\Temp\tmpqap61poo\textures\ss_2_normal.png' cannot be made relative for Image 'ss_2_normal.png'
+02:13:02.266  blend            | Saved session recovery to "C:\Users\Dell\AppData\Local\Temp\quit.blend"
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Roaming\Blender Foundation\Blender\5.2\extensions\user_default\blenderkit\bl_ui_widgets\bl_ui_draw_op.py", line 172, in cancel
+    self.finish()
+    ~~~~~~~~~~~^^
+  File "C:\Users\Dell\AppData\Roaming\Blender Foundation\Blender\5.2\extensions\user_default\blenderkit\disclaimer_op.py", line 233, in finish
+    super().finish()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Dell\AppData\Roaming\Blender Foundation\Blender\5.2\extensions\user_default\blenderkit\bl_ui_widgets\bl_ui_draw_op.py", line 159, in finish
+    self.unregister_handlers(bpy.context)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Roaming\Blender Foundation\Blender\5.2\extensions\user_default\blenderkit\bl_ui_widgets\bl_ui_draw_op.py", line 122, in unregister_handlers
+    context.window_manager.event_timer_remove(self.draw_event)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+TypeError: WindowManager.event_timer_remove(): error with argument 1, "timer" -  Function.timer does not support a 'None' assignment Timer type
+02:13:02.297  bpy.rna          | ERROR Python script error in VIEW3D_OT_blenderkit_disclaimer_widget.cancel
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Error accepting connection: [WinError 10038] An operation was attempted on something that is not a socket
+Error receiving data: [WinError 10038] An operation was attempted on something that is not a socket
+Client handler stopped
+Server thread stopped
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+ℹ️  blendkit: Unregistering Blendkit add-on [16:40:47.714, __init__.py:3089]
+ℹ️  blendkit: No temporarily enabled addons to clean up [16:40:47.715, download.py:440]
+ℹ️  blendkit: Reported Blender quit to Client. [16:40:47.718, __init__.py:3118]
+Error: 'bpy.app.timers' callback <function <lambda> at 0x0000020A54711BC0> did not return None or float.
+
+Blender quit

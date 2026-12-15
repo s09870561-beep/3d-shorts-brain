@@ -1,0 +1,151 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,104,&H00FFFFFF,&H00FFFFFF,&H00101010,&H00000000,0,0,0,0,100,100,0,0,1,5,0,5,0,0,0,1
+Style: Sh,Montserrat ExtraBold,104,&H70000000,&H70000000,&H70000000,&H00000000,0,0,0,0,100,100,0,0,1,8,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 4,0:00:00.00,0:00:00.17,Sh,,0,0,0,,{\an5\pos(544,1353)\fs124\blur10}When Your
+Dialogue: 5,0:00:00.00,0:00:00.17,Cap,,0,0,0,,{\an5\pos(540,1345)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}When Your
+Dialogue: 4,0:00:00.17,0:00:00.64,Sh,,0,0,0,,{\an5\pos(544,1353)\fs124\blur10}Stitches
+Dialogue: 5,0:00:00.17,0:00:00.64,Cap,,0,0,0,,{\an5\pos(540,1345)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Stitches
+Dialogue: 4,0:00:00.64,0:00:00.84,Sh,,0,0,0,,{\an5\pos(544,1353)\fs124\blur10}Come
+Dialogue: 5,0:00:00.64,0:00:00.84,Cap,,0,0,0,,{\an5\pos(540,1345)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Come
+Dialogue: 4,0:00:00.84,0:00:01.27,Sh,,0,0,0,,{\an5\pos(544,1353)\fs124\blur10}Out
+Dialogue: 5,0:00:00.84,0:00:01.27,Cap,,0,0,0,,{\an5\pos(540,1345)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Out
+Dialogue: 4,0:00:01.27,0:00:01.47,Sh,,0,0,0,,{\an5\pos(544,1353)\fs124\blur10}Your
+Dialogue: 5,0:00:01.27,0:00:01.47,Cap,,0,0,0,,{\an5\pos(540,1345)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Your
+Dialogue: 4,0:00:01.47,0:00:01.80,Sh,,0,0,0,,{\an5\pos(544,1353)\fs124\blur10}Wound
+Dialogue: 5,0:00:01.47,0:00:01.80,Cap,,0,0,0,,{\an5\pos(540,1345)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Wound
+Dialogue: 4,0:00:01.80,0:00:02.00,Sh,,0,0,0,,{\an5\pos(544,1353)\fs124\blur10}Can
+Dialogue: 5,0:00:01.80,0:00:02.00,Cap,,0,0,0,,{\an5\pos(540,1345)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Can
+Dialogue: 4,0:00:02.00,0:00:02.24,Sh,,0,0,0,,{\an5\pos(544,388)\fs146\blur10}Rip
+Dialogue: 5,0:00:02.00,0:00:02.24,Cap,,0,0,0,,{\an5\pos(540,380)\fs146\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H4A5AFF&}Rip{\1c&HFFFFFF&}
+Dialogue: 4,0:00:02.24,0:00:02.64,Sh,,0,0,0,,{\an5\pos(544,388)\fs124\blur10}Right
+Dialogue: 5,0:00:02.24,0:00:02.64,Cap,,0,0,0,,{\an5\pos(540,380)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Right
+Dialogue: 4,0:00:02.64,0:00:02.80,Sh,,0,0,0,,{\an5\pos(544,388)\fs124\blur10}Back
+Dialogue: 5,0:00:02.64,0:00:02.80,Cap,,0,0,0,,{\an5\pos(540,380)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Back
+Dialogue: 4,0:00:02.80,0:00:03.44,Sh,,0,0,0,,{\an5\pos(544,388)\fs146\blur10}Open
+Dialogue: 5,0:00:02.80,0:00:03.44,Cap,,0,0,0,,{\an5\pos(540,380)\fs146\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H4A5AFF&}Open{\1c&HFFFFFF&}
+Dialogue: 4,0:00:03.64,0:00:03.87,Sh,,0,0,0,,{\an5\pos(544,564)\fs124\blur10}Most
+Dialogue: 5,0:00:03.64,0:00:03.87,Cap,,0,0,0,,{\an5\pos(540,556)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Most
+Dialogue: 4,0:00:03.87,0:00:04.10,Sh,,0,0,0,,{\an5\pos(544,564)\fs124\blur10}People
+Dialogue: 5,0:00:03.87,0:00:04.10,Cap,,0,0,0,,{\an5\pos(540,556)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}People
+Dialogue: 4,0:00:04.10,0:00:04.27,Sh,,0,0,0,,{\an5\pos(544,564)\fs124\blur10}Think
+Dialogue: 5,0:00:04.10,0:00:04.27,Cap,,0,0,0,,{\an5\pos(540,556)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Think
+Dialogue: 4,0:00:04.27,0:00:04.44,Sh,,0,0,0,,{\an5\pos(544,564)\fs124\blur10}It's
+Dialogue: 5,0:00:04.27,0:00:04.44,Cap,,0,0,0,,{\an5\pos(540,556)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}It's
+Dialogue: 4,0:00:04.44,0:00:05.04,Sh,,0,0,0,,{\an5\pos(544,564)\fs146\blur10}Healed
+Dialogue: 5,0:00:04.44,0:00:05.04,Cap,,0,0,0,,{\an5\pos(540,556)\fs146\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H7AE07F&}Healed{\1c&HFFFFFF&}
+Dialogue: 4,0:00:05.14,0:00:05.77,Sh,,0,0,0,,{\an5\pos(544,388)\fs124\blur10}But Stitches
+Dialogue: 5,0:00:05.14,0:00:05.77,Cap,,0,0,0,,{\an5\pos(540,380)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}But Stitches
+Dialogue: 4,0:00:05.77,0:00:05.94,Sh,,0,0,0,,{\an5\pos(544,464)\fs124\blur10}Don't
+Dialogue: 5,0:00:05.77,0:00:05.94,Cap,,0,0,0,,{\an5\pos(540,456)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H4A5AFF&}Don't{\1c&HFFFFFF&}
+Dialogue: 4,0:00:05.94,0:00:06.30,Sh,,0,0,0,,{\an5\pos(544,464)\fs124\blur10}Heal
+Dialogue: 5,0:00:05.94,0:00:06.30,Cap,,0,0,0,,{\an5\pos(540,456)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Heal
+Dialogue: 4,0:00:06.30,0:00:06.80,Sh,,0,0,0,,{\an5\pos(544,464)\fs124\blur10}You
+Dialogue: 5,0:00:06.30,0:00:06.80,Cap,,0,0,0,,{\an5\pos(540,456)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}You
+Dialogue: 4,0:00:06.80,0:00:07.07,Sh,,0,0,0,,{\an5\pos(544,464)\fs124\blur10}They Just
+Dialogue: 5,0:00:06.80,0:00:07.07,Cap,,0,0,0,,{\an5\pos(540,456)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}They Just
+Dialogue: 4,0:00:07.07,0:00:07.34,Sh,,0,0,0,,{\an5\pos(544,464)\fs124\blur10}Hold
+Dialogue: 5,0:00:07.07,0:00:07.34,Cap,,0,0,0,,{\an5\pos(540,456)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H3CD2FF&}Hold{\1c&HFFFFFF&}
+Dialogue: 4,0:00:07.34,0:00:07.50,Sh,,0,0,0,,{\an5\pos(544,464)\fs124\blur10}The
+Dialogue: 5,0:00:07.34,0:00:07.50,Cap,,0,0,0,,{\an5\pos(540,456)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}The
+Dialogue: 4,0:00:07.50,0:00:07.80,Sh,,0,0,0,,{\an5\pos(544,464)\fs124\blur10}Edges
+Dialogue: 5,0:00:07.50,0:00:07.80,Cap,,0,0,0,,{\an5\pos(540,456)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Edges
+Dialogue: 4,0:00:07.80,0:00:08.30,Sh,,0,0,0,,{\an5\pos(544,464)\fs146\blur10}Shut
+Dialogue: 5,0:00:07.80,0:00:08.30,Cap,,0,0,0,,{\an5\pos(540,456)\fs146\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H7AE07F&}Shut{\1c&HFFFFFF&}
+Dialogue: 4,0:00:08.50,0:00:09.24,Sh,,0,0,0,,{\an5\pos(544,836)\fs124\blur10}Underneath
+Dialogue: 5,0:00:08.50,0:00:09.24,Cap,,0,0,0,,{\an5\pos(540,828)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Underneath
+Dialogue: 4,0:00:09.24,0:00:09.70,Sh,,0,0,0,,{\an5\pos(544,836)\fs124\blur10}Your Cells
+Dialogue: 5,0:00:09.24,0:00:09.70,Cap,,0,0,0,,{\an5\pos(540,828)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Your {\1c&HDAE35F&}Cells{\1c&HFFFFFF&}
+Dialogue: 4,0:00:09.70,0:00:10.17,Sh,,0,0,0,,{\an5\pos(544,756)\fs124\blur10}Are Weaving
+Dialogue: 5,0:00:09.70,0:00:10.17,Cap,,0,0,0,,{\an5\pos(540,748)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Are Weaving
+Dialogue: 4,0:00:10.17,0:00:10.57,Sh,,0,0,0,,{\an5\pos(544,756)\fs124\blur10}A Rope
+Dialogue: 5,0:00:10.17,0:00:10.57,Cap,,0,0,0,,{\an5\pos(540,748)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}A {\1c&H3CD2FF&}Rope{\1c&HFFFFFF&}
+Dialogue: 4,0:00:10.57,0:00:10.90,Sh,,0,0,0,,{\an5\pos(544,756)\fs124\blur10}Across
+Dialogue: 5,0:00:10.57,0:00:10.90,Cap,,0,0,0,,{\an5\pos(540,748)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Across
+Dialogue: 4,0:00:10.90,0:00:11.07,Sh,,0,0,0,,{\an5\pos(544,756)\fs124\blur10}The
+Dialogue: 5,0:00:10.90,0:00:11.07,Cap,,0,0,0,,{\an5\pos(540,748)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}The
+Dialogue: 4,0:00:11.07,0:00:11.57,Sh,,0,0,0,,{\an5\pos(544,756)\fs124\blur10}Gap
+Dialogue: 5,0:00:11.07,0:00:11.57,Cap,,0,0,0,,{\an5\pos(540,748)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Gap
+Dialogue: 4,0:00:11.57,0:00:11.80,Sh,,0,0,0,,{\an5\pos(544,756)\fs124\blur10}Called
+Dialogue: 5,0:00:11.57,0:00:11.80,Cap,,0,0,0,,{\an5\pos(540,748)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Called
+Dialogue: 4,0:00:11.80,0:00:12.54,Sh,,0,0,0,,{\an5\pos(544,756)\fs146\blur10}Collagen
+Dialogue: 5,0:00:11.80,0:00:12.54,Cap,,0,0,0,,{\an5\pos(540,748)\fs146\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H3CD2FF&}Collagen{\1c&HFFFFFF&}
+Dialogue: 4,0:00:12.64,0:00:13.00,Sh,,0,0,0,,{\an5\pos(544,583)\fs124\blur10}And After
+Dialogue: 5,0:00:12.64,0:00:13.00,Cap,,0,0,0,,{\an5\pos(540,575)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}And After
+Dialogue: 4,0:00:13.00,0:00:13.17,Sh,,0,0,0,,{\an5\pos(544,583)\fs124\blur10}Two
+Dialogue: 5,0:00:13.00,0:00:13.17,Cap,,0,0,0,,{\an5\pos(540,575)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Two
+Dialogue: 4,0:00:13.17,0:00:13.80,Sh,,0,0,0,,{\an5\pos(544,583)\fs124\blur10}Weeks
+Dialogue: 5,0:00:13.17,0:00:13.80,Cap,,0,0,0,,{\an5\pos(540,575)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Weeks
+Dialogue: 4,0:00:13.80,0:00:14.00,Sh,,0,0,0,,{\an5\pos(544,583)\fs124\blur10}It's At
+Dialogue: 5,0:00:13.80,0:00:14.00,Cap,,0,0,0,,{\an5\pos(540,575)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}It's At
+Dialogue: 4,0:00:14.00,0:00:14.27,Sh,,0,0,0,,{\an5\pos(544,583)\fs124\blur10}Less
+Dialogue: 5,0:00:14.00,0:00:14.27,Cap,,0,0,0,,{\an5\pos(540,575)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Less
+Dialogue: 4,0:00:14.27,0:00:14.50,Sh,,0,0,0,,{\an5\pos(544,583)\fs124\blur10}Than
+Dialogue: 5,0:00:14.27,0:00:14.50,Cap,,0,0,0,,{\an5\pos(540,575)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Than
+Dialogue: 4,0:00:15.10,0:00:15.74,Sh,,0,0,0,,{\an5\pos(544,598)\fs124\blur10}Strength
+Dialogue: 5,0:00:15.10,0:00:15.74,Cap,,0,0,0,,{\an5\pos(540,590)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Strength
+Dialogue: 4,0:00:15.97,0:00:16.30,Sh,,0,0,0,,{\an5\pos(544,598)\fs124\blur10}It Takes
+Dialogue: 5,0:00:15.97,0:00:16.30,Cap,,0,0,0,,{\an5\pos(540,590)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}It Takes
+Dialogue: 4,0:00:16.30,0:00:16.87,Sh,,0,0,0,,{\an5\pos(544,528)\fs124\blur10}Months
+Dialogue: 5,0:00:16.30,0:00:16.87,Cap,,0,0,0,,{\an5\pos(540,520)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Months
+Dialogue: 4,0:00:16.87,0:00:17.07,Sh,,0,0,0,,{\an5\pos(544,528)\fs124\blur10}To Get
+Dialogue: 5,0:00:16.87,0:00:17.07,Cap,,0,0,0,,{\an5\pos(540,520)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}To Get
+Dialogue: 4,0:00:17.07,0:00:17.67,Sh,,0,0,0,,{\an5\pos(544,528)\fs146\blur10}Strong
+Dialogue: 5,0:00:17.07,0:00:17.67,Cap,,0,0,0,,{\an5\pos(540,520)\fs146\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H7AE07F&}Strong{\1c&HFFFFFF&}
+Dialogue: 4,0:00:17.80,0:00:18.07,Sh,,0,0,0,,{\an5\pos(544,644)\fs124\blur10}And Your
+Dialogue: 5,0:00:17.80,0:00:18.07,Cap,,0,0,0,,{\an5\pos(540,636)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}And Your
+Dialogue: 4,0:00:18.07,0:00:18.27,Sh,,0,0,0,,{\an5\pos(544,644)\fs124\blur10}Body
+Dialogue: 5,0:00:18.07,0:00:18.27,Cap,,0,0,0,,{\an5\pos(540,636)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Body
+Dialogue: 4,0:00:18.27,0:00:18.54,Sh,,0,0,0,,{\an5\pos(544,564)\fs124\blur10}Has
+Dialogue: 5,0:00:18.27,0:00:18.54,Cap,,0,0,0,,{\an5\pos(540,556)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Has
+Dialogue: 4,0:00:18.54,0:00:18.84,Sh,,0,0,0,,{\an5\pos(544,564)\fs124\blur10}To Keep
+Dialogue: 5,0:00:18.54,0:00:18.84,Cap,,0,0,0,,{\an5\pos(540,556)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}To Keep
+Dialogue: 4,0:00:18.84,0:00:19.34,Sh,,0,0,0,,{\an5\pos(544,548)\fs124\blur10}Repairing
+Dialogue: 5,0:00:18.84,0:00:19.34,Cap,,0,0,0,,{\an5\pos(540,540)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Repairing
+Dialogue: 4,0:00:19.34,0:00:19.74,Sh,,0,0,0,,{\an5\pos(544,532)\fs124\blur10}It Using
+Dialogue: 5,0:00:19.34,0:00:19.74,Cap,,0,0,0,,{\an5\pos(540,524)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}It Using
+Dialogue: 4,0:00:19.74,0:00:20.10,Sh,,0,0,0,,{\an5\pos(544,532)\fs124\blur10}Vitamin
+Dialogue: 5,0:00:19.74,0:00:20.10,Cap,,0,0,0,,{\an5\pos(540,524)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H2E9AFF&}Vitamin{\1c&HFFFFFF&}
+Dialogue: 4,0:00:20.10,0:00:20.57,Sh,,0,0,0,,{\an5\pos(544,532)\fs146\blur10}C
+Dialogue: 5,0:00:20.10,0:00:20.57,Cap,,0,0,0,,{\an5\pos(540,524)\fs146\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H2E9AFF&}C{\1c&HFFFFFF&}
+Dialogue: 4,0:00:20.77,0:00:20.97,Sh,,0,0,0,,{\an5\pos(544,532)\fs124\blur10}Run
+Dialogue: 5,0:00:20.77,0:00:20.97,Cap,,0,0,0,,{\an5\pos(540,524)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Run
+Dialogue: 4,0:00:20.97,0:00:21.40,Sh,,0,0,0,,{\an5\pos(544,532)\fs124\blur10}Out
+Dialogue: 5,0:00:20.97,0:00:21.40,Cap,,0,0,0,,{\an5\pos(540,524)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Out
+Dialogue: 4,0:00:21.40,0:00:21.57,Sh,,0,0,0,,{\an5\pos(544,996)\fs124\blur10}And
+Dialogue: 5,0:00:21.40,0:00:21.57,Cap,,0,0,0,,{\an5\pos(540,988)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}And
+Dialogue: 4,0:00:21.57,0:00:21.77,Sh,,0,0,0,,{\an5\pos(544,400)\fs124\blur10}Even
+Dialogue: 5,0:00:21.57,0:00:21.77,Cap,,0,0,0,,{\an5\pos(540,392)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Even
+Dialogue: 4,0:00:21.77,0:00:22.64,Sh,,0,0,0,,{\an5\pos(544,400)\fs124\blur10}A Fifty-Year-Old
+Dialogue: 5,0:00:21.77,0:00:22.64,Cap,,0,0,0,,{\an5\pos(540,392)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}A {\1c&H3CD2FF&}Fifty-Year-Old{\1c&HFFFFFF&}
+Dialogue: 4,0:00:22.64,0:00:23.07,Sh,,0,0,0,,{\an5\pos(544,400)\fs124\blur10}Scar
+Dialogue: 5,0:00:22.64,0:00:23.07,Cap,,0,0,0,,{\an5\pos(540,392)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Scar
+Dialogue: 4,0:00:23.07,0:00:23.44,Sh,,0,0,0,,{\an5\pos(544,400)\fs146\blur10}Can Open
+Dialogue: 5,0:00:23.07,0:00:23.44,Cap,,0,0,0,,{\an5\pos(540,392)\fs146\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Can {\1c&H4A5AFF&}Open{\1c&HFFFFFF&}
+Dialogue: 4,0:00:23.44,0:00:23.94,Sh,,0,0,0,,{\an5\pos(544,400)\fs124\blur10}Again
+Dialogue: 5,0:00:23.44,0:00:23.94,Cap,,0,0,0,,{\an5\pos(540,392)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Again
+Dialogue: 4,0:00:24.24,0:00:24.97,Sh,,0,0,0,,{\an5\pos(544,420)\fs124\blur10}The Fix
+Dialogue: 5,0:00:24.24,0:00:24.97,Cap,,0,0,0,,{\an5\pos(540,412)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}The Fix
+Dialogue: 4,0:00:24.97,0:00:25.24,Sh,,0,0,0,,{\an5\pos(544,420)\fs124\blur10}Is An
+Dialogue: 5,0:00:24.97,0:00:25.24,Cap,,0,0,0,,{\an5\pos(540,412)\fs124\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}Is An
+Dialogue: 4,0:00:25.24,0:00:25.87,Sh,,0,0,0,,{\an5\pos(544,564)\fs146\blur10}Orange
+Dialogue: 5,0:00:25.24,0:00:25.87,Cap,,0,0,0,,{\an5\pos(540,556)\fs146\t(0,80,\fscx108\fscy108)\t(80,160,\fscx100\fscy100)}{\1c&H2E9AFF&}Orange{\1c&HFFFFFF&}
+Dialogue: 6,0:00:00.00,0:00:01.30,Sh,,0,0,0,,{\an5\pos(543,336)\fs78\blur9\fad(90,90)}DAY 14
+Dialogue: 7,0:00:00.00,0:00:01.30,Cap,,0,0,0,,{\an5\pos(540,330)\fs78\1c&HFFFFFF&\fad(90,90)\fscx70\fscy70\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)}DAY 14
+Dialogue: 6,0:00:05.70,0:00:07.04,Sh,,0,0,0,,{\an5\pos(543,336)\fs78\blur9\fad(90,90)}DAY 1
+Dialogue: 7,0:00:05.70,0:00:07.04,Cap,,0,0,0,,{\an5\pos(540,330)\fs78\1c&HFFFFFF&\fad(90,90)\fscx70\fscy70\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)}DAY 1
+Dialogue: 6,0:00:13.04,0:00:14.37,Sh,,0,0,0,,{\an5\pos(543,336)\fs78\blur9\fad(90,90)}DAY 14
+Dialogue: 7,0:00:13.04,0:00:14.37,Cap,,0,0,0,,{\an5\pos(540,330)\fs78\1c&HFFFFFF&\fad(90,90)\fscx70\fscy70\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)}DAY 14
+Dialogue: 6,0:00:16.64,0:00:17.84,Sh,,0,0,0,,{\an5\pos(543,336)\fs78\blur9\fad(90,90)}MONTH 3
+Dialogue: 7,0:00:16.64,0:00:17.84,Cap,,0,0,0,,{\an5\pos(540,330)\fs78\1c&HFFFFFF&\fad(90,90)\fscx70\fscy70\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)}MONTH 3
+Dialogue: 6,0:00:22.10,0:00:23.70,Sh,,0,0,0,,{\an5\pos(543,1426)\fs78\blur9\fad(90,90)}50 YEARS LATER
+Dialogue: 7,0:00:22.10,0:00:23.70,Cap,,0,0,0,,{\an5\pos(540,1420)\fs78\1c&HFFFFFF&\fad(90,90)\fscx70\fscy70\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)}50 YEARS LATER
+Dialogue: 8,0:00:14.50,0:00:15.94,Sh,,0,0,0,,{\an5\pos(546,348)\fs250\blur14\fscx5\fscy5\t(0,110,\fscx116\fscy116)\t(110,200,\fscx100\fscy100)\fad(0,110)}<10%
+Dialogue: 9,0:00:14.50,0:00:15.94,Cap,,0,0,0,,{\an5\pos(540,338)\fs250\1c&H00D4FF&\fscx5\fscy5\t(0,110,\fscx116\fscy116)\t(110,200,\fscx100\fscy100)\fad(0,110)}<10%

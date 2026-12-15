@@ -1,0 +1,132 @@
+"""Shared S01-S12 camera path + hero definitions (single source for cv_anim, cam_fit and cv_check).
+Pose = (rig target xyz, yaw deg, pitch deg, distance m, lens mm). cam_fit.py refines selected keys so their hero
+payoffs sit inside the 9:16 safe zone and writes cam_overrides.json, which cv_anim applies on top of P."""
+from mathutils import Vector
+import cv_cam as CM, cv_set as S
+
+P = {
+    "hook": CM.POSES["hook"],
+    "s01": ((0.20, 0.95, 1.95), 10, 7, 12.4, 33.5),
+    "s02a": ((0.00, 1.10, 2.35), 6, -6, 9.8, 34.0),      # look UP into the cracking ceiling
+    "s02b": ((-0.20, 1.20, 1.85), 4, -1, 10.0, 34.0),    # slabs falling
+    "s02c": ((-0.25, 1.20, 1.25), 1, 9, 10.6, 34.0),     # rubble on the floor
+    "s03": ((0.00, 1.50, 1.40), -6, 5, 11.0, 34.6),      # low enough that the crowns clear the opening edge
+    "s03b": ((-0.06, 1.50, 1.40), -7, 5, 10.8, 34.6),
+    "s04a": ((-0.90, 2.30, 1.00), -8, 18, 9.8, 34.0),    # seeping walls + pooling floor
+    "s04b": ((-1.80, 2.60, 0.00), 0, 18, 4.8, 26.0),      # low + close, looking straight DOWN the chiselled channel
+    "s04b2": ((-1.85, 2.55, 0.00), 2, 17, 4.6, 26.0),
+    "s04c": ((-2.60, 1.80, 0.00), 10, 16, 4.6, 26.0),     # follow the water out of the mouth
+    "s04d": ((-2.40, 1.70, 0.60), 22, 14, 7.2, 32.0),
+    "s05a": ((-2.35, 1.30, 1.20), 12, 8, 10.0, 33.5),
+    "s05b": ((-2.30, 1.30, 1.15), -15, 10, 9.4, 34.0),
+    "s05b2": ((-2.32, 1.28, 1.12), -15, 10, 9.2, 34.0),
+    "s05c": ((-2.45, 1.10, 1.00), -15, 9, 8.1, 34.0),
+    "s05d": ((-2.35, 1.55, 1.20), -14, 8, 8.0, 34.0),
+    "s05e": ((-2.30, 1.55, 1.20), -13, 8, 8.3, 34.0),
+    "s05f": ((0.35, 1.40, 0.95), -10, 9, 9.2, 34.5),     # hearth being laid
+    "s06a": ((0.70, 1.40, 0.85), -8, 8, 7.6, 36.0),
+    "s06a2": ((0.70, 1.40, 0.88), -8, 8, 7.4, 36.0),
+    "s06b": ((0.25, 1.50, 1.85), -6, 3, 9.0, 36.0),
+    "s06c": ((0.12, 1.50, 1.60), -5, 5, 10.2, 36.0),
+    "s07a": ((0.11, 1.50, 1.58), -5, 5, 10.3, 36.0),
+    "s07b": ((0.55, 1.00, 3.00), -7, 4, 11.8, 36.0),
+    "s07c": ((0.50, 1.00, 4.30), -8, 5, 13.2, 36.0),
+    "s07c2": ((0.50, 1.00, 4.20), -8, 5, 13.0, 36.0),
+    "s07d": ((0.75, 1.20, 0.55), -8, 12, 7.2, 36.0),
+    "s07d2": ((0.75, 1.20, 0.60), -8, 12, 7.5, 36.0),
+    "s07e": ((0.45, 1.00, 3.90), -8, 5, 14.2, 36.4),
+    "s08": CM.POSES["thermal_10ft"],
+    "s08b": ((0.20, 1.00, 3.10), -10, 5, 13.6, 36.44),
+    "s09a": ((0.00, 1.70, 0.45), -6, 18, 9.4, 34.0),
+    "s09a2": ((0.05, 1.70, 0.48), -6, 17, 9.2, 34.0),
+    "s09b": ((-0.20, 1.90, 1.35), -6, 7, 9.6, 34.0),
+    "s09b2": ((-0.10, 1.90, 1.30), -6, 8, 9.2, 34.0),
+    "s09c": ((0.70, 0.90, 0.45), -5, 15, 7.2, 34.0),
+    "s09c2": ((0.70, 0.90, 0.50), -5, 14, 7.5, 34.0),
+    "s10": ((0.40, 2.50, 6.10), 6, 12, 14.5, 33.0),
+    "s10b": ((0.30, 2.50, 6.15), 7, 12, 14.8, 33.0),
+    "s11": CM.POSES["cozy_payoff"],
+    "s11b": ((0.771, 1.034, 0.76), -6, 8, 7.75, 34.02),
+    "s11c": ((0.74, 1.034, 0.80), -5, 8, 7.95, 34.02),
+}
+
+CAMKEYS = [(1, "hook"), (70, "s01"), (100, "s02a"), (132, "s02b"), (178, "s02c"), (260, "s03"), (300, "s03b"),
+           (425, "s04a"), (456, "s04b"), (498, "s04b2"), (562, "s04c"), (620, "s04d"),
+           (680, "s05a"), (741, "s05b"), (768, "s05b2"), (791, "s05c"), (812, "s05d"), (835, "s05e"), (858, "s05f"),
+           (889, "s06a"), (931, "s06a2"), (945, "s06b"), (1089, "s06c"), (1101, "s07a"),
+           (1140, "s07b"), (1176, "s07c"), (1212, "s07c2"), (1241, "s07d"), (1255, "s07d2"), (1292, "s07e"),
+           (1331, "s08"), (1480, "s08b"), (1530, "s09a"), (1572, "s09a2"), (1609, "s09b"), (1650, "s09b2"),
+           (1688, "s09c"), (1702, "s09c2"), (1745, "s10"), (1789, "s10b"), (1830, "s11"), (1880, "s11b"), (1939, "s11c"), (1999, "hook")]
+
+COLD_X = (-1.2, 0.3, 1.6)
+HEAT = (((-2.65, 1.35), (-1.90, 1.35)), ((-1.1, 3.75), (-1.0, 2.85)), ((0.9, 3.75), (0.85, 2.85)), ((2.35, 1.35), (1.65, 1.35)))
+def cold_path(hx):
+    zs = S.ztop(0.0, hx) + 0.15                    # mossy forest floor (no snow blanket)
+    return [(hx - 0.9, -0.35, zs + 0.8), (hx, -0.35, zs), (hx + 0.9, -0.35, zs + 0.75)]
+
+
+NOSCALE = {"s04b", "s04b2", "s04c", "s04d"}        # hand-built close poses: not part of the 0.8x push-in
+PUSH = 0.80                                          # Gate 4 intimacy pass: ~20 % closer everywhere else
+
+
+def hero_points(name, cap_top):
+    H = S.HX; Z0 = S.ZTOP0
+    D = {
+        "@core": [(-1.4, 0, 0.2), (1.3, 0, 0.2), (-1.4, 0, 2.7), (1.3, 0, 2.7)],
+        "@vspan": [(-0.5, 0, -0.25), (0.5, 0, -0.25), (-0.5, 0, Z0 + 0.35), (0.5, 0, Z0 + 0.35)],      # height-driven
+        "@trench_end": [(-2.1, 1.95, -0.1), (-3.3, 1.55, -0.2)],
+        "@mouth": [(-3.3, 0.2, 0.2), (-2.0, 2.4, 0.2), (-3.0, 0.8, 2.2), (-2.2, 2.2, 2.2)],
+        "@ceiling_core": [(-1.2, 1.0, 2.9), (1.2, 1.0, 2.9), (-1.2, 1.0, 2.3), (1.2, 1.0, 2.3)],
+        "@co_core": [(-1.5, 0.5, 1.4), (1.5, 0.5, 1.4), (-1.5, 0.5, 2.9), (1.5, 0.5, 2.9)],
+        "@thermal_core": [(-1.5, 0, 2.8), (1.3, 0, 2.8), (-1.5, 0, 5.2), (1.3, 0, 5.2)],
+        "@floor_core": [(-1.5, 0.4, 0), (1.3, 0.4, 0), (-1.2, 3.2, 0), (1.0, 3.2, 0)],
+        "@cliff_core": [(-1.5, 0, Z0), (2.0, 0, Z0), (-1.5, 0, Z0 - 1.0), (2.0, 0, Z0 - 1.0)],
+        "@chamber": [(-2.25, 0, 0), (1.95, 0, 0), (-2.25, 0, 2.95), (1.95, 0, 2.95)],
+        "@ceiling": [(-2.0, 1.0, 2.95), (1.8, 1.0, 2.95), (-2.0, 2.6, 2.95), (1.8, 2.6, 2.95), (-2.0, 1.0, 2.1), (1.8, 1.0, 2.1)],
+        "@floor": [(-2.2, 0.3, 0), (1.9, 0.3, 0), (-1.8, 3.5, 0), (1.2, 3.5, 0)],
+        "@puddle": [(-1.7, 2.75, 0), (0.2, 2.75, 0), (-0.75, 2.05, 0), (-0.75, 3.45, 0)],
+        "@trench": [tuple(p) for p in S.TRENCH_PATH[:-1]] + [(-3.25, 1.53, -0.25)],
+        "@outlet": [(-4.3, 1.2, -0.3), (-3.3, 1.55, 0.35)],
+        "@flue": [(H - 0.3, 0, 1.55), (H + 0.3, 0, 1.55), (H - 0.3, 0, cap_top), (H + 0.3, 0, cap_top)],
+        "@flue_low": [(H - 0.3, 0, 1.40), (H + 0.3, 0, 1.40), (H - 0.3, 0, 3.9), (H + 0.3, 0, 3.9)],
+        "@flue_top": [(H - 0.7, 1.2, Z0 + 1.9), (H + 0.7, 1.2, Z0 + 1.9)],
+        "@draft_top": [(H + 0.5, 1.6, cap_top + 0.95), (H - 0.15, 1.3, cap_top + 0.3)],
+        "@cold": [p for hx in COLD_X for p in (cold_path(hx)[0], cold_path(hx)[2])],
+        "@heat": [(a[0], -0.25, a[1]) for a, b in HEAT],
+        "@cliff": [(-3.0, 0, Z0 + 0.35), (2.0, 0, Z0 + 0.35), (-3.0, 0, Z0 - 1.0), (2.0, 0, Z0 - 1.0)],
+    }
+    return D[name]
+
+
+# (key, hero frame, heroes, fill)  fill=None: only shrink/centre if outside; fill=f: hero box fills f of the zone
+PAYOFF_SET = ["HEARTH_Stone", "PROP_Kettle", "FIREWOOD_Alcove", "RUG_Wool", "SHELF_"]
+FITS = [("hook", 15, ["@vspan"], 0.96), ("s01", 70, ["SLAB_", "@core"], None),
+        ("s02a", 100, ["SLAB_"], None), ("s02b", 140, ["SLAB_"], None), ("s02c", 178, ["SLAB_"], None),
+        ("s03", 270, ["ARCH_"], None), ("s03b", 300, ["ARCH_"], None),
+        ("s04a", 420, ["@puddle"], None), ("s04b", 490, ["FXA_Peach_DrainTrench"], None),
+        ("s04b2", 498, ["FXA_Peach_DrainTrench"], None), ("s04c", 562, ["@trench_end"], None),
+        ("s04d", 620, ["@outlet"], None), ("s05a", 680, ["@mouth"], None),
+        ("s05b", 835, ["WALL_C"], None), ("s05b2", 835, ["WALL_C"], None), ("s05c", 800, ["DOOR_Oak", "DOOR_Frame"], None),
+        ("s05d", 820, ["WINDOW_Frame", "DOOR_Frame"], None), ("s05e", 835, ["WALL_C"], None),
+        ("s05f", 900, ["HEARTH_Stone", "FIREWOOD_Alcove"], None),
+        ("s06a", 900, ["HEARTH_Stone", "FX_Flames", "FIREWOOD_Alcove"], None),
+        ("s06a2", 931, ["HEARTH_Stone", "FX_Flames", "FIREWOOD_Alcove"], None),
+        ("s06b", 945, ["HEARTH_Mantel", "@ceiling_core"], None), ("s06c", 1089, ["HEARTH_Mantel", "@co_core"], None),
+        ("s07a", 1101, ["HEARTH_Mantel", "@co_core"], None),
+        ("s07b", 1140, ["@flue_low", "@flue"], None), ("s07c", 1190, ["@flue", "@flue_top"], None), ("s07c2", 1205, ["@flue", "@flue_top"], None),
+        ("s07d", 1245, ["HEARTH_Grate", "HEARTH_Hatch"], None), ("s07d2", 1255, ["HEARTH_Grate", "HEARTH_Hatch"], None),
+        ("s07e", 1300, ["@flue", "@draft_top"], None),
+        ("s08", 1345, ["OVL_10FT_TextOutline", "OVL_10FT_ArrowOutline", "CHIMNEY_Cap", "@vspan"], 0.97),
+        ("s08b", 1480, ["CHIMNEY_Cap", "@thermal_core", "@vspan"], 0.96),
+        ("s09a", 1572, ["@floor_core"], None), ("s09a2", 1572, ["@floor_core"], None),
+        ("s09b", 1615, ["FXA_Peach_LimePlaster"], None), ("s09b2", 1615, ["FXA_Peach_LimePlaster"], None),
+        ("s09c", 1695, ["RUG_Wool"], None), ("s09c2", 1702, ["RUG_Wool"], None),
+        ("s10", 1745, ["CHIMNEY_Cap", "@cliff_core"], None), ("s10b", 1789, ["CHIMNEY_Cap", "@cliff_core"], None),
+        ("s11", 1830, PAYOFF_SET, None), ("s11b", 1880, PAYOFF_SET, None), ("s11c", 1939, PAYOFF_SET, None)]
+
+PAYOFF = [(5, 79, ["@core"]), (100, 120, ["SLAB_"]), (128, 165, ["SLAB_"]), (258, 290, ["ARCH_"]), (400, 440, ["@puddle"]),
+          (481, 508, ["FXA_Peach_DrainTrench"]), (741, 760, ["WALL_C"]), (784, 800, ["DOOR_Oak", "DOOR_Frame"]), (806, 835, ["WINDOW_Frame"]),
+          (872, 930, ["HEARTH_Stone", "FX_Flames"]), (1090, 1101, ["HEARTH_Mantel"]), (1161, 1190, ["@flue"]),
+          (1238, 1250, ["HEARTH_Grate", "HEARTH_Hatch"]), (1331, 1390, ["OVL_10FT_TextOutline", "OVL_10FT_ArrowOutline", "CHIMNEY_Cap"]),
+          (1537, 1562, ["@floor_core"]), (1609, 1638, ["FXA_Peach_LimePlaster"]), (1688, 1700, ["RUG_Wool"]),
+          (1830, 1939, PAYOFF_SET), (1990, 1999, ["@core"])]

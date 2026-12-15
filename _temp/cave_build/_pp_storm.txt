@@ -1,0 +1,115 @@
+
+
+# =================================================================== 8b. HOOK STORM (S01 f1-~100 and the S12 loop-back): fast slanted sleet + mist + pine sway
+def hook_storm():
+    ng = bpy.data.node_groups.get("GN_HookStorm")
+    if ng: bpy.data.node_groups.remove(ng)
+    ng = bpy.data.node_groups.new("GN_HookStorm", "GeometryNodeTree")
+    ng.interface.new_socket("Geometry", in_out="INPUT", socket_type="NodeSocketGeometry")
+    ds = ng.interface.new_socket("Density", in_out="INPUT", socket_type="NodeSocketFloat"); ds.default_value = 1.0
+    ng.interface.new_socket("Geometry", in_out="OUTPUT", socket_type="NodeSocketGeometry")
+    Nn = ng.nodes; Lk = ng.links.new
+    gi = Nn.new("NodeGroupInput"); go = Nn.new("NodeGroupOutput")
+    lo, hi = Vector((-18.0, -11.0, -2.0)), Vector((3.0, 9.0, 13.0)); wind = Vector((6.2, 2.4, -5.2))
+    pts = Nn.new("GeometryNodePoints"); pts.inputs["Count"].default_value = 9000
+    rv = Nn.new("FunctionNodeRandomValue"); rv.data_type = "FLOAT_VECTOR"; rv.inputs["Seed"].default_value = 23
+    LT_._sock(rv.inputs, "Min", "VECTOR").default_value = lo; LT_._sock(rv.inputs, "Max", "VECTOR").default_value = hi
+    st = Nn.new("GeometryNodeInputSceneTime")
+    sc1 = Nn.new("ShaderNodeVectorMath"); sc1.operation = "SCALE"; sc1.inputs[0].default_value = wind; Lk(st.outputs["Seconds"], sc1.inputs["Scale"])
+    rs = Nn.new("FunctionNodeRandomValue"); rs.data_type = "FLOAT"; LT_._sock(rs.inputs, "Min", "VALUE").default_value = 0.75
+    LT_._sock(rs.inputs, "Max", "VALUE").default_value = 1.35; rs.inputs["Seed"].default_value = 4
+    sc2 = Nn.new("ShaderNodeVectorMath"); sc2.operation = "SCALE"; Lk(sc1.outputs[0], sc2.inputs[0]); Lk(LT_._sock(rs.outputs, "Value", "VALUE"), sc2.inputs["Scale"])
+    add = Nn.new("ShaderNodeVectorMath"); add.operation = "ADD"; Lk(rv.outputs[0], add.inputs[0]); Lk(sc2.outputs[0], add.inputs[1])
+    wrap = Nn.new("ShaderNodeVectorMath"); wrap.operation = "WRAP"; Lk(add.outputs[0], wrap.inputs[0])
+    wrap.inputs[1].default_value = hi; wrap.inputs[2].default_value = lo
+    Lk(wrap.outputs[0], pts.inputs["Position"])
+    pos = Nn.new("GeometryNodeInputPosition"); sp = Nn.new("ShaderNodeSeparateXYZ"); Lk(pos.outputs[0], sp.inputs[0])
+    def mr(sock, a0, a1):
+        m = Nn.new("ShaderNodeMapRange"); m.clamp = True; Lk(sock, m.inputs[0])
+        m.inputs[1].default_value, m.inputs[2].default_value, m.inputs[3].default_value, m.inputs[4].default_value = a0, a1, 0.0, 1.0
+        return m.outputs[0]
+    def op(o_, a, b):
+        m = Nn.new("ShaderNodeMath"); m.operation = o_; Lk(a, m.inputs[0]); Lk(b, m.inputs[1]); return m.outputs[0]
+    keep = op("MAXIMUM", op("MAXIMUM", mr(sp.outputs[0], -3.5, -4.1), mr(sp.outputs[2], 6.4, 7.0)), mr(sp.outputs[1], -0.25, -0.8))
+    edge = op("MULTIPLY", op("MULTIPLY", mr(sp.outputs[0], lo.x, lo.x + 1.0), mr(sp.outputs[0], hi.x, hi.x - 1.0)),
+              op("MULTIPLY", op("MULTIPLY", mr(sp.outputs[2], lo.z, lo.z + 1.0), mr(sp.outputs[2], hi.z, hi.z - 1.0)),
+                 op("MULTIPLY", mr(sp.outputs[1], lo.y, lo.y + 1.0), mr(sp.outputs[1], hi.y, hi.y - 1.0))))
+    rd = Nn.new("FunctionNodeRandomValue"); rd.data_type = "FLOAT"; rd.inputs["Seed"].default_value = 31
+    dens = Nn.new("FunctionNodeCompare"); dens.data_type = "FLOAT"; dens.operation = "LESS_THAN"
+    Lk(LT_._sock(rd.outputs, "Value", "VALUE"), dens.inputs[0]); Lk(gi.outputs[1], dens.inputs[1])
+    fade = op("MULTIPLY", op("MULTIPLY", keep, edge), dens.outputs[0])
+    ico = Nn.new("GeometryNodeMeshIcoSphere"); ico.inputs["Radius"].default_value = 0.0055; ico.inputs["Subdivisions"].default_value = 1
+    al = Nn.new("FunctionNodeAlignRotationToVector"); al.axis = "Z"; al.inputs["Vector"].default_value = wind
+    ip = Nn.new("GeometryNodeInstanceOnPoints"); Lk(pts.outputs[0], ip.inputs["Points"]); Lk(ico.outputs[0], ip.inputs["Instance"])
+    Lk(al.outputs[0], ip.inputs["Rotation"])
+    rsz = Nn.new("FunctionNodeRandomValue"); rsz.data_type = "FLOAT"; LT_._sock(rsz.inputs, "Min", "VALUE").default_value = 0.7
+    LT_._sock(rsz.inputs, "Max", "VALUE").default_value = 1.4; rsz.inputs["Seed"].default_value = 12
+    ro = LT_._sock(rsz.outputs, "Value", "VALUE"); cs = Nn.new("ShaderNodeCombineXYZ"); Lk(ro, cs.inputs[0]); Lk(ro, cs.inputs[1])
+    Lk(op("MULTIPLY", ro, ro), cs.inputs[2]); cs_m = Nn.new("ShaderNodeVectorMath"); cs_m.operation = "MULTIPLY"
+    Lk(cs.outputs[0], cs_m.inputs[0]); cs_m.inputs[1].default_value = (1.0, 1.0, 24.0)
+    fs = Nn.new("ShaderNodeVectorMath"); fs.operation = "SCALE"; Lk(cs_m.outputs[0], fs.inputs[0]); Lk(fade, fs.inputs["Scale"])
+    Lk(fs.outputs[0], ip.inputs["Scale"])
+    m = bpy.data.materials.get("M_FXA_HookSleet")
+    if m is None:
+        m, nt, b = C.new_mat("M_FXA_HookSleet"); g = C.NB(nt); out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+        em = g.n("ShaderNodeEmission"); em.inputs["Color"].default_value = (0.66, 0.74, 0.82, 1); em.inputs["Strength"].default_value = 0.75
+        tr = g.n("ShaderNodeBsdfTransparent"); mx = g.n("ShaderNodeMixShader"); mx.inputs[0].default_value = 0.6
+        g.l(tr.outputs[0], mx.inputs[1]); g.l(em.outputs[0], mx.inputs[2]); nt.nodes.remove(b); g.l(mx.outputs[0], out.inputs[0])
+        try: m.surface_render_method = "BLENDED"
+        except (AttributeError, TypeError): pass
+    sm_ = Nn.new("GeometryNodeSetMaterial"); sm_.inputs["Material"].default_value = m
+    Lk(ip.outputs[0], sm_.inputs[0]); Lk(sm_.outputs[0], go.inputs[0])
+    me = bpy.data.meshes.new("FXA_HookStorm"); o = bpy.data.objects.new("FXA_HookStorm", me); C.coll(FXC).objects.link(o)
+    md = o.modifiers.new("storm", "NODES"); md.node_group = ng; o.visible_shadow = False
+    return o, ds.identifier
+storm, sid = hook_storm()
+for f, v in ((1, 1.0), (62, 1.0), (96, 0.0), (1925, 0.0), (1980, 1.0), (N, 1.0)):
+    K(storm, f'modifiers["storm"].properties.inputs.{sid}.value', f, v)
+vis(storm, [(1, 100), (1922, N)])
+# swirling cold mist sheets drifting across the mouth (loop-continuous: f1999 == f1 placement)
+mist_m = bpy.data.materials.get("M_FXA_HookMist")
+if mist_m is None:
+    mist_m, nt, b = C.new_mat("M_FXA_HookMist"); g = C.NB(nt); out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+    uv = g.n("ShaderNodeUVMap"); sp = g.n("ShaderNodeSeparateXYZ"); g.l(uv.outputs[0], sp.inputs[0])
+    eu = g.math("SINE", g.math("MULTIPLY", sp.outputs[0], math.pi)); ev = g.math("SINE", g.math("MULTIPLY", sp.outputs[1], math.pi))
+    nz = g.n("ShaderNodeTexNoise", noise_dimensions="4D", Scale=1.6); nz.name = "MIST_NOISE"; nz.inputs["Detail"].default_value = 5
+    tc = g.n("ShaderNodeTexCoord"); g.l(tc.outputs["Object"], nz.inputs["Vector"])
+    at = g.n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name="fade")
+    a = g.math("MULTIPLY", g.math("MULTIPLY", g.math("MULTIPLY", eu, ev), g.maprange(nz.outputs[0], 0.38, 0.72, 0.0, 1.0)), at.outputs["Fac"])
+    em = g.n("ShaderNodeEmission"); em.inputs["Color"].default_value = (0.70, 0.76, 0.82, 1); em.inputs["Strength"].default_value = 0.85
+    tr = g.n("ShaderNodeBsdfTransparent"); mx = g.n("ShaderNodeMixShader")
+    g.l(g.math("MULTIPLY", a, 0.42), mx.inputs[0]); g.l(tr.outputs[0], mx.inputs[1]); g.l(em.outputs[0], mx.inputs[2])
+    nt.nodes.remove(b); g.l(mx.outputs[0], out.inputs[0])
+    try: mist_m.surface_render_method = "BLENDED"
+    except (AttributeError, TypeError): pass
+MN = mist_m.node_tree; WR = 0.018                              # noise W per frame
+for f, w_ in ((1, 0.0), (100, 99 * WR), (1900, -99 * WR), (N, 0.0)):
+    K(MN, 'nodes["MIST_NOISE"].inputs["W"].default_value', f, w_, interp="LINEAR")
+vel = Vector((0.028, 0.010, 0.002))                            # m per frame, across the mouth on the wind
+for k, (p0, sz_, rz) in enumerate((((-5.6, -0.4, 0.9), (3.2, 1.5), 0.55), ((-6.4, 0.9, 1.6), (3.6, 1.7), 0.75),
+                                    ((-4.9, 1.6, 0.5), (2.8, 1.2), 0.95), ((-7.2, -1.2, 2.2), (4.0, 1.8), 0.40))):
+    bm = bmesh.new(); uvl = bm.loops.layers.uv.new("UVMap"); w2, h2 = sz_[0] / 2, sz_[1] / 2
+    vs = [bm.verts.new(v) for v in ((-w2, 0, -h2), (w2, 0, -h2), (w2, 0, h2), (-w2, 0, h2))]
+    fc_ = bm.faces.new(vs)
+    for lp, uv in zip(fc_.loops, ((0, 0), (1, 0), (1, 1), (0, 1))): lp[uvl].uv = uv
+    ms = mesh_obj(f"FXA_HookMist_{k}", bm, mist_m); ms.visible_shadow = False; ms.rotation_euler = (0, 0, rz); ms["fade"] = 0.0
+    p0 = Vector(p0)
+    for f, p_, fa in ((1, p0, 1.0), (60, p0 + vel * 59, 1.0), (98, p0 + vel * 97, 0.0)):
+        Kvec(ms, "location", f, p_, interp="LINEAR"); K(ms, '["fade"]', f, fa)
+    for f, p_, fa in ((1902, p0 - vel * 97, 0.0), (1945, p0 - vel * 54, 1.0), (N, p0, 1.0)):
+        Kvec(ms, "location", f, p_, interp="LINEAR"); K(ms, '["fade"]', f, fa)
+    vis(ms, [(1, 98), (1902, N)])
+# subtle real wind sway on the exterior pine treetops (loop-periodic: identical phase at f1 and f1999)
+for o in bpy.data.objects:
+    if not o.name.startswith("PINE_"): continue
+    rp = random.Random(hash(o.name) % 9973)
+    Kvec(o, "rotation_euler", 1, tuple(o.rotation_euler), interp="LINEAR")
+    for fc in fcurves(o):
+        if fc.data_path != "rotation_euler" or fc.array_index > 1: continue
+        for kk, amp in ((37, 0.9), (83, 0.35)):
+            for (fa, fb, bi, bo) in ((1, 210, 0, 30), (1690, N, 40, 0)):
+                m_ = fc.modifiers.new("FNGENERATOR"); m_.function_type = "SIN"; m_.use_additive = True
+                m_.amplitude = math.radians(amp) * rp.uniform(0.8, 1.2) * (1.0 if fc.array_index == 0 else 0.6)
+                m_.phase_multiplier = 2 * math.pi * kk / (N - 1); m_.phase_offset = rp.uniform(0, 6.28) - m_.phase_multiplier
+                m_.use_restricted_range = True; m_.frame_start = fa; m_.frame_end = fb; m_.blend_in = bi; m_.blend_out = bo
+log("hook storm + mist + pine sway")

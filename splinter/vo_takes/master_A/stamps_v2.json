@@ -1,0 +1,1246 @@
+{
+ "audio": "D:\\3d shorts\\splinter\\splinter_vo_v2_LOCKED.wav",
+ "script": "splinter\\vo_clean.txt",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1049,
+ "duration_s": 34.9667,
+ "speech_end_s": 34.705,
+ "speech_end_frame": 1042,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 1.8
+ },
+ "tempo": 1.0,
+ "word_count": 104,
+ "words": [
+  {
+   "i": 0,
+   "word": "This",
+   "start": 0.02,
+   "end": 0.23,
+   "frame_start": 1,
+   "frame_end": 7
+  },
+  {
+   "i": 1,
+   "word": "splinter",
+   "start": 0.23,
+   "end": 0.76,
+   "frame_start": 7,
+   "frame_end": 23
+  },
+  {
+   "i": 2,
+   "word": "just",
+   "start": 0.76,
+   "end": 0.97,
+   "frame_start": 23,
+   "frame_end": 30
+  },
+  {
+   "i": 3,
+   "word": "snapped",
+   "start": 0.97,
+   "end": 1.345,
+   "frame_start": 30,
+   "frame_end": 41
+  },
+  {
+   "i": 4,
+   "word": "off",
+   "start": 1.345,
+   "end": 1.555,
+   "frame_start": 41,
+   "frame_end": 47
+  },
+  {
+   "i": 5,
+   "word": "inside",
+   "start": 1.555,
+   "end": 1.87,
+   "frame_start": 47,
+   "frame_end": 57
+  },
+  {
+   "i": 6,
+   "word": "your",
+   "start": 1.87,
+   "end": 1.965,
+   "frame_start": 57,
+   "frame_end": 59
+  },
+  {
+   "i": 7,
+   "word": "finger.",
+   "start": 1.965,
+   "end": 2.645,
+   "frame_start": 59,
+   "frame_end": 80
+  },
+  {
+   "i": 8,
+   "word": "Too",
+   "start": 2.88,
+   "end": 3.09,
+   "frame_start": 87,
+   "frame_end": 93
+  },
+  {
+   "i": 9,
+   "word": "deep",
+   "start": 3.09,
+   "end": 3.25,
+   "frame_start": 93,
+   "frame_end": 98
+  },
+  {
+   "i": 10,
+   "word": "for",
+   "start": 3.25,
+   "end": 3.42,
+   "frame_start": 98,
+   "frame_end": 103
+  },
+  {
+   "i": 11,
+   "word": "tweezers.",
+   "start": 3.42,
+   "end": 4.015,
+   "frame_start": 103,
+   "frame_end": 121
+  },
+  {
+   "i": 12,
+   "word": "So",
+   "start": 4.295,
+   "end": 4.43,
+   "frame_start": 129,
+   "frame_end": 133
+  },
+  {
+   "i": 13,
+   "word": "your",
+   "start": 4.43,
+   "end": 4.65,
+   "frame_start": 133,
+   "frame_end": 140
+  },
+  {
+   "i": 14,
+   "word": "body",
+   "start": 4.65,
+   "end": 5.03,
+   "frame_start": 140,
+   "frame_end": 151
+  },
+  {
+   "i": 15,
+   "word": "goes",
+   "start": 5.03,
+   "end": 5.305,
+   "frame_start": 151,
+   "frame_end": 160
+  },
+  {
+   "i": 16,
+   "word": "to",
+   "start": 5.305,
+   "end": 5.44,
+   "frame_start": 160,
+   "frame_end": 164
+  },
+  {
+   "i": 17,
+   "word": "war.",
+   "start": 5.44,
+   "end": 5.94,
+   "frame_start": 164,
+   "frame_end": 179
+  },
+  {
+   "i": 18,
+   "word": "White",
+   "start": 6.26,
+   "end": 6.5,
+   "frame_start": 188,
+   "frame_end": 196
+  },
+  {
+   "i": 19,
+   "word": "blood",
+   "start": 6.5,
+   "end": 6.71,
+   "frame_start": 196,
+   "frame_end": 202
+  },
+  {
+   "i": 20,
+   "word": "cells",
+   "start": 6.71,
+   "end": 7.05,
+   "frame_start": 202,
+   "frame_end": 212
+  },
+  {
+   "i": 21,
+   "word": "rush",
+   "start": 7.05,
+   "end": 7.42,
+   "frame_start": 212,
+   "frame_end": 223
+  },
+  {
+   "i": 22,
+   "word": "in",
+   "start": 7.42,
+   "end": 7.66,
+   "frame_start": 223,
+   "frame_end": 230
+  },
+  {
+   "i": 23,
+   "word": "and",
+   "start": 7.66,
+   "end": 7.755,
+   "frame_start": 230,
+   "frame_end": 233
+  },
+  {
+   "i": 24,
+   "word": "try",
+   "start": 7.755,
+   "end": 8.0,
+   "frame_start": 233,
+   "frame_end": 241
+  },
+  {
+   "i": 25,
+   "word": "to",
+   "start": 8.0,
+   "end": 8.165,
+   "frame_start": 241,
+   "frame_end": 245
+  },
+  {
+   "i": 26,
+   "word": "eat",
+   "start": 8.165,
+   "end": 8.31,
+   "frame_start": 245,
+   "frame_end": 250
+  },
+  {
+   "i": 27,
+   "word": "it.",
+   "start": 8.31,
+   "end": 8.54,
+   "frame_start": 250,
+   "frame_end": 257
+  },
+  {
+   "i": 28,
+   "word": "But",
+   "start": 8.775,
+   "end": 8.875,
+   "frame_start": 264,
+   "frame_end": 267
+  },
+  {
+   "i": 29,
+   "word": "to",
+   "start": 8.875,
+   "end": 8.98,
+   "frame_start": 267,
+   "frame_end": 270
+  },
+  {
+   "i": 30,
+   "word": "them,",
+   "start": 8.98,
+   "end": 9.335,
+   "frame_start": 270,
+   "frame_end": 281
+  },
+  {
+   "i": 31,
+   "word": "it's",
+   "start": 9.61,
+   "end": 9.77,
+   "frame_start": 289,
+   "frame_end": 294
+  },
+  {
+   "i": 32,
+   "word": "the",
+   "start": 9.77,
+   "end": 9.82,
+   "frame_start": 294,
+   "frame_end": 295
+  },
+  {
+   "i": 33,
+   "word": "size",
+   "start": 9.82,
+   "end": 10.175,
+   "frame_start": 295,
+   "frame_end": 306
+  },
+  {
+   "i": 34,
+   "word": "of",
+   "start": 10.175,
+   "end": 10.23,
+   "frame_start": 306,
+   "frame_end": 307
+  },
+  {
+   "i": 35,
+   "word": "a",
+   "start": 10.23,
+   "end": 10.285,
+   "frame_start": 307,
+   "frame_end": 309
+  },
+  {
+   "i": 36,
+   "word": "skyscraper.",
+   "start": 10.285,
+   "end": 11.175,
+   "frame_start": 309,
+   "frame_end": 336
+  },
+  {
+   "i": 37,
+   "word": "So",
+   "start": 11.595,
+   "end": 11.745,
+   "frame_start": 348,
+   "frame_end": 353
+  },
+  {
+   "i": 38,
+   "word": "they",
+   "start": 11.745,
+   "end": 11.83,
+   "frame_start": 353,
+   "frame_end": 355
+  },
+  {
+   "i": 39,
+   "word": "make",
+   "start": 11.83,
+   "end": 12.065,
+   "frame_start": 355,
+   "frame_end": 362
+  },
+  {
+   "i": 40,
+   "word": "their",
+   "start": 12.065,
+   "end": 12.275,
+   "frame_start": 362,
+   "frame_end": 369
+  },
+  {
+   "i": 41,
+   "word": "own",
+   "start": 12.275,
+   "end": 12.535,
+   "frame_start": 369,
+   "frame_end": 377
+  },
+  {
+   "i": 42,
+   "word": "bleach,",
+   "start": 12.535,
+   "end": 12.915,
+   "frame_start": 377,
+   "frame_end": 388
+  },
+  {
+   "i": 43,
+   "word": "and",
+   "start": 13.125,
+   "end": 13.2,
+   "frame_start": 394,
+   "frame_end": 397
+  },
+  {
+   "i": 44,
+   "word": "attack.",
+   "start": 13.2,
+   "end": 13.785,
+   "frame_start": 397,
+   "frame_end": 414
+  },
+  {
+   "i": 45,
+   "word": "The",
+   "start": 14.22,
+   "end": 14.305,
+   "frame_start": 427,
+   "frame_end": 430
+  },
+  {
+   "i": 46,
+   "word": "wood",
+   "start": 14.305,
+   "end": 14.51,
+   "frame_start": 430,
+   "frame_end": 436
+  },
+  {
+   "i": 47,
+   "word": "doesn't",
+   "start": 14.51,
+   "end": 14.79,
+   "frame_start": 436,
+   "frame_end": 444
+  },
+  {
+   "i": 48,
+   "word": "care.",
+   "start": 14.79,
+   "end": 15.13,
+   "frame_start": 444,
+   "frame_end": 454
+  },
+  {
+   "i": 49,
+   "word": "But",
+   "start": 15.34,
+   "end": 15.435,
+   "frame_start": 461,
+   "frame_end": 464
+  },
+  {
+   "i": 50,
+   "word": "your",
+   "start": 15.435,
+   "end": 15.605,
+   "frame_start": 464,
+   "frame_end": 469
+  },
+  {
+   "i": 51,
+   "word": "own",
+   "start": 15.605,
+   "end": 15.805,
+   "frame_start": 469,
+   "frame_end": 475
+  },
+  {
+   "i": 52,
+   "word": "flesh",
+   "start": 15.805,
+   "end": 16.3,
+   "frame_start": 475,
+   "frame_end": 490
+  },
+  {
+   "i": 53,
+   "word": "starts",
+   "start": 16.3,
+   "end": 16.65,
+   "frame_start": 490,
+   "frame_end": 500
+  },
+  {
+   "i": 54,
+   "word": "to",
+   "start": 16.65,
+   "end": 16.73,
+   "frame_start": 500,
+   "frame_end": 502
+  },
+  {
+   "i": 55,
+   "word": "melt.",
+   "start": 16.73,
+   "end": 17.22,
+   "frame_start": 502,
+   "frame_end": 517
+  },
+  {
+   "i": 56,
+   "word": "And",
+   "start": 17.465,
+   "end": 17.565,
+   "frame_start": 524,
+   "frame_end": 527
+  },
+  {
+   "i": 57,
+   "word": "the",
+   "start": 17.565,
+   "end": 17.625,
+   "frame_start": 527,
+   "frame_end": 529
+  },
+  {
+   "i": 58,
+   "word": "cells",
+   "start": 17.625,
+   "end": 18.1,
+   "frame_start": 529,
+   "frame_end": 544
+  },
+  {
+   "i": 59,
+   "word": "die,",
+   "start": 18.1,
+   "end": 18.495,
+   "frame_start": 544,
+   "frame_end": 555
+  },
+  {
+   "i": 60,
+   "word": "in",
+   "start": 18.71,
+   "end": 18.83,
+   "frame_start": 562,
+   "frame_end": 565
+  },
+  {
+   "i": 61,
+   "word": "huge",
+   "start": 18.83,
+   "end": 19.35,
+   "frame_start": 565,
+   "frame_end": 581
+  },
+  {
+   "i": 62,
+   "word": "numbers.",
+   "start": 19.35,
+   "end": 19.86,
+   "frame_start": 581,
+   "frame_end": 596
+  },
+  {
+   "i": 63,
+   "word": "That",
+   "start": 20.16,
+   "end": 20.365,
+   "frame_start": 605,
+   "frame_end": 611
+  },
+  {
+   "i": 64,
+   "word": "pile",
+   "start": 20.365,
+   "end": 20.605,
+   "frame_start": 611,
+   "frame_end": 619
+  },
+  {
+   "i": 65,
+   "word": "of",
+   "start": 20.605,
+   "end": 20.745,
+   "frame_start": 619,
+   "frame_end": 623
+  },
+  {
+   "i": 66,
+   "word": "bodies",
+   "start": 20.745,
+   "end": 21.16,
+   "frame_start": 623,
+   "frame_end": 635
+  },
+  {
+   "i": 67,
+   "word": "has",
+   "start": 21.16,
+   "end": 21.35,
+   "frame_start": 635,
+   "frame_end": 641
+  },
+  {
+   "i": 68,
+   "word": "a",
+   "start": 21.35,
+   "end": 21.41,
+   "frame_start": 641,
+   "frame_end": 643
+  },
+  {
+   "i": 69,
+   "word": "name.",
+   "start": 21.41,
+   "end": 21.815,
+   "frame_start": 643,
+   "frame_end": 655
+  },
+  {
+   "i": 70,
+   "word": "Pus.",
+   "start": 22.245,
+   "end": 22.705,
+   "frame_start": 668,
+   "frame_end": 682
+  },
+  {
+   "i": 71,
+   "word": "It",
+   "start": 23.175,
+   "end": 23.305,
+   "frame_start": 696,
+   "frame_end": 700
+  },
+  {
+   "i": 72,
+   "word": "keeps",
+   "start": 23.305,
+   "end": 23.65,
+   "frame_start": 700,
+   "frame_end": 710
+  },
+  {
+   "i": 73,
+   "word": "building.",
+   "start": 23.65,
+   "end": 24.12,
+   "frame_start": 710,
+   "frame_end": 724
+  },
+  {
+   "i": 74,
+   "word": "The",
+   "start": 24.325,
+   "end": 24.375,
+   "frame_start": 730,
+   "frame_end": 732
+  },
+  {
+   "i": 75,
+   "word": "skin",
+   "start": 24.375,
+   "end": 24.645,
+   "frame_start": 732,
+   "frame_end": 740
+  },
+  {
+   "i": 76,
+   "word": "above",
+   "start": 24.645,
+   "end": 25.055,
+   "frame_start": 740,
+   "frame_end": 752
+  },
+  {
+   "i": 77,
+   "word": "gets",
+   "start": 25.055,
+   "end": 25.295,
+   "frame_start": 752,
+   "frame_end": 759
+  },
+  {
+   "i": 78,
+   "word": "thinner,",
+   "start": 25.295,
+   "end": 25.805,
+   "frame_start": 759,
+   "frame_end": 775
+  },
+  {
+   "i": 79,
+   "word": "and",
+   "start": 25.885,
+   "end": 26.01,
+   "frame_start": 777,
+   "frame_end": 781
+  },
+  {
+   "i": 80,
+   "word": "thinner,",
+   "start": 26.01,
+   "end": 26.52,
+   "frame_start": 781,
+   "frame_end": 796
+  },
+  {
+   "i": 81,
+   "word": "until",
+   "start": 26.76,
+   "end": 27.005,
+   "frame_start": 803,
+   "frame_end": 811
+  },
+  {
+   "i": 82,
+   "word": "it",
+   "start": 27.005,
+   "end": 27.145,
+   "frame_start": 811,
+   "frame_end": 815
+  },
+  {
+   "i": 83,
+   "word": "opens.",
+   "start": 27.145,
+   "end": 27.65,
+   "frame_start": 815,
+   "frame_end": 830
+  },
+  {
+   "i": 84,
+   "word": "And",
+   "start": 27.87,
+   "end": 27.97,
+   "frame_start": 837,
+   "frame_end": 840
+  },
+  {
+   "i": 85,
+   "word": "the",
+   "start": 27.97,
+   "end": 28.025,
+   "frame_start": 840,
+   "frame_end": 841
+  },
+  {
+   "i": 86,
+   "word": "splinter",
+   "start": 28.025,
+   "end": 28.62,
+   "frame_start": 841,
+   "frame_end": 859
+  },
+  {
+   "i": 87,
+   "word": "rides",
+   "start": 28.62,
+   "end": 29.005,
+   "frame_start": 859,
+   "frame_end": 871
+  },
+  {
+   "i": 88,
+   "word": "out",
+   "start": 29.005,
+   "end": 29.17,
+   "frame_start": 871,
+   "frame_end": 876
+  },
+  {
+   "i": 89,
+   "word": "on",
+   "start": 29.17,
+   "end": 29.31,
+   "frame_start": 876,
+   "frame_end": 880
+  },
+  {
+   "i": 90,
+   "word": "the",
+   "start": 29.31,
+   "end": 29.435,
+   "frame_start": 880,
+   "frame_end": 884
+  },
+  {
+   "i": 91,
+   "word": "dead.",
+   "start": 29.435,
+   "end": 29.73,
+   "frame_start": 884,
+   "frame_end": 892
+  },
+  {
+   "i": 92,
+   "word": "But",
+   "start": 30.21,
+   "end": 30.275,
+   "frame_start": 907,
+   "frame_end": 909
+  },
+  {
+   "i": 93,
+   "word": "sometimes,",
+   "start": 30.275,
+   "end": 31.025,
+   "frame_start": 909,
+   "frame_end": 931
+  },
+  {
+   "i": 94,
+   "word": "it",
+   "start": 31.14,
+   "end": 31.235,
+   "frame_start": 935,
+   "frame_end": 938
+  },
+  {
+   "i": 95,
+   "word": "stays.",
+   "start": 31.235,
+   "end": 31.76,
+   "frame_start": 938,
+   "frame_end": 953
+  },
+  {
+   "i": 96,
+   "word": "One",
+   "start": 32.025,
+   "end": 32.26,
+   "frame_start": 961,
+   "frame_end": 968
+  },
+  {
+   "i": 97,
+   "word": "woman",
+   "start": 32.26,
+   "end": 32.57,
+   "frame_start": 968,
+   "frame_end": 978
+  },
+  {
+   "i": 98,
+   "word": "carried",
+   "start": 32.57,
+   "end": 32.865,
+   "frame_start": 978,
+   "frame_end": 986
+  },
+  {
+   "i": 99,
+   "word": "a",
+   "start": 32.865,
+   "end": 32.925,
+   "frame_start": 986,
+   "frame_end": 988
+  },
+  {
+   "i": 100,
+   "word": "splinter",
+   "start": 32.925,
+   "end": 33.425,
+   "frame_start": 988,
+   "frame_end": 1003
+  },
+  {
+   "i": 101,
+   "word": "for",
+   "start": 33.425,
+   "end": 33.705,
+   "frame_start": 1003,
+   "frame_end": 1012
+  },
+  {
+   "i": 102,
+   "word": "ten",
+   "start": 33.705,
+   "end": 34.1,
+   "frame_start": 1012,
+   "frame_end": 1024
+  },
+  {
+   "i": 103,
+   "word": "years.",
+   "start": 34.1,
+   "end": 34.705,
+   "frame_start": 1024,
+   "frame_end": 1042
+  }
+ ],
+ "beats": [
+  {
+   "id": "B01",
+   "name": "Splinter snaps off inside the finger",
+   "frame_start": 1,
+   "frame_end": 86,
+   "speech_end_frame": 80,
+   "text": "This splinter just snapped off inside your finger."
+  },
+  {
+   "id": "B02",
+   "name": "Too deep for tweezers",
+   "frame_start": 87,
+   "frame_end": 128,
+   "speech_end_frame": 121,
+   "text": "Too deep for tweezers."
+  },
+  {
+   "id": "B03",
+   "name": "Body goes to war",
+   "frame_start": 129,
+   "frame_end": 187,
+   "speech_end_frame": 179,
+   "text": "So your body goes to war."
+  },
+  {
+   "id": "B04",
+   "name": "White cells rush in, try to eat it",
+   "frame_start": 188,
+   "frame_end": 263,
+   "speech_end_frame": 257,
+   "text": "White blood cells rush in and try to eat it."
+  },
+  {
+   "id": "B05",
+   "name": "Skyscraper scale flip",
+   "frame_start": 264,
+   "frame_end": 347,
+   "speech_end_frame": 336,
+   "text": "But to them, it's the size of a skyscraper."
+  },
+  {
+   "id": "B06",
+   "name": "They make bleach and attack",
+   "frame_start": 348,
+   "frame_end": 426,
+   "speech_end_frame": 414,
+   "text": "So they make their own bleach, and attack."
+  },
+  {
+   "id": "B07",
+   "name": "The wood doesn't care",
+   "frame_start": 427,
+   "frame_end": 460,
+   "speech_end_frame": 454,
+   "text": "The wood doesn't care."
+  },
+  {
+   "id": "B08",
+   "name": "Your own flesh melts",
+   "frame_start": 461,
+   "frame_end": 523,
+   "speech_end_frame": 517,
+   "text": "But your own flesh starts to melt."
+  },
+  {
+   "id": "B09",
+   "name": "Cells die in huge numbers",
+   "frame_start": 524,
+   "frame_end": 604,
+   "speech_end_frame": 596,
+   "text": "And the cells die, in huge numbers."
+  },
+  {
+   "id": "B10",
+   "name": "Pile of bodies has a name (hold)",
+   "frame_start": 605,
+   "frame_end": 667,
+   "speech_end_frame": 655,
+   "text": "That pile of bodies has a name."
+  },
+  {
+   "id": "B11",
+   "name": "Pus (reveal)",
+   "frame_start": 668,
+   "frame_end": 695,
+   "speech_end_frame": 682,
+   "text": "Pus."
+  },
+  {
+   "id": "B12",
+   "name": "It keeps building",
+   "frame_start": 696,
+   "frame_end": 729,
+   "speech_end_frame": 724,
+   "text": "It keeps building."
+  },
+  {
+   "id": "B13",
+   "name": "Skin thins, then opens",
+   "frame_start": 730,
+   "frame_end": 836,
+   "speech_end_frame": 830,
+   "text": "The skin above gets thinner, and thinner, until it opens."
+  },
+  {
+   "id": "B14",
+   "name": "Splinter rides out on the dead",
+   "frame_start": 837,
+   "frame_end": 906,
+   "speech_end_frame": 892,
+   "text": "And the splinter rides out on the dead."
+  },
+  {
+   "id": "B15",
+   "name": "But sometimes it stays",
+   "frame_start": 907,
+   "frame_end": 960,
+   "speech_end_frame": 953,
+   "text": "But sometimes, it stays."
+  },
+  {
+   "id": "B16",
+   "name": "One woman, ten years (loop)",
+   "frame_start": 961,
+   "frame_end": 1049,
+   "speech_end_frame": 1042,
+   "text": "One woman carried a splinter for ten years."
+  }
+ ],
+ "impact_cues": [
+  {
+   "name": "snapped: vowel",
+   "t": 1.13,
+   "frame": 34
+  },
+  {
+   "name": "snapped: final release",
+   "t": 1.335,
+   "frame": 41
+  },
+  {
+   "name": "deep: vowel",
+   "t": 3.12,
+   "frame": 94
+  },
+  {
+   "name": "tweezers: 'twee' vowel",
+   "t": 3.55,
+   "frame": 107
+  },
+  {
+   "name": "war: vowel",
+   "t": 5.57,
+   "frame": 168
+  },
+  {
+   "name": "rush: vowel",
+   "t": 7.17,
+   "frame": 216
+  },
+  {
+   "name": "eat: vowel",
+   "t": 8.17,
+   "frame": 246
+  },
+  {
+   "name": "skyscraper: 'sky' burst",
+   "t": 10.495,
+   "frame": 315
+  },
+  {
+   "name": "skyscraper: 'scra' burst",
+   "t": 10.81,
+   "frame": 325
+  },
+  {
+   "name": "bleach: vowel",
+   "t": 12.63,
+   "frame": 379
+  },
+  {
+   "name": "attack: 'tack' burst",
+   "t": 13.32,
+   "frame": 400
+  },
+  {
+   "name": "care: burst",
+   "t": 14.79,
+   "frame": 444
+  },
+  {
+   "name": "flesh: vowel",
+   "t": 16.01,
+   "frame": 481
+  },
+  {
+   "name": "melt: vowel",
+   "t": 16.89,
+   "frame": 507
+  },
+  {
+   "name": "die: burst",
+   "t": 18.1,
+   "frame": 544
+  },
+  {
+   "name": "numbers: vowel",
+   "t": 19.4,
+   "frame": 583
+  },
+  {
+   "name": "Pus: burst",
+   "t": 22.245,
+   "frame": 668
+  },
+  {
+   "name": "Pus: vowel",
+   "t": 22.325,
+   "frame": 670
+  },
+  {
+   "name": "thinner 1: vowel",
+   "t": 25.39,
+   "frame": 762
+  },
+  {
+   "name": "thinner 2: vowel",
+   "t": 26.195,
+   "frame": 786
+  },
+  {
+   "name": "opens: 'o' onset",
+   "t": 27.145,
+   "frame": 815
+  },
+  {
+   "name": "opens: 'pens' release",
+   "t": 27.33,
+   "frame": 820
+  },
+  {
+   "name": "rides: vowel",
+   "t": 28.72,
+   "frame": 862
+  },
+  {
+   "name": "out: vowel",
+   "t": 29.005,
+   "frame": 871
+  },
+  {
+   "name": "dead: burst",
+   "t": 29.435,
+   "frame": 884
+  },
+  {
+   "name": "stays: vowel",
+   "t": 31.37,
+   "frame": 942
+  },
+  {
+   "name": "ten: burst",
+   "t": 33.705,
+   "frame": 1012
+  }
+ ],
+ "silences": [
+  {
+   "start": 2.645,
+   "end": 2.88,
+   "frame_start": 80,
+   "frame_end": 87
+  },
+  {
+   "start": 4.015,
+   "end": 4.305,
+   "frame_start": 121,
+   "frame_end": 130
+  },
+  {
+   "start": 5.94,
+   "end": 6.26,
+   "frame_start": 179,
+   "frame_end": 188
+  },
+  {
+   "start": 8.54,
+   "end": 8.775,
+   "frame_start": 257,
+   "frame_end": 264
+  },
+  {
+   "start": 9.425,
+   "end": 9.61,
+   "frame_start": 283,
+   "frame_end": 289
+  },
+  {
+   "start": 11.175,
+   "end": 11.595,
+   "frame_start": 336,
+   "frame_end": 348
+  },
+  {
+   "start": 12.915,
+   "end": 13.13,
+   "frame_start": 388,
+   "frame_end": 394
+  },
+  {
+   "start": 13.785,
+   "end": 14.22,
+   "frame_start": 414,
+   "frame_end": 427
+  },
+  {
+   "start": 15.13,
+   "end": 15.34,
+   "frame_start": 454,
+   "frame_end": 461
+  },
+  {
+   "start": 17.22,
+   "end": 17.465,
+   "frame_start": 517,
+   "frame_end": 524
+  },
+  {
+   "start": 18.495,
+   "end": 18.71,
+   "frame_start": 555,
+   "frame_end": 562
+  },
+  {
+   "start": 19.86,
+   "end": 20.16,
+   "frame_start": 596,
+   "frame_end": 605
+  },
+  {
+   "start": 21.815,
+   "end": 22.245,
+   "frame_start": 655,
+   "frame_end": 668
+  },
+  {
+   "start": 22.705,
+   "end": 23.175,
+   "frame_start": 682,
+   "frame_end": 696
+  },
+  {
+   "start": 24.12,
+   "end": 24.325,
+   "frame_start": 724,
+   "frame_end": 730
+  },
+  {
+   "start": 26.52,
+   "end": 26.765,
+   "frame_start": 796,
+   "frame_end": 803
+  },
+  {
+   "start": 27.65,
+   "end": 27.87,
+   "frame_start": 830,
+   "frame_end": 837
+  },
+  {
+   "start": 29.73,
+   "end": 30.215,
+   "frame_start": 892,
+   "frame_end": 907
+  },
+  {
+   "start": 31.025,
+   "end": 31.14,
+   "frame_start": 931,
+   "frame_end": 935
+  },
+  {
+   "start": 31.76,
+   "end": 32.025,
+   "frame_start": 953,
+   "frame_end": 961
+  },
+  {
+   "start": 34.685,
+   "end": 34.97,
+   "frame_start": 1041,
+   "frame_end": 1050
+  }
+ ]
+}

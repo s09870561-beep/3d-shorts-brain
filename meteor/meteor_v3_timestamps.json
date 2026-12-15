@@ -1,0 +1,1350 @@
+{
+ "audio": "D:\\3d shorts\\meteor\\meteor_vo_v3_LOCKED.wav",
+ "audio_sha256": "edbf6d1775c43327d873b1916e49b873465f8cd5fadbf850c8e4ac776706e5d6",
+ "script": "meteor\\vo_clean.txt (SCRIPT_v1.md)",
+ "hook": {
+  "note": "hook spliced from separate energetic take",
+  "take": "hE_s05_11 (stab 0.5, [energetic, punchy, gripping storyteller])",
+  "body": "meteor_v1_s37",
+  "splice": "meteor\\vo_takes\\natural\\sp_hE_s05_11_b37.json"
+ },
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1143,
+ "duration_s": 38.1,
+ "speech_end_s": 37.84,
+ "speech_end_frame": 1136,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.7,
+  "LRA_LU": 1.3
+ },
+ "tempo": 1.07,
+ "v1_lock": "meteor_vo_LOCKED.wav",
+ "process": "vo_takes/tighten.py: punctuation pauses cut to 0.15/0.07/0.26 s (sentence/comma/drama), STRETCH=hybrid VARI=1.02 (varispeed +0.34 st) x atempo = 1.07 total, re-mastered",
+ "method": "wav2vec2 CTC forced alignment, then acoustic onset rules (refine.py), re-run on v3 lock (master_v3)",
+ "word_count": 111,
+ "words": [
+  {
+   "i": 0,
+   "word": "That",
+   "start": 0.035,
+   "end": 0.28,
+   "frame_start": 2,
+   "frame_end": 9
+  },
+  {
+   "i": 1,
+   "word": "meteor",
+   "start": 0.28,
+   "end": 0.74,
+   "frame_start": 9,
+   "frame_end": 23
+  },
+  {
+   "i": 2,
+   "word": "won't",
+   "start": 0.74,
+   "end": 0.96,
+   "frame_start": 23,
+   "frame_end": 29
+  },
+  {
+   "i": 3,
+   "word": "hurt",
+   "start": 0.96,
+   "end": 1.16,
+   "frame_start": 29,
+   "frame_end": 35
+  },
+  {
+   "i": 4,
+   "word": "you.",
+   "start": 1.16,
+   "end": 1.46,
+   "frame_start": 35,
+   "frame_end": 44
+  },
+  {
+   "i": 5,
+   "word": "This",
+   "start": 1.635,
+   "end": 1.86,
+   "frame_start": 50,
+   "frame_end": 56
+  },
+  {
+   "i": 6,
+   "word": "window",
+   "start": 1.86,
+   "end": 2.3,
+   "frame_start": 56,
+   "frame_end": 70
+  },
+  {
+   "i": 7,
+   "word": "will.",
+   "start": 2.3,
+   "end": 2.645,
+   "frame_start": 70,
+   "frame_end": 80
+  },
+  {
+   "i": 8,
+   "word": "In",
+   "start": 2.785,
+   "end": 2.88,
+   "frame_start": 84,
+   "frame_end": 87
+  },
+  {
+   "i": 9,
+   "word": "three",
+   "start": 2.88,
+   "end": 3.32,
+   "frame_start": 87,
+   "frame_end": 100
+  },
+  {
+   "i": 10,
+   "word": "minutes.",
+   "start": 3.32,
+   "end": 3.81,
+   "frame_start": 100,
+   "frame_end": 115
+  },
+  {
+   "i": 11,
+   "word": "A",
+   "start": 3.94,
+   "end": 4.082,
+   "frame_start": 119,
+   "frame_end": 123
+  },
+  {
+   "i": 12,
+   "word": "building-sized",
+   "start": 4.082,
+   "end": 4.76,
+   "frame_start": 123,
+   "frame_end": 143
+  },
+  {
+   "i": 13,
+   "word": "rock,",
+   "start": 4.76,
+   "end": 5.243,
+   "frame_start": 143,
+   "frame_end": 158
+  },
+  {
+   "i": 14,
+   "word": "twenty",
+   "start": 5.243,
+   "end": 5.603,
+   "frame_start": 158,
+   "frame_end": 169
+  },
+  {
+   "i": 15,
+   "word": "times",
+   "start": 5.603,
+   "end": 5.845,
+   "frame_start": 169,
+   "frame_end": 176
+  },
+  {
+   "i": 16,
+   "word": "faster",
+   "start": 5.845,
+   "end": 6.325,
+   "frame_start": 176,
+   "frame_end": 190
+  },
+  {
+   "i": 17,
+   "word": "than",
+   "start": 6.325,
+   "end": 6.445,
+   "frame_start": 190,
+   "frame_end": 194
+  },
+  {
+   "i": 18,
+   "word": "a",
+   "start": 6.445,
+   "end": 6.505,
+   "frame_start": 194,
+   "frame_end": 196
+  },
+  {
+   "i": 19,
+   "word": "sniper",
+   "start": 6.505,
+   "end": 6.924,
+   "frame_start": 196,
+   "frame_end": 208
+  },
+  {
+   "i": 20,
+   "word": "bullet.",
+   "start": 6.924,
+   "end": 7.2,
+   "frame_start": 208,
+   "frame_end": 217
+  },
+  {
+   "i": 21,
+   "word": "It",
+   "start": 7.33,
+   "end": 7.405,
+   "frame_start": 220,
+   "frame_end": 223
+  },
+  {
+   "i": 22,
+   "word": "explodes,",
+   "start": 7.405,
+   "end": 8.264,
+   "frame_start": 223,
+   "frame_end": 248
+  },
+  {
+   "i": 23,
+   "word": "brighter",
+   "start": 8.264,
+   "end": 8.605,
+   "frame_start": 248,
+   "frame_end": 259
+  },
+  {
+   "i": 24,
+   "word": "than",
+   "start": 8.605,
+   "end": 8.725,
+   "frame_start": 259,
+   "frame_end": 262
+  },
+  {
+   "i": 25,
+   "word": "the",
+   "start": 8.725,
+   "end": 8.845,
+   "frame_start": 262,
+   "frame_end": 266
+  },
+  {
+   "i": 26,
+   "word": "sun.",
+   "start": 8.845,
+   "end": 9.26,
+   "frame_start": 266,
+   "frame_end": 278
+  },
+  {
+   "i": 27,
+   "word": "And",
+   "start": 9.4,
+   "end": 9.485,
+   "frame_start": 283,
+   "frame_end": 285
+  },
+  {
+   "i": 28,
+   "word": "then,",
+   "start": 9.485,
+   "end": 9.825,
+   "frame_start": 285,
+   "frame_end": 295
+  },
+  {
+   "i": 29,
+   "word": "nothing.",
+   "start": 10.105,
+   "end": 10.49,
+   "frame_start": 304,
+   "frame_end": 315
+  },
+  {
+   "i": 30,
+   "word": "Not",
+   "start": 10.765,
+   "end": 10.905,
+   "frame_start": 323,
+   "frame_end": 328
+  },
+  {
+   "i": 31,
+   "word": "a",
+   "start": 10.905,
+   "end": 10.965,
+   "frame_start": 328,
+   "frame_end": 329
+  },
+  {
+   "i": 32,
+   "word": "sound.",
+   "start": 10.965,
+   "end": 11.4,
+   "frame_start": 329,
+   "frame_end": 343
+  },
+  {
+   "i": 33,
+   "word": "Because",
+   "start": 11.645,
+   "end": 11.865,
+   "frame_start": 350,
+   "frame_end": 356
+  },
+  {
+   "i": 34,
+   "word": "light",
+   "start": 11.865,
+   "end": 12.165,
+   "frame_start": 356,
+   "frame_end": 365
+  },
+  {
+   "i": 35,
+   "word": "reaches",
+   "start": 12.165,
+   "end": 12.485,
+   "frame_start": 365,
+   "frame_end": 375
+  },
+  {
+   "i": 36,
+   "word": "you",
+   "start": 12.485,
+   "end": 12.625,
+   "frame_start": 375,
+   "frame_end": 379
+  },
+  {
+   "i": 37,
+   "word": "instantly.",
+   "start": 12.73,
+   "end": 13.285,
+   "frame_start": 382,
+   "frame_end": 399
+  },
+  {
+   "i": 38,
+   "word": "The",
+   "start": 13.425,
+   "end": 13.547,
+   "frame_start": 403,
+   "frame_end": 407
+  },
+  {
+   "i": 39,
+   "word": "blast",
+   "start": 13.547,
+   "end": 13.96,
+   "frame_start": 407,
+   "frame_end": 419
+  },
+  {
+   "i": 40,
+   "word": "is",
+   "start": 13.96,
+   "end": 14.045,
+   "frame_start": 419,
+   "frame_end": 422
+  },
+  {
+   "i": 41,
+   "word": "still",
+   "start": 14.045,
+   "end": 14.428,
+   "frame_start": 422,
+   "frame_end": 433
+  },
+  {
+   "i": 42,
+   "word": "coming.",
+   "start": 14.428,
+   "end": 14.74,
+   "frame_start": 433,
+   "frame_end": 443
+  },
+  {
+   "i": 43,
+   "word": "Two",
+   "start": 14.908,
+   "end": 15.03,
+   "frame_start": 448,
+   "frame_end": 451
+  },
+  {
+   "i": 44,
+   "word": "minutes.",
+   "start": 15.03,
+   "end": 15.49,
+   "frame_start": 451,
+   "frame_end": 465
+  },
+  {
+   "i": 45,
+   "word": "Forty-four",
+   "start": 15.64,
+   "end": 16.188,
+   "frame_start": 470,
+   "frame_end": 486
+  },
+  {
+   "i": 46,
+   "word": "kids",
+   "start": 16.188,
+   "end": 16.43,
+   "frame_start": 486,
+   "frame_end": 493
+  },
+  {
+   "i": 47,
+   "word": "run",
+   "start": 16.43,
+   "end": 16.769,
+   "frame_start": 493,
+   "frame_end": 504
+  },
+  {
+   "i": 48,
+   "word": "to",
+   "start": 16.769,
+   "end": 16.81,
+   "frame_start": 504,
+   "frame_end": 505
+  },
+  {
+   "i": 49,
+   "word": "the",
+   "start": 16.81,
+   "end": 16.93,
+   "frame_start": 505,
+   "frame_end": 508
+  },
+  {
+   "i": 50,
+   "word": "window",
+   "start": 16.93,
+   "end": 17.269,
+   "frame_start": 508,
+   "frame_end": 519
+  },
+  {
+   "i": 51,
+   "word": "to",
+   "start": 17.269,
+   "end": 17.33,
+   "frame_start": 519,
+   "frame_end": 520
+  },
+  {
+   "i": 52,
+   "word": "look.",
+   "start": 17.33,
+   "end": 17.655,
+   "frame_start": 520,
+   "frame_end": 530
+  },
+  {
+   "i": 53,
+   "word": "One",
+   "start": 17.86,
+   "end": 18.01,
+   "frame_start": 536,
+   "frame_end": 541
+  },
+  {
+   "i": 54,
+   "word": "minute.",
+   "start": 18.01,
+   "end": 18.29,
+   "frame_start": 541,
+   "frame_end": 549
+  },
+  {
+   "i": 55,
+   "word": "Their",
+   "start": 18.43,
+   "end": 18.61,
+   "frame_start": 553,
+   "frame_end": 559
+  },
+  {
+   "i": 56,
+   "word": "teacher",
+   "start": 18.61,
+   "end": 18.95,
+   "frame_start": 559,
+   "frame_end": 569
+  },
+  {
+   "i": 57,
+   "word": "gives",
+   "start": 18.95,
+   "end": 19.11,
+   "frame_start": 569,
+   "frame_end": 574
+  },
+  {
+   "i": 58,
+   "word": "one",
+   "start": 19.11,
+   "end": 19.41,
+   "frame_start": 574,
+   "frame_end": 583
+  },
+  {
+   "i": 59,
+   "word": "order.",
+   "start": 19.41,
+   "end": 19.8,
+   "frame_start": 583,
+   "frame_end": 595
+  },
+  {
+   "i": 60,
+   "word": "Get",
+   "start": 19.93,
+   "end": 20.13,
+   "frame_start": 598,
+   "frame_end": 604
+  },
+  {
+   "i": 61,
+   "word": "under",
+   "start": 20.13,
+   "end": 20.35,
+   "frame_start": 604,
+   "frame_end": 611
+  },
+  {
+   "i": 62,
+   "word": "your",
+   "start": 20.35,
+   "end": 20.551,
+   "frame_start": 611,
+   "frame_end": 617
+  },
+  {
+   "i": 63,
+   "word": "desks.",
+   "start": 20.551,
+   "end": 21.035,
+   "frame_start": 617,
+   "frame_end": 632
+  },
+  {
+   "i": 64,
+   "word": "Ten",
+   "start": 21.175,
+   "end": 21.37,
+   "frame_start": 636,
+   "frame_end": 642
+  },
+  {
+   "i": 65,
+   "word": "seconds.",
+   "start": 21.37,
+   "end": 21.905,
+   "frame_start": 642,
+   "frame_end": 658
+  },
+  {
+   "i": 66,
+   "word": "The",
+   "start": 22.145,
+   "end": 22.272,
+   "frame_start": 665,
+   "frame_end": 669
+  },
+  {
+   "i": 67,
+   "word": "blast",
+   "start": 22.272,
+   "end": 22.6,
+   "frame_start": 669,
+   "frame_end": 679
+  },
+  {
+   "i": 68,
+   "word": "hits.",
+   "start": 22.6,
+   "end": 23.095,
+   "frame_start": 679,
+   "frame_end": 693
+  },
+  {
+   "i": 69,
+   "word": "Windows",
+   "start": 23.245,
+   "end": 23.61,
+   "frame_start": 698,
+   "frame_end": 709
+  },
+  {
+   "i": 70,
+   "word": "explode",
+   "start": 23.61,
+   "end": 24.235,
+   "frame_start": 709,
+   "frame_end": 728
+  },
+  {
+   "i": 71,
+   "word": "across",
+   "start": 24.235,
+   "end": 24.555,
+   "frame_start": 728,
+   "frame_end": 737
+  },
+  {
+   "i": 72,
+   "word": "the",
+   "start": 24.555,
+   "end": 24.655,
+   "frame_start": 737,
+   "frame_end": 740
+  },
+  {
+   "i": 73,
+   "word": "city.",
+   "start": 24.655,
+   "end": 24.98,
+   "frame_start": 740,
+   "frame_end": 750
+  },
+  {
+   "i": 74,
+   "word": "Nearly",
+   "start": 25.125,
+   "end": 25.375,
+   "frame_start": 754,
+   "frame_end": 762
+  },
+  {
+   "i": 75,
+   "word": "fifteen",
+   "start": 25.375,
+   "end": 25.875,
+   "frame_start": 762,
+   "frame_end": 777
+  },
+  {
+   "i": 76,
+   "word": "hundred",
+   "start": 25.875,
+   "end": 26.314,
+   "frame_start": 777,
+   "frame_end": 790
+  },
+  {
+   "i": 77,
+   "word": "people",
+   "start": 26.314,
+   "end": 26.555,
+   "frame_start": 790,
+   "frame_end": 797
+  },
+  {
+   "i": 78,
+   "word": "hurt.",
+   "start": 26.555,
+   "end": 26.845,
+   "frame_start": 797,
+   "frame_end": 806
+  },
+  {
+   "i": 79,
+   "word": "Over",
+   "start": 26.985,
+   "end": 27.254,
+   "frame_start": 810,
+   "frame_end": 818
+  },
+  {
+   "i": 80,
+   "word": "two",
+   "start": 27.254,
+   "end": 27.435,
+   "frame_start": 818,
+   "frame_end": 824
+  },
+  {
+   "i": 81,
+   "word": "hundred",
+   "start": 27.435,
+   "end": 27.875,
+   "frame_start": 824,
+   "frame_end": 837
+  },
+  {
+   "i": 82,
+   "word": "children.",
+   "start": 27.875,
+   "end": 28.305,
+   "frame_start": 837,
+   "frame_end": 850
+  },
+  {
+   "i": 83,
+   "word": "Almost",
+   "start": 28.445,
+   "end": 28.835,
+   "frame_start": 854,
+   "frame_end": 866
+  },
+  {
+   "i": 84,
+   "word": "all",
+   "start": 28.835,
+   "end": 29.095,
+   "frame_start": 866,
+   "frame_end": 873
+  },
+  {
+   "i": 85,
+   "word": "by",
+   "start": 29.095,
+   "end": 29.255,
+   "frame_start": 873,
+   "frame_end": 878
+  },
+  {
+   "i": 86,
+   "word": "glass.",
+   "start": 29.255,
+   "end": 29.675,
+   "frame_start": 878,
+   "frame_end": 891
+  },
+  {
+   "i": 87,
+   "word": "The",
+   "start": 29.815,
+   "end": 29.956,
+   "frame_start": 895,
+   "frame_end": 899
+  },
+  {
+   "i": 88,
+   "word": "teacher",
+   "start": 29.956,
+   "end": 30.235,
+   "frame_start": 899,
+   "frame_end": 908
+  },
+  {
+   "i": 89,
+   "word": "was",
+   "start": 30.235,
+   "end": 30.456,
+   "frame_start": 908,
+   "frame_end": 914
+  },
+  {
+   "i": 90,
+   "word": "badly",
+   "start": 30.456,
+   "end": 30.796,
+   "frame_start": 914,
+   "frame_end": 924
+  },
+  {
+   "i": 91,
+   "word": "cut.",
+   "start": 30.796,
+   "end": 31.055,
+   "frame_start": 924,
+   "frame_end": 932
+  },
+  {
+   "i": 92,
+   "word": "Her",
+   "start": 31.21,
+   "end": 31.315,
+   "frame_start": 937,
+   "frame_end": 940
+  },
+  {
+   "i": 93,
+   "word": "forty-four",
+   "start": 31.315,
+   "end": 31.797,
+   "frame_start": 940,
+   "frame_end": 954
+  },
+  {
+   "i": 94,
+   "word": "kids?",
+   "start": 31.797,
+   "end": 32.165,
+   "frame_start": 954,
+   "frame_end": 965
+  },
+  {
+   "i": 95,
+   "word": "Not",
+   "start": 32.4,
+   "end": 32.555,
+   "frame_start": 973,
+   "frame_end": 977
+  },
+  {
+   "i": 96,
+   "word": "a",
+   "start": 32.555,
+   "end": 32.615,
+   "frame_start": 977,
+   "frame_end": 979
+  },
+  {
+   "i": 97,
+   "word": "scratch.",
+   "start": 32.615,
+   "end": 33.11,
+   "frame_start": 979,
+   "frame_end": 994
+  },
+  {
+   "i": 98,
+   "word": "That",
+   "start": 33.25,
+   "end": 33.5,
+   "frame_start": 998,
+   "frame_end": 1006
+  },
+  {
+   "i": 99,
+   "word": "was",
+   "start": 33.5,
+   "end": 33.738,
+   "frame_start": 1006,
+   "frame_end": 1013
+  },
+  {
+   "i": 100,
+   "word": "Chelyabinsk,",
+   "start": 33.738,
+   "end": 34.478,
+   "frame_start": 1013,
+   "frame_end": 1035
+  },
+  {
+   "i": 101,
+   "word": "twenty",
+   "start": 34.478,
+   "end": 34.7,
+   "frame_start": 1035,
+   "frame_end": 1042
+  },
+  {
+   "i": 102,
+   "word": "thirteen.",
+   "start": 34.7,
+   "end": 35.225,
+   "frame_start": 1042,
+   "frame_end": 1057
+  },
+  {
+   "i": 103,
+   "word": "If",
+   "start": 35.365,
+   "end": 35.475,
+   "frame_start": 1061,
+   "frame_end": 1065
+  },
+  {
+   "i": 104,
+   "word": "the",
+   "start": 35.475,
+   "end": 35.56,
+   "frame_start": 1065,
+   "frame_end": 1067
+  },
+  {
+   "i": 105,
+   "word": "sky",
+   "start": 35.56,
+   "end": 35.82,
+   "frame_start": 1067,
+   "frame_end": 1075
+  },
+  {
+   "i": 106,
+   "word": "flashes,",
+   "start": 35.82,
+   "end": 36.51,
+   "frame_start": 1075,
+   "frame_end": 1096
+  },
+  {
+   "i": 107,
+   "word": "don't",
+   "start": 36.51,
+   "end": 36.76,
+   "frame_start": 1096,
+   "frame_end": 1103
+  },
+  {
+   "i": 108,
+   "word": "look.",
+   "start": 36.76,
+   "end": 37.055,
+   "frame_start": 1103,
+   "frame_end": 1112
+  },
+  {
+   "i": 109,
+   "word": "Get",
+   "start": 37.195,
+   "end": 37.46,
+   "frame_start": 1116,
+   "frame_end": 1124
+  },
+  {
+   "i": 110,
+   "word": "down.",
+   "start": 37.46,
+   "end": 37.84,
+   "frame_start": 1124,
+   "frame_end": 1136
+  }
+ ],
+ "beats": [
+  {
+   "id": "B01",
+   "name": "Hook: the window is the danger, 3:00 clock",
+   "frame_start": 1,
+   "frame_end": 118,
+   "speech_end_frame": 115,
+   "text": "That meteor won't hurt you. This window will. In three minutes."
+  },
+  {
+   "id": "B02",
+   "name": "Building-sized rock, 20x a sniper bullet",
+   "frame_start": 119,
+   "frame_end": 219,
+   "speech_end_frame": 217,
+   "text": "A building-sized rock, twenty times faster than a sniper bullet."
+  },
+  {
+   "id": "B03",
+   "name": "Airburst whiteout",
+   "frame_start": 220,
+   "frame_end": 282,
+   "speech_end_frame": 278,
+   "text": "It explodes, brighter than the sun."
+  },
+  {
+   "id": "B04",
+   "name": "Silence beat",
+   "frame_start": 283,
+   "frame_end": 349,
+   "speech_end_frame": 343,
+   "text": "And then, nothing. Not a sound."
+  },
+  {
+   "id": "B05",
+   "name": "Light vs shock front map",
+   "frame_start": 350,
+   "frame_end": 447,
+   "speech_end_frame": 443,
+   "text": "Because light reaches you instantly. The blast is still coming."
+  },
+  {
+   "id": "B06",
+   "name": "2:00, 44 kids to the window",
+   "frame_start": 448,
+   "frame_end": 535,
+   "speech_end_frame": 530,
+   "text": "Two minutes. Forty-four kids run to the window to look."
+  },
+  {
+   "id": "B07",
+   "name": "1:00, teacher's order, under desks",
+   "frame_start": 536,
+   "frame_end": 635,
+   "speech_end_frame": 632,
+   "text": "One minute. Their teacher gives one order. Get under your desks."
+  },
+  {
+   "id": "B08",
+   "name": "0:10 tension hold",
+   "frame_start": 636,
+   "frame_end": 664,
+   "speech_end_frame": 658,
+   "text": "Ten seconds."
+  },
+  {
+   "id": "B09",
+   "name": "Blast, glass bursts",
+   "frame_start": 665,
+   "frame_end": 753,
+   "speech_end_frame": 750,
+   "text": "The blast hits. Windows explode across the city."
+  },
+  {
+   "id": "B10",
+   "name": "Big numbers: 1,491 hurt / 258 children",
+   "frame_start": 754,
+   "frame_end": 894,
+   "speech_end_frame": 891,
+   "text": "Nearly fifteen hundred people hurt. Over two hundred children. Almost all by glass."
+  },
+  {
+   "id": "B11",
+   "name": "Payoff: not a scratch",
+   "frame_start": 895,
+   "frame_end": 997,
+   "speech_end_frame": 994,
+   "text": "The teacher was badly cut. Her forty-four kids? Not a scratch."
+  },
+  {
+   "id": "B12",
+   "name": "Reveal: Chelyabinsk 2013",
+   "frame_start": 998,
+   "frame_end": 1060,
+   "speech_end_frame": 1057,
+   "text": "That was Chelyabinsk, twenty thirteen."
+  },
+  {
+   "id": "B13",
+   "name": "Lesson line, loops to frame 1",
+   "frame_start": 1061,
+   "frame_end": 1143,
+   "speech_end_frame": 1136,
+   "text": "If the sky flashes, don't look. Get down."
+  }
+ ],
+ "impact_cues": [
+  {
+   "name": "hurt: h (hook threat)",
+   "t": 0.96,
+   "frame": 29
+  },
+  {
+   "name": "window: w (hook noun)",
+   "t": 1.86,
+   "frame": 56
+  },
+  {
+   "name": "three: th (3:00 clock slam)",
+   "t": 2.88,
+   "frame": 87
+  },
+  {
+   "name": "rock: r",
+   "t": 4.76,
+   "frame": 143
+  },
+  {
+   "name": "twenty: t burst (20x pop)",
+   "t": 5.243,
+   "frame": 158
+  },
+  {
+   "name": "sniper: s (bullet callback)",
+   "t": 6.505,
+   "frame": 196
+  },
+  {
+   "name": "explodes: vowel (airburst whiteout)",
+   "t": 7.405,
+   "frame": 223
+  },
+  {
+   "name": "sun: s",
+   "t": 8.845,
+   "frame": 266
+  },
+  {
+   "name": "nothing: n (music out)",
+   "t": 10.105,
+   "frame": 304
+  },
+  {
+   "name": "sound: s",
+   "t": 10.965,
+   "frame": 329
+  },
+  {
+   "name": "light: l",
+   "t": 11.865,
+   "frame": 356
+  },
+  {
+   "name": "coming: k burst",
+   "t": 14.428,
+   "frame": 433
+  },
+  {
+   "name": "Two: t burst (2:00)",
+   "t": 14.908,
+   "frame": 448
+  },
+  {
+   "name": "Forty-four: f (44 pop)",
+   "t": 15.64,
+   "frame": 470
+  },
+  {
+   "name": "window: w (kids reach glass)",
+   "t": 16.93,
+   "frame": 508
+  },
+  {
+   "name": "One: vowel (1:00)",
+   "t": 17.86,
+   "frame": 536
+  },
+  {
+   "name": "Get: g burst (kids drop)",
+   "t": 19.93,
+   "frame": 598
+  },
+  {
+   "name": "desks: d burst",
+   "t": 20.551,
+   "frame": 617
+  },
+  {
+   "name": "Ten: t burst (0:10 red)",
+   "t": 21.175,
+   "frame": 636
+  },
+  {
+   "name": "blast: b burst",
+   "t": 22.272,
+   "frame": 669
+  },
+  {
+   "name": "hits: h (0:00, glass bursts)",
+   "t": 22.6,
+   "frame": 679
+  },
+  {
+   "name": "explode: vowel",
+   "t": 23.61,
+   "frame": 709
+  },
+  {
+   "name": "fifteen: f (1,491 pop)",
+   "t": 25.375,
+   "frame": 762
+  },
+  {
+   "name": "two: t burst (258 children pop)",
+   "t": 27.254,
+   "frame": 818
+  },
+  {
+   "name": "glass: g burst",
+   "t": 29.255,
+   "frame": 878
+  },
+  {
+   "name": "cut: k burst",
+   "t": 30.796,
+   "frame": 924
+  },
+  {
+   "name": "kids?: k burst",
+   "t": 31.797,
+   "frame": 954
+  },
+  {
+   "name": "scratch: s (0 pop)",
+   "t": 32.615,
+   "frame": 979
+  },
+  {
+   "name": "Chelyabinsk: ch (title)",
+   "t": 33.738,
+   "frame": 1013
+  },
+  {
+   "name": "flashes: f (flash)",
+   "t": 35.82,
+   "frame": 1075
+  },
+  {
+   "name": "down: d burst (loop)",
+   "t": 37.46,
+   "frame": 1124
+  }
+ ],
+ "silences": [
+  {
+   "start": 1.46,
+   "end": 1.635,
+   "frame_start": 44,
+   "frame_end": 50
+  },
+  {
+   "start": 2.645,
+   "end": 2.785,
+   "frame_start": 80,
+   "frame_end": 84
+  },
+  {
+   "start": 3.81,
+   "end": 3.94,
+   "frame_start": 115,
+   "frame_end": 119
+  },
+  {
+   "start": 7.2,
+   "end": 7.335,
+   "frame_start": 217,
+   "frame_end": 221
+  },
+  {
+   "start": 9.26,
+   "end": 9.4,
+   "frame_start": 278,
+   "frame_end": 283
+  },
+  {
+   "start": 9.825,
+   "end": 10.105,
+   "frame_start": 295,
+   "frame_end": 304
+  },
+  {
+   "start": 10.49,
+   "end": 10.765,
+   "frame_start": 315,
+   "frame_end": 323
+  },
+  {
+   "start": 11.4,
+   "end": 11.655,
+   "frame_start": 343,
+   "frame_end": 350
+  },
+  {
+   "start": 12.625,
+   "end": 12.73,
+   "frame_start": 379,
+   "frame_end": 382
+  },
+  {
+   "start": 13.285,
+   "end": 13.435,
+   "frame_start": 399,
+   "frame_end": 404
+  },
+  {
+   "start": 14.74,
+   "end": 14.905,
+   "frame_start": 443,
+   "frame_end": 448
+  },
+  {
+   "start": 15.49,
+   "end": 15.64,
+   "frame_start": 465,
+   "frame_end": 470
+  },
+  {
+   "start": 17.655,
+   "end": 17.805,
+   "frame_start": 530,
+   "frame_end": 535
+  },
+  {
+   "start": 18.29,
+   "end": 18.44,
+   "frame_start": 549,
+   "frame_end": 554
+  },
+  {
+   "start": 19.8,
+   "end": 19.935,
+   "frame_start": 595,
+   "frame_end": 599
+  },
+  {
+   "start": 21.035,
+   "end": 21.18,
+   "frame_start": 632,
+   "frame_end": 636
+  },
+  {
+   "start": 21.905,
+   "end": 22.145,
+   "frame_start": 658,
+   "frame_end": 665
+  },
+  {
+   "start": 23.095,
+   "end": 23.245,
+   "frame_start": 693,
+   "frame_end": 698
+  },
+  {
+   "start": 24.98,
+   "end": 25.125,
+   "frame_start": 750,
+   "frame_end": 754
+  },
+  {
+   "start": 26.845,
+   "end": 26.985,
+   "frame_start": 806,
+   "frame_end": 810
+  },
+  {
+   "start": 28.305,
+   "end": 28.45,
+   "frame_start": 850,
+   "frame_end": 854
+  },
+  {
+   "start": 29.675,
+   "end": 29.82,
+   "frame_start": 891,
+   "frame_end": 895
+  },
+  {
+   "start": 31.055,
+   "end": 31.215,
+   "frame_start": 932,
+   "frame_end": 937
+  },
+  {
+   "start": 32.165,
+   "end": 32.405,
+   "frame_start": 965,
+   "frame_end": 973
+  },
+  {
+   "start": 33.11,
+   "end": 33.25,
+   "frame_start": 994,
+   "frame_end": 998
+  },
+  {
+   "start": 35.225,
+   "end": 35.365,
+   "frame_start": 1057,
+   "frame_end": 1061
+  },
+  {
+   "start": 37.055,
+   "end": 37.18,
+   "frame_start": 1112,
+   "frame_end": 1116
+  },
+  {
+   "start": 37.84,
+   "end": 38.1,
+   "frame_start": 1136,
+   "frame_end": 1144
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "name": "celandine_01_diff-celandine_01_alpha",
+  "material": "celandine_01",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/celandine_01/textures/celandine_01_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/celandine_01_diff-celandine_01_alpha.dds"
+ },
+ {
+  "name": "dandelion_01_diff-dandelion_01_alpha",
+  "material": "dandelion_01",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/dandelion_01/textures/dandelion_01_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/dandelion_01_diff-dandelion_01_alpha.dds"
+ },
+ {
+  "name": "fern_02_diff-fern_02_alpha",
+  "material": "fern_02",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/fern_02/textures/fern_02_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fern_02_diff-fern_02_alpha.dds"
+ },
+ {
+  "name": "fir_sapling_medium_twigs_diff-fir_sapling_medium_twigs_alpha",
+  "material": "fir_sapling_medium_twigs",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/fir_sapling_medium/textures/fir_sapling_medium_twigs_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/fir_sapling_medium_twigs_diff-fir_sapling_medium_twigs_alpha.dds"
+ },
+ {
+  "name": "grass_medium_02_diff-grass_medium_02_alpha",
+  "material": "grass_medium_02",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/grass_medium_02/textures/grass_medium_02_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/grass_medium_02_diff-grass_medium_02_alpha.dds"
+ },
+ {
+  "name": "island_tree_02_leaves_diff-island_tree_02_leaves_alpha",
+  "material": "island_tree_02_leaves",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/island_tree_02/textures/island_tree_02_leaves_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/island_tree_02_leaves_diff-island_tree_02_leaves_alpha.dds"
+ },
+ {
+  "name": "moss_01_diff-moss_01_alpha",
+  "material": "moss_01",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/moss_01/textures/moss_01_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/moss_01_diff-moss_01_alpha.dds"
+ },
+ {
+  "name": "nettle_plant_diff-nettle_plant_alpha",
+  "material": "nettle_plant",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/nettle_plant/textures/nettle_plant_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/nettle_plant_diff-nettle_plant_alpha.dds"
+ },
+ {
+  "name": "pine_sapling_small_twig_diff",
+  "material": "pine_sapling_small_twig",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/pine_sapling_small/textures/pine_sapling_small_twig_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/pine_sapling_small_twig_diff.dds"
+ },
+ {
+  "name": "searsia_lucida_diff",
+  "material": "searsia_lucida_twigs",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/searsia_lucida/textures/searsia_lucida_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/searsia_lucida_diff-searsia_lucida_alpha.dds"
+ },
+ {
+  "name": "shrub_02_diff",
+  "material": "shrub_02",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/shrub_02/textures/shrub_02_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_02_diff.dds"
+ },
+ {
+  "name": "shrub_04_diff",
+  "material": "shrub_04",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/shrub_04/textures/shrub_04_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/shrub_04_diff.dds"
+ },
+ {
+  "name": "street_lamp_01_diff",
+  "material": "street_lamp_01_glass",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/street_lamp_01/textures/street_lamp_01_opacity_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/street_lamp_01_diff-street_lamp_01_opacity.dds"
+ },
+ {
+  "name": "tree_small_02_leaves_diff-tree_small_02_leaves_alpha",
+  "material": "tree_small_02_leaves",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/tree_small_02/textures/tree_small_02_leaves_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/tree_small_02_leaves_diff-tree_small_02_leaves_alpha.dds"
+ },
+ {
+  "name": "weed_plant_02_diff-weed_plant_02_alpha",
+  "material": "weed_plant_02",
+  "alpha": "D:/3d shorts/assets/polyhaven/dam/models/weed_plant_02/textures/weed_plant_02_alpha_1k.jpg",
+  "dst": "D:/3d shorts/assets/polyhaven/dam/model_tex/weed_plant_02_diff-weed_plant_02_alpha.dds"
+ }
+]

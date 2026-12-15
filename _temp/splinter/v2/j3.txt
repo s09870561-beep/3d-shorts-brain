@@ -1,0 +1,4 @@
+load("common2","sdf","set_c2","cells_c","anim_c")
+for f in(216,222,228,246,256,268,380,470,476,482,486,490,540,545,560): view_c(f); shot2(TMP+f"v2/t/f_{f:04d}.png",33,8)
+load("common2","sdf","set_a2","anim_a","set_b2","pus2","anim_b")
+for f in(702,704,706,710,715,722,926,930,934,938,942,945,948,950,952,954,955): view_b(f); shot2(TMP+f"v2/t/f_{f:04d}.png",33,8)

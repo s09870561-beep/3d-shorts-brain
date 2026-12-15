@@ -1,0 +1,20 @@
+p="v2_mid.py"; s=open(p,encoding="utf8").read()
+def R(a,b):
+    global s
+    assert s.count(a)==1,(s.count(a),a[:70]); s=s.replace(a,b)
+R("c1 = V((SX + 3.35 - .10 * hold, -1.20, H + .60))","c1 = V((SX + 2.55 - .10 * hold, -1.45, H + .50)); SNT = V((SX + .0, 0, H + .25))")
+R("z = max(z, lp(0, 44, sm(330, 25, r))); z = lp(z, c1.z, sm(75, 0, r)) if r < 75 else z","z = max(z, lp(0, 47, sm(330, 70, r))); z = lp(z, c1.z, 1 - (1 - sm(80, 0, r)) ** .8) if r < 80 else z; z = max(z, c1.z + min(7.0, r * .42)) if r < 80 else z")
+a=s.index("    c = V((x, y, z)); d1 = lk(c1"); b=s.index("    return c, d, lp(24, 35")
+s=s[:a]+"    c = V((x, y, z)); l = lp(24, 40, sm(.9, 1, q)); d1 = lk(c, lookat_screen(c, SNT, l, .50, .44)); dm = V((-1, -.004, -.055 * sm(60, 400, s))).normalized(); d = dirlerp(d0, dm, sm(.02, .25, q)); d = dirlerp(d, d1, sm(.80, .97, q))\n"+s[b:]
+R("return c, d, lp(24, 35, sm(.6, 1, q)), 0,","return c, d, l, 0,"); s=s.replace("(c1 - V((SX + .05, 0, H + .3))).length","(c1 - V((SX - .1, 0, H + .3))).length")
+R("X3 = {189.5: 0, 191: .22, 194: 1.0, 200: 3.6, 210: 10.6, 230: 27.0, 265: 57.0, 290: 79.0}","X3 = {189.5: 0, 191: .30, 194: 1.3, 198: 5.5, 204: 24.0, 212: 62.0, 230: 155.0, 265: 330.0, 290: 450.0}")
+R("V((SX + .20 + .05 * sm(187, 189, f), -4.6, H + .50))","V((SX + .30 + .05 * sm(187, 189, f), -5.2, H + .50))"); R("t = sm(190.2, 205, f); u = sm(200, 262, f)","t = sm(190.2, 203, f); tt = sm(190.0, 194.5, f); u = sm(204, 262, f)")
+R("T_ = V((SX + .22, 0, H + .27)).lerp(P + V((-.01, 0, 0)), t)","T_ = V((SX + .31, 0, H + .27)).lerp(P + V((-.01, 0, 0)), tt)")
+R("c = c0.lerp(P + rel, t) +","c = c0.lerp(P + rel, t); c.x = lp(c0.x, (P + rel).x, sm(190.2, 197, f)); c = c +")
+open(p,"w",encoding="utf8").write(s)
+p="v2_midfx.py"; s=open(p,encoding="utf8").read()
+R("if abs(x0 + 600) < 60 or x0 < -1200: continue","if abs(x0 + 600) < 60 or x0 < -1200 or x0 > -300: continue"); s=s.replace("x0 - 1.1","x0 - .8").replace("x0 + 1.1","x0 + .8")
+s=s.replace('dustk("DV_s3a", (189, 222)','dustk("DV_s3a", (189, 202)').replace('dustk("DV_s3b", (189, 222)','dustk("DV_s3b", (189, 202)')
+R('vis(D.objects["SNIPER_ROOT"], [(1, 30)','for o in D.objects:          # dark boulders right behind the rifle would swallow its outline in the side view\n    if o.name.startswith("scat_") and o.data.materials[0].name.startswith("nama") and SX - 4 < o.location.x < SX + 30 and -1 < o.location.y < 24: vis(o, [(1, 30), (145, 186), (746, 867), (1123, 1185)])\nvis(D.objects["SNIPER_ROOT"], [(1, 30)')
+R("(SX + 3.2, -2.6, H + 1.5), (SX, 0, H + .3)), 1.2, 62,","(SX + 2.6, -2.6, H + 1.5), (SX, 0, H + .3)), 1.2, 95,")
+open(p,"w",encoding="utf8").write(s)

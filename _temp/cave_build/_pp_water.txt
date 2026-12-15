@@ -1,0 +1,80 @@
+# exterior outlet plug: the interior trench box ran on under the (recessed) wall and out across the mouth floor as an open
+# rectangular slot. A mossy ground plug fills it from just inside the wall to the slope, with the same shallow groove.
+Mw0, _ = S.wall_matrix(); Mw0i = Mw0.inverted()
+ta, tb = Vector(S.TRENCH_PATH[-3][:2]), Vector(S.TRENCH_PATH[-1][:2])
+def tline(u):                                        # u 0..2 over the last two trench segments
+    a_, b_ = (Vector(S.TRENCH_PATH[-3][:2]), Vector(S.TRENCH_PATH[-2][:2])) if u <= 1 else (Vector(S.TRENCH_PATH[-2][:2]), Vector(S.TRENCH_PATH[-1][:2]))
+    return a_.lerp(b_, u if u <= 1 else u - 1)
+lo_u, hi_u = 0.0, 2.0
+for _ in range(40):                                  # where the trench centreline passes 0.10 m inside the wall's outer face
+    mid = (lo_u + hi_u) / 2; q = tline(mid); t_loc = (Mw0i @ Vector((q.x, q.y, 0))).x
+    if t_loc > -S.WALL_T / 2 + 0.10: lo_u = mid
+    else: hi_u = mid
+u0 = lo_u; plug_pts = []
+u = u0
+while True:
+    q = tline(min(u, 2.0)); plug_pts.append(q)
+    if u >= 2.0 or q.x < S.RUNOFF[0][0] + 0.05: break
+    u += 0.06
+terr = O("SOIL_Terrain")
+def ground_z(x, y):
+    best = None
+    for ob in (rock0, terr):
+        if ob is None: continue
+        mi = ob.matrix_world.inverted(); oo = mi @ Vector((x, y, 1.5)); dd = (mi.to_3x3() @ Vector((0, 0, -1))).normalized()
+        ok, loc, nrm, idx = ob.ray_cast(oo, dd, distance=4.0)
+        if ok:
+            z = (ob.matrix_world @ loc).z; best = z if best is None else max(best, z)
+    return best if best is not None else S.tz(x, y)
+PROF = [(-0.30, 0.0), (-0.21, 0.0), (-0.15, -0.030), (-0.08, -0.058), (0.0, -0.065), (0.08, -0.058), (0.15, -0.030), (0.21, 0.0), (0.30, 0.0)]
+bm = bmesh.new(); rows = []
+for i, q in enumerate(plug_pts):
+    dq = (plug_pts[min(i + 1, len(plug_pts) - 1)] - plug_pts[max(i - 1, 0)]).normalized(); nrm2 = Vector((-dq.y, dq.x))
+    g0 = ground_z(q.x, q.y) + 0.004
+    top = [bm.verts.new((q.x + nrm2.x * sx, q.y + nrm2.y * sx, g0 + dz)) for sx, dz in PROF]
+    bot = [bm.verts.new((q.x + nrm2.x * sx, q.y + nrm2.y * sx, g0 - 0.62)) for sx in (PROF[-1][0], PROF[0][0])]
+    rows.append(top + bot)
+nr = len(rows[0])
+for r0_, r1_ in zip(rows, rows[1:]):
+    for k_ in range(nr): bm.faces.new((r0_[k_], r0_[(k_ + 1) % nr], r1_[(k_ + 1) % nr], r1_[k_]))
+bm.faces.new(rows[0][::-1]); bm.faces.new(rows[-1])
+bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+plug = mesh_obj("FXA_OutletPlug", bm, bpy.data.materials["M_FrozenSoil"], "01_Terrain")
+for p_ in plug.data.polygons: p_.use_smooth = True
+vis(plug, [(500, N)])
+log(f"outlet plug: {len(plug_pts)} stations from u={u0:.2f} (wall) to x={plug_pts[-1].x:.2f}")
+# water stream in the trench (round tube, sunk in the chiselled channel) up to the wall ...
+q0 = plug_pts[0]
+wpts = [Vector(p) + Vector((0, 0, 0.075)) for p in S.TRENCH_PATH[:-2]]
+wpts.append(Vector((q0.x, q0.y, S.TRENCH_PATH[-2][2] + 0.075 - 0.03)))
+wpts = [p + Vector((0, 0, 0.05)) for p in wpts]
+wat = tube_curve("FXA_Water_Trench", wpts, water_mat(), radius=0.10)
+wat.data.bevel_factor_mapping_end = "SPLINE"; wat.data.bevel_factor_mapping_start = "SPLINE"
+K(wat.data, "bevel_factor_end", 505, 0.0); K(wat.data, "bevel_factor_end", 546, 1.0)
+K(wat.data, "bevel_factor_start", 596, 0.0); K(wat.data, "bevel_factor_start", 640, 1.0)
+vis(wat, [(506, 640)])
+# ... then ONE FLAT glossy water ribbon in the shallow groove: across the plug, then down the grassy slope
+rpts = [Vector((q.x, q.y, ground_z(q.x, q.y) + 0.004 - 0.040)) for q in plug_pts]
+for (ax, ay), (bx, by) in zip(S.RUNOFF, S.RUNOFF[1:]):
+    n_ = max(2, int(((bx - ax) ** 2 + (by - ay) ** 2) ** 0.5 / 0.1))
+    for i in range(n_):
+        x_, y_ = ax + (bx - ax) * i / n_, ay + (by - ay) * i / n_
+        if x_ < rpts[-1].x - 0.05: rpts.append(Vector((x_, y_, S.tz(x_, y_) - 0.036)))
+rpts.append(Vector((S.RUNOFF[-1][0], S.RUNOFF[-1][1], S.tz(*S.RUNOFF[-1]) - 0.036)))
+wr_m = bpy.data.materials.get("M_FXA_WaterRibbon")
+if wr_m is None:
+    wr_m, nt_, b_ = C.new_mat("M_FXA_WaterRibbon"); g_ = C.NB(nt_); out_ = next(n for n in nt_.nodes if n.type == "OUTPUT_MATERIAL")
+    b_.inputs["Base Color"].default_value = (0.020, 0.030, 0.034, 1); b_.inputs["Roughness"].default_value = 0.02
+    b_.inputs["IOR"].default_value = 1.33; b_.inputs["Coat Weight"].default_value = 0.7; b_.inputs["Coat Roughness"].default_value = 0.02
+    b_.inputs["Emission Color"].default_value = (0.07, 0.22, 0.34, 1); b_.inputs["Emission Strength"].default_value = 0.10
+    mk_, sp_ = reveal_nodes(g_, soft=0.02)
+    tr_ = g_.n("ShaderNodeBsdfTransparent"); mx_ = g_.n("ShaderNodeMixShader")
+    g_.l(mk_, mx_.inputs[0]); g_.l(tr_.outputs[0], mx_.inputs[1]); g_.l(b_.outputs[0], mx_.inputs[2]); g_.l(mx_.outputs[0], out_.inputs[0])
+ribbon = strip_mesh("FXA_Water_Runoff", rpts, 0.15, wr_m, (0, 0, 1))
+K(ribbon, '["head"]', 544, 0.0, interp="LINEAR"); K(ribbon, '["head"]', 578, 1.02, easing="EASE_OUT")
+K(ribbon, '["tail"]', 800, 0.0, easing="EASE_IN"); K(ribbon, '["tail"]', 832, 1.02)
+vis(ribbon, [(544, 832)])
+# sleek FLAT icy-blue flow arrows hugging the water surface (trench tube top, then the runoff ribbon)
+blue = glow_mat("M_Arrow_FlowFlat", (0.10, 0.48, 1.0), 0.75)
+apts = [p + Vector((0, 0, 0.108)) for p in wpts if p.x > -4.35][3:] + [p + Vector((0, 0, 0.012)) for p in rpts[2:]]
+arrows_along("Drain", apts, blue, [512, 522, 532, 542, 552, 564, 576], 40, size=1.0, maker=arrow_flat)

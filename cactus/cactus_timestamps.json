@@ -1,0 +1,1015 @@
+{
+ "audio": "D:\\3d shorts\\cactus\\cactus_vo_LOCKED.wav",
+ "audio_sha256": "506e46280bca3426fad727ed5f576a1a363c2087ba03f77541bbf2b630007e58",
+ "script": "cactus\\vo_clean.txt (SCRIPT_v1.md)",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 894,
+ "duration_s": 29.8,
+ "speech_end_s": 29.546,
+ "speech_end_frame": 887,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 1.7
+ },
+ "tempo": 1.0,
+ "method": "wav2vec2 CTC forced alignment, then acoustic onset rules (refine.py), then 5 hand fixes from spectrograms",
+ "word_count": 90,
+ "words": [
+  {
+   "i": 0,
+   "word": "One",
+   "start": 0.09,
+   "end": 0.39,
+   "frame_start": 3,
+   "frame_end": 12
+  },
+  {
+   "i": 1,
+   "word": "cactus",
+   "start": 0.39,
+   "end": 0.78,
+   "frame_start": 12,
+   "frame_end": 24
+  },
+  {
+   "i": 2,
+   "word": "spine",
+   "start": 0.78,
+   "end": 1.281,
+   "frame_start": 24,
+   "frame_end": 39
+  },
+  {
+   "i": 3,
+   "word": "can",
+   "start": 1.281,
+   "end": 1.38,
+   "frame_start": 39,
+   "frame_end": 42
+  },
+  {
+   "i": 4,
+   "word": "lift",
+   "start": 1.38,
+   "end": 1.62,
+   "frame_start": 42,
+   "frame_end": 49
+  },
+  {
+   "i": 5,
+   "word": "half",
+   "start": 1.62,
+   "end": 1.98,
+   "frame_start": 49,
+   "frame_end": 60
+  },
+  {
+   "i": 6,
+   "word": "a",
+   "start": 1.98,
+   "end": 2.161,
+   "frame_start": 60,
+   "frame_end": 65
+  },
+  {
+   "i": 7,
+   "word": "pound",
+   "start": 2.161,
+   "end": 2.48,
+   "frame_start": 65,
+   "frame_end": 75
+  },
+  {
+   "i": 8,
+   "word": "of",
+   "start": 2.48,
+   "end": 2.58,
+   "frame_start": 75,
+   "frame_end": 78
+  },
+  {
+   "i": 9,
+   "word": "meat.",
+   "start": 2.58,
+   "end": 3.045,
+   "frame_start": 78,
+   "frame_end": 92
+  },
+  {
+   "i": 10,
+   "word": "It's",
+   "start": 3.47,
+   "end": 3.662,
+   "frame_start": 105,
+   "frame_end": 110
+  },
+  {
+   "i": 11,
+   "word": "covered",
+   "start": 3.662,
+   "end": 3.925,
+   "frame_start": 110,
+   "frame_end": 118
+  },
+  {
+   "i": 12,
+   "word": "in",
+   "start": 3.925,
+   "end": 4.103,
+   "frame_start": 118,
+   "frame_end": 124
+  },
+  {
+   "i": 13,
+   "word": "tiny",
+   "start": 4.103,
+   "end": 4.583,
+   "frame_start": 124,
+   "frame_end": 138
+  },
+  {
+   "i": 14,
+   "word": "backward",
+   "start": 4.583,
+   "end": 5.043,
+   "frame_start": 138,
+   "frame_end": 152
+  },
+  {
+   "i": 15,
+   "word": "barbs,",
+   "start": 5.043,
+   "end": 5.63,
+   "frame_start": 152,
+   "frame_end": 169
+  },
+  {
+   "i": 16,
+   "word": "like",
+   "start": 5.63,
+   "end": 5.745,
+   "frame_start": 169,
+   "frame_end": 173
+  },
+  {
+   "i": 17,
+   "word": "a",
+   "start": 5.745,
+   "end": 5.805,
+   "frame_start": 173,
+   "frame_end": 175
+  },
+  {
+   "i": 18,
+   "word": "fish",
+   "start": 5.805,
+   "end": 6.085,
+   "frame_start": 175,
+   "frame_end": 183
+  },
+  {
+   "i": 19,
+   "word": "hook.",
+   "start": 6.085,
+   "end": 6.36,
+   "frame_start": 183,
+   "frame_end": 191
+  },
+  {
+   "i": 20,
+   "word": "Yank",
+   "start": 6.655,
+   "end": 6.865,
+   "frame_start": 200,
+   "frame_end": 206
+  },
+  {
+   "i": 21,
+   "word": "it",
+   "start": 6.865,
+   "end": 6.985,
+   "frame_start": 206,
+   "frame_end": 210
+  },
+  {
+   "i": 22,
+   "word": "out,",
+   "start": 6.985,
+   "end": 7.44,
+   "frame_start": 210,
+   "frame_end": 224
+  },
+  {
+   "i": 23,
+   "word": "and",
+   "start": 7.44,
+   "end": 7.505,
+   "frame_start": 224,
+   "frame_end": 226
+  },
+  {
+   "i": 24,
+   "word": "the",
+   "start": 7.505,
+   "end": 7.665,
+   "frame_start": 226,
+   "frame_end": 230
+  },
+  {
+   "i": 25,
+   "word": "barbs",
+   "start": 7.665,
+   "end": 7.945,
+   "frame_start": 230,
+   "frame_end": 239
+  },
+  {
+   "i": 26,
+   "word": "rip",
+   "start": 7.945,
+   "end": 8.31,
+   "frame_start": 239,
+   "frame_end": 250
+  },
+  {
+   "i": 27,
+   "word": "your",
+   "start": 8.31,
+   "end": 8.465,
+   "frame_start": 250,
+   "frame_end": 254
+  },
+  {
+   "i": 28,
+   "word": "flesh,",
+   "start": 8.465,
+   "end": 9.34,
+   "frame_start": 254,
+   "frame_end": 281
+  },
+  {
+   "i": 29,
+   "word": "or",
+   "start": 9.34,
+   "end": 9.445,
+   "frame_start": 281,
+   "frame_end": 284
+  },
+  {
+   "i": 30,
+   "word": "the",
+   "start": 9.445,
+   "end": 9.727,
+   "frame_start": 284,
+   "frame_end": 292
+  },
+  {
+   "i": 31,
+   "word": "tip",
+   "start": 9.727,
+   "end": 9.925,
+   "frame_start": 292,
+   "frame_end": 298
+  },
+  {
+   "i": 32,
+   "word": "snaps",
+   "start": 9.925,
+   "end": 10.305,
+   "frame_start": 298,
+   "frame_end": 310
+  },
+  {
+   "i": 33,
+   "word": "off",
+   "start": 10.305,
+   "end": 10.485,
+   "frame_start": 310,
+   "frame_end": 315
+  },
+  {
+   "i": 34,
+   "word": "inside.",
+   "start": 10.485,
+   "end": 11.035,
+   "frame_start": 315,
+   "frame_end": 332
+  },
+  {
+   "i": 35,
+   "word": "Prickly",
+   "start": 11.35,
+   "end": 11.688,
+   "frame_start": 341,
+   "frame_end": 351
+  },
+  {
+   "i": 36,
+   "word": "pears",
+   "start": 11.688,
+   "end": 12.035,
+   "frame_start": 351,
+   "frame_end": 362
+  },
+  {
+   "i": 37,
+   "word": "also",
+   "start": 12.035,
+   "end": 12.33,
+   "frame_start": 362,
+   "frame_end": 370
+  },
+  {
+   "i": 38,
+   "word": "hide",
+   "start": 12.33,
+   "end": 12.63,
+   "frame_start": 370,
+   "frame_end": 379
+  },
+  {
+   "i": 39,
+   "word": "hundreds",
+   "start": 12.63,
+   "end": 13.17,
+   "frame_start": 379,
+   "frame_end": 396
+  },
+  {
+   "i": 40,
+   "word": "of",
+   "start": 13.17,
+   "end": 13.27,
+   "frame_start": 396,
+   "frame_end": 399
+  },
+  {
+   "i": 41,
+   "word": "hair-thin",
+   "start": 13.27,
+   "end": 13.75,
+   "frame_start": 399,
+   "frame_end": 413
+  },
+  {
+   "i": 42,
+   "word": "spines.",
+   "start": 13.75,
+   "end": 14.365,
+   "frame_start": 413,
+   "frame_end": 431
+  },
+  {
+   "i": 43,
+   "word": "And",
+   "start": 14.72,
+   "end": 14.89,
+   "frame_start": 442,
+   "frame_end": 447
+  },
+  {
+   "i": 44,
+   "word": "tape?",
+   "start": 14.89,
+   "end": 15.27,
+   "frame_start": 447,
+   "frame_end": 459
+  },
+  {
+   "i": 45,
+   "word": "Doctors",
+   "start": 15.65,
+   "end": 15.99,
+   "frame_start": 470,
+   "frame_end": 480
+  },
+  {
+   "i": 46,
+   "word": "found",
+   "start": 15.99,
+   "end": 16.23,
+   "frame_start": 480,
+   "frame_end": 487
+  },
+  {
+   "i": 47,
+   "word": "it",
+   "start": 16.23,
+   "end": 16.31,
+   "frame_start": 487,
+   "frame_end": 490
+  },
+  {
+   "i": 48,
+   "word": "makes",
+   "start": 16.31,
+   "end": 16.51,
+   "frame_start": 490,
+   "frame_end": 496
+  },
+  {
+   "i": 49,
+   "word": "it",
+   "start": 16.51,
+   "end": 16.61,
+   "frame_start": 496,
+   "frame_end": 499
+  },
+  {
+   "i": 50,
+   "word": "worse.",
+   "start": 16.61,
+   "end": 17.12,
+   "frame_start": 499,
+   "frame_end": 514
+  },
+  {
+   "i": 51,
+   "word": "So",
+   "start": 17.395,
+   "end": 17.712,
+   "frame_start": 522,
+   "frame_end": 532
+  },
+  {
+   "i": 52,
+   "word": "grab",
+   "start": 17.712,
+   "end": 17.93,
+   "frame_start": 532,
+   "frame_end": 538
+  },
+  {
+   "i": 53,
+   "word": "the",
+   "start": 17.93,
+   "end": 18.132,
+   "frame_start": 538,
+   "frame_end": 544
+  },
+  {
+   "i": 54,
+   "word": "big",
+   "start": 18.132,
+   "end": 18.27,
+   "frame_start": 544,
+   "frame_end": 549
+  },
+  {
+   "i": 55,
+   "word": "ones",
+   "start": 18.27,
+   "end": 18.49,
+   "frame_start": 549,
+   "frame_end": 555
+  },
+  {
+   "i": 56,
+   "word": "with",
+   "start": 18.49,
+   "end": 18.713,
+   "frame_start": 555,
+   "frame_end": 562
+  },
+  {
+   "i": 57,
+   "word": "tweezers",
+   "start": 18.713,
+   "end": 19.095,
+   "frame_start": 562,
+   "frame_end": 573
+  },
+  {
+   "i": 58,
+   "word": "first.",
+   "start": 19.095,
+   "end": 19.555,
+   "frame_start": 573,
+   "frame_end": 587
+  },
+  {
+   "i": 59,
+   "word": "Then",
+   "start": 19.79,
+   "end": 20.09,
+   "frame_start": 594,
+   "frame_end": 603
+  },
+  {
+   "i": 60,
+   "word": "spread",
+   "start": 20.09,
+   "end": 20.534,
+   "frame_start": 603,
+   "frame_end": 617
+  },
+  {
+   "i": 61,
+   "word": "glue",
+   "start": 20.534,
+   "end": 20.735,
+   "frame_start": 617,
+   "frame_end": 623
+  },
+  {
+   "i": 62,
+   "word": "over",
+   "start": 20.735,
+   "end": 20.935,
+   "frame_start": 623,
+   "frame_end": 629
+  },
+  {
+   "i": 63,
+   "word": "the",
+   "start": 20.935,
+   "end": 21.035,
+   "frame_start": 629,
+   "frame_end": 632
+  },
+  {
+   "i": 64,
+   "word": "rest,",
+   "start": 21.035,
+   "end": 21.44,
+   "frame_start": 632,
+   "frame_end": 644
+  },
+  {
+   "i": 65,
+   "word": "lay",
+   "start": 21.635,
+   "end": 21.875,
+   "frame_start": 650,
+   "frame_end": 657
+  },
+  {
+   "i": 66,
+   "word": "gauze",
+   "start": 21.875,
+   "end": 22.135,
+   "frame_start": 657,
+   "frame_end": 665
+  },
+  {
+   "i": 67,
+   "word": "on",
+   "start": 22.135,
+   "end": 22.315,
+   "frame_start": 665,
+   "frame_end": 670
+  },
+  {
+   "i": 68,
+   "word": "top,",
+   "start": 22.315,
+   "end": 22.675,
+   "frame_start": 670,
+   "frame_end": 681
+  },
+  {
+   "i": 69,
+   "word": "and",
+   "start": 22.8,
+   "end": 22.895,
+   "frame_start": 685,
+   "frame_end": 687
+  },
+  {
+   "i": 70,
+   "word": "let",
+   "start": 22.895,
+   "end": 23.075,
+   "frame_start": 687,
+   "frame_end": 693
+  },
+  {
+   "i": 71,
+   "word": "it",
+   "start": 23.075,
+   "end": 23.196,
+   "frame_start": 693,
+   "frame_end": 696
+  },
+  {
+   "i": 72,
+   "word": "dry.",
+   "start": 23.196,
+   "end": 23.535,
+   "frame_start": 696,
+   "frame_end": 707
+  },
+  {
+   "i": 73,
+   "word": "Peel",
+   "start": 23.805,
+   "end": 23.975,
+   "frame_start": 715,
+   "frame_end": 720
+  },
+  {
+   "i": 74,
+   "word": "it",
+   "start": 23.975,
+   "end": 24.095,
+   "frame_start": 720,
+   "frame_end": 723
+  },
+  {
+   "i": 75,
+   "word": "off",
+   "start": 24.095,
+   "end": 24.365,
+   "frame_start": 723,
+   "frame_end": 731
+  },
+  {
+   "i": 76,
+   "word": "in",
+   "start": 24.365,
+   "end": 24.69,
+   "frame_start": 731,
+   "frame_end": 741
+  },
+  {
+   "i": 77,
+   "word": "one",
+   "start": 24.69,
+   "end": 24.835,
+   "frame_start": 741,
+   "frame_end": 746
+  },
+  {
+   "i": 78,
+   "word": "smooth",
+   "start": 24.835,
+   "end": 25.297,
+   "frame_start": 746,
+   "frame_end": 759
+  },
+  {
+   "i": 79,
+   "word": "pull,",
+   "start": 25.297,
+   "end": 25.64,
+   "frame_start": 759,
+   "frame_end": 770
+  },
+  {
+   "i": 80,
+   "word": "and",
+   "start": 25.79,
+   "end": 25.875,
+   "frame_start": 774,
+   "frame_end": 777
+  },
+  {
+   "i": 81,
+   "word": "the",
+   "start": 25.875,
+   "end": 26.037,
+   "frame_start": 777,
+   "frame_end": 782
+  },
+  {
+   "i": 82,
+   "word": "tiny",
+   "start": 26.037,
+   "end": 26.34,
+   "frame_start": 782,
+   "frame_end": 791
+  },
+  {
+   "i": 83,
+   "word": "spines",
+   "start": 26.34,
+   "end": 26.838,
+   "frame_start": 791,
+   "frame_end": 806
+  },
+  {
+   "i": 84,
+   "word": "come",
+   "start": 26.838,
+   "end": 27.0,
+   "frame_start": 806,
+   "frame_end": 811
+  },
+  {
+   "i": 85,
+   "word": "with",
+   "start": 27.0,
+   "end": 27.2,
+   "frame_start": 811,
+   "frame_end": 817
+  },
+  {
+   "i": 86,
+   "word": "it.",
+   "start": 27.2,
+   "end": 27.33,
+   "frame_start": 817,
+   "frame_end": 820
+  },
+  {
+   "i": 87,
+   "word": "Ninety-five",
+   "start": 27.77,
+   "end": 28.319,
+   "frame_start": 834,
+   "frame_end": 850
+  },
+  {
+   "i": 88,
+   "word": "percent,",
+   "start": 28.319,
+   "end": 28.755,
+   "frame_start": 850,
+   "frame_end": 863
+  },
+  {
+   "i": 89,
+   "word": "gone.",
+   "start": 29.04,
+   "end": 29.546,
+   "frame_start": 872,
+   "frame_end": 887
+  }
+ ],
+ "beats": [
+  {
+   "id": "B01",
+   "name": "One spine lifts half a pound of meat",
+   "frame_start": 1,
+   "frame_end": 104,
+   "speech_end_frame": 92,
+   "text": "One cactus spine can lift half a pound of meat."
+  },
+  {
+   "id": "B02",
+   "name": "Backward barbs, like a fish hook",
+   "frame_start": 105,
+   "frame_end": 199,
+   "speech_end_frame": 191,
+   "text": "It's covered in tiny backward barbs, like a fish hook."
+  },
+  {
+   "id": "B03",
+   "name": "Yank it: rip or snap",
+   "frame_start": 200,
+   "frame_end": 340,
+   "speech_end_frame": 332,
+   "text": "Yank it out, and the barbs rip your flesh, or the tip snaps off inside."
+  },
+  {
+   "id": "B04",
+   "name": "Hidden hair-thin spines",
+   "frame_start": 341,
+   "frame_end": 441,
+   "speech_end_frame": 431,
+   "text": "Prickly pears also hide hundreds of hair-thin spines."
+  },
+  {
+   "id": "B05",
+   "name": "Tape makes it worse (myth bust)",
+   "frame_start": 442,
+   "frame_end": 521,
+   "speech_end_frame": 514,
+   "text": "And tape? Doctors found it makes it worse."
+  },
+  {
+   "id": "B06",
+   "name": "Tweezers, then glue + gauze",
+   "frame_start": 522,
+   "frame_end": 714,
+   "speech_end_frame": 707,
+   "text": "So grab the big ones with tweezers first. Then spread glue over the rest, lay gauze on top, and let it dry."
+  },
+  {
+   "id": "B07",
+   "name": "Peel (money shot)",
+   "frame_start": 715,
+   "frame_end": 833,
+   "speech_end_frame": 820,
+   "text": "Peel it off in one smooth pull, and the tiny spines come with it."
+  },
+  {
+   "id": "B08",
+   "name": "95% gone (stat pop, loop)",
+   "frame_start": 834,
+   "frame_end": 894,
+   "speech_end_frame": 887,
+   "text": "Ninety-five percent, gone."
+  }
+ ],
+ "impact_cues": [
+  {
+   "name": "pound: 'p' burst",
+   "t": 2.161,
+   "frame": 65
+  },
+  {
+   "name": "meat: onset",
+   "t": 2.58,
+   "frame": 78
+  },
+  {
+   "name": "backward: 'b' burst",
+   "t": 4.583,
+   "frame": 138
+  },
+  {
+   "name": "barbs: 'b' burst",
+   "t": 5.043,
+   "frame": 152
+  },
+  {
+   "name": "hook: onset",
+   "t": 6.085,
+   "frame": 183
+  },
+  {
+   "name": "Yank: onset",
+   "t": 6.655,
+   "frame": 200
+  },
+  {
+   "name": "rip: onset",
+   "t": 7.945,
+   "frame": 239
+  },
+  {
+   "name": "flesh: onset",
+   "t": 8.465,
+   "frame": 254
+  },
+  {
+   "name": "tip: 't' burst",
+   "t": 9.727,
+   "frame": 292
+  },
+  {
+   "name": "snaps: onset",
+   "t": 9.925,
+   "frame": 298
+  },
+  {
+   "name": "Prickly: 'p' burst",
+   "t": 11.35,
+   "frame": 341
+  },
+  {
+   "name": "hair-thin: onset",
+   "t": 13.27,
+   "frame": 399
+  },
+  {
+   "name": "tape: 't' burst",
+   "t": 14.89,
+   "frame": 447
+  },
+  {
+   "name": "worse: onset",
+   "t": 16.61,
+   "frame": 499
+  },
+  {
+   "name": "grab: 'g' burst",
+   "t": 17.712,
+   "frame": 532
+  },
+  {
+   "name": "tweezers: 't' burst",
+   "t": 18.713,
+   "frame": 562
+  },
+  {
+   "name": "glue: 'g' burst",
+   "t": 20.534,
+   "frame": 617
+  },
+  {
+   "name": "gauze: 'g' burst",
+   "t": 21.875,
+   "frame": 657
+  },
+  {
+   "name": "dry: 'd' burst",
+   "t": 23.196,
+   "frame": 696
+  },
+  {
+   "name": "Peel: 'p' burst",
+   "t": 23.805,
+   "frame": 715
+  },
+  {
+   "name": "pull: 'p' burst",
+   "t": 25.297,
+   "frame": 759
+  },
+  {
+   "name": "Ninety-five: onset",
+   "t": 27.77,
+   "frame": 834
+  },
+  {
+   "name": "percent: 'p' burst",
+   "t": 28.319,
+   "frame": 850
+  },
+  {
+   "name": "gone: vowel",
+   "t": 29.15,
+   "frame": 875
+  }
+ ],
+ "silences": [
+  {
+   "start": 3.045,
+   "end": 3.285,
+   "frame_start": 92,
+   "frame_end": 99
+  },
+  {
+   "start": 6.36,
+   "end": 6.655,
+   "frame_start": 191,
+   "frame_end": 200
+  },
+  {
+   "start": 11.035,
+   "end": 11.365,
+   "frame_start": 332,
+   "frame_end": 341
+  },
+  {
+   "start": 14.365,
+   "end": 14.72,
+   "frame_start": 431,
+   "frame_end": 442
+  },
+  {
+   "start": 15.27,
+   "end": 15.655,
+   "frame_start": 459,
+   "frame_end": 470
+  },
+  {
+   "start": 17.12,
+   "end": 17.395,
+   "frame_start": 514,
+   "frame_end": 522
+  },
+  {
+   "start": 19.555,
+   "end": 19.79,
+   "frame_start": 587,
+   "frame_end": 594
+  },
+  {
+   "start": 21.44,
+   "end": 21.635,
+   "frame_start": 644,
+   "frame_end": 650
+  },
+  {
+   "start": 22.675,
+   "end": 22.805,
+   "frame_start": 681,
+   "frame_end": 685
+  },
+  {
+   "start": 23.535,
+   "end": 23.805,
+   "frame_start": 707,
+   "frame_end": 715
+  },
+  {
+   "start": 25.64,
+   "end": 25.79,
+   "frame_start": 770,
+   "frame_end": 774
+  },
+  {
+   "start": 27.33,
+   "end": 27.725,
+   "frame_start": 820,
+   "frame_end": 832
+  },
+  {
+   "start": 28.755,
+   "end": 29.04,
+   "frame_start": 863,
+   "frame_end": 872
+  },
+  {
+   "start": 29.465,
+   "end": 29.8,
+   "frame_start": 884,
+   "frame_end": 895
+  }
+ ]
+}

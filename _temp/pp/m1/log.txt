@@ -1,0 +1,27 @@
+BlenderMCP addon registered
+ℹ️  blendkit: Verbose is enabled [07:53:11.481, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [07:53:11.483, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [07:53:11.487, client_lib.py:163]
+Created history step 59270bbb-7502-41f1-badc-c879068042d4
+ℹ️  blendkit: Created new search history step [07:53:11.869, search.py:2746]
+ℹ️  blendkit: No temporarily enabled addons to clean up [07:53:11.869, download.py:440]
+00:01.234  blend            | Read blend: "D:\3d shorts\cave\cave.blend"
+HG_INFO:	[0m Activating HumGen, version (4, 0, 39)
+ℹ️  blendkit: No temporarily enabled addons to clean up [07:53:12.811, download.py:440]
+01:04.406  render           | Saved: 'D:\3d shorts\_temp\pp\m1\d_0482.png'
+01:54.421  render           | Saved: 'D:\3d shorts\_temp\pp\m1\d_0495.png'
+02:44.203  render           | Saved: 'D:\3d shorts\_temp\pp\m1\d_0550.png'
+03:33.609  render           | Saved: 'D:\3d shorts\_temp\pp\m1\d_0590.png'
+04:23.312  render           | Saved: 'D:\3d shorts\_temp\pp\m1\d_0810.png'
+HG_INFO:	[0m Activating HumGen, version (4, 0, 39)
+WROTE 482
+WROTE 495
+WROTE 550
+WROTE 590
+WROTE 810
+BlenderMCP addon unregistered
+ℹ️  blendkit: Unregistering Blendkit add-on [07:57:33.990, __init__.py:3089]
+ℹ️  blendkit: No temporarily enabled addons to clean up [07:57:33.991, download.py:440]
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

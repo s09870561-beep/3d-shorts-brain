@@ -1,0 +1,16 @@
+{
+ "source": "D:/3d shorts/dam/ElevenLabs_2026-12-02T17_37_33_Lawrence - Bright and Informative_pvc_s51_sim75_v4.mp3",
+ "source_md5": "c86a533328c5c95d0590a60c1c6ce282",
+ "head_trim_s": 0.015,
+ "speech_end_s": 51.59,
+ "tail_s": 0.4,
+ "duration_s": 52.0,
+ "N": 1560,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 2.1,
+ "gain_db": 9.6,
+ "limiter_max_gr_db": -9.08,
+ "tempo": 1.0,
+ "pitch": 1.0
+}

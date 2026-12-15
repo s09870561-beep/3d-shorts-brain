@@ -1,0 +1,5 @@
+cd "/d/3d shorts/_temp/dragon" || exit 1; cp "/d/3d shorts/dragon/captions/dragon_preview.ass" cap.ass; rm -rf fast1_fill; cp -r fast1 fast1_fill; touch -d '1 minute ago' fast1_fill/*.png
+S="D:/3d shorts/dragon/scripts"; python "$S/fill.py" fast1_fill && sleep 7 && python "$S/post.py" fast1_fill fast1_post --inc; date; n=$(ls fast1_post/f_????.png | wc -l); [ "$n" = 1191 ] || { echo "frames: $n"; exit 1; }
+P="/d/3d shorts/dragon/previews"; C="scale=out_color_matrix=bt709:out_range=tv,format=yuv420p"; V="-color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -c:v libx264 -preset medium -crf 16 -c:a aac -b:a 256k -frames:v 1191 -movflags +faststart"; A="/d/3d shorts/dragon/audio/dragon_mix_preview.wav"
+ffmpeg -y -v error -framerate 30 -start_number 1 -i fast1_post/f_%04d.png -i "$A" -vf "ass=cap.ass:fontsdir=fonts,$C" $V "$P/$1.mp4"; ffmpeg -y -v error -framerate 30 -start_number 1 -i fast1_post/f_%04d.png -i "$A" -vf "$C" $V "$P/$1_no_captions.mp4"
+for f in "$P/$1"*.mp4; do ls -la "$f"; ffprobe -v error -show_entries stream=codec_type,width,height,nb_frames,duration -of csv "$f"; done; date

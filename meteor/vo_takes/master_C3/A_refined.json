@@ -1,0 +1,668 @@
+[
+{
+"w": "That",
+"s": 0.015,
+"ctc": 0.08,
+"rule": "pause:walkback"
+},
+{
+"w": "meteor",
+"s": 0.26,
+"ctc": 0.38,
+"rule": "prev_end"
+},
+{
+"w": "won't",
+"s": 0.68,
+"ctc": 0.74,
+"rule": "prev_end"
+},
+{
+"w": "hurt",
+"s": 0.9,
+"ctc": 0.94,
+"rule": "prev_end"
+},
+{
+"w": "you.",
+"s": 1.08,
+"ctc": 1.14,
+"rule": "prev_end"
+},
+{
+"w": "This",
+"s": 1.525,
+"ctc": 1.56,
+"rule": "pause:walkback"
+},
+{
+"w": "window",
+"s": 1.72,
+"ctc": 1.86,
+"rule": "prev_end"
+},
+{
+"w": "will.",
+"s": 2.14,
+"ctc": 2.2,
+"rule": "prev_end"
+},
+{
+"w": "In",
+"s": 2.595,
+"ctc": 2.64,
+"rule": "gap:onset"
+},
+{
+"w": "three",
+"s": 2.68,
+"ctc": 2.821,
+"rule": "prev_end"
+},
+{
+"w": "minutes.",
+"s": 3.1,
+"ctc": 3.161,
+"rule": "prev_end"
+},
+{
+"w": "A",
+"s": 3.665,
+"ctc": 3.681,
+"rule": "gap:onset"
+},
+{
+"w": "building-sized",
+"s": 3.801,
+"ctc": 3.801,
+"rule": "stop:ctc"
+},
+{
+"w": "rock,",
+"s": 4.44,
+"ctc": 4.521,
+"rule": "prev_end"
+},
+{
+"w": "twenty",
+"s": 4.881,
+"ctc": 4.881,
+"rule": "stop:ctc"
+},
+{
+"w": "times",
+"s": 5.221,
+"ctc": 5.221,
+"rule": "stop:ctc"
+},
+{
+"w": "faster",
+"s": 5.44,
+"ctc": 5.561,
+"rule": "prev_end"
+},
+{
+"w": "than",
+"s": 5.86,
+"ctc": 5.901,
+"rule": "prev_end"
+},
+{
+"w": "a",
+"s": 5.98,
+"ctc": 6.021,
+"rule": "prev_end"
+},
+{
+"w": "sniper",
+"s": 6.04,
+"ctc": 6.101,
+"rule": "prev_end"
+},
+{
+"w": "bullet.",
+"s": 6.441,
+"ctc": 6.441,
+"rule": "stop:ctc"
+},
+{
+"w": "It",
+"s": 6.82,
+"ctc": 6.841,
+"rule": "gap:onset"
+},
+{
+"w": "explodes,",
+"s": 6.9,
+"ctc": 6.941,
+"rule": "prev_end"
+},
+{
+"w": "brighter",
+"s": 7.701,
+"ctc": 7.701,
+"rule": "stop:ctc"
+},
+{
+"w": "than",
+"s": 8.0,
+"ctc": 8.042,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 8.12,
+"ctc": 8.162,
+"rule": "prev_end"
+},
+{
+"w": "sun.",
+"s": 8.22,
+"ctc": 8.302,
+"rule": "prev_end"
+},
+{
+"w": "And",
+"s": 8.74,
+"ctc": 8.762,
+"rule": "pause:walkback"
+},
+{
+"w": "then,",
+"s": 8.82,
+"ctc": 8.862,
+"rule": "prev_end"
+},
+{
+"w": "nothing.",
+"s": 9.4,
+"ctc": 9.442,
+"rule": "pause:walkback"
+},
+{
+"w": "Not",
+"s": 10.02,
+"ctc": 10.022,
+"rule": "pause:walkback"
+},
+{
+"w": "a",
+"s": 10.14,
+"ctc": 10.182,
+"rule": "prev_end"
+},
+{
+"w": "sound.",
+"s": 10.2,
+"ctc": 10.262,
+"rule": "prev_end"
+},
+{
+"w": "Because",
+"s": 10.82,
+"ctc": 10.822,
+"rule": "pause:walkback"
+},
+{
+"w": "light",
+"s": 11.04,
+"ctc": 11.162,
+"rule": "prev_end"
+},
+{
+"w": "reaches",
+"s": 11.32,
+"ctc": 11.382,
+"rule": "prev_end"
+},
+{
+"w": "you",
+"s": 11.62,
+"ctc": 11.662,
+"rule": "prev_end"
+},
+{
+"w": "instantly.",
+"s": 11.835,
+"ctc": 11.882,
+"rule": "gap:onset"
+},
+{
+"w": "The",
+"s": 12.48,
+"ctc": 12.482,
+"rule": "gap:onset"
+},
+{
+"w": "blast",
+"s": 12.622,
+"ctc": 12.622,
+"rule": "stop:ctc"
+},
+{
+"w": "is",
+"s": 12.98,
+"ctc": 13.002,
+"rule": "gap:onset"
+},
+{
+"w": "still",
+"s": 13.06,
+"ctc": 13.162,
+"rule": "prev_end"
+},
+{
+"w": "coming.",
+"s": 13.423,
+"ctc": 13.423,
+"rule": "stop:ctc"
+},
+{
+"w": "Two",
+"s": 13.883,
+"ctc": 13.883,
+"rule": "stop:ctc"
+},
+{
+"w": "minutes.",
+"s": 13.985,
+"ctc": 14.043,
+"rule": "prev_end"
+},
+{
+"w": "Forty-four",
+"s": 14.555,
+"ctc": 14.623,
+"rule": "pause:walkback"
+},
+{
+"w": "kids",
+"s": 15.043,
+"ctc": 15.043,
+"rule": "stop:ctc"
+},
+{
+"w": "run",
+"s": 15.285,
+"ctc": 15.383,
+"rule": "prev_end"
+},
+{
+"w": "to",
+"s": 15.583,
+"ctc": 15.583,
+"rule": "stop:ctc"
+},
+{
+"w": "the",
+"s": 15.645,
+"ctc": 15.683,
+"rule": "prev_end"
+},
+{
+"w": "window",
+"s": 15.745,
+"ctc": 15.783,
+"rule": "prev_end"
+},
+{
+"w": "to",
+"s": 16.063,
+"ctc": 16.063,
+"rule": "stop:ctc"
+},
+{
+"w": "look.",
+"s": 16.125,
+"ctc": 16.183,
+"rule": "prev_end"
+},
+{
+"w": "One",
+"s": 16.615,
+"ctc": 16.683,
+"rule": "pause:walkback"
+},
+{
+"w": "minute.",
+"s": 16.745,
+"ctc": 16.783,
+"rule": "prev_end"
+},
+{
+"w": "Their",
+"s": 17.143,
+"ctc": 17.143,
+"rule": "gap:onset"
+},
+{
+"w": "teacher",
+"s": 17.303,
+"ctc": 17.303,
+"rule": "stop:ctc"
+},
+{
+"w": "gives",
+"s": 17.623,
+"ctc": 17.623,
+"rule": "stop:ctc"
+},
+{
+"w": "one",
+"s": 17.785,
+"ctc": 17.983,
+"rule": "prev_end"
+},
+{
+"w": "order.",
+"s": 18.045,
+"ctc": 18.163,
+"rule": "prev_end"
+},
+{
+"w": "Get",
+"s": 18.543,
+"ctc": 18.543,
+"rule": "stop:ctc"
+},
+{
+"w": "under",
+"s": 18.745,
+"ctc": 18.784,
+"rule": "gap:onset"
+},
+{
+"w": "your",
+"s": 18.945,
+"ctc": 18.964,
+"rule": "prev_end"
+},
+{
+"w": "desks.",
+"s": 19.124,
+"ctc": 19.124,
+"rule": "stop:ctc"
+},
+{
+"w": "Ten",
+"s": 19.705,
+"ctc": 19.724,
+"rule": "pause:walkback"
+},
+{
+"w": "seconds.",
+"s": 19.865,
+"ctc": 19.964,
+"rule": "prev_end"
+},
+{
+"w": "The",
+"s": 20.605,
+"ctc": 20.604,
+"rule": "pause:walkback"
+},
+{
+"w": "blast",
+"s": 20.724,
+"ctc": 20.724,
+"rule": "stop:ctc"
+},
+{
+"w": "hits.",
+"s": 21.025,
+"ctc": 21.144,
+"rule": "prev_end"
+},
+{
+"w": "Windows",
+"s": 21.625,
+"ctc": 21.664,
+"rule": "pause:walkback"
+},
+{
+"w": "explode",
+"s": 21.965,
+"ctc": 22.044,
+"rule": "prev_end"
+},
+{
+"w": "across",
+"s": 22.545,
+"ctc": 22.564,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 22.845,
+"ctc": 22.864,
+"rule": "prev_end"
+},
+{
+"w": "city.",
+"s": 22.945,
+"ctc": 22.984,
+"rule": "prev_end"
+},
+{
+"w": "Nearly",
+"s": 23.375,
+"ctc": 23.384,
+"rule": "gap:onset"
+},
+{
+"w": "fifteen",
+"s": 23.605,
+"ctc": 23.724,
+"rule": "prev_end"
+},
+{
+"w": "hundred",
+"s": 24.065,
+"ctc": 24.185,
+"rule": "prev_end"
+},
+{
+"w": "people",
+"s": 24.465,
+"ctc": 24.465,
+"rule": "stop:ctc"
+},
+{
+"w": "hurt.",
+"s": 24.685,
+"ctc": 24.765,
+"rule": "prev_end"
+},
+{
+"w": "Over",
+"s": 25.1,
+"ctc": 25.145,
+"rule": "gap:onset"
+},
+{
+"w": "two",
+"s": 25.365,
+"ctc": 25.365,
+"rule": "stop:ctc"
+},
+{
+"w": "hundred",
+"s": 25.525,
+"ctc": 25.645,
+"rule": "prev_end"
+},
+{
+"w": "children.",
+"s": 25.925,
+"ctc": 25.925,
+"rule": "stop:ctc"
+},
+{
+"w": "Almost",
+"s": 26.465,
+"ctc": 26.485,
+"rule": "gap:onset"
+},
+{
+"w": "all",
+"s": 26.825,
+"ctc": 26.905,
+"rule": "gap:onset"
+},
+{
+"w": "by",
+"s": 27.065,
+"ctc": 27.065,
+"rule": "stop:ctc"
+},
+{
+"w": "glass.",
+"s": 27.205,
+"ctc": 27.205,
+"rule": "stop:ctc"
+},
+{
+"w": "The",
+"s": 27.725,
+"ctc": 27.725,
+"rule": "gap:onset"
+},
+{
+"w": "teacher",
+"s": 27.845,
+"ctc": 27.845,
+"rule": "stop:ctc"
+},
+{
+"w": "was",
+"s": 28.125,
+"ctc": 28.185,
+"rule": "prev_end"
+},
+{
+"w": "badly",
+"s": 28.325,
+"ctc": 28.325,
+"rule": "stop:ctc"
+},
+{
+"w": "cut.",
+"s": 28.645,
+"ctc": 28.645,
+"rule": "stop:ctc"
+},
+{
+"w": "Her",
+"s": 29.035,
+"ctc": 29.045,
+"rule": "gap:onset"
+},
+{
+"w": "forty-four",
+"s": 29.125,
+"ctc": 29.186,
+"rule": "prev_end"
+},
+{
+"w": "kids?",
+"s": 29.586,
+"ctc": 29.586,
+"rule": "stop:ctc"
+},
+{
+"w": "Not",
+"s": 30.155,
+"ctc": 30.186,
+"rule": "pause:walkback"
+},
+{
+"w": "a",
+"s": 30.305,
+"ctc": 30.326,
+"rule": "prev_end"
+},
+{
+"w": "scratch.",
+"s": 30.345,
+"ctc": 30.406,
+"rule": "prev_end"
+},
+{
+"w": "That",
+"s": 30.95,
+"ctc": 30.986,
+"rule": "pause:walkback"
+},
+{
+"w": "was",
+"s": 31.165,
+"ctc": 31.226,
+"rule": "prev_end"
+},
+{
+"w": "Chelyabinsk,",
+"s": 31.386,
+"ctc": 31.386,
+"rule": "stop:ctc"
+},
+{
+"w": "twenty",
+"s": 32.066,
+"ctc": 32.066,
+"rule": "stop:ctc"
+},
+{
+"w": "thirteen.",
+"s": 32.265,
+"ctc": 32.326,
+"rule": "prev_end"
+},
+{
+"w": "If",
+"s": 32.915,
+"ctc": 32.946,
+"rule": "pause:walkback"
+},
+{
+"w": "the",
+"s": 32.985,
+"ctc": 33.026,
+"rule": "prev_end"
+},
+{
+"w": "sky",
+"s": 33.085,
+"ctc": 33.146,
+"rule": "prev_end"
+},
+{
+"w": "flashes,",
+"s": 33.325,
+"ctc": 33.406,
+"rule": "prev_end"
+},
+{
+"w": "don't",
+"s": 33.96,
+"ctc": 34.026,
+"rule": "pause:walkback"
+},
+{
+"w": "look.",
+"s": 34.185,
+"ctc": 34.246,
+"rule": "prev_end"
+},
+{
+"w": "Get",
+"s": 34.6,
+"ctc": 34.667,
+"rule": "pause:walkback"
+},
+{
+"w": "down.",
+"s": 34.847,
+"ctc": 34.847,
+"rule": "stop:ctc"
+}
+]

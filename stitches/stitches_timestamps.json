@@ -1,0 +1,998 @@
+{
+ "audio": "D:\\3d shorts\\stitches\\stitches_vo_LOCKED.wav",
+ "audio_sha256": "ba72102e82d0680e23037c27e0bce24fced310a3a947151e7e5f3f8cfa6bc265",
+ "script": "stitches\\vo_clean.txt (SCRIPT.md v3)",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 780,
+ "duration_s": 26.0,
+ "speech_end_s": 25.753,
+ "speech_end_frame": 773,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 2.0
+ },
+ "tempo": 1.0,
+ "method": "wav2vec2 CTC forced alignment, then acoustic onset rules (refine.py), then 7 hand fixes from spectrograms",
+ "word_count": 83,
+ "words": [
+  {
+   "i": 0,
+   "word": "When",
+   "start": 0.027,
+   "end": 0.12,
+   "frame_start": 1,
+   "frame_end": 4
+  },
+  {
+   "i": 1,
+   "word": "your",
+   "start": 0.12,
+   "end": 0.195,
+   "frame_start": 4,
+   "frame_end": 6
+  },
+  {
+   "i": 2,
+   "word": "stitches",
+   "start": 0.195,
+   "end": 0.665,
+   "frame_start": 6,
+   "frame_end": 20
+  },
+  {
+   "i": 3,
+   "word": "come",
+   "start": 0.665,
+   "end": 0.86,
+   "frame_start": 20,
+   "frame_end": 26
+  },
+  {
+   "i": 4,
+   "word": "out,",
+   "start": 0.86,
+   "end": 1.295,
+   "frame_start": 26,
+   "frame_end": 39
+  },
+  {
+   "i": 5,
+   "word": "your",
+   "start": 1.295,
+   "end": 1.48,
+   "frame_start": 39,
+   "frame_end": 45
+  },
+  {
+   "i": 6,
+   "word": "wound",
+   "start": 1.48,
+   "end": 1.81,
+   "frame_start": 45,
+   "frame_end": 55
+  },
+  {
+   "i": 7,
+   "word": "can",
+   "start": 1.81,
+   "end": 2.0,
+   "frame_start": 55,
+   "frame_end": 61
+  },
+  {
+   "i": 8,
+   "word": "rip",
+   "start": 2.0,
+   "end": 2.24,
+   "frame_start": 61,
+   "frame_end": 68
+  },
+  {
+   "i": 9,
+   "word": "right",
+   "start": 2.24,
+   "end": 2.642,
+   "frame_start": 68,
+   "frame_end": 80
+  },
+  {
+   "i": 10,
+   "word": "back",
+   "start": 2.642,
+   "end": 2.82,
+   "frame_start": 80,
+   "frame_end": 85
+  },
+  {
+   "i": 11,
+   "word": "open.",
+   "start": 2.82,
+   "end": 3.3,
+   "frame_start": 85,
+   "frame_end": 100
+  },
+  {
+   "i": 12,
+   "word": "Most",
+   "start": 3.635,
+   "end": 3.883,
+   "frame_start": 110,
+   "frame_end": 117
+  },
+  {
+   "i": 13,
+   "word": "people",
+   "start": 3.883,
+   "end": 4.105,
+   "frame_start": 117,
+   "frame_end": 124
+  },
+  {
+   "i": 14,
+   "word": "think",
+   "start": 4.105,
+   "end": 4.285,
+   "frame_start": 124,
+   "frame_end": 129
+  },
+  {
+   "i": 15,
+   "word": "it's",
+   "start": 4.285,
+   "end": 4.445,
+   "frame_start": 129,
+   "frame_end": 134
+  },
+  {
+   "i": 16,
+   "word": "healed.",
+   "start": 4.445,
+   "end": 4.9,
+   "frame_start": 134,
+   "frame_end": 148
+  },
+  {
+   "i": 17,
+   "word": "But",
+   "start": 5.165,
+   "end": 5.245,
+   "frame_start": 155,
+   "frame_end": 158
+  },
+  {
+   "i": 18,
+   "word": "stitches",
+   "start": 5.245,
+   "end": 5.784,
+   "frame_start": 158,
+   "frame_end": 174
+  },
+  {
+   "i": 19,
+   "word": "don't",
+   "start": 5.784,
+   "end": 5.965,
+   "frame_start": 174,
+   "frame_end": 179
+  },
+  {
+   "i": 20,
+   "word": "heal",
+   "start": 5.965,
+   "end": 6.305,
+   "frame_start": 179,
+   "frame_end": 190
+  },
+  {
+   "i": 21,
+   "word": "you,",
+   "start": 6.305,
+   "end": 6.665,
+   "frame_start": 190,
+   "frame_end": 200
+  },
+  {
+   "i": 22,
+   "word": "they",
+   "start": 6.825,
+   "end": 6.945,
+   "frame_start": 205,
+   "frame_end": 209
+  },
+  {
+   "i": 23,
+   "word": "just",
+   "start": 6.945,
+   "end": 7.085,
+   "frame_start": 209,
+   "frame_end": 213
+  },
+  {
+   "i": 24,
+   "word": "hold",
+   "start": 7.085,
+   "end": 7.345,
+   "frame_start": 213,
+   "frame_end": 221
+  },
+  {
+   "i": 25,
+   "word": "the",
+   "start": 7.345,
+   "end": 7.515,
+   "frame_start": 221,
+   "frame_end": 226
+  },
+  {
+   "i": 26,
+   "word": "edges",
+   "start": 7.515,
+   "end": 7.805,
+   "frame_start": 226,
+   "frame_end": 235
+  },
+  {
+   "i": 27,
+   "word": "shut.",
+   "start": 7.805,
+   "end": 8.18,
+   "frame_start": 235,
+   "frame_end": 246
+  },
+  {
+   "i": 28,
+   "word": "Underneath,",
+   "start": 8.53,
+   "end": 9.135,
+   "frame_start": 256,
+   "frame_end": 275
+  },
+  {
+   "i": 29,
+   "word": "your",
+   "start": 9.265,
+   "end": 9.385,
+   "frame_start": 278,
+   "frame_end": 282
+  },
+  {
+   "i": 30,
+   "word": "cells",
+   "start": 9.385,
+   "end": 9.725,
+   "frame_start": 282,
+   "frame_end": 292
+  },
+  {
+   "i": 31,
+   "word": "are",
+   "start": 9.725,
+   "end": 9.85,
+   "frame_start": 292,
+   "frame_end": 296
+  },
+  {
+   "i": 32,
+   "word": "weaving",
+   "start": 9.85,
+   "end": 10.17,
+   "frame_start": 296,
+   "frame_end": 306
+  },
+  {
+   "i": 33,
+   "word": "a",
+   "start": 10.17,
+   "end": 10.29,
+   "frame_start": 306,
+   "frame_end": 309
+  },
+  {
+   "i": 34,
+   "word": "rope",
+   "start": 10.29,
+   "end": 10.575,
+   "frame_start": 309,
+   "frame_end": 318
+  },
+  {
+   "i": 35,
+   "word": "across",
+   "start": 10.575,
+   "end": 10.91,
+   "frame_start": 318,
+   "frame_end": 328
+  },
+  {
+   "i": 36,
+   "word": "the",
+   "start": 10.91,
+   "end": 11.089,
+   "frame_start": 328,
+   "frame_end": 333
+  },
+  {
+   "i": 37,
+   "word": "gap,",
+   "start": 11.089,
+   "end": 11.46,
+   "frame_start": 333,
+   "frame_end": 344
+  },
+  {
+   "i": 38,
+   "word": "called",
+   "start": 11.57,
+   "end": 11.809,
+   "frame_start": 348,
+   "frame_end": 355
+  },
+  {
+   "i": 39,
+   "word": "collagen.",
+   "start": 11.809,
+   "end": 12.405,
+   "frame_start": 355,
+   "frame_end": 373
+  },
+  {
+   "i": 40,
+   "word": "And",
+   "start": 12.655,
+   "end": 12.75,
+   "frame_start": 380,
+   "frame_end": 383
+  },
+  {
+   "i": 41,
+   "word": "after",
+   "start": 12.75,
+   "end": 13.03,
+   "frame_start": 383,
+   "frame_end": 391
+  },
+  {
+   "i": 42,
+   "word": "two",
+   "start": 13.03,
+   "end": 13.17,
+   "frame_start": 391,
+   "frame_end": 396
+  },
+  {
+   "i": 43,
+   "word": "weeks,",
+   "start": 13.17,
+   "end": 13.605,
+   "frame_start": 396,
+   "frame_end": 409
+  },
+  {
+   "i": 44,
+   "word": "it's",
+   "start": 13.8,
+   "end": 13.93,
+   "frame_start": 415,
+   "frame_end": 418
+  },
+  {
+   "i": 45,
+   "word": "at",
+   "start": 13.93,
+   "end": 14.03,
+   "frame_start": 418,
+   "frame_end": 421
+  },
+  {
+   "i": 46,
+   "word": "less",
+   "start": 14.03,
+   "end": 14.29,
+   "frame_start": 421,
+   "frame_end": 429
+  },
+  {
+   "i": 47,
+   "word": "than",
+   "start": 14.29,
+   "end": 14.511,
+   "frame_start": 429,
+   "frame_end": 436
+  },
+  {
+   "i": 48,
+   "word": "ten",
+   "start": 14.511,
+   "end": 14.811,
+   "frame_start": 436,
+   "frame_end": 445
+  },
+  {
+   "i": 49,
+   "word": "percent",
+   "start": 14.811,
+   "end": 15.13,
+   "frame_start": 445,
+   "frame_end": 454
+  },
+  {
+   "i": 50,
+   "word": "strength.",
+   "start": 15.13,
+   "end": 15.61,
+   "frame_start": 454,
+   "frame_end": 469
+  },
+  {
+   "i": 51,
+   "word": "It",
+   "start": 15.995,
+   "end": 16.112,
+   "frame_start": 480,
+   "frame_end": 484
+  },
+  {
+   "i": 52,
+   "word": "takes",
+   "start": 16.112,
+   "end": 16.315,
+   "frame_start": 484,
+   "frame_end": 490
+  },
+  {
+   "i": 53,
+   "word": "months",
+   "start": 16.315,
+   "end": 16.873,
+   "frame_start": 490,
+   "frame_end": 507
+  },
+  {
+   "i": 54,
+   "word": "to",
+   "start": 16.873,
+   "end": 16.973,
+   "frame_start": 507,
+   "frame_end": 510
+  },
+  {
+   "i": 55,
+   "word": "get",
+   "start": 16.973,
+   "end": 17.095,
+   "frame_start": 510,
+   "frame_end": 513
+  },
+  {
+   "i": 56,
+   "word": "strong,",
+   "start": 17.095,
+   "end": 17.55,
+   "frame_start": 513,
+   "frame_end": 527
+  },
+  {
+   "i": 57,
+   "word": "and",
+   "start": 17.825,
+   "end": 17.895,
+   "frame_start": 535,
+   "frame_end": 537
+  },
+  {
+   "i": 58,
+   "word": "your",
+   "start": 17.895,
+   "end": 18.074,
+   "frame_start": 537,
+   "frame_end": 543
+  },
+  {
+   "i": 59,
+   "word": "body",
+   "start": 18.074,
+   "end": 18.295,
+   "frame_start": 543,
+   "frame_end": 549
+  },
+  {
+   "i": 60,
+   "word": "has",
+   "start": 18.295,
+   "end": 18.534,
+   "frame_start": 549,
+   "frame_end": 557
+  },
+  {
+   "i": 61,
+   "word": "to",
+   "start": 18.534,
+   "end": 18.654,
+   "frame_start": 557,
+   "frame_end": 560
+  },
+  {
+   "i": 62,
+   "word": "keep",
+   "start": 18.654,
+   "end": 18.84,
+   "frame_start": 560,
+   "frame_end": 566
+  },
+  {
+   "i": 63,
+   "word": "repairing",
+   "start": 18.84,
+   "end": 19.335,
+   "frame_start": 566,
+   "frame_end": 581
+  },
+  {
+   "i": 64,
+   "word": "it",
+   "start": 19.335,
+   "end": 19.435,
+   "frame_start": 581,
+   "frame_end": 584
+  },
+  {
+   "i": 65,
+   "word": "using",
+   "start": 19.435,
+   "end": 19.735,
+   "frame_start": 584,
+   "frame_end": 593
+  },
+  {
+   "i": 66,
+   "word": "vitamin",
+   "start": 19.735,
+   "end": 20.1,
+   "frame_start": 593,
+   "frame_end": 604
+  },
+  {
+   "i": 67,
+   "word": "C.",
+   "start": 20.1,
+   "end": 20.465,
+   "frame_start": 604,
+   "frame_end": 614
+  },
+  {
+   "i": 68,
+   "word": "Run",
+   "start": 20.795,
+   "end": 20.975,
+   "frame_start": 624,
+   "frame_end": 630
+  },
+  {
+   "i": 69,
+   "word": "out,",
+   "start": 20.975,
+   "end": 21.21,
+   "frame_start": 630,
+   "frame_end": 637
+  },
+  {
+   "i": 70,
+   "word": "and",
+   "start": 21.425,
+   "end": 21.59,
+   "frame_start": 643,
+   "frame_end": 648
+  },
+  {
+   "i": 71,
+   "word": "even",
+   "start": 21.59,
+   "end": 21.795,
+   "frame_start": 648,
+   "frame_end": 654
+  },
+  {
+   "i": 72,
+   "word": "a",
+   "start": 21.795,
+   "end": 21.875,
+   "frame_start": 654,
+   "frame_end": 657
+  },
+  {
+   "i": 73,
+   "word": "fifty-year-old",
+   "start": 21.875,
+   "end": 22.635,
+   "frame_start": 657,
+   "frame_end": 680
+  },
+  {
+   "i": 74,
+   "word": "scar",
+   "start": 22.635,
+   "end": 23.098,
+   "frame_start": 680,
+   "frame_end": 693
+  },
+  {
+   "i": 75,
+   "word": "can",
+   "start": 23.098,
+   "end": 23.2,
+   "frame_start": 693,
+   "frame_end": 697
+  },
+  {
+   "i": 76,
+   "word": "open",
+   "start": 23.2,
+   "end": 23.44,
+   "frame_start": 697,
+   "frame_end": 704
+  },
+  {
+   "i": 77,
+   "word": "again.",
+   "start": 23.44,
+   "end": 23.805,
+   "frame_start": 704,
+   "frame_end": 715
+  },
+  {
+   "i": 78,
+   "word": "The",
+   "start": 24.235,
+   "end": 24.3,
+   "frame_start": 728,
+   "frame_end": 730
+  },
+  {
+   "i": 79,
+   "word": "fix",
+   "start": 24.3,
+   "end": 24.78,
+   "frame_start": 730,
+   "frame_end": 744
+  },
+  {
+   "i": 80,
+   "word": "is",
+   "start": 24.975,
+   "end": 25.1,
+   "frame_start": 750,
+   "frame_end": 754
+  },
+  {
+   "i": 81,
+   "word": "an",
+   "start": 25.1,
+   "end": 25.265,
+   "frame_start": 754,
+   "frame_end": 758
+  },
+  {
+   "i": 82,
+   "word": "orange.",
+   "start": 25.265,
+   "end": 25.753,
+   "frame_start": 758,
+   "frame_end": 773
+  }
+ ],
+ "beats": [
+  {
+   "id": "B01",
+   "name": "Stitches out, wound rips open (hook)",
+   "frame_start": 1,
+   "frame_end": 109,
+   "speech_end_frame": 100,
+   "text": "When your stitches come out, your wound can rip right back open."
+  },
+  {
+   "id": "B02",
+   "name": "Looks healed",
+   "frame_start": 110,
+   "frame_end": 154,
+   "speech_end_frame": 148,
+   "text": "Most people think it's healed."
+  },
+  {
+   "id": "B03",
+   "name": "Stitches only hold the edges",
+   "frame_start": 155,
+   "frame_end": 255,
+   "speech_end_frame": 246,
+   "text": "But stitches don't heal you, they just hold the edges shut."
+  },
+  {
+   "id": "B04",
+   "name": "Cells weave the rope",
+   "frame_start": 256,
+   "frame_end": 379,
+   "speech_end_frame": 373,
+   "text": "Underneath, your cells are weaving a rope across the gap, called collagen."
+  },
+  {
+   "id": "B05",
+   "name": "Under ten percent (stat pop)",
+   "frame_start": 380,
+   "frame_end": 479,
+   "speech_end_frame": 469,
+   "text": "And after two weeks, it's at less than ten percent strength."
+  },
+  {
+   "id": "B06",
+   "name": "Months to get strong",
+   "frame_start": 480,
+   "frame_end": 534,
+   "speech_end_frame": 527,
+   "text": "It takes months to get strong,"
+  },
+  {
+   "id": "B07",
+   "name": "Constant repair, vitamin C",
+   "frame_start": 535,
+   "frame_end": 623,
+   "speech_end_frame": 614,
+   "text": "and your body has to keep repairing it using vitamin C."
+  },
+  {
+   "id": "B08",
+   "name": "Run out: old scar opens",
+   "frame_start": 624,
+   "frame_end": 727,
+   "speech_end_frame": 715,
+   "text": "Run out, and even a fifty-year-old scar can open again."
+  },
+  {
+   "id": "B09",
+   "name": "The orange (payoff, loop)",
+   "frame_start": 728,
+   "frame_end": 780,
+   "speech_end_frame": 773,
+   "text": "The fix is an orange."
+  }
+ ],
+ "impact_cues": [
+  {
+   "name": "stitches: s",
+   "t": 0.195,
+   "frame": 6
+  },
+  {
+   "name": "out: vowel",
+   "t": 0.86,
+   "frame": 26
+  },
+  {
+   "name": "rip: onset",
+   "t": 2.0,
+   "frame": 61
+  },
+  {
+   "name": "back: 'b' burst",
+   "t": 2.642,
+   "frame": 80
+  },
+  {
+   "name": "open: vowel",
+   "t": 2.82,
+   "frame": 85
+  },
+  {
+   "name": "healed: h",
+   "t": 4.445,
+   "frame": 134
+  },
+  {
+   "name": "heal: h",
+   "t": 5.965,
+   "frame": 179
+  },
+  {
+   "name": "hold: h",
+   "t": 7.085,
+   "frame": 213
+  },
+  {
+   "name": "shut: sh",
+   "t": 7.805,
+   "frame": 235
+  },
+  {
+   "name": "Underneath: onset",
+   "t": 8.53,
+   "frame": 256
+  },
+  {
+   "name": "weaving: onset",
+   "t": 9.85,
+   "frame": 296
+  },
+  {
+   "name": "rope: onset",
+   "t": 10.29,
+   "frame": 309
+  },
+  {
+   "name": "gap: 'g' burst",
+   "t": 11.089,
+   "frame": 333
+  },
+  {
+   "name": "collagen: 'k' burst",
+   "t": 11.809,
+   "frame": 355
+  },
+  {
+   "name": "two: 't' burst",
+   "t": 13.03,
+   "frame": 391
+  },
+  {
+   "name": "ten: 't' burst",
+   "t": 14.511,
+   "frame": 436
+  },
+  {
+   "name": "percent: 'p' burst",
+   "t": 14.811,
+   "frame": 445
+  },
+  {
+   "name": "strength: s",
+   "t": 15.13,
+   "frame": 454
+  },
+  {
+   "name": "months: onset",
+   "t": 16.315,
+   "frame": 490
+  },
+  {
+   "name": "strong: s",
+   "t": 17.095,
+   "frame": 513
+  },
+  {
+   "name": "repairing: onset",
+   "t": 18.84,
+   "frame": 566
+  },
+  {
+   "name": "vitamin: onset",
+   "t": 19.735,
+   "frame": 593
+  },
+  {
+   "name": "C: s",
+   "t": 20.1,
+   "frame": 604
+  },
+  {
+   "name": "Run: onset",
+   "t": 20.795,
+   "frame": 624
+  },
+  {
+   "name": "fifty: f",
+   "t": 21.875,
+   "frame": 657
+  },
+  {
+   "name": "scar: s",
+   "t": 22.635,
+   "frame": 680
+  },
+  {
+   "name": "open (2): vowel",
+   "t": 23.2,
+   "frame": 697
+  },
+  {
+   "name": "fix: f",
+   "t": 24.3,
+   "frame": 730
+  },
+  {
+   "name": "orange: vowel",
+   "t": 25.265,
+   "frame": 758
+  }
+ ],
+ "silences": [
+  {
+   "start": 3.3,
+   "end": 3.635,
+   "frame_start": 100,
+   "frame_end": 110
+  },
+  {
+   "start": 4.9,
+   "end": 5.17,
+   "frame_start": 148,
+   "frame_end": 156
+  },
+  {
+   "start": 6.665,
+   "end": 6.84,
+   "frame_start": 200,
+   "frame_end": 206
+  },
+  {
+   "start": 8.18,
+   "end": 8.53,
+   "frame_start": 246,
+   "frame_end": 256
+  },
+  {
+   "start": 9.135,
+   "end": 9.265,
+   "frame_start": 275,
+   "frame_end": 278
+  },
+  {
+   "start": 11.46,
+   "end": 11.57,
+   "frame_start": 344,
+   "frame_end": 348
+  },
+  {
+   "start": 12.405,
+   "end": 12.655,
+   "frame_start": 373,
+   "frame_end": 380
+  },
+  {
+   "start": 13.605,
+   "end": 13.8,
+   "frame_start": 409,
+   "frame_end": 415
+  },
+  {
+   "start": 15.61,
+   "end": 15.995,
+   "frame_start": 469,
+   "frame_end": 480
+  },
+  {
+   "start": 17.55,
+   "end": 17.825,
+   "frame_start": 527,
+   "frame_end": 535
+  },
+  {
+   "start": 20.465,
+   "end": 20.795,
+   "frame_start": 614,
+   "frame_end": 624
+  },
+  {
+   "start": 21.21,
+   "end": 21.425,
+   "frame_start": 637,
+   "frame_end": 643
+  },
+  {
+   "start": 23.805,
+   "end": 24.235,
+   "frame_start": 715,
+   "frame_end": 728
+  },
+  {
+   "start": 24.78,
+   "end": 24.98,
+   "frame_start": 744,
+   "frame_end": 750
+  },
+  {
+   "start": 25.75,
+   "end": 26.0,
+   "frame_start": 773,
+   "frame_end": 781
+  }
+ ]
+}

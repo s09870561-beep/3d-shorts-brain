@@ -1,0 +1,4 @@
+load("common2","sdf","set_a2","anim_a","set_b2","pus2","anim_b")
+view_b(954); bpy.context.view_layer.update(); dg=bpy.context.evaluated_depsgraph_get()
+for x,y in((-.5,-1.7),(-.5,-2.0),(-.5,-2.3),(-.8,-2.0),(0,-2.),(-.5,-2.6),(-1.2,-1.6)):
+    h=bpy.context.scene.ray_cast(dg,V((x,y,20)),V((0,0,-1))); print(x,y,"z",round(h[1].z,2),"n",[round(a,2) for a in h[2]],h[4].name)

@@ -1,0 +1,89 @@
+New-Item -ItemType Directory -Force -Path ".claude\rules" | Out-Null
+
+@'
+# CLAUDE.md — 3D Vertical Reel & Blender MCP Director Rules
+
+Follow these rules automatically for every 9:16 3D animation reel built in Blender.
+
+## 1. Scene & Pipeline Defaults
+- Format: 1080x1920 (9:16 vertical), 30 fps, BLENDER_EEVEE_NEXT (fallback BLENDER_EEVEE), Color Management: AgX (AgX - Medium High Contrast).
+- Audio-First Lock: Sync timeline markers (S01-SXX) and End Frame to the locked .wav voiceover (scene.sync_mode = 'AUDIO_SYNC') before finalizing animation curves.
+- 9:16 Safe Zone: Keep all hero subjects, mechanisms, and faces inside the middle 60% of the vertical frame (top 15% clear of status bars; bottom 25% clear of captions/UI).
+- Loop Lock: The final frame's camera rig location, rotation, and focal length MUST match Frame 1 identically.
+
+## 2. Mandatory Approval Gate (Shot Table First)
+NEVER execute Blender MCP camera/animation commands or bake keyframes on a new reel until the user approves the Shot Table.
+Output a Markdown table first:
+Shot ID | Frame Range | Camera Voice | Lens (mm) | Move Type | Easing & Hold | Shake / FX Cue
+End with: "Reply 'Approved' to build this in Blender via MCP, or tell me which shots to adjust."
+
+## 3. Blender Python & MCP Safety Rules
+- Context-Safe Code Only: Never call bpy.ops.wm.read_factory_settings(use_empty=True) or rely on bpy.context.active_object. Build meshes, lights, empties, and cameras directly with bpy.data and bmesh.
+- Non-Destructive Passes: Never delete existing terrain cutaways, cutters, CAM_RIG_MASTER, 08_Asset_Anchors, or locked user keyframes unless explicitly requested.
+- Cross-Version F-Curves: Support both action.fcurves (Blender 3.x-4.3) and slotted action.layers -> strips -> channelbags -> fcurves (Blender 4.4+/5.0+).
+- Clean Collections: Organize objects into 01_Terrain, 02_Cutters, 03_Props, 04_Characters, 05_FX, 06_Lighting, 07_Cameras, and 08_Asset_Anchors.
+
+## 4. Poly Haven & Asset Rules
+- On cutaway soil blocks, plug ONLY Normal and Roughness maps (Non-Color, Box projection, Object coordinates) so custom strata ColorRamps stay readable on mobile.
+- Keep surface trees behind Y = 1.8 so the front cutaway plane (Y = 0) stays unobstructed; scatter overhanging roots and stones along the Y = 0 topsoil edge.
+- Snap imported props to their matching ANCHOR_* Empty in 08_Asset_Anchors and check scale against human room heights (~2m).
+- Use 1k or 2k HDRIs and textures for fast EEVEE playback.
+'@ | Set-Content -Path "CLAUDE.md" -Encoding UTF8
+
+@'
+# Camera Direction Rules (Anti-Float 9:16 Reels)
+
+## 1. The 3 Camera Voices (Strict Palette)
+Assign every shot to ONE voice only:
+- Telephoto Cutaway (75mm, range 65-85mm): Locked square to cutaway plane (Y = 0), zero shake. Use for technical mechanisms, water traps, diagrams, and floor plans.
+- Impact Crane (35mm, range 28-35mm): Fast vertical drops, whip push-ins, or sweeping pull-backs. Strong restricted NOISE bursts on impact (8-20 frames, scale 1.2-1.8, strength 0.4-0.6, blend_out 10). Use for 0:00 hooks, blasts, collapses, and big scale reveals.
+- Character Push (50mm): Tight framing on character action or claustrophobic stakes. Subtle handheld breathing NOISE (scale 8-12, strength 0.02-0.05).
+
+## 2. Rig Architecture & Graph Editor Easing
+- Parent Camera_Main to CAM_RIG_MASTER Empty for all macro XYZ travel.
+- Ban robotic drone floating. Every move uses a two-stage curve:
+  1. Steep Ease-Out Arrival: Cover ~85% of the travel in the first 8-12 frames (EXPO or QUART ease-out).
+  2. Readable Micro-Creep Hold: Drift 2-4% over the next 15-25 frames so the frame stays alive without feeling static.
+- Use CONSTANT interpolation (hard snap-cuts) for distant jumps or rapid 3-item prop lists instead of swinging across empty geometry.
+
+## 3. Cut-on-Motion Discipline
+- Never hold the camera on a character or prop after it stops and freezes into an idle pose.
+- Trigger hard cuts, whip-zooms, or impact shakes 2 frames BEFORE a character action or prop slam finishes settling so momentum carries across the cut.
+'@ | Set-Content -Path ".claude\rules\camera-direction.md" -Encoding UTF8
+
+@'
+# Senior Blender Artist Polish Rules (Kill the "AI Slop" Look)
+
+## 1. Sculpt With Lighting & Contrast
+- Kill flat ambient wash: keep outdoor HDRI strength low (0.35-0.5) so interior/cutaway shadows stay deep.
+- Warm-vs-Cool separation: keep surface lighting cool green/teal (or deep indigo at night) and push underground lanterns to warm amber (2200K-2500K).
+- Add subtle cool rim lights behind hero characters/props so silhouettes separate cleanly from dark walls.
+- Use a subtle volumetric haze box (Density 0.005-0.015, Anisotropy 0.6) so beams and lantern glow catch the air.
+
+## 2. Destroy Straight Lines & Clean Boolean Edges
+- Break the Y = 0 front cutaway edge with overhanging roots, grass clumps, exposed stones, and uneven dirt chunks.
+- Vary roughness across surfaces: dry/dusty ceilings (0.95) vs damp, glossy clay near water traps and deep floors (0.35-0.55).
+- Dress every room with lived-in clutter (bamboo beams, corner dirt piles, carved steps, scattered pebbles) and enable EEVEE Raytracing / Ambient Occlusion for grounded contact shadows.
+
+## 3. Weight, Anticipation & Overlapping Action
+- Add 2-4 frames of anticipation before strikes, slams, or sudden moves.
+- Add small overshoot and settle (e.g., 3-degree bounce + dust puff) on heavy impacts instead of dead stops.
+- Offset secondary motion (head, backpack, kicking boots, swaying cloth) by 2-4 frames so rigs never move in robotic unison.
+- Trigger subtle ceiling dust/dirt crumb trickles on every overhead blast or heavy footstep.
+
+## 4. Lens Finish in the Compositor
+- Enable Motion Blur (Shutter 0.5).
+- Add a 4-node Compositor polish: subtle Glare (Fog Glow, threshold 1.5-2.0, mix -0.7), micro Lens Distortion (Dispersion 0.003-0.005), soft 10-15% Vignette, and warm-midtone / cool-shadow Color Balance.
+
+## 5. Hero Frame Test Gate
+Before lighting or polishing an entire reel, dial in ONE single Hero Frame (e.g., main mechanism or widest cutaway reveal) and capture a preview to confirm lighting, roughness breakup, clutter, and compositor look genuinely handcrafted.
+'@ | Set-Content -Path ".claude\rules\cinematic-polish.md" -Encoding UTF8
+Read CLAUDE.md and all files in .claude/rules/.
+Inspect my open Cu Chi Tunnels Blender scene via MCP.
+Do NOT render the whole animation yet—follow the Hero Frame Test Gate.
+
+Polish Frame 1165 (U-bend Water Trap) and Frame 1260 (3-Story City Reveal) first:
+1. Pull a 2k jungle HDRI + tropical ferns, moss rocks, and roots from Poly Haven to replace the placeholder sphere trees and break up the Y = 0 cutaway edge.
+2. Add a Poly Haven mud/clay Normal + Roughness map to Mat_Cutaway_EarthStrata (keep the 3-strata ColorRamp intact, and make the clay near the water trap damper/glossier).
+3. Apply the lighting contrast rules (lower HDRI to 0.4, warm amber underground lanterns with subtle rim lights, faint interior volumetric haze) and build the 4-node Compositor finish.
+4. Capture viewport/render previews of Frame 1165 and Frame 1260 so I can inspect quality before we place characters and bake the rest of the shots.

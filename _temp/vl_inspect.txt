@@ -1,0 +1,269 @@
+VL| == 08_Asset_Anchors 7
+VL|    ANCHOR_Battery[EMPTY] at [1.71, 0.29, -2.5]
+VL|    ANCHOR_Cat[EMPTY] at [2.36, 0.21, -2.47]
+VL|    ANCHOR_Couch[EMPTY] at [-1.75, 2.55, -2.5]
+VL|    ANCHOR_RadonFan[EMPTY] at [3.5, 1.0, 1.45]
+VL|    ANCHOR_Shelf[EMPTY] at [1.75, 4.69, -2.5]
+VL|    ANCHOR_ShopLamp[EMPTY] at [-0.4, 2.2, 0.3]
+VL|    ANCHOR_SumpPump[EMPTY] at [2.45, 0.17, -3.14]
+VL| == 05_FX_Graphics 18
+VL|    ARW_Discharge_1[M] [2.5, -0.06, -1.0]..[2.5, -0.06, -1.0] m=Mat_Arrow_White hr=False
+VL|    ARW_Discharge_2[M] [2.5, -0.06, -1.0]..[2.5, -0.06, -1.0] m=Mat_Arrow_White hr=False
+VL|    ARW_Pressure_1[M] [4.15, -0.09, -0.75]..[4.15, -0.09, -0.75] m=Mat_Arrow_White hr=False
+VL|    ARW_Pressure_2[M] [4.15, -0.09, -1.2]..[4.15, -0.09, -1.2] m=Mat_Arrow_White hr=False
+VL|    ARW_Pressure_3[M] [4.15, -0.09, -1.65]..[4.15, -0.09, -1.65] m=Mat_Arrow_White hr=False
+VL|    ARW_Radon_1[M] [3.5, 0.78, 4.6]..[3.5, 0.78, 4.6] m=Mat_Arrow_White hr=False
+VL|    ARW_Radon_2[M] [3.5, 0.78, 4.6]..[3.5, 0.78, 4.6] m=Mat_Arrow_White hr=False
+VL|    ARW_Radon_3[M] [3.5, 0.78, 4.6]..[3.5, 0.78, 4.6] m=Mat_Arrow_White hr=False
+VL|    ARW_Seep_1[M] [4.45, -0.09, -1.85]..[4.45, -0.09, -1.85] m=Mat_Arrow_PaleBlue hr=False
+VL|    ARW_Seep_2[M] [5.15, -0.09, -1.85]..[5.15, -0.09, -1.85] m=Mat_Arrow_PaleBlue hr=False
+VL|    ARW_Seep_3[M] [5.85, -0.09, -1.85]..[5.85, -0.09, -1.85] m=Mat_Arrow_PaleBlue hr=False
+VL|    OUT_Footing[C] [0.0, 0.0, 0.0]..[0.0, 0.0, 0.0] m=Mat_Highlight_Peach hr=False
+VL|    OUT_FrenchDrain[C] [0.0, 0.0, 0.0]..[0.0, 0.0, 0.0] m=Mat_Highlight_Peach hr=False
+VL|    OUT_RadonVent[C] [0.0, 0.0, 0.0]..[0.0, 0.0, 0.0] m=Mat_Highlight_Peach hr=False
+VL|    OUT_SumpPump[C] [0.0, 0.0, 0.0]..[0.0, 0.0, 0.0] m=Mat_Highlight_Peach hr=False
+VL|    STAT_40TONS[F] [0.58, -11.01, 2.95]..[0.58, -11.01, 2.95] m=Mat_Stat_Yellow hr=False
+VL|    STAT_40TONS_Outline[F] [0.58, -11.01, 2.95]..[0.58, -11.01, 2.95] m=Mat_Stat_Outline hr=False
+VL|    STAT_POP[EMPTY] at [0.58, -11.01, 2.95]
+VL| == 01_Terrain 16
+VL|    Backfill_Back[M] [-3.27, 5.27, -2.35]..[3.27, 5.95, 0.0] m=Mat_Soil_Strata hr=False
+VL|    Backfill_L[M] [-3.95, 0.0, -2.35]..[-3.27, 5.95, 0.0] m=Mat_Soil_Strata hr=False
+VL|    Backfill_R[M] [3.27, 0.0, -2.35]..[3.95, 5.95, 0.0] m=Mat_Soil_Strata hr=False
+VL|    BG_Hills_Far[M] [-280.0, 132.71, -5.0]..[279.5, 136.95, 13.38] m=Mat_BG_Hills_Far hr=False
+VL|    BG_Treeline_Near[M] [-280.0, 59.76, -4.0]..[279.5, 64.7, 6.24] m=Mat_BG_Treeline_Near hr=False
+VL|    Earth_Cutaway_Block[M] [-16.0, 0.0, -14.0]..[16.0, 14.0, 0.0] m=Mat_Soil_Strata hr=False
+VL|    FX_Mud_Puddle[M] [0.15, 2.45, -2.9]..[0.15, 2.45, -2.9] m=Mat_Mud_Puddle hr=False
+VL|    Ground_Far[M] [-250.0, 14.0, -0.5]..[250.0, 400.0, 0.05] m=Mat_Lawn_Far hr=False
+VL|    Ground_Far_Sides_L[M] [-250.0, 0.6, -0.5]..[-16.0, 14.0, 0.05] m=Mat_Lawn_PH hr=False
+VL|    Ground_Far_Sides_R[M] [16.0, 0.6, -0.5]..[250.0, 14.0, 0.05] m=Mat_Lawn_PH hr=False
+VL|    Lawn_Backfill_Back[M] [-3.27, 5.27, 0.0]..[3.27, 5.95, 0.06] m=Mat_Lawn_PH hr=False
+VL|    Lawn_Backfill_L[M] [-3.95, 0.0, 0.0]..[-3.27, 5.95, 0.06] m=Mat_Lawn_PH hr=False
+VL|    Lawn_Backfill_R[M] [3.27, 0.0, 0.0]..[3.95, 5.95, 0.06] m=Mat_Lawn_PH hr=False
+VL|    Lawn_Top[M] [-16.0, 0.0, 0.0]..[16.0, 14.0, 0.06] m=Mat_Lawn_PH hr=False
+VL|    Mud_Slump_L[M] [-3.99, -0.09, -2.9]..[-3.99, 5.96, -0.86] m=Mat_Mud_Wet hr=False
+VL|    Mud_Slump_R[M] [3.99, -0.07, -2.9]..[3.99, 5.98, -0.86] m=Mat_Mud_Wet hr=False
+VL| == P_Sump_Battery 16
+VL|    Battery_Box[M] [1.5, 0.15, -2.5]..[1.92, 0.43, -2.22] m=Mat_Battery_Case hr=False
+VL|    Battery_LED[M] [1.83, 0.14, -2.27]..[1.86, 0.15, -2.24] m=Mat_LED_Green hr=False
+VL|    Battery_Lid[M] [1.49, 0.14, -2.22]..[1.93, 0.44, -2.19] m=Mat_Battery_Lid hr=False
+VL|    BATTERY_SLIDE[EMPTY] at [1.71, 0.29, -2.5]
+VL|    Battery_Terminal_Neg[M] [1.83, 0.28, -2.2]..[1.85, 0.3, -2.16] m=Mat_Terminal_Metal hr=False
+VL|    Battery_Terminal_Pos[M] [1.57, 0.28, -2.2]..[1.59, 0.3, -2.16] m=Mat_Terminal_Metal hr=False
+VL|    Battery_Wire[C] [1.83, 0.09, -2.75]..[2.83, 0.53, -2.16] m=Mat_Wire_Red hr=False
+VL|    FX_Sump_Water[M] [2.16, 0.0, -3.15]..[2.74, 0.29, -3.07] m=Mat_Pit_Water hr=False
+VL|    PUMP_DROP[EMPTY] at [2.45, 0.17, -3.14]
+VL|    Sump_Check_Valve[M] [2.59, 0.12, -1.75]..[2.69, 0.22, -1.6] m=Mat_Check_Valve_Clear hr=False
+VL|    Sump_Discharge_Pipe[C] [2.45, -0.03, -2.83]..[6.2, 0.2, 0.17] m=Mat_ABS_Black hr=False
+VL|    Sump_Float_Rod[C] [2.56, 0.11, -2.96]..[2.64, 0.13, -2.94] m=Mat_Terminal_Metal hr=False
+VL|    Sump_Lid[M] [2.11, 0.0, -2.5]..[2.79, 0.34, -2.47] m=Mat_Sump_Lid hr=False
+VL|    Sump_Pump_Body[M] [2.34, 0.06, -3.14]..[2.56, 0.28, -2.88] m=Mat_Pump_CastIron hr=False
+VL|    Sump_Pump_Float[M] [2.61, 0.08, -2.92]..[2.68, 0.16, -2.86] m=Mat_Float_Orange hr=False
+VL|    Sump_Pump_Motor[M] [2.36, 0.08, -2.88]..[2.54, 0.26, -2.74] m=Mat_Pump_CastIron hr=False
+VL| == T_Vegetation 10
+VL|    Bush_01[M] [-4.88, 0.92, 0.06]..[-4.36, 1.4, 0.82] m=shrub_04 hr=False
+VL|    Bush_02[M] [-5.83, 1.97, 0.06]..[-5.03, 2.79, 0.84] m=shrub_04 hr=False
+VL|    Bush_03[M] [4.36, 1.32, 0.06]..[4.94, 1.93, 0.93] m=shrub_04 hr=False
+VL|    Bush_04[M] [5.41, 2.63, 0.06]..[5.87, 3.12, 0.85] m=shrub_04 hr=False
+VL|    Bush_05[M] [-4.67, 4.34, 0.06]..[-4.06, 4.92, 0.92] m=shrub_04 hr=False
+VL|    Bush_06[M] [3.99, 4.54, 0.06]..[4.69, 5.21, 0.85] m=shrub_04 hr=False
+VL|    Bush_07[M] [-7.91, 6.12, 0.06]..[-7.19, 6.84, 0.96] m=shrub_04 hr=False
+VL|    Bush_08[M] [7.79, 6.73, 0.06]..[8.49, 7.45, 0.88] m=shrub_04 hr=False
+VL|    Tree_Yard_01[M] [-17.3, 4.08, 0.94]..[-4.22, 15.8, 8.7] m=jacaranda_tree_branches hr=False
+VL|    Tree_Yard_02[M] [5.47, 7.02, 0.81]..[16.87, 17.69, 7.4] m=jacaranda_tree_branches hr=False
+VL| == 07_Cameras 5
+VL|    CAM_HERO_A_Sump[CAMERA] at [3.05, -9.2, -2.75]
+VL|    CAM_HERO_B_Wide[CAMERA] at [0.55, -14.8, 1.9]
+VL|    CAM_RIG_MASTER[EMPTY] at [0.59, -15.1, 2.03]
+VL|    CAM_TARGET[EMPTY] at [0.54, 2.06, 0.68]
+VL|    Camera_Main[CAMERA] at [0.59, -15.1, 2.03]
+VL| == 04_Characters 2
+VL|    CHAR_Cat_Sleeping_01[M] [2.07, -0.08, -2.47]..[2.65, 0.5, -2.29] m=Material.001 hr=False
+VL|    CHAR_Cat_Sleeping_02[M] [2.06, -0.09, -2.47]..[2.66, 0.51, -2.29] m=Material.002 hr=False
+VL| == P_Foundation 8
+VL|    Crack_Wall_R_Face[M] [3.03, -0.0, -2.4]..[3.03, -0.0, -2.4] m=Mat_Crack hr=False
+VL|    Crack_Wall_R_Inner[M] [2.86, 2.1, -1.25]..[2.86, 2.1, -1.25] m=Mat_Crack hr=False
+VL|    Floor_Slab[M] [-3.0, 0.0, -2.6]..[3.0, 5.0, -2.5] m=Mat_Concrete_PH hr=False
+VL|    Footing_Back[M] [-3.47, 4.78, -2.9]..[3.47, 5.47, -2.6] m=Mat_Concrete_PH hr=False
+VL|    Wall_Back[M] [-3.25, 5.0, -2.6]..[3.25, 5.25, 0.3] m=Mat_Concrete_Walls hr=False
+VL|    Wall_L[M] [-3.25, 0.0, -2.6]..[-3.0, 5.25, 0.3] m=Mat_Concrete_Walls hr=False
+VL|    Wall_R[M] [3.12, 2.62, -2.6]..[3.12, 2.62, -2.6] m=Mat_Concrete_Walls hr=False
+VL|    Wall_R_Bowed[M] [3.0, 0.0, -2.6]..[3.25, 5.25, 0.3] m=Mat_Concrete_Walls hr=False
+VL| == 02_Cutters 11
+VL|    Cutter_Door[M] [-0.45, -0.1, 0.55]..[0.45, 0.3, 2.65] m=None hr=True
+VL|    Cutter_DoorPanel_1[M] [-0.34, 0.03, 1.78]..[-0.05, 0.06, 2.48] m=None hr=True
+VL|    Cutter_DoorPanel_2[M] [0.05, 0.03, 1.78]..[0.34, 0.06, 2.48] m=None hr=True
+VL|    Cutter_DoorPanel_3[M] [-0.34, 0.03, 0.72]..[-0.05, 0.06, 1.6] m=None hr=True
+VL|    Cutter_DoorPanel_4[M] [0.05, 0.03, 0.72]..[0.34, 0.06, 1.6] m=None hr=True
+VL|    Cutter_FrontClip[M] [-12.0, -3.0, -6.0]..[12.0, 0.0, 8.0] m=None hr=True
+VL|    Cutter_Pit[M] [-3.95, -0.05, -2.9]..[3.95, 5.95, 0.3] m=None hr=True
+VL|    Cutter_StairOpening[M] [-1.4, 3.98, 0.25]..[0.9, 5.02, 0.8] m=None hr=True
+VL|    Cutter_SumpPit[M] [2.12, -0.33, -3.2]..[2.78, 0.33, -2.45] m=None hr=True
+VL|    Cutter_Win_L[M] [-2.55, -0.1, 1.45]..[-1.35, 0.3, 2.6] m=None hr=True
+VL|    Cutter_Win_R[M] [1.35, -0.1, 1.45]..[2.55, 0.3, 2.6] m=None hr=True
+VL| == P_House 47
+VL|    Fascia_Front[M] [-3.42, -0.44, 2.85]..[3.42, -0.4, 3.0] m=Mat_Trim_White hr=False
+VL|    Gable_L[M] [-3.25, 0.0, 3.2]..[-3.1, 5.25, 4.49] m=Mat_House_Siding hr=False
+VL|    Gable_R[M] [3.1, 0.0, 3.2]..[3.25, 5.25, 4.49] m=Mat_House_Siding hr=False
+VL|    Glass_Win_L[M] [-2.55, 0.07, 1.45]..[-1.35, 0.09, 2.6] m=Mat_Window_Glass hr=False
+VL|    Glass_Win_R[M] [1.35, 0.07, 1.45]..[2.55, 0.09, 2.6] m=Mat_Window_Glass hr=False
+VL|    House_Door[M] [-0.44, 0.05, 0.55]..[0.44, 0.1, 2.64] m=Mat_Door_Red hr=False
+VL|    House_Doorknob[M] [0.29, -0.03, 1.47]..[0.35, 0.04, 1.53] m=Mat_Brass hr=False
+VL|    House_Doorknob_Rose[M] [0.28, 0.04, 1.46]..[0.36, 0.05, 1.54] m=Mat_Brass hr=False
+VL|    HOUSE_DROP[EMPTY] at [0.0, 2.6, 0.3]
+VL|    House_Subfloor[M] [-3.25, 0.0, 0.5]..[3.25, 5.25, 0.55] m=Mat_Wood_Pine_PH hr=False
+VL|    House_Threshold[M] [-0.64, -0.12, 0.47]..[0.64, 0.07, 0.56] m=Mat_Concrete_PH hr=False
+VL|    House_Wall_Back[M] [-3.25, 5.1, 0.55]..[3.25, 5.25, 3.2] m=Mat_House_Siding hr=False
+VL|    House_Wall_Front[M] [-3.25, -0.0, 0.55]..[3.25, 0.15, 3.2] m=Mat_House_Siding hr=False
+VL|    House_Wall_L[M] [-3.25, 0.15, 0.55]..[-3.1, 5.1, 3.2] m=Mat_House_Siding hr=False
+VL|    House_Wall_R[M] [3.1, 0.15, 0.55]..[3.25, 5.1, 3.2] m=Mat_House_Siding hr=False
+VL|    Joist_01[M] [-3.0, 0.17, 0.3]..[3.0, 0.23, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_02[M] [-3.0, 0.56, 0.3]..[3.0, 0.6, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_03[M] [-3.0, 0.94, 0.3]..[3.0, 0.98, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_04[M] [-3.0, 1.32, 0.3]..[3.0, 1.37, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_05[M] [-3.0, 1.7, 0.3]..[3.0, 1.75, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_06[M] [-3.0, 2.07, 0.3]..[3.0, 2.12, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_07[M] [-3.0, 2.45, 0.3]..[3.0, 2.51, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_08[M] [-3.0, 2.83, 0.3]..[3.0, 2.88, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_09[M] [-3.0, 3.21, 0.3]..[3.0, 3.27, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_10[M] [-3.0, 3.59, 0.3]..[3.0, 3.64, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_11[M] [-3.0, 3.97, 0.3]..[3.0, 4.03, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_12[M] [-3.0, 4.36, 0.3]..[3.0, 4.41, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_13[M] [-3.0, 4.74, 0.3]..[3.0, 4.79, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Joist_14[M] [-3.0, 5.11, 0.3]..[3.0, 5.16, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Mullion_Win_L[M] [-1.98, 0.04, 1.45]..[-1.93, 0.1, 2.6] m=Mat_Trim_White hr=False
+VL|    Mullion_Win_R[M] [1.93, 0.04, 1.45]..[1.98, 0.1, 2.6] m=Mat_Trim_White hr=False
+VL|    Rim_Joist_Front[M] [-3.25, 0.0, 0.3]..[3.25, 0.05, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Roof_Back[M] [-3.4, 2.62, 2.88]..[3.4, 5.65, 4.55] m=Mat_Roof_Shingle hr=False
+VL|    Roof_Front[M] [-3.4, -0.4, 2.88]..[3.4, 2.62, 4.55] m=Mat_Roof_Shingle hr=False
+VL|    Trim_Door_L[M] [-0.52, -0.03, 0.55]..[-0.45, 0.02, 2.72] m=Mat_Trim_White hr=False
+VL|    Trim_Door_R[M] [0.45, -0.03, 0.55]..[0.52, 0.02, 2.72] m=Mat_Trim_White hr=False
+VL|    Trim_Door_T[M] [-0.52, -0.03, 2.65]..[0.52, 0.02, 2.72] m=Mat_Trim_White hr=False
+VL|    Trim_Win_L_B[M] [-2.62, -0.05, 1.38]..[-1.28, 0.03, 1.45] m=Mat_Trim_White hr=False
+VL|    Trim_Win_L_L[M] [-2.62, -0.03, 1.38]..[-2.55, 0.02, 2.67] m=Mat_Trim_White hr=False
+VL|    Trim_Win_L_R[M] [-1.35, -0.03, 1.38]..[-1.28, 0.02, 2.67] m=Mat_Trim_White hr=False
+VL| == LL_FaceFill_Receivers 21
+VL|    Footing_L[M] [-3.47, 0.0, -2.9]..[-2.78, 5.47, -2.6] m=Mat_Concrete_PH hr=False
+VL|    Footing_R[M] [2.78, 0.0, -2.9]..[3.47, 5.47, -2.6] m=Mat_Concrete_PH hr=False
+VL|    French_Drain_Pipe[C] [-3.77, -0.02, -2.83]..[3.77, 5.75, -2.73] m=Mat_DrainPipe_Perf hr=False
+VL|    Gravel_Trench_L[M] [-3.95, 0.0, -2.9]..[-3.48, 5.95, -2.35] m=Mat_Gravel_Wet hr=False
+VL|    Gravel_Trench_R[M] [3.48, 0.0, -2.9]..[3.95, 5.95, -2.35] m=Mat_Gravel_Wet hr=False
+VL|    jacaranda_tree_LOD0[M] [-12.89, -9.28, 1.87]..[11.69, 9.49, 19.63] m=jacaranda_tree_branches hr=False
+VL|    rock_moss_set_01_rock01[M] [-1.11, -1.67, -0.66]..[1.12, 1.7, 0.82] m=rock_moss_set_01 hr=False
+VL|    rock_moss_set_01_rock02[M] [-1.27, -1.62, -0.47]..[1.38, 1.64, 0.8] m=rock_moss_set_01 hr=False
+VL|    rock_moss_set_01_rock03[M] [-1.02, -1.06, -0.41]..[1.09, 1.02, 0.69] m=rock_moss_set_01 hr=False
+VL|    rock_moss_set_01_rock04[M] [-0.95, -1.08, -0.66]..[1.18, 0.89, 1.11] m=rock_moss_set_01 hr=False
+VL|    rock_moss_set_01_rock05[M] [-0.86, -1.65, -0.57]..[0.96, 1.35, 0.63] m=rock_moss_set_01 hr=False
+VL|    rock_moss_set_01_rock06[M] [-1.2, -1.28, -0.53]..[0.93, 1.48, 0.73] m=rock_moss_set_01 hr=False
+VL|    shrub_04_a_LOD0[M] [-0.03, -0.07, -0.0]..[0.1, 0.04, 0.19] m=shrub_04 hr=False
+VL|    shrub_04_b_LOD0[M] [-0.08, -0.08, -0.0]..[0.06, 0.08, 0.2] m=shrub_04 hr=False
+VL|    shrub_04_c_LOD0[M] [-0.09, -0.07, -0.01]..[0.06, 0.09, 0.27] m=shrub_04 hr=False
+VL|    shrub_04_d_LOD0[M] [-0.16, -0.09, -0.01]..[0.06, 0.1, 0.27] m=shrub_04 hr=False
+VL|    single_root_LOD0[M] [-0.23, -2.09, -0.08]..[0.33, -0.25, 0.1] m=single_root hr=False
+VL|    SubSlab_Gravel[M] [-2.78, 0.0, -2.9]..[2.78, 4.78, -2.6] m=Mat_Gravel_PH hr=False
+VL|    Sump_Pit_Liner[M] [2.12, 0.0, -3.17]..[2.78, 0.33, -2.48] m=Mat_Sump_Liner hr=False
+VL|    Tar_Coat_L[M] [-3.29, 0.0, -2.6]..[-3.25, 5.27, 0.02] m=Mat_Tar hr=False
+VL|    Tar_Coat_R[M] [3.25, 0.0, -2.6]..[3.29, 5.27, 0.02] m=Mat_Tar hr=False
+VL| == 05_FX 20
+VL|    FX_Ceiling_Dust[M] [0.0, 0.0, -2.6]..[0.0, 0.0, -2.6] m=Mat_Dust hr=False
+VL|    FX_Dust_Burst[M] [2.28, -0.79, -1.91]..[3.82, 0.29, -0.38] m=Mat_FX_Dust_Burst hr=False
+VL|    FX_Haze_Basement[M] [-3.0, 0.0, -2.5]..[3.0, 5.0, 0.3] m=Mat_Haze hr=False
+VL|    FX_Mist_Card_Far[M] [-290.0, 110.0, -1.0]..[290.0, 110.05, 18.0] m=Mat_FX_Mist_Card_Far hr=False
+VL|    FX_Mist_Card_Near[M] [-290.0, 48.0, -1.0]..[290.0, 48.05, 9.0] m=Mat_FX_Mist_Card_Near hr=False
+VL|    FX_Outlet_Jet[M] [6.22, 0.0, 0.14]..[6.22, 0.0, 0.14] m=Mat_Pit_Water hr=False
+VL|    FX_Radon_Haze[M] [0.0, 2.5, -2.5]..[0.0, 2.5, -2.5] m=Mat_Radon_Haze hr=False
+VL|    FX_Radon_Wisp_0[M] [4.01, 1.07, 5.97]..[4.01, 1.07, 5.97] m=Mat_Radon_Wisp_0 hr=False
+VL|    FX_Radon_Wisp_1[M] [4.03, 1.13, 6.17]..[4.03, 1.13, 6.17] m=Mat_Radon_Wisp_1 hr=False
+VL|    FX_Radon_Wisp_2[M] [4.04, 1.11, 6.14]..[4.04, 1.11, 6.14] m=Mat_Radon_Wisp_2 hr=False
+VL|    FX_Radon_Wisp_3[M] [4.16, 0.98, 6.06]..[4.16, 0.98, 6.06] m=Mat_Radon_Wisp_3 hr=False
+VL|    FX_Radon_Wisp_4[M] [4.11, 1.03, 6.19]..[4.11, 1.03, 6.19] m=Mat_Radon_Wisp_4 hr=False
+VL|    FX_Radon_Wisp_5[M] [4.25, 1.09, 6.01]..[4.25, 1.09, 6.01] m=Mat_Radon_Wisp_5 hr=False
+VL|    FX_Radon_Wisp_6[M] [4.18, 0.95, 5.96]..[4.18, 0.95, 5.96] m=Mat_Radon_Wisp_6 hr=False
+VL|    FX_Radon_Wisp_7[M] [4.34, 0.99, 6.15]..[4.34, 0.99, 6.15] m=Mat_Radon_Wisp_7 hr=False
+VL|    FX_Radon_Wisp_8[M] [4.32, 0.9, 6.11]..[4.32, 0.9, 6.11] m=Mat_Radon_Wisp_8 hr=False
+VL|    FX_Rain[M] [0.0, 0.0, -4.0]..[0.0, 0.0, -4.0] m=Mat_Rain hr=False
+VL|    FX_Slab_Cracks[M] [-2.63, 1.01, -2.5]..[2.39, 4.18, -2.5] m=Mat_Crack hr=False
+VL|    FX_Tornado_Funnel[M] [-35.71, 117.76, 2.78]..[-10.01, 143.61, 42.92] m=Mat_Tornado hr=False
+VL|    FX_Tornado_Mist[M] [-51.11, 100.0, 4.86]..[8.89, 160.0, 22.86] m=Mat_Tornado_Mist hr=False
+VL| == LL_RimCool_Exclude 1
+VL|    Grass_Lip_Strip[M] [-15.6, 0.0, 0.06]..[15.65, 7.7, 0.06] m=None hr=False
+VL| == P_Water_Drain 3
+VL|    Gravel_Trench_Back[M] [-3.47, 5.47, -2.9]..[3.47, 5.95, -2.35] m=Mat_Gravel_Wet hr=False
+VL|    Water_Band_L[M] [-6.5, -0.01, -2.96]..[-3.27, -0.01, -1.9] m=Mat_Water hr=False
+VL|    Water_Band_R[M] [3.27, -0.01, -2.96]..[6.5, -0.01, -1.9] m=Mat_Water hr=False
+VL| == P_Interior 35
+VL|    LAMP_SWING[EMPTY] at [-0.4, 2.2, 0.3]
+VL|    ShopLamp_Bulb[M] [-0.45, 2.15, -0.77]..[-0.35, 2.25, -0.68] m=Mat_Lamp_Bulb hr=False
+VL|    ShopLamp_Cord[C] [-0.41, 2.2, -0.6]..[-0.4, 2.2, 0.3] m=Mat_Cord_Black hr=False
+VL|    ShopLamp_Shade[M] [-0.58, 2.02, -0.75]..[-0.22, 2.38, -0.6] m=Mat_Lamp_Shade hr=False
+VL|    Stair_Header[M] [0.63, 4.05, 0.3]..[0.73, 4.95, 0.5] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_01[M] [-2.9, 4.09, -2.5]..[-2.88, 4.91, -2.34] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_02[M] [-2.65, 4.09, -2.3]..[-2.63, 4.91, -2.13] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_03[M] [-2.4, 4.09, -2.09]..[-2.38, 4.91, -1.93] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_04[M] [-2.15, 4.09, -1.89]..[-2.13, 4.91, -1.73] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_05[M] [-1.9, 4.09, -1.69]..[-1.88, 4.91, -1.52] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_06[M] [-1.65, 4.09, -1.48]..[-1.63, 4.91, -1.32] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_07[M] [-1.4, 4.09, -1.28]..[-1.38, 4.91, -1.12] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_08[M] [-1.15, 4.09, -1.08]..[-1.13, 4.91, -0.91] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_09[M] [-0.9, 4.09, -0.87]..[-0.88, 4.91, -0.71] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_10[M] [-0.65, 4.09, -0.67]..[-0.63, 4.91, -0.51] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_11[M] [-0.4, 4.09, -0.47]..[-0.38, 4.91, -0.3] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_12[M] [-0.15, 4.09, -0.26]..[-0.13, 4.91, -0.1] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_13[M] [0.1, 4.09, -0.06]..[0.12, 4.91, 0.1] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Riser_14[M] [0.35, 4.09, 0.14]..[0.37, 4.91, 0.31] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Stringer_Back[M] [-2.84, 4.91, -2.5]..[0.63, 4.95, 0.3] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Stringer_Front[M] [-2.84, 4.05, -2.5]..[0.63, 4.09, 0.3] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_01[M] [-2.9, 4.09, -2.34]..[-2.62, 4.91, -2.3] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_02[M] [-2.65, 4.09, -2.13]..[-2.37, 4.91, -2.09] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_03[M] [-2.4, 4.09, -1.93]..[-2.12, 4.91, -1.89] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_04[M] [-2.15, 4.09, -1.73]..[-1.87, 4.91, -1.69] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_05[M] [-1.9, 4.09, -1.52]..[-1.62, 4.91, -1.48] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_06[M] [-1.65, 4.09, -1.32]..[-1.37, 4.91, -1.28] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_07[M] [-1.4, 4.09, -1.12]..[-1.12, 4.91, -1.08] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_08[M] [-1.15, 4.09, -0.91]..[-0.87, 4.91, -0.87] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_09[M] [-0.9, 4.09, -0.71]..[-0.62, 4.91, -0.67] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_10[M] [-0.65, 4.09, -0.51]..[-0.37, 4.91, -0.47] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_11[M] [-0.4, 4.09, -0.3]..[-0.12, 4.91, -0.26] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_12[M] [-0.15, 4.09, -0.1]..[0.13, 4.91, -0.06] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_13[M] [0.1, 4.09, 0.1]..[0.38, 4.91, 0.14] m=Mat_Wood_Pine_PH hr=False
+VL|    Stair_Tread_14[M] [0.35, 4.09, 0.31]..[0.63, 4.91, 0.35] m=Mat_Wood_Pine_PH hr=False
+VL| == 06_Lighting 9
+VL|    LGT_Basement_Bounce_Warm[LIGHT] at [0.0, 2.5, 0.25]
+VL|    LGT_Face_Fill_Cool[LIGHT] at [1.5, -7.5, -1.0]
+VL|    LGT_Interior_Rim_Cool[LIGHT] at [0.0, 0.35, 0.15]
+VL|    LGT_Lightning[LIGHT] at [0.0, 0.0, 0.0]
+VL|    LGT_Rim_Cool[LIGHT] at [4.5, 12.0, 6.0]
+VL|    LGT_ShopLamp[LIGHT] at [-0.4, 2.2, -0.76]
+VL|    LGT_Sump_Key[LIGHT] at [2.45, -0.9, -2.05]
+VL|    LGT_Sun_Overcast[LIGHT] at [-6.0, -4.0, 20.0]
+VL|    LGT_Tar_Sheen[LIGHT] at [5.2, -0.18, -1.25]
+VL| == P_Charm_Props 3
+VL|    PROP_Couch[M] [-2.65, 2.15, -2.5]..[-0.85, 2.96, -1.79] m=sofa_02 hr=False
+VL|    PROP_Couch.001[M] [-2.46, 2.14, -2.25]..[-1.04, 2.67, -2.09] m=sofa_02 hr=False
+VL|    PROP_Shelf[M] [1.06, 4.4, -2.5]..[2.44, 4.98, -0.44] m=wooden_bookshelf_worn hr=False
+VL| == P_JamJars 10
+VL|    PROP_JamJar_01[M] [1.22, 4.53, -1.54]..[1.38, 4.69, -1.39] m=initialShadingGroup hr=False
+VL|    PROP_JamJar_02[M] [1.4, 4.55, -1.54]..[1.54, 4.69, -1.41] m=initialShadingGroup hr=False
+VL|    PROP_JamJar_03[M] [1.64, 4.56, -1.54]..[1.77, 4.69, -1.4] m=initialShadingGroup hr=False
+VL|    PROP_JamJar_04[M] [1.9, 4.56, -1.54]..[2.02, 4.68, -1.41] m=initialShadingGroup hr=False
+VL|    PROP_JamJar_05[M] [2.09, 4.53, -1.54]..[2.22, 4.66, -1.39] m=initialShadingGroup hr=False
+VL|    PROP_JamJar_06[M] [1.29, 4.55, -1.22]..[1.46, 4.72, -1.08] m=initialShadingGroup hr=False
+VL|    PROP_JamJar_07[M] [1.53, 4.53, -1.22]..[1.68, 4.68, -1.08] m=initialShadingGroup hr=False
+VL|    PROP_JamJar_08[M] [1.84, 4.54, -1.22]..[1.95, 4.65, -1.09] m=initialShadingGroup hr=False
+VL|    PROP_JamJar_09[M] [2.02, 4.56, -1.22]..[2.17, 4.71, -1.07] m=initialShadingGroup hr=False
+VL|    PROP_JamJar_Master[M] [-0.06, -0.06, 0.0]..[0.06, 0.06, 0.14] m=initialShadingGroup hr=True
+VL| == P_Radon 12
+VL|    Radon_Fan_Coupler_Hi[M] [3.43, 0.94, 1.75]..[3.57, 1.07, 1.82] m=Mat_Cord_Black hr=False
+VL|    Radon_Fan_Coupler_Lo[M] [3.43, 0.94, 1.38]..[3.57, 1.07, 1.45] m=Mat_Cord_Black hr=False
+VL|    Radon_Fan_Housing[M] [3.36, 0.86, 1.45]..[3.64, 1.14, 1.75] m=Mat_Radon_Fan hr=False
+VL|    Radon_Fan_Rotor_Band[M] [3.37, 0.85, 1.56]..[3.63, 1.15, 1.64] m=Mat_Fan_Band hr=False
+VL|    Radon_Pipe_Exterior[C] [3.25, 0.95, 0.37]..[3.55, 1.05, 5.15] m=Mat_PVC_White hr=False
+VL|    Radon_Pipe_Interior[C] [2.73, 0.95, -2.75]..[3.25, 1.05, 0.47] m=Mat_PVC_White hr=False
+VL|    Radon_Pipe_Outlet_Cap[M] [3.43, 0.93, 5.15]..[3.57, 1.07, 5.2] m=Mat_PVC_White hr=False
+VL|    Radon_Strap_Ext_2.4[M] [3.44, 0.94, 2.4]..[3.56, 1.06, 2.43] m=Mat_Trim_White hr=False
+VL|    Radon_Strap_Ext_3.6[M] [3.44, 0.94, 3.6]..[3.56, 1.06, 3.63] m=Mat_Trim_White hr=False
+VL|    Radon_Strap_Ext_4.6[M] [3.44, 0.94, 4.6]..[3.56, 1.06, 4.63] m=Mat_Trim_White hr=False
+VL|    Radon_Strap_Int[M] [2.72, 0.94, -1.4]..[2.84, 1.06, -1.37] m=Mat_Trim_White hr=False
+VL|    Radon_Strap_Rim[M] [2.72, 0.94, 0.0]..[2.84, 1.06, 0.03] m=Mat_Trim_White hr=False
+VL| == LL_Tar_Sheen 1
+VL|    Tar_Coat_Back[M] [-3.27, 5.25, -2.6]..[3.27, 5.28, 0.02] m=Mat_Tar hr=False
+VL| shingles 72 ['Shingle_Detach_01', 'Shingle_Detach_02', 'Shingle_Detach_03', 'Shingle_Detach_04', 'Shingle_Detach_05']

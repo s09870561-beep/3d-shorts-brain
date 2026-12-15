@@ -1,0 +1,13 @@
+[
+ "SFX events placed",
+ "ambience built",
+ "score built",
+ "VO loudness -12.51 LUFS (stereo-dup)",
+ "speech windows 639 | VO-minus-bed margin dB: median 14.7 p10 8.8 min -11.1 | music under VO: median 17.5 dB",
+ "master iter 0: gain +0.00 dB -> -12.35 LUFS, TP -1.80 dBTP, max GR -3.37 dB",
+ "master iter 1: gain -3.15 dB -> -15.46 LUFS, TP -1.80 dBTP, max GR -0.22 dB",
+ "silence window 36.325-36.675 s: bed peak -240.0 dBFS",
+ "bed energy above 8 kHz: 0.0090 %",
+ "loop seam: first 0.5 s RMS -18.0 dBFS | last 0.5 s RMS -27.1 dBFS",
+ "final integrated -15.46 LUFS, TP -1.80 dBTP, 66.6333 s"
+]

@@ -1,0 +1,3 @@
+fir_tree_01 fir_tree_01.bin https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fir_tree_01/fir_tree_01.bin 478462204
+pine_tree_01 pine_tree_01.bin https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pine_tree_01/pine_tree_01.bin 948849556
+pine_sapling_medium pine_sapling_medium.bin https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pine_sapling_medium/pine_sapling_medium.bin 263481032

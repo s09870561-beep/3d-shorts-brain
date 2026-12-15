@@ -1,0 +1,1058 @@
+{
+ "elev_01": {
+  "name": "elevator",
+  "id": "afacb08d-eef0-4a0d-bd1d-b7cd92f3b509",
+  "faces": 4239,
+  "rig": true,
+  "anim": null,
+  "dims": [
+   2.2675,
+   2.4197,
+   2.2675
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/e53610363a014029a878e70b7fe48735/files/thumbnail_4b0e0547-748c-489a-8c9f-09ac543c6315.png.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/05ce868f-87ac-4791-bac0-b60c57dff61e/",
+  "canDownload": true,
+  "author": "Hung Ming Chan"
+ },
+ "elev_02": {
+  "name": "Elevator conveyor",
+  "id": "1f3ea811-cc4c-473b-badd-e42f67f3503a",
+  "faces": 529747,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   10.0677,
+   2.0582,
+   2.8199
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/fd02bd451b1e4b40891a6a724650ee71/files/thumbnail_d843d19f-6a29-4b61-acaf-817ee39d2128.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/7675dbd9-95c6-4be6-b95a-eb2592012bff/",
+  "canDownload": true,
+  "author": "Russo 3D"
+ },
+ "elev_03": {
+  "name": "Industrial elevator doors 3D Scanned",
+  "id": "9f9033b9-1627-4e79-aeda-6ade4249942e",
+  "faces": 28741,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   1.9429,
+   0.2383,
+   2.1237
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/02aa35d69e4540e5a8803a7bd7783367/files/thumbnail_db28ac1f-54d6-4119-b70a-d70e9fe0f74a.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/adfedb65-3dd2-41b6-914b-3f469c42feae/",
+  "canDownload": true,
+  "author": "Nobody "
+ },
+ "elev_04": {
+  "name": "Elevator Buttons",
+  "id": "b07557e6-cde7-44e8-b362-33108be9fb6c",
+  "faces": 13656,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.121,
+   0.4073,
+   0.0155
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/e5f07977bbd941eca4c07863ad155539/files/thumbnail_8eb5f207-f98b-4f68-9db6-2444c6f3d15b.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/f7e7dc6e-c1fe-45d1-b2a2-18ce2817dbb4/",
+  "canDownload": true,
+  "author": "Filippo Lottici"
+ },
+ "elev_05": {
+  "name": "Schindler PORT",
+  "id": "5a14d196-e248-4348-b8b5-23103d987941",
+  "faces": 2316,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.128,
+   0.2896,
+   0.0925
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/6efe37aa5ac6440698c0ee1811ce3eb6/files/thumbnail_fb339240-961d-45cd-b7f3-7b379c98677c.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/4c50fa03-f174-4a3c-b79e-b117ba6d6831/",
+  "canDownload": true,
+  "author": "GoldFish CG"
+ },
+ "elev_06": {
+  "name": "Dining table and chairs set",
+  "id": "7bea2b93-30ac-4ee2-8414-c5e1f712911e",
+  "faces": 20384,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   1.7565,
+   1.7565,
+   0.7519
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/8c2e3c079b2740348a466bf501b8a5f6/files/thumbnail_2fa6891f-27bc-4104-86a2-6f246b0be5d4.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/a9ff42b3-6de2-4046-8720-73900f14a3d0/",
+  "canDownload": true,
+  "author": "dleon3D Le\u00f3n"
+ },
+ "elev_07": {
+  "name": "Makeup Vanity Table",
+  "id": "ec636e30-e94f-4257-86ce-69da401eb82e",
+  "faces": 1576341,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.9805,
+   0.8551,
+   1.3348
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/af442b283e6b49d5b106bbdad223bb9b/files/thumbnail_b22a2aef-1c2b-4762-8a25-58360b028800.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/b6e5bf22-c6b5-41a5-baa5-de52d2f6980a/",
+  "canDownload": true,
+  "author": "Yuriy Madar"
+ },
+ "elev_08": {
+  "name": "Etsy plaster floor lamp",
+  "id": "ed5f4263-1590-41d7-90d7-3e58d3727a2d",
+  "faces": 3776,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.3194,
+   0.3194,
+   1.55
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/e4ae9652375b4ccc9e4d9ec1ccffb257/files/thumbnail_e6a19edb-e28c-497a-abe8-4a3f1dcec5be.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/bbc5fa74-803f-4490-8eae-c9e7d19b3446/",
+  "canDownload": true,
+  "author": "dleon3D Le\u00f3n"
+ },
+ "elev_09": {
+  "name": "Blue Leather Notebook",
+  "id": "20348a18-2e7b-403a-98a3-1cf8eae4a524",
+  "faces": 34209,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.1592,
+   0.21,
+   0.0291
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/c7099c8bb36a4abd95de5bdb54c7053c/files/thumbnail_e262d3b1-2a4b-4193-8294-ae3def23bd46.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/e663b6f6-84a4-4870-9b1c-e83434468050/",
+  "canDownload": true,
+  "author": "dleon3D Le\u00f3n"
+ },
+ "elev_10": {
+  "name": "Bathtub marble + Tub Filler set",
+  "id": "cefaedaf-693b-488d-b063-4dd23cf7e166",
+  "faces": 126747,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   1.8591,
+   0.7201,
+   0.9965
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/d24be5ac319047788a42ffa531b39d88/files/thumbnail_7a5b8b78-0d88-4c04-9f1f-1cec4a347504.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/4fd522fe-2306-431e-86a5-472a28d89102/",
+  "canDownload": true,
+  "author": "Yuriy Madar"
+ },
+ "elev_11": {
+  "name": "Tree",
+  "id": "f4f22a6f-4524-4eb8-9000-17166ff1e553",
+  "faces": 357024,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   4.3914,
+   4.5769,
+   8.9008
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/12062274ddce42148a3ea0e5a29ed162/files/thumbnail_ac5ec09c-94f6-4b25-9d77-1e1672a89b97.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/f7453d66-3232-4f4f-9c34-2faf50d00322/",
+  "canDownload": true,
+  "author": "SUMIRAM "
+ },
+ "char_01": {
+  "name": "Male Hoodie Standing",
+  "id": "18c3e1a7-459a-42fb-9a01-e97fb9873f0f",
+  "faces": 77014,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.8181,
+   0.44,
+   1.8936
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/ffc11cb9cecb4260b8bf18aba82fff04/files/thumbnail_29c04f12-2328-477e-9130-c5c850be3350.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/6491a026-cf8c-4bd2-ac47-9a53190150b0/",
+  "canDownload": true,
+  "author": "OverseerThuror "
+ },
+ "char_02": {
+  "name": "Rigged Human Mannequin man (Rigify)",
+  "id": "7a5aeacf-d088-423e-916c-f9bbdfdb9306",
+  "faces": 1387,
+  "rig": true,
+  "anim": true,
+  "dims": [
+   1.9177,
+   0.3028,
+   1.806
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/c19831988cfc4e4cb836078b21691403/files/thumbnail_777b57bd-9bcd-4fb0-b4d6-4842382cd0ec.png.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/553c25ef-addf-45b4-8dd2-a057180c86de/",
+  "canDownload": true,
+  "author": "Fasolka 3D"
+ },
+ "char_03": {
+  "name": "Man-Character-Rigged",
+  "id": "dd2ffb72-f4ac-4feb-8fe3-b82d8a17548a",
+  "faces": 17693,
+  "rig": true,
+  "anim": null,
+  "dims": [
+   1.8918,
+   0.3737,
+   2.2647
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/0e57c1ee0f73458d9d27560930232f7f/files/thumbnail_de06424a-1ad0-4dac-9318-00cc730208d4.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/c898160a-5893-4d79-ab56-48f46c5003a6/",
+  "canDownload": true,
+  "author": "Remon Gabriel"
+ },
+ "char_04": {
+  "name": "The Stone Man Rigged",
+  "id": "9b0bad9f-748c-469a-a007-39de72b2e4d8",
+  "faces": 23290,
+  "rig": true,
+  "anim": null,
+  "dims": [
+   1.1453,
+   0.4679,
+   1.7521
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/b4183646a607478692e8018affcc2ad9/files/thumbnail_a5aedbb9-c47b-4e2e-916a-c2cb58bbeb73.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/c18856ec-c185-45ec-bd92-d57096f04b13/",
+  "canDownload": true,
+  "author": "chroma 3D"
+ },
+ "char_05": {
+  "name": "Stylized cartoon character",
+  "id": "528cd61b-fe6f-4813-bc8b-afeecad61081",
+  "faces": 2139,
+  "rig": true,
+  "anim": null,
+  "dims": [
+   0.733,
+   0.2908,
+   0.9168
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/aed94483101c48aca6e589cd0d46575a/files/thumbnail_1b017cbe-a845-4b38-adb2-ca930b31280d.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/aa982e2d-1149-4b53-8cb7-e67280a95704/",
+  "canDownload": true,
+  "author": "Fasolka 3D"
+ },
+ "char_06": {
+  "name": "Spaceman Scifi",
+  "id": "79f7c4b9-0b86-4141-8b52-27816c3d029e",
+  "faces": null,
+  "rig": null,
+  "anim": null,
+  "dims": [
+   null,
+   null,
+   null
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/74ecc12add944e019b0ec17037db3a63/files/thumbnail_f4dce69d-49d2-43aa-a9d4-bcc39f88766c.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/9c5446ad-2046-4290-aac2-f2bbf803b759/",
+  "canDownload": true,
+  "author": "Jordi Se-Cam"
+ },
+ "char_07": {
+  "name": "Rigged Human Mannequin Chibi (Rigify)",
+  "id": "1f93ac2d-0518-487a-9203-f0f169e8c0a0",
+  "faces": 1230,
+  "rig": true,
+  "anim": false,
+  "dims": [
+   1.3246,
+   0.4699,
+   1.2912
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/206eaa35228b43aa8f27c63aa1450ab4/files/thumbnail_e8382fbf-ba7f-437e-ab6d-981c0336266e.png.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/ce24ee0c-be63-462e-96eb-9bf560692266/",
+  "canDownload": true,
+  "author": "Fasolka 3D"
+ },
+ "char_08": {
+  "name": "Lowpoly Male Sitting",
+  "id": "663c1f62-5ed5-4ca1-b83d-3fbedc15af3f",
+  "faces": 3004,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.6835,
+   0.7775,
+   1.23
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/db2280bf4c714128bc93244ea3bf8221/files/thumbnail_641f37e0-4dc3-482b-b989-7361d84d1a7c.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/3c689872-7db5-4636-b71d-7a50a22989d4/",
+  "canDownload": true,
+  "author": "Hyperreality Lowpoly "
+ },
+ "char_09": {
+  "name": "Lowpoly Male Standing",
+  "id": "0ce2130a-f5c7-4cc2-ad1c-bed4405de66d",
+  "faces": 2996,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.6276,
+   0.5345,
+   1.8599
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/72a773d9ec8249b2858438c864a44abc/files/thumbnail_305a9776-a805-4041-ac8a-42226e52e7b3.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/b1b31e83-1323-444a-9467-db455433f354/",
+  "canDownload": true,
+  "author": "Hyperreality Lowpoly "
+ },
+ "char_10": {
+  "name": "Lowpoly Male Standing",
+  "id": "8f47015e-d0f3-4c22-bd71-df84b8850110",
+  "faces": 3008,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.6172,
+   0.5035,
+   1.8617
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/14ab4e7e12f74867b68f81992983d719/files/thumbnail_349448b2-e0b5-4cdc-8e13-61334b7a35f3.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/185b5d27-fbca-4d57-b575-8ebf7401a119/",
+  "canDownload": true,
+  "author": "Hyperreality Lowpoly "
+ },
+ "char_11": {
+  "name": "Lowpoly Male Standing",
+  "id": "3de31061-4632-4872-933d-0a5f475ecbe7",
+  "faces": 1552,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.6137,
+   0.4375,
+   1.6815
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/afcee37a794d41cda6aa375a1219ab79/files/thumbnail_062889b9-3aa4-4ddc-ba34-0e43fe899343.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/068764ce-628c-47d7-83aa-e684291506af/",
+  "canDownload": true,
+  "author": "Hyperreality Lowpoly "
+ },
+ "char_12": {
+  "name": "Lowpoly Male Standing",
+  "id": "073c701f-9fd4-4693-94e2-66671f1a12ab",
+  "faces": 1396,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.504,
+   0.5154,
+   1.8437
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/51cef61fd116459790d53216c934c279/files/thumbnail_e4054dce-6821-49b0-8e2d-b94c265f0428.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/de773c5f-dc02-4af3-9dd3-c5057ea05ec2/",
+  "canDownload": true,
+  "author": "Hyperreality Lowpoly "
+ },
+ "char_13": {
+  "name": "Lowpoly Smoking Man",
+  "id": "48868696-f755-4378-ad9e-be557093d114",
+  "faces": 2238,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.5918,
+   0.516,
+   1.8071
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/199492b6da934331bf933018051d6123/files/thumbnail_06aa7c9f-56a2-40c1-8414-06355eee8734.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/8a9e0ca5-86fd-47e1-9b6d-54ee2c444231/",
+  "canDownload": true,
+  "author": "Hyperreality Lowpoly "
+ },
+ "desk_01": {
+  "name": "Office desk",
+  "id": "df744fc8-20ce-41ef-9495-25d0f7727fdf",
+  "faces": 1630,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   3.22,
+   2.1742,
+   0.7575
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/d942115805384441a4c4a245e1b8beff/files/thumbnail_b0fbe1f7-67c7-48ce-9f3e-730e73f05f11.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/9554729b-c8bd-4d14-9d3c-2383541d52a9/",
+  "canDownload": true,
+  "author": "Wondie A."
+ },
+ "desk_02": {
+  "name": "Metal Office Desk",
+  "id": "0ab00d3f-db59-42cf-b000-e8a3ce25b12c",
+  "faces": 3557,
+  "rig": null,
+  "anim": null,
+  "dims": [
+   2.0000003576278687,
+   0.9472135305404663,
+   0.7875000089406967
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/87cf95e25aaa430c9c3ac699e5974c5d/files/thumbnail_df28b2f8-1edf-4bae-98e9-ec872f78fe53.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/abd4aced-4701-4a1e-ac9d-71415e19f518/",
+  "canDownload": true,
+  "author": "Poly Haven "
+ },
+ "desk_03": {
+  "name": "Office Desk",
+  "id": "39e078a8-54ee-41a5-b0d1-5ed056307666",
+  "faces": 11888,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   3.1887,
+   2.35,
+   0.7582
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/1c719e1464f942819cb53486bbda9d82/files/thumbnail_89d30d8e-02c5-45b9-90c5-3ab6b1736ca7.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/c98fed71-8f60-487b-9a75-714d22899660/",
+  "canDownload": true,
+  "author": "Wondie A."
+ },
+ "desk_04": {
+  "name": "Office desk",
+  "id": "153e9a02-04e6-4c9a-9488-8781fbdc87b5",
+  "faces": 5542,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   2.8153,
+   2.8332,
+   0.8062
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/273d3e3cde4045c881e800cd4083d80d/files/thumbnail_4a6caf23-7ce2-4017-8709-4c449ff4c9fa.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/36d04c40-44fa-4c41-aaac-acf5300c3330/",
+  "canDownload": true,
+  "author": "Wondie A."
+ },
+ "desk_05": {
+  "name": "Pristona Office Desk",
+  "id": "1861f7c5-3815-4df8-a8ab-a48bbeaea0ee",
+  "faces": 364,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   2.8,
+   1.8759,
+   0.75
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/a3b91da2de9246df8a452a2fb41f2f53/files/thumbnail_eae67cc0-5bdf-4591-96e6-22607056271b.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/c91015b8-421b-4d6d-a05e-bb2fc841a92c/",
+  "canDownload": true,
+  "author": "Mohammed Fouad"
+ },
+ "desk_06": {
+  "name": "Office desk",
+  "id": "02def4f7-ac3c-4a5e-8eda-09833894b68a",
+  "faces": 3512,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   2.5999,
+   1.9,
+   0.7522
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/72f6f25b58a442aca4a565055db79783/files/thumbnail_bf882fb9-f081-496a-b5a3-d4a9dfceca87.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/d52c1d94-0d72-4708-a756-838e8a3def5c/",
+  "canDownload": true,
+  "author": "Wondie A."
+ },
+ "desk_07": {
+  "name": "Workstation Office Desk/table",
+  "id": "1e806eaf-aa26-4f6d-a062-2e7a9ac3786d",
+  "faces": 3255,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   2.4,
+   1.8,
+   1.1546
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/3e9396c5bd8b47e98ba982d5c87d4e04/files/thumbnail_367b2203-8498-4c60-ae82-5b34bebc9e53.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/799bf28a-e688-4817-ac72-0145997fa87d/",
+  "canDownload": true,
+  "author": "Wondie A."
+ },
+ "desk_08": {
+  "name": "Workstation Office Desk/table",
+  "id": "575a96e6-fc97-4b03-a4ee-90ceb5e59282",
+  "faces": 4783,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   2.4,
+   1.8,
+   1.1546
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/8c2584c6e99c403697d4080ae1faebd4/files/thumbnail_c6b8c996-959a-4576-9b66-080032b0f17b.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/caeb91ca-9dd3-4747-bdc5-b40cdf3be9ed/",
+  "canDownload": true,
+  "author": "Wondie A."
+ },
+ "desk_09": {
+  "name": "Workstation Office Desk/table",
+  "id": "577caf26-d5c6-4b7f-adb0-3ffd1e32cb08",
+  "faces": 4693,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   1.359,
+   1.6,
+   1.0279
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/84961f1645174d7aad36b5bc16b0bcf6/files/thumbnail_e0ff27b8-56a4-4a23-a751-b8cec60cebc2.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/8e04ad5d-bdb1-415d-80ba-053c7f86eed2/",
+  "canDownload": true,
+  "author": "Wondie A."
+ },
+ "desk_10": {
+  "name": "Workstation Office Desk/table",
+  "id": "75ea0774-4a79-4a2a-bfca-91fdec3478cf",
+  "faces": 3249,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   2.4,
+   1.6,
+   0.9996
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/b9b930f8bc8e4325bb9d8826d6f0a8bd/files/thumbnail_74eb7c46-6d92-434e-8456-ff7854402937.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/40b00792-de48-4261-812a-31e2e0e71722/",
+  "canDownload": true,
+  "author": "Wondie A."
+ },
+ "desk_11": {
+  "name": "Workstation Office Desk/table",
+  "id": "a111ae8e-b29b-434f-bcf1-1c783b97a14d",
+  "faces": 4777,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   2.4,
+   1.6005,
+   1.0279
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/179fc78f617840a0b415fa84d3f58a49/files/thumbnail_4f4a2a76-5605-4e66-8f73-8198cbb7be7f.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/52acd030-57a5-4643-8171-660bde0593a3/",
+  "canDownload": true,
+  "author": "Wondie A."
+ },
+ "desk_12": {
+  "name": "Workstation Office Desk/table",
+  "id": "2fd80bc6-4596-47ff-b10d-7066a4b0bf67",
+  "faces": 3273,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   1.2391,
+   1.6,
+   1.0328
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/568c0a2347e3436eb5558364dc0478f8/files/thumbnail_2146b2e2-1577-456f-8cf9-d8e82dcc2df0.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/6c83070b-9a9b-440d-9ff3-f491814fc7b5/",
+  "canDownload": true,
+  "author": "Wondie A."
+ },
+ "mach_01": {
+  "name": "Iron Pulley Wheel",
+  "id": "d0aa8496-75f5-40b5-a0ba-91bae8e28ef7",
+  "faces": 282182,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.5512,
+   0.1354,
+   0.5553
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/9c7e441ae9de40638bfbfd7c68ea9a9b/files/thumbnail_0d958b8e-acd4-45bc-a17b-a2fe1ee46b4f.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/f0e9684b-95fd-4926-93d7-fe435edc8389/",
+  "canDownload": true,
+  "author": "Guinter Ramos"
+ },
+ "mach_02": {
+  "name": "Photogrammetry Cast Iron Pulley Wheel",
+  "id": "55881a7d-2212-4ec5-9b11-4780a7aa3f83",
+  "faces": 288172,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.4653,
+   0.1634,
+   0.4651
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/4b763a155cfe404e81eff5eab658a52f/files/thumbnail_662c29fb-2aec-4329-a2b9-b742cdcfc597.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/d3bd0d4e-e955-4c77-9e5d-efbe88452e4c/",
+  "canDownload": true,
+  "author": "Guinter Ramos"
+ },
+ "mach_03": {
+  "name": "V pulley Big",
+  "id": "fb654486-1152-4504-b448-3d068f4c159e",
+  "faces": 989,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.2346,
+   0.2346,
+   0.0451
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/16a278b985ce4a8ba438b96170d5cff5/files/thumbnail_aa207557-25d4-48b2-a12c-cef2bdcf9003.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/91f03b41-f967-45c0-8c07-266a97b13447/",
+  "canDownload": true,
+  "author": "Gabriel Dobrachinski"
+ },
+ "mach_04": {
+  "name": "V Pulley 23cm 2belts",
+  "id": "e0fde828-88b0-47d3-8734-28920c8c2275",
+  "faces": 1181,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.2346,
+   0.2346,
+   0.0696
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/18591ffacc57438d99d67a90a0868b87/files/thumbnail_36e8efbe-b155-458a-bac4-7afb19efd289.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/332506f8-d4e4-4590-8efd-8bde7af7bcde/",
+  "canDownload": true,
+  "author": "Gabriel Dobrachinski"
+ },
+ "mach_05": {
+  "name": "Vbelt Pulley New",
+  "id": "09ca12b0-2c3c-41eb-9ce6-01398d0595d0",
+  "faces": 532,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.0746,
+   0.0746,
+   0.0421
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/d4f13a45f7d24571b489b6b22bb8715c/files/thumbnail_94b2c0f0-4922-42ce-a349-c7b86df8a26e.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/dfcc0eda-e46f-455a-9a5a-3db7da36c524/",
+  "canDownload": true,
+  "author": "Gabriel Dobrachinski"
+ },
+ "mach_06": {
+  "name": "Vbelt Pulley 7cm 2 belts New",
+  "id": "37a40dbc-bb1f-46f2-b3a2-a8062b5d2a2c",
+  "faces": 660,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.0746,
+   0.0746,
+   0.0666
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/8352aec4f0e7485e9aec93b24faed24f/files/thumbnail_f9c53ca2-1e57-49f3-9a14-5cf0cf6a8fd3.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/a3e82857-cfcc-49bf-9ae7-c1a8350f3789/",
+  "canDownload": true,
+  "author": "Gabriel Dobrachinski"
+ },
+ "mach_07": {
+  "name": "elevator",
+  "id": "afacb08d-eef0-4a0d-bd1d-b7cd92f3b509",
+  "faces": 4239,
+  "rig": true,
+  "anim": null,
+  "dims": [
+   2.2675,
+   2.4197,
+   2.2675
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/e53610363a014029a878e70b7fe48735/files/thumbnail_4b0e0547-748c-489a-8c9f-09ac543c6315.png.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/05ce868f-87ac-4791-bac0-b60c57dff61e/",
+  "canDownload": true,
+  "author": "Hung Ming Chan"
+ },
+ "mach_08": {
+  "name": "Elevator conveyor",
+  "id": "1f3ea811-cc4c-473b-badd-e42f67f3503a",
+  "faces": 529747,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   10.0677,
+   2.0582,
+   2.8199
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/fd02bd451b1e4b40891a6a724650ee71/files/thumbnail_d843d19f-6a29-4b61-acaf-817ee39d2128.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/7675dbd9-95c6-4be6-b95a-eb2592012bff/",
+  "canDownload": true,
+  "author": "Russo 3D"
+ },
+ "mach_09": {
+  "name": "Industrial elevator doors 3D Scanned",
+  "id": "9f9033b9-1627-4e79-aeda-6ade4249942e",
+  "faces": 28741,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   1.9429,
+   0.2383,
+   2.1237
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/02aa35d69e4540e5a8803a7bd7783367/files/thumbnail_db28ac1f-54d6-4119-b70a-d70e9fe0f74a.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/adfedb65-3dd2-41b6-914b-3f469c42feae/",
+  "canDownload": true,
+  "author": "Nobody "
+ },
+ "mach_10": {
+  "name": "Elevator Buttons",
+  "id": "b07557e6-cde7-44e8-b362-33108be9fb6c",
+  "faces": 13656,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.121,
+   0.4073,
+   0.0155
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/e5f07977bbd941eca4c07863ad155539/files/thumbnail_8eb5f207-f98b-4f68-9db6-2444c6f3d15b.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/f7e7dc6e-c1fe-45d1-b2a2-18ce2817dbb4/",
+  "canDownload": true,
+  "author": "Filippo Lottici"
+ },
+ "mach_11": {
+  "name": "Schindler PORT",
+  "id": "5a14d196-e248-4348-b8b5-23103d987941",
+  "faces": 2316,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.128,
+   0.2896,
+   0.0925
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/6efe37aa5ac6440698c0ee1811ce3eb6/files/thumbnail_fb339240-961d-45cd-b7f3-7b379c98677c.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/4c50fa03-f174-4a3c-b79e-b117ba6d6831/",
+  "canDownload": true,
+  "author": "GoldFish CG"
+ },
+ "mach_12": {
+  "name": "Industrial Gear Wheel",
+  "id": "e5475633-7c7a-411b-a746-8d6339248538",
+  "faces": 492626,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.8012,
+   0.2731,
+   0.8036
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/2e391790f748421fa105304475b0d8ab/files/thumbnail_5d9bf65b-98ef-40cf-abf6-1ad55350d63a.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/8e7b7739-d87c-4c5f-ad54-5d2e8e7b7aaa/",
+  "canDownload": true,
+  "author": "Guinter Ramos"
+ },
+ "mach_13": {
+  "name": "Steam Locomotive - Mikado 2-8-2",
+  "id": "c31745c3-9a84-49f2-8ca5-6e4fd9496b20",
+  "faces": 2388783,
+  "rig": true,
+  "anim": true,
+  "dims": [
+   -3.4096,
+   -28.738,
+   -5.0348
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/dbfed213b02944749dd53dd554a40806/files/thumbnail_7639f3c0-36fe-4a11-8d4c-9940b65f17d7.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/0a8b361a-ed50-4b2a-bbde-583601102fb8/",
+  "canDownload": true,
+  "author": "Rob Blair"
+ },
+ "mach_14": {
+  "name": "Robust heavy-duty cargo bike",
+  "id": "98fc8a6b-5c18-4b3d-8135-41697f3df2d1",
+  "faces": 598478,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   1.03,
+   2.4564,
+   1.1742
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/4ed6bd52b059411cba0a83fab7da61d7/files/thumbnail_97fe1256-20e4-4c00-a56a-8f5bfcb3d6e6.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/f258dd3a-ef2f-47f7-95f3-18d71af256d7/",
+  "canDownload": true,
+  "author": "Joachim Bornemann"
+ },
+ "mach_15": {
+  "name": "Electromechanical servo steering gear.",
+  "id": "cf3b5dc3-009b-4064-92c4-c6c9dc1fba96",
+  "faces": 40535,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   1.434,
+   1.2961,
+   0.9216
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/9a1068cffb9a40e4ae4b454a520bddf7/files/thumbnail_20d00cd3-3861-4579-ad1f-34707ecae203.png.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/10949336-5f45-4257-bd63-f1bb71012641/",
+  "canDownload": true,
+  "author": "Joachim Bornemann"
+ },
+ "mach_16": {
+  "name": "Vintage Bicycle",
+  "id": "32783d96-735c-4365-9bf4-818b9fc39727",
+  "faces": 137203,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.5726,
+   1.8679,
+   1.0805
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/ad1542d42e1d48768443e2e98965f60a/files/thumbnail_b652b9fd-fe90-4365-82c1-84ed019bfe79.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/f42f9a45-d0c9-42b3-bb6d-ae0ab53a147e/",
+  "canDownload": true,
+  "author": "Theo M\u00fcller"
+ },
+ "plane_01": {
+  "name": "Switch Box INS-0116",
+  "id": "974b8ce8-8efe-4185-977f-d59b59aba853",
+  "faces": 251744,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.1615,
+   0.1615,
+   0.1075
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/faac64f265584006897952756999639d/files/thumbnail_fb2c372b-c2d0-4033-a083-f0cd27728c36.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/6596d334-f27f-49e8-98ea-64072b0044f2/",
+  "canDownload": true,
+  "author": "Free poly"
+ },
+ "plane_02": {
+  "name": "Lowpoly Girl Standing",
+  "id": "568f4ce0-9dc3-4604-80ba-8c16656de662",
+  "faces": 2998,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.5193,
+   0.284,
+   1.531
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/05b51a679bc641d3a50b0930291ffd1c/files/thumbnail_cc982f1c-9852-46d3-bafb-8a2206c7e994.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/d28e9e01-676c-47b7-9740-62a0eece99c6/",
+  "canDownload": true,
+  "author": "Hyperreality Lowpoly "
+ },
+ "esb_01": {
+  "name": "Ottoman Helmet",
+  "id": "0da77b5c-6609-4c40-bba4-4e02d622dc4b",
+  "faces": 19408,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.2129,
+   0.2508,
+   0.343
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/062f17e31bd3414e872cbcadc7d4b385/files/thumbnail_bd250d9d-528a-4d4d-a725-b222ceada3d0.png.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/147da7dd-07ca-417b-95fa-0c08579ea69f/",
+  "canDownload": true,
+  "author": "14DENDIK "
+ },
+ "esb_02": {
+  "name": "Krysto Pompei Table Lamp",
+  "id": "0299c70d-3a1f-41e0-87f7-0b91feeeab06",
+  "faces": 16434,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.4384,
+   0.4442,
+   0.4466
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/5113b32788db4377a1094f68cf57811f/files/thumbnail_ef9e2faa-990d-4d25-b027-fefe2fb53e3f.png.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/a92b3417-fa5d-4682-b4b6-cb2ca76ebc7c/",
+  "canDownload": true,
+  "author": "Duy Ngo"
+ },
+ "esb_03": {
+  "name": "Sword",
+  "id": "c7813f41-e345-41a9-bde9-90ce9ebdb863",
+  "faces": 530,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   0.14,
+   1.2817,
+   0.0682
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/5367156ce20f45c885e44b1b51fb2d85/files/thumbnail_0cee4c90-0385-4a9c-9158-f389c362df91.png.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/95be6c53-7811-4539-8b78-617e4b65e06b/",
+  "canDownload": true,
+  "author": "Josue Morales"
+ },
+ "esb_04": {
+  "name": "The emperor's crown",
+  "id": "5f391a3b-d55c-4dbf-824b-234669d51dc0",
+  "faces": 281084,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.2733,
+   0.2733,
+   0.2531
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/f76825ba28b5469a95ac914cf4a7886c/files/thumbnail_5e9d5bf3-d3da-426c-a09f-860bf3446b82.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/babab863-2a79-46c8-9860-f0a9680e4b7d/",
+  "canDownload": true,
+  "author": "Joachim Bornemann"
+ },
+ "esb_05": {
+  "name": "Orb - Reichsapfel",
+  "id": "371cbd92-06e8-4f35-af47-b42a19720451",
+  "faces": 224493,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.1644,
+   0.139,
+   0.2691
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/846de273761c450f8bf47b85f8f70cb7/files/thumbnail_67b1e63e-c1ad-46fe-aa35-140ad68a8f71.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/cd3d2105-83fa-482c-8222-3ba642d6131c/",
+  "canDownload": true,
+  "author": "Joachim Bornemann"
+ },
+ "esb_06": {
+  "name": "Lance & painting - Emperor Maximilian I",
+  "id": "146e2786-0d94-40a7-9935-e525fe86202c",
+  "faces": 6339,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   0.4566,
+   5.4876,
+   1.6185
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/505cefc6341f4a2e9d68c03d4b322c16/files/thumbnail_ec496ac5-4632-4cb0-857a-9df7a0c0bbc2.png.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/1aa594a7-45d1-4dc3-9621-11714795285e/",
+  "canDownload": true,
+  "author": "Joachim Bornemann"
+ },
+ "esb_07": {
+  "name": "Modern Commercial Skyscraper",
+  "id": "ce9c7ef6-e314-4708-a70e-fe62cb46cdae",
+  "faces": 195306,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   61.6341,
+   61.6341,
+   258.1058
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/b20a15d4dd4543e192931012055b2e8a/files/thumbnail_e4db8ca7-e7c8-442a-a819-8b2d1d854d91.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/043b32aa-174f-4a4f-9015-4d31b474c830/",
+  "canDownload": true,
+  "author": "Vox Quintinious"
+ },
+ "esb_08": {
+  "name": "Modern Glass Commercial Skyscraper",
+  "id": "b5ae38a1-b084-4cef-bc73-ee7f5c2a5328",
+  "faces": 838819,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   120.0896,
+   61.4104,
+   332.3139
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/b35eb361242640a98f4abaa4c56ca638/files/thumbnail_fba14963-1d58-4ea9-be92-26912755b9ce.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/739968ca-0207-484f-afb6-189ee3ad8fe6/",
+  "canDownload": true,
+  "author": "Vox Quintinious"
+ },
+ "esb_09": {
+  "name": "Urban Pulse Tower",
+  "id": "8dd6c40e-f7ed-4ba4-9d20-c61995886c2a",
+  "faces": 50732,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   49.6043,
+   37.478,
+   60.6
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/cf4883e91cbf4ee99831e390ac7a6c28/files/thumbnail_b348d143-bd23-4ab3-aceb-842db9a592c4.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/cf585362-aaf7-4fb6-8235-8324e6047479/",
+  "canDownload": true,
+  "author": "Abbos Mirzayev"
+ },
+ "esb_10": {
+  "name": "Skyline Vista Tower",
+  "id": "d2c0c0e3-5d8b-4ad6-befb-367c359cebe5",
+  "faces": 50332,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   49.6043,
+   37.478,
+   60.8
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/ff2c8a98a0de4187ad16871fc227a71c/files/thumbnail_e6662db1-5088-4880-a3f5-09d5903dfec8.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/da1ca9a0-7207-4cd5-ad39-2d90fcb3486b/",
+  "canDownload": true,
+  "author": "Abbos Mirzayev"
+ },
+ "esb_11": {
+  "name": "Horizon Glow Tower",
+  "id": "c06cd166-3b1b-456a-8b92-c1ca6a2ce227",
+  "faces": 97596,
+  "rig": false,
+  "anim": null,
+  "dims": [
+   49.6043,
+   37.478,
+   60.8
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/b9db05040ed64e368b64a049b0a410bc/files/thumbnail_df29390d-406d-4f01-a31b-e375d20db2ab.png.512x512_q85_crop-%2C.png",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/a7001c09-b152-4b25-85bc-2968970d0cfc/",
+  "canDownload": true,
+  "author": "Abbos Mirzayev"
+ },
+ "esb_12": {
+  "name": "Office Building",
+  "id": "974f8c7a-e994-4e1e-a7b6-14437098a5a3",
+  "faces": 27643,
+  "rig": false,
+  "anim": false,
+  "dims": [
+   90.0,
+   60.0,
+   195.6001
+  ],
+  "thumb": "https://public.blenderkit.com/thumbnails/assets/1fa12b17c77e4ad899ccb5428776eccd/files/thumbnail_9d951975-1adf-405b-9955-419a4df98b14.jpg.512x512_q85_crop-%2C.jpg",
+  "blend": "https://www.blenderkit.com/api/v1/downloads/68683fe5-9977-402a-9d1e-8717e1b01289/",
+  "canDownload": true,
+  "author": "Abraham Ballesteros"
+ }
+}

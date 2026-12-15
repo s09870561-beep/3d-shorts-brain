@@ -1,0 +1,170 @@
+IMPACT = [147, 141, 144, 150, 153]                           # hero SLAB_0 smashes down on "jagged ROCKS" (f145-153)
+PRY = [196, 202, 208, 214, 220]                              # "pry away every loose slab" f203-242 (locked beat timing)
+def jolt(f0, amp, seed=0):
+    """sharp damped VERTICAL impact jolt (camera pitch), full amplitude on the touchdown frame."""
+    for i in range(16):
+        d = amp * math.exp(-i / 3.0) * math.cos(i * 1.45)
+        a, b = SHAKE.get(f0 + i, (0.0, 0.0)); SHAKE[f0 + i] = (a + d, b + 0.12 * d * math.sin(i * 2.1 + seed))
+LANDED = {}
+for k, sl in enumerate(slabs):
+    lo, hi = inst_world_box(sl)
+    zs = [ceiling_z(x, y) for x in (lo.x + 0.05, (lo.x + hi.x) / 2, hi.x - 0.05) for y in (lo.y + 0.05, (lo.y + hi.y) / 2, hi.y - 0.05)]
+    zs = [z for z in zs if z is not None and z < 3.15]            # ignore rays that escape up a crack
+    cz = max(zs) if zs else hi.z
+    sl.location.z += (cz + 0.04) - hi.z                        # top tucked 4 cm INTO the ceiling: flush, nothing hovering
+    bpy.context.view_layer.update(); lo, hi = inst_world_box(sl)
+    base = sl.location.copy(); rot0 = Euler(sl.rotation_euler); th = hi.z - lo.z
+    fall_h = (lo.z + hi.z) / 2 - th / 2 - 0.005 - 0.03
+    nf = max(8, int(math.ceil(math.sqrt(2 * fall_h / 9.81) * 30)))
+    fi = IMPACT[k]; fd = fi - nf
+    log(f"boulder {k}: ceiling {cz:.2f} top {hi.z:.2f} thick {th:.2f} fall {fall_h:.2f} m release f{fd} impact f{fi}")
+    Kvec(sl, "location", 1, base); Kvec(sl, "rotation_euler", 1, rot0)
+    r = random.Random(40 + k)
+    for f in range(95, fd - 3, 3):                              # loosening tremble after the ceiling cracks
+        Kvec(sl, "location", f, base + Vector((r.uniform(-1, 1) * 0.005, r.uniform(-1, 1) * 0.005, -0.003 * (f - 95) / max(1, fd - 95))), interp="LINEAR")
+    Kvec(sl, "location", fd - 3, base + Vector((0, 0, -0.004)), interp="LINEAR"); Kvec(sl, "rotation_euler", fd - 3, rot0, interp="LINEAR")
+    tilt = Vector((r.uniform(-0.05, 0.05), r.uniform(-0.05, 0.05), 0))
+    Kvec(sl, "location", fd, base + Vector((0, 0, -0.03)), interp="LINEAR"); Kvec(sl, "rotation_euler", fd, Vector(rot0) + tilt, interp="LINEAR")  # 3-frame tension drop
+    drift = Vector((r.uniform(-0.12, 0.12), r.uniform(-0.08, 0.08), 0)) * (0.3 if k == 0 else 1.0)
+    spin = Vector((r.uniform(-0.35, 0.35), r.uniform(-0.4, 0.4), r.uniform(-0.25, 0.25)))
+    for i in range(1, nf + 1):                                  # free fall, real 9.81 m/s^2
+        t = i / 30.0; dz = min(0.5 * 9.81 * t * t, fall_h)
+        Kvec(sl, "location", fd + i, base + Vector((0, 0, -0.03 - dz)) + drift * (i / nf), interp="LINEAR")
+        Kvec(sl, "rotation_euler", fd + i, Vector(rot0) + tilt + spin * (i / nf), interp="LINEAR")
+    landed = base + Vector((0, 0, -0.03 - fall_h)) + drift; LANDED[k] = (landed, fi)
+    rest_rot = Vector((rot0.x * 0.3, rot0.y * 0.3, rot0.z)) + Vector((0, 0, spin.z))
+    Kvec(sl, "location", fi + 2, landed + Vector((0, 0, 0.02)), interp="BEZIER"); Kvec(sl, "rotation_euler", fi + 2, rest_rot)
+    Kvec(sl, "location", fi + 5, landed); Kvec(sl, "location", PRY[k], landed)
+    cx, cy = (lo.x + hi.x) / 2 + drift.x, (lo.y + hi.y) / 2 + drift.y
+    puff(fi, Vector((cx, cy, 0.2)), 0.7, 2.4 if k == 0 else 2.0, 30)
+    puff(fd, Vector(((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, hi.z - 0.15)), 0.3, 1.1, 18)      # ceiling dust as it breaks free
+    jolt(fi, 1.5 if k == 0 else 0.45, seed=k)
+    # pry away: tip up, slide out toward the mouth, shrink away (rubble cleared)
+    Kvec(sl, "rotation_euler", PRY[k], rest_rot)
+    Kvec(sl, "location", PRY[k] + 4, landed + Vector((-0.1, 0, 0.08)))
+    Kvec(sl, "rotation_euler", PRY[k] + 4, rest_rot + Vector((0.35, 0, 0)))
+    Kvec(sl, "location", PRY[k] + 13, Vector((-3.2, landed.y * 0.5 + 0.6, 0.05)), easing="EASE_IN")
+    Kvec(sl, "scale", PRY[k] + 6, tuple(sl.scale)); Kvec(sl, "scale", PRY[k] + 13, (0.001,) * 3)
+    vis(sl, [(1, PRY[k] + 13)])
+# hero touchdown: fast RADIAL dust burst + 12 bouncing angular rock splinters across the floor
+hero_land, hero_f = LANDED.get(0, (Vector((-0.3, 0.95, 0.3)), 147))
+for j in range(6):
+    a_ = j / 6 * 2 * math.pi + 0.4; dv = Vector((math.cos(a_), math.sin(a_) * 0.55, 0))
+    p0 = Vector((hero_land.x, hero_land.y, 0.18)) + dv * 0.3
+    pf = puff(hero_f, p0, 0.45, 1.5, 24, peak=0.9)
+    Kvec(pf, "location", hero_f + 24, p0 + dv * 1.0 + Vector((0, 0, 0.22)), easing="EASE_OUT")
+SPL = sorted([c for c in bpy.data.collections if c.name.startswith("ASTP_namaqualand")], key=lambda c: c.name)
+rs_ = random.Random(77)
+for j in range(12 if SPL else 0):
+    src_k = 0 if j < 8 else (1 if j < 10 else 2)
+    pl, f0 = LANDED.get(src_k, (hero_land, hero_f))
+    c_ = SPL[j % len(SPL)]; sz_ = Vector(c_.get("size", (0.2, 0.2, 0.2))); size = rs_.uniform(0.07, 0.13); s_ = size / max(sz_)
+    e = C.empty(f"FXA_Splinter_{j:02d}", FXC, (0, 0, 0), size=0.05); e.instance_type = "COLLECTION"; e.instance_collection = c_
+    e.scale = (s_,) * 3
+    a_ = rs_.uniform(0, 2 * math.pi); sp_ = rs_.uniform(1.3, 2.8)
+    p = Vector((pl.x, pl.y, 0.25)) + Vector((math.cos(a_), math.sin(a_), 0)) * 0.25
+    v = Vector((math.cos(a_) * sp_, math.sin(a_) * sp_ * 0.7, rs_.uniform(1.2, 2.6)))
+    w_ = Vector((rs_.uniform(-14, 14), rs_.uniform(-14, 14), rs_.uniform(-9, 9))); rot = Vector((rs_.uniform(0, 6), rs_.uniform(0, 6), rs_.uniform(0, 6)))
+    rz = size * 0.32; bounces = 0
+    for i in range(0, 34):
+        Kvec(e, "location", f0 + i, p, interp="LINEAR"); Kvec(e, "rotation_euler", f0 + i, rot, interp="LINEAR")
+        dt = 1 / 30.0; v.z -= 9.81 * dt; p = p + v * dt; rot = rot + w_ * dt
+        if p.z < rz:
+            p.z = rz; bounces += 1
+            if bounces <= 2 and abs(v.z) > 0.6: v = Vector((v.x * 0.6, v.y * 0.6, -v.z * 0.33)); w_ *= 0.5
+            else: v = Vector((v.x * 0.7, v.y * 0.7, 0.0)); w_ *= 0.6
+        xr = S.floor_extent(min(max(p.y, 0.2), 3.3))
+        if xr and not (xr[0] + 0.05 < p.x < xr[1] - 0.05): v.x = -v.x * 0.5; p.x = min(max(p.x, xr[0] + 0.05), xr[1] - 0.05)
+        if p.y < 0.15 or p.y > 3.2: v.y = -v.y * 0.5; p.y = min(max(p.y, 0.15), 3.2)
+    Kvec(e, "scale", 182, (s_,) * 3); Kvec(e, "scale", 189, (0.001,) * 3)       # swept away before the locked S03 beat
+    vis(e, [(f0, 189)])
+# S02 "freezing air CRACKS the ceiling": jagged branching cracks rip across the roof + the cut face, frost-lined edges
+crk_core = reveal_mat("M_FXA_CrackCore", (0.030, 0.021, 0.014), rough=0.95)
+crk_frost = reveal_mat("M_FXA_CrackFrost", (0.66, 0.86, 0.95), emit=0.9, alpha=0.95, rough=0.4)
+def jag(p0, d0, length, step, rnd, amp, plane="xz"):
+    pts = [Vector(p0)]; d = Vector(d0).normalized(); n_ = int(length / step)
+    for i in range(n_):
+        ang = rnd.uniform(-amp, amp)
+        if plane == "xz": d = (Matrix.Rotation(ang, 3, "Y") @ d).normalized()
+        else: d = (Matrix.Rotation(ang, 3, "Z") @ d).normalized()
+        pts.append(pts[-1] + d * step * rnd.uniform(0.7, 1.3))
+    return pts
+def cut_face_top(x):
+    ok, loc, nrm, idx = rock0.ray_cast(Vector((x, 0.004, 1.4)), Vector((0, 0, 1)), distance=4.0)
+    return loc.z if ok else None
+CRACKS = []
+rc = random.Random(91)
+for ci, (x0, f0) in enumerate(((-1.25, 91), (-0.25, 93), (0.85, 92))):
+    zt = cut_face_top(x0)
+    if zt is None: continue
+    main = jag((x0, -0.014, zt - 0.02), (rc.uniform(-0.3, 0.3), 0, 1), 1.9, 0.09, rc, 0.55)
+    CRACKS.append((main, f0, 12, 0.034))
+    for bi in range(2):
+        st = main[rc.randint(4, len(main) - 6)]
+        br = jag(st, (rc.choice((-1, 1)) * rc.uniform(0.6, 1.0), 0, rc.uniform(0.4, 0.9)), rc.uniform(0.5, 0.9), 0.07, rc, 0.6)
+        CRACKS.append((br, f0 + 5 + 2 * bi, 9, 0.022))
+for ci, (p0, d0, f0) in enumerate((((-1.9, 0.25), (1.0, 0.55), 94), ((1.5, 0.3), (-0.7, 1.0), 96), ((-0.4, 0.2), (0.15, 1.0), 95))):
+    raw = jag((p0[0], p0[1], 0), (d0[0], d0[1], 0), 2.6, 0.1, rc, 0.5, plane="xy")
+    pts = []
+    for q in raw:
+        cz_ = ceiling_z(q.x, q.y)
+        if cz_ is None or cz_ > 3.15: break
+        pts.append(Vector((q.x, q.y, cz_ - 0.012)))
+    if len(pts) > 4: CRACKS.append((pts, f0, 14, 0.04))
+for ci, (pts, f0, dur, w) in enumerate(CRACKS):
+    plane = (0, -1, 0) if abs(pts[0].y) < 0.05 else (0, 0, -1)
+    nn = len(pts); hw = [w * (1 - 0.75 * i / max(1, nn - 1)) for i in range(nn)]
+    off = Vector(plane) * 0.004
+    fr = strip_mesh(f"FXA_CrackFrost_{ci:02d}", [p - off for p in pts], [h * 2.3 for h in hw], crk_frost, plane)
+    co = strip_mesh(f"FXA_CrackCore_{ci:02d}", [p + off for p in pts], hw, crk_core, plane)
+    for o_, lag in ((co, 0), (fr, 2)):
+        K(o_, '["head"]', f0 + lag, 0.0, interp="LINEAR"); K(o_, '["head"]', f0 + lag + dur, 1.02, easing="EASE_OUT")
+        K(o_, '["fade"]', 176, 1.0); K(o_, '["fade"]', 188, 0.0)
+        vis(o_, [(f0 + lag, 188)])
+# gravel + dust trickling from the fresh cracks in warning (f100-f126)
+peb_m = bpy.data.materials["M_Limestone"]; npb = 0
+for si, (x, y) in enumerate(((-0.95, 0.75), (0.15, 0.65), (0.75, 1.45))):
+    cz_ = ceiling_z(x, y) or 2.7
+    puff(101 + 4 * si, (x, y, cz_ - 0.1), 0.18, 0.7, 20)
+    rp = random.Random(300 + si)
+    for j in range(8):
+        bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=1, radius=rp.uniform(0.010, 0.019))
+        for v_ in bm.verts: v_.co *= rp.uniform(0.7, 1.25)
+        pb = mesh_obj(f"FXA_Gravel_{npb:02d}", bm, peb_m); npb += 1; pb.visible_shadow = False
+        f0 = 100 + 3 * j + si; p0 = Vector((x + rp.uniform(-0.05, 0.05), y + rp.uniform(-0.05, 0.05), cz_ - 0.02))
+        nf_ = int(math.sqrt(2 * (p0.z - 0.02) / 9.81) * 30)
+        for i in range(nf_ + 1):
+            t = i / 30.0; Kvec(pb, "location", f0 + i, (p0.x, p0.y, max(0.02, p0.z - 0.5 * 9.81 * t * t)), interp="LINEAR")
+        vis(pb, [(f0, f0 + nf_ + 3)])
+# S02 "FREEZING AIR": a curling tongue of icy pale-cyan frost vapour blasts in through the mouth and up along the ceiling
+tongue_pts = [Vector(p) for p in ((-5.4, 1.05, 1.15), (-4.3, 1.12, 1.35), (-3.3, 1.2, 1.6), (-2.5, 1.18, 2.0), (-1.6, 1.08, 2.35),
+                                    (-0.6, 1.0, 2.5), (0.4, 1.05, 2.5), (1.15, 1.2, 2.35), (1.45, 1.4, 2.05), (1.25, 1.6, 1.8))]
+fine = []
+for a, b in zip(tongue_pts, tongue_pts[1:]):
+    for i in range(6): fine.append(a.lerp(b, i / 6))
+fine.append(tongue_pts[-1])
+tm_ = reveal_mat("M_FXA_FrostTongue", (0.72, 0.92, 1.0), emit=1.5, alpha=0.82, blended=True, rough=0.6, noise_scale=2.2)
+bm = bmesh.new(); uvl = bm.loops.layers.uv.new("UVMap"); rings = []; segs = 10
+Ltot = sum((b - a).length for a, b in zip(fine, fine[1:])); acc = 0.0
+for i, p in enumerate(fine):
+    if i: acc += (p - fine[i - 1]).length
+    u = acc / Ltot; t = (fine[min(i + 1, len(fine) - 1)] - fine[max(i - 1, 0)]).normalized()
+    n1 = t.cross(Vector((0, 0, 1))).normalized(); n2 = t.cross(n1).normalized()
+    r = 0.07 + 0.24 * math.sin(math.pi * min(1.0, u * 1.15)) ** 0.8 + 0.03 * math.sin(u * 23)
+    rings.append(([bm.verts.new(p + (n1 * math.cos(2 * math.pi * k / segs) + n2 * math.sin(2 * math.pi * k / segs) * 0.75) * r) for k in range(segs)], u))
+for (r0, u0), (r1, u1) in zip(rings, rings[1:]):
+    for k in range(segs):
+        f = bm.faces.new((r0[k], r1[k], r1[(k + 1) % segs], r0[(k + 1) % segs]))
+        for lp, uv in zip(f.loops, ((u0, k / segs), (u1, k / segs), (u1, (k + 1) / segs), (u0, (k + 1) / segs))): lp[uvl].uv = uv
+tongue = mesh_obj("FXA_FrostTongue", bm, tm_); tongue.visible_shadow = False
+for p_ in tongue.data.polygons: p_.use_smooth = True
+tongue["head"] = 0.0; tongue["tail"] = 0.0; tongue["fade"] = 1.0
+K(tongue, '["head"]', 79, 0.0, interp="LINEAR"); K(tongue, '["head"]', 101, 1.03, easing="EASE_OUT")
+K(tongue, '["tail"]', 94, 0.0, easing="EASE_IN"); K(tongue, '["tail"]', 124, 1.0)
+TN = tm_.node_tree
+K(TN, 'nodes["REV_NOISE"].inputs["W"].default_value', 79, 0.0, interp="LINEAR"); K(TN, 'nodes["REV_NOISE"].inputs["W"].default_value', 124, 2.6, interp="LINEAR")
+vis(tongue, [(79, 124)])
+# crack opening (variant swap f95) + ceiling dust trickles + small tremor
+for x in (-1.35, -0.55, 0.25, 1.05):
+    puff(95, (x, 1.3, 2.7), 0.25, 0.9, 22)
+shake(95, 8, 0.30, seed=9)

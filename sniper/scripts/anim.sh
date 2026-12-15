@@ -1,0 +1,1 @@
+cd "/d/3d shorts/sniper"; /d/blender/blender-5.2.4-windows-x64/blender.exe -b sniper_v2_base.blend --python-exit-code 3 --python scripts/v2_anim.py 2>&1 | grep -E "MIDFX|stretch|ANIM|Error|rror:|line [0-9]+"

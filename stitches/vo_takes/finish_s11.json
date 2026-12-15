@@ -1,0 +1,56 @@
+{
+ "source": "natural/stitches_s11.mp3",
+ "source_sha256": "09879644d8c05c53bf7a92518ebf2d7900c797a7036a7a44246ee1f49720fa95",
+ "N": 784,
+ "duration_s": 26.133333333333333,
+ "speech_end_s": 25.896,
+ "lead_trim_s": 0,
+ "removed_silence_s": 0.595,
+ "pauses": [
+  [
+   "back open.",
+   0.34,
+   0.3
+  ],
+  [
+   "healed.",
+   0.42,
+   0.26
+  ],
+  [
+   "edges shut.",
+   0.43,
+   0.34
+  ],
+  [
+   "collagen.",
+   0.36,
+   0.24
+  ],
+  [
+   "strength.",
+   0.44,
+   0.38
+  ],
+  [
+   "vitamin C.",
+   0.41,
+   0.32
+  ],
+  [
+   "open again.",
+   0.44,
+   "kept"
+  ],
+  [
+   "The fix?",
+   0.37,
+   0.34
+  ]
+ ],
+ "worst_join_db": -96.9,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.9,
+ "limiter_max_db": -6.17
+}

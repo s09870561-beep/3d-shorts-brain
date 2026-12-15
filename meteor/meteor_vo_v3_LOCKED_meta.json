@@ -1,0 +1,11 @@
+{
+ "source": "VO_LISTEN\\natural_speed\\S_x107.wav",
+ "derived_from": "meteor_vo_LOCKED.wav (v1 lock, unchanged); replaces v2 (1.15x, judged too fast)",
+ "process": "vo_takes/tighten.py: punctuation pauses cut to 0.15/0.07/0.26 s (sentence/comma/drama), STRETCH=hybrid VARI=1.02 (varispeed +0.34 st) x atempo = 1.07 total, re-mastered",
+ "N": 1143,
+ "duration_s": 38.1,
+ "speech_end_s": 37.84,
+ "I": -15.5,
+ "TP": -1.7,
+ "LRA": 1.3
+}

@@ -1,0 +1,188 @@
+BlenderMCP addon registered
+ℹ️  blendkit: Verbose is enabled [13:35:04.378, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [13:35:04.382, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [13:35:04.385, client_lib.py:163]
+Created history step 8e349713-0d7c-4a52-a3a4-43621ac0edcd
+ℹ️  blendkit: Created new search history step [13:35:04.790, search.py:2746]
+ℹ️  blendkit: No temporarily enabled addons to clean up [13:35:04.792, download.py:440]
+00:01.296  blend            | Read blend: "D:\3d shorts\sniper\sniper_v2_FINAL_LOCK.blend"
+HG_INFO:	[0m Activating HumGen, version (4, 0, 39)
+ℹ️  blendkit: No temporarily enabled addons to clean up [13:35:05.684, download.py:440]
+00:19.937  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1101_part.png'
+HG_INFO:	[0m Activating HumGen, version (4, 0, 39)
+FRAME 1101 16.5
+00:33.859  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1102_part.png'
+FRAME 1102 13.9
+00:49.218  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1103_part.png'
+FRAME 1103 15.0
+01:01.828  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1104_part.png'
+FRAME 1104 12.7
+01:19.375  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1105_part.png'
+FRAME 1105 17.2
+01:35.156  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1106_part.png'
+FRAME 1106 15.7
+01:53.671  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1107_part.png'
+FRAME 1107 18.4
+02:10.734  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1108_part.png'
+FRAME 1108 17.2
+02:32.921  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1109_part.png'
+FRAME 1109 21.8
+02:53.875  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1110_part.png'
+FRAME 1110 20.9
+03:14.156  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1111_part.png'
+FRAME 1111 20.1
+03:34.812  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1112_part.png'
+FRAME 1112 20.6
+03:55.968  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1113_part.png'
+FRAME 1113 21.1
+04:17.078  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1114_part.png'
+FRAME 1114 20.9
+04:38.562  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1115_part.png'
+FRAME 1115 21.4
+05:00.265  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1116_part.png'
+FRAME 1116 21.6
+05:21.125  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1117_part.png'
+FRAME 1117 20.7
+05:39.734  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1118_part.png'
+FRAME 1118 18.5
+06:00.390  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1119_part.png'
+FRAME 1119 20.6
+06:18.937  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1120_part.png'
+FRAME 1120 18.5
+06:40.109  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1121_part.png'
+FRAME 1121 21.1
+06:59.140  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1122_part.png'
+FRAME 1122 19.0
+07:17.578  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1123_part.png'
+FRAME 1123 18.4
+07:34.531  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1124_part.png'
+FRAME 1124 16.9
+07:48.921  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1125_part.png'
+FRAME 1125 14.4
+08:03.296  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1126_part.png'
+FRAME 1126 14.3
+08:17.343  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1127_part.png'
+FRAME 1127 14.0
+08:32.265  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1128_part.png'
+FRAME 1128 14.9
+08:48.640  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1129_part.png'
+FRAME 1129 16.4
+09:05.000  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1130_part.png'
+FRAME 1130 16.3
+09:19.578  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1131_part.png'
+FRAME 1131 14.6
+09:36.703  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1132_part.png'
+FRAME 1132 17.1
+09:51.765  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1133_part.png'
+FRAME 1133 15.0
+10:10.765  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1134_part.png'
+FRAME 1134 19.0
+10:24.531  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1135_part.png'
+FRAME 1135 13.8
+10:43.093  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1136_part.png'
+FRAME 1136 18.5
+10:56.781  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1137_part.png'
+FRAME 1137 13.7
+11:12.578  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1138_part.png'
+FRAME 1138 15.8
+11:26.328  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1139_part.png'
+FRAME 1139 13.7
+11:42.187  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1140_part.png'
+FRAME 1140 15.8
+12:00.453  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1141_part.png'
+FRAME 1141 18.3
+12:17.156  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1142_part.png'
+FRAME 1142 16.6
+12:31.328  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1143_part.png'
+FRAME 1143 14.1
+12:45.328  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1144_part.png'
+FRAME 1144 14.0
+13:04.000  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1145_part.png'
+FRAME 1145 18.6
+13:17.812  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1146_part.png'
+FRAME 1146 13.8
+13:32.406  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1147_part.png'
+FRAME 1147 14.5
+13:45.078  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1148_part.png'
+FRAME 1148 12.6
+13:58.765  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1149_part.png'
+FRAME 1149 13.7
+14:13.359  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1150_part.png'
+FRAME 1150 14.6
+14:26.140  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1151_part.png'
+FRAME 1151 12.8
+14:39.468  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1152_part.png'
+FRAME 1152 13.3
+14:55.359  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1153_part.png'
+FRAME 1153 15.8
+15:08.078  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1154_part.png'
+FRAME 1154 12.7
+15:20.234  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1155_part.png'
+FRAME 1155 12.2
+15:38.671  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1156_part.png'
+FRAME 1156 18.4
+16:04.703  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1157_part.png'
+FRAME 1157 26.0
+16:29.093  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1158_part.png'
+FRAME 1158 24.4
+16:56.265  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1159_part.png'
+FRAME 1159 27.2
+17:27.390  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1160_part.png'
+FRAME 1160 31.1
+17:55.250  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1161_part.png'
+FRAME 1161 27.8
+18:24.359  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1162_part.png'
+FRAME 1162 29.1
+18:53.125  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1163_part.png'
+FRAME 1163 28.8
+19:24.015  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1164_part.png'
+FRAME 1164 30.9
+19:54.546  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1165_part.png'
+FRAME 1165 30.5
+20:33.390  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1166_part.png'
+FRAME 1166 39.0
+21:13.656  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1167_part.png'
+FRAME 1167 39.8
+21:48.703  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1168_part.png'
+FRAME 1168 35.1
+22:20.312  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1169_part.png'
+FRAME 1169 32.0
+22:53.812  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1170_part.png'
+FRAME 1170 32.9
+23:26.703  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1171_part.png'
+FRAME 1171 32.8
+23:58.343  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1172_part.png'
+FRAME 1172 31.6
+24:27.687  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1173_part.png'
+FRAME 1173 29.3
+24:57.765  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1174_part.png'
+FRAME 1174 30.1
+25:29.203  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1175_part.png'
+FRAME 1175 31.4
+26:01.250  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1176_part.png'
+FRAME 1176 32.0
+26:31.203  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1177_part.png'
+FRAME 1177 29.9
+26:58.265  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1178_part.png'
+FRAME 1178 27.0
+27:26.390  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1179_part.png'
+FRAME 1179 28.1
+27:53.546  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1180_part.png'
+FRAME 1180 27.1
+28:22.921  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1181_part.png'
+FRAME 1181 29.4
+28:49.468  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1182_part.png'
+FRAME 1182 26.5
+29:19.843  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1183_part.png'
+FRAME 1183 30.4
+29:47.968  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1184_part.png'
+FRAME 1184 28.1
+30:16.750  render           | Saved: 'D:\3d shorts\sniper\final_frames\f_1185_part.png'
+FRAME 1185 28.8
+DONE 85
+BlenderMCP addon unregistered
+ℹ️  blendkit: Unregistering Blendkit add-on [14:05:20.356, __init__.py:3089]
+ℹ️  blendkit: No temporarily enabled addons to clean up [14:05:20.360, download.py:440]
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit

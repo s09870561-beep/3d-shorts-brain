@@ -1,0 +1,15 @@
+{
+ "source": "D:/3d shorts/dragon/vo_takes/lawrence_v4_t1.mp3",
+ "source_sha256": "c6a70926a87e5883fc069a6ac0412b5645762dc0b5aa55303e257a7e273227fa",
+ "N": 1160,
+ "duration_s": 38.666666666666664,
+ "speech_end_s": 38.43,
+ "removed_silence_s": 0,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 2.2,
+ "gain_db": 12.7,
+ "limiter_max_gr_db": -5.49,
+ "edits": [],
+ "tempo": 1.0
+}

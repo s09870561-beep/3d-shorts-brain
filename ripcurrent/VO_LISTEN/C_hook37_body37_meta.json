@@ -1,0 +1,121 @@
+{
+ "source": "natural/spl_C.wav",
+ "source_sha256": "b70548114dbc7cb6b408ef3b21a4234c1e6afd658e404baf4fb92ce6cdec676e",
+ "N": 1116,
+ "duration_s": 37.2,
+ "speech_end_s": 36.952,
+ "lead_trim_s": 0,
+ "removed_silence_s": 2.708,
+ "pauses": [
+  [
+   "to swim.",
+   0.29,
+   0.22
+  ],
+  [
+   "sixty seconds.",
+   0.57,
+   0.3
+  ],
+  [
+   "calm one.",
+   0.36,
+   0.2
+  ],
+  [
+   "the trap.",
+   0.27,
+   "kept"
+  ],
+  [
+   "miss it.",
+   0.52,
+   0.28
+  ],
+  [
+   "the beach.",
+   0.33,
+   0.18
+  ],
+  [
+   "back out.",
+   0.39,
+   0.2
+  ],
+  [
+   "the exit.",
+   0.43,
+   0.34
+  ],
+  [
+   "Thirty seconds.",
+   0.4,
+   0.18
+  ],
+  [
+   "for shore.",
+   0.28,
+   0.18
+  ],
+  [
+   "go backwards.",
+   0.31,
+   "kept"
+  ],
+  [
+   "So stop.",
+   0.27,
+   0.22
+  ],
+  [
+   "pull you under.",
+   0.36,
+   0.22
+  ],
+  [
+   "swim sideways.",
+   0.37,
+   0.26
+  ],
+  [
+   "length wide.",
+   0.53,
+   0.32
+  ],
+  [
+   "got caught.",
+   0.41,
+   0.18
+  ],
+  [
+   "save them.",
+   0.38,
+   0.2
+  ],
+  [
+   "got trapped.",
+   0.46,
+   0.34
+  ],
+  [
+   "the sea.",
+   0.41,
+   0.36
+  ],
+  [
+   "Everyone lived.",
+   0.43,
+   0.34
+  ],
+  [
+   "calm again.",
+   0.28,
+   0.24
+  ]
+ ],
+ "worst_join_db": -96.4,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.9,
+ "limiter_max_db": -5.84
+}

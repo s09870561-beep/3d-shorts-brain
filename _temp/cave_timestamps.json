@@ -1,0 +1,2271 @@
+{
+ "audio": "D:\\3d shorts\\cave\\cave_vo.wav",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "tempo_ratio": 1.0,
+ "end_of_home_s": 66.22,
+ "end_of_home_frame": 1987,
+ "N": 1999,
+ "duration_s": 66.6333,
+ "speech_start_s": 0.0,
+ "word_count": 218,
+ "words": [
+  {
+   "i": 0,
+   "word": "If",
+   "start": 0.0,
+   "end": 0.18,
+   "frame_start": 1,
+   "frame_end": 6,
+   "prob": 0.813
+  },
+  {
+   "i": 1,
+   "word": "you",
+   "start": 0.18,
+   "end": 0.36,
+   "frame_start": 6,
+   "frame_end": 11,
+   "prob": 0.997
+  },
+  {
+   "i": 2,
+   "word": "duck",
+   "start": 0.36,
+   "end": 0.52,
+   "frame_start": 11,
+   "frame_end": 16,
+   "prob": 0.927
+  },
+  {
+   "i": 3,
+   "word": "into",
+   "start": 0.52,
+   "end": 0.8,
+   "frame_start": 16,
+   "frame_end": 25,
+   "prob": 0.986
+  },
+  {
+   "i": 4,
+   "word": "a",
+   "start": 0.8,
+   "end": 0.96,
+   "frame_start": 25,
+   "frame_end": 29,
+   "prob": 0.994
+  },
+  {
+   "i": 5,
+   "word": "cave",
+   "start": 0.96,
+   "end": 1.1,
+   "frame_start": 29,
+   "frame_end": 34,
+   "prob": 0.997
+  },
+  {
+   "i": 6,
+   "word": "to",
+   "start": 1.1,
+   "end": 1.3,
+   "frame_start": 34,
+   "frame_end": 40,
+   "prob": 0.993
+  },
+  {
+   "i": 7,
+   "word": "survive",
+   "start": 1.3,
+   "end": 1.62,
+   "frame_start": 40,
+   "frame_end": 49,
+   "prob": 0.996
+  },
+  {
+   "i": 8,
+   "word": "a",
+   "start": 1.62,
+   "end": 1.84,
+   "frame_start": 49,
+   "frame_end": 56,
+   "prob": 0.997
+  },
+  {
+   "i": 9,
+   "word": "blizzard,",
+   "start": 1.84,
+   "end": 2.26,
+   "frame_start": 56,
+   "frame_end": 68,
+   "prob": 0.997
+  },
+  {
+   "i": 10,
+   "word": "freezing",
+   "start": 2.64,
+   "end": 2.76,
+   "frame_start": 80,
+   "frame_end": 83,
+   "prob": 0.975
+  },
+  {
+   "i": 11,
+   "word": "air",
+   "start": 2.76,
+   "end": 3.0,
+   "frame_start": 83,
+   "frame_end": 91,
+   "prob": 0.995
+  },
+  {
+   "i": 12,
+   "word": "cracks",
+   "start": 3.0,
+   "end": 3.32,
+   "frame_start": 91,
+   "frame_end": 100,
+   "prob": 0.988
+  },
+  {
+   "i": 13,
+   "word": "the",
+   "start": 3.32,
+   "end": 3.56,
+   "frame_start": 100,
+   "frame_end": 107,
+   "prob": 0.998
+  },
+  {
+   "i": 14,
+   "word": "ceiling,",
+   "start": 3.56,
+   "end": 3.88,
+   "frame_start": 107,
+   "frame_end": 117,
+   "prob": 0.998
+  },
+  {
+   "i": 15,
+   "word": "dropping",
+   "start": 4.1,
+   "end": 4.42,
+   "frame_start": 124,
+   "frame_end": 133,
+   "prob": 0.994
+  },
+  {
+   "i": 16,
+   "word": "jagged",
+   "start": 4.42,
+   "end": 4.82,
+   "frame_start": 133,
+   "frame_end": 145,
+   "prob": 0.997
+  },
+  {
+   "i": 17,
+   "word": "rocks",
+   "start": 4.82,
+   "end": 5.08,
+   "frame_start": 145,
+   "frame_end": 153,
+   "prob": 0.385
+  },
+  {
+   "i": 18,
+   "word": "straight",
+   "start": 5.08,
+   "end": 5.4,
+   "frame_start": 153,
+   "frame_end": 163,
+   "prob": 0.991
+  },
+  {
+   "i": 19,
+   "word": "onto",
+   "start": 5.4,
+   "end": 5.68,
+   "frame_start": 163,
+   "frame_end": 171,
+   "prob": 0.919
+  },
+  {
+   "i": 20,
+   "word": "your",
+   "start": 5.68,
+   "end": 5.9,
+   "frame_start": 171,
+   "frame_end": 178,
+   "prob": 0.998
+  },
+  {
+   "i": 21,
+   "word": "head.",
+   "start": 5.9,
+   "end": 6.06,
+   "frame_start": 178,
+   "frame_end": 182,
+   "prob": 1.0
+  },
+  {
+   "i": 22,
+   "word": "So",
+   "start": 6.36,
+   "end": 6.5,
+   "frame_start": 191,
+   "frame_end": 196,
+   "prob": 0.972
+  },
+  {
+   "i": 23,
+   "word": "you",
+   "start": 6.5,
+   "end": 6.74,
+   "frame_start": 196,
+   "frame_end": 203,
+   "prob": 0.905
+  },
+  {
+   "i": 24,
+   "word": "pry",
+   "start": 6.74,
+   "end": 6.92,
+   "frame_start": 203,
+   "frame_end": 208,
+   "prob": 0.997
+  },
+  {
+   "i": 25,
+   "word": "away",
+   "start": 6.92,
+   "end": 7.2,
+   "frame_start": 208,
+   "frame_end": 217,
+   "prob": 0.994
+  },
+  {
+   "i": 26,
+   "word": "every",
+   "start": 7.2,
+   "end": 7.54,
+   "frame_start": 217,
+   "frame_end": 227,
+   "prob": 0.997
+  },
+  {
+   "i": 27,
+   "word": "loose",
+   "start": 7.54,
+   "end": 7.82,
+   "frame_start": 227,
+   "frame_end": 235,
+   "prob": 0.992
+  },
+  {
+   "i": 28,
+   "word": "slab",
+   "start": 7.82,
+   "end": 8.06,
+   "frame_start": 235,
+   "frame_end": 242,
+   "prob": 0.998
+  },
+  {
+   "i": 29,
+   "word": "and",
+   "start": 8.06,
+   "end": 8.28,
+   "frame_start": 242,
+   "frame_end": 249,
+   "prob": 0.976
+  },
+  {
+   "i": 30,
+   "word": "lock",
+   "start": 8.28,
+   "end": 8.48,
+   "frame_start": 249,
+   "frame_end": 255,
+   "prob": 0.996
+  },
+  {
+   "i": 31,
+   "word": "in",
+   "start": 8.48,
+   "end": 8.62,
+   "frame_start": 255,
+   "frame_end": 259,
+   "prob": 0.989
+  },
+  {
+   "i": 32,
+   "word": "a",
+   "start": 8.62,
+   "end": 8.8,
+   "frame_start": 259,
+   "frame_end": 265,
+   "prob": 0.999
+  },
+  {
+   "i": 33,
+   "word": "stone",
+   "start": 8.8,
+   "end": 9.0,
+   "frame_start": 265,
+   "frame_end": 271,
+   "prob": 0.996
+  },
+  {
+   "i": 34,
+   "word": "arch.",
+   "start": 9.0,
+   "end": 9.3,
+   "frame_start": 271,
+   "frame_end": 280,
+   "prob": 0.998
+  },
+  {
+   "i": 35,
+   "word": "That",
+   "start": 9.6,
+   "end": 9.86,
+   "frame_start": 289,
+   "frame_end": 296,
+   "prob": 0.993
+  },
+  {
+   "i": 36,
+   "word": "stops",
+   "start": 9.86,
+   "end": 10.18,
+   "frame_start": 296,
+   "frame_end": 306,
+   "prob": 0.997
+  },
+  {
+   "i": 37,
+   "word": "the",
+   "start": 10.18,
+   "end": 10.44,
+   "frame_start": 306,
+   "frame_end": 314,
+   "prob": 0.999
+  },
+  {
+   "i": 38,
+   "word": "collapse,",
+   "start": 10.44,
+   "end": 10.7,
+   "frame_start": 314,
+   "frame_end": 322,
+   "prob": 0.999
+  },
+  {
+   "i": 39,
+   "word": "but",
+   "start": 10.86,
+   "end": 11.02,
+   "frame_start": 326,
+   "frame_end": 331,
+   "prob": 0.997
+  },
+  {
+   "i": 40,
+   "word": "groundwater",
+   "start": 11.02,
+   "end": 11.48,
+   "frame_start": 331,
+   "frame_end": 345,
+   "prob": 0.902
+  },
+  {
+   "i": 41,
+   "word": "still",
+   "start": 11.48,
+   "end": 11.9,
+   "frame_start": 345,
+   "frame_end": 358,
+   "prob": 0.998
+  },
+  {
+   "i": 42,
+   "word": "bleeds",
+   "start": 11.9,
+   "end": 12.18,
+   "frame_start": 358,
+   "frame_end": 366,
+   "prob": 0.998
+  },
+  {
+   "i": 43,
+   "word": "through",
+   "start": 12.18,
+   "end": 12.42,
+   "frame_start": 366,
+   "frame_end": 373,
+   "prob": 0.994
+  },
+  {
+   "i": 44,
+   "word": "the",
+   "start": 12.42,
+   "end": 12.62,
+   "frame_start": 373,
+   "frame_end": 379,
+   "prob": 0.997
+  },
+  {
+   "i": 45,
+   "word": "limestone",
+   "start": 12.62,
+   "end": 12.98,
+   "frame_start": 379,
+   "frame_end": 390,
+   "prob": 0.998
+  },
+  {
+   "i": 46,
+   "word": "and",
+   "start": 12.98,
+   "end": 13.22,
+   "frame_start": 390,
+   "frame_end": 397,
+   "prob": 0.988
+  },
+  {
+   "i": 47,
+   "word": "pools",
+   "start": 13.22,
+   "end": 13.46,
+   "frame_start": 397,
+   "frame_end": 404,
+   "prob": 0.982
+  },
+  {
+   "i": 48,
+   "word": "across",
+   "start": 13.46,
+   "end": 13.82,
+   "frame_start": 404,
+   "frame_end": 415,
+   "prob": 0.999
+  },
+  {
+   "i": 49,
+   "word": "the",
+   "start": 13.82,
+   "end": 14.06,
+   "frame_start": 415,
+   "frame_end": 422,
+   "prob": 0.999
+  },
+  {
+   "i": 50,
+   "word": "floor.",
+   "start": 14.06,
+   "end": 14.3,
+   "frame_start": 422,
+   "frame_end": 430,
+   "prob": 0.999
+  },
+  {
+   "i": 51,
+   "word": "So",
+   "start": 14.62,
+   "end": 14.76,
+   "frame_start": 439,
+   "frame_end": 443,
+   "prob": 0.994
+  },
+  {
+   "i": 52,
+   "word": "you",
+   "start": 14.76,
+   "end": 15.04,
+   "frame_start": 443,
+   "frame_end": 452,
+   "prob": 0.982
+  },
+  {
+   "i": 53,
+   "word": "chisel",
+   "start": 15.04,
+   "end": 15.28,
+   "frame_start": 452,
+   "frame_end": 459,
+   "prob": 0.997
+  },
+  {
+   "i": 54,
+   "word": "a",
+   "start": 15.28,
+   "end": 15.6,
+   "frame_start": 459,
+   "frame_end": 469,
+   "prob": 0.998
+  },
+  {
+   "i": 55,
+   "word": "sloped",
+   "start": 15.6,
+   "end": 16.0,
+   "frame_start": 469,
+   "frame_end": 481,
+   "prob": 0.998
+  },
+  {
+   "i": 56,
+   "word": "drain",
+   "start": 16.0,
+   "end": 16.2,
+   "frame_start": 481,
+   "frame_end": 487,
+   "prob": 0.947
+  },
+  {
+   "i": 57,
+   "word": "trench",
+   "start": 16.2,
+   "end": 16.5,
+   "frame_start": 487,
+   "frame_end": 496,
+   "prob": 0.995
+  },
+  {
+   "i": 58,
+   "word": "along",
+   "start": 16.5,
+   "end": 16.8,
+   "frame_start": 496,
+   "frame_end": 505,
+   "prob": 0.994
+  },
+  {
+   "i": 59,
+   "word": "the",
+   "start": 16.8,
+   "end": 17.06,
+   "frame_start": 505,
+   "frame_end": 512,
+   "prob": 0.999
+  },
+  {
+   "i": 60,
+   "word": "wall",
+   "start": 17.06,
+   "end": 17.2,
+   "frame_start": 512,
+   "frame_end": 517,
+   "prob": 0.999
+  },
+  {
+   "i": 61,
+   "word": "to",
+   "start": 17.2,
+   "end": 17.62,
+   "frame_start": 517,
+   "frame_end": 529,
+   "prob": 0.881
+  },
+  {
+   "i": 62,
+   "word": "channel",
+   "start": 17.62,
+   "end": 17.9,
+   "frame_start": 529,
+   "frame_end": 538,
+   "prob": 0.996
+  },
+  {
+   "i": 63,
+   "word": "every",
+   "start": 17.9,
+   "end": 18.36,
+   "frame_start": 538,
+   "frame_end": 551,
+   "prob": 0.998
+  },
+  {
+   "i": 64,
+   "word": "drop",
+   "start": 18.36,
+   "end": 18.62,
+   "frame_start": 551,
+   "frame_end": 559,
+   "prob": 0.999
+  },
+  {
+   "i": 65,
+   "word": "outside.",
+   "start": 18.62,
+   "end": 19.12,
+   "frame_start": 559,
+   "frame_end": 574,
+   "prob": 0.997
+  },
+  {
+   "i": 66,
+   "word": "Now",
+   "start": 19.44,
+   "end": 19.66,
+   "frame_start": 584,
+   "frame_end": 590,
+   "prob": 0.995
+  },
+  {
+   "i": 67,
+   "word": "it",
+   "start": 19.66,
+   "end": 19.88,
+   "frame_start": 590,
+   "frame_end": 597,
+   "prob": 0.942
+  },
+  {
+   "i": 68,
+   "word": "stays",
+   "start": 19.88,
+   "end": 20.1,
+   "frame_start": 597,
+   "frame_end": 604,
+   "prob": 0.998
+  },
+  {
+   "i": 69,
+   "word": "dry,",
+   "start": 20.1,
+   "end": 20.5,
+   "frame_start": 604,
+   "frame_end": 616,
+   "prob": 1.0
+  },
+  {
+   "i": 70,
+   "word": "until",
+   "start": 20.84,
+   "end": 21.16,
+   "frame_start": 626,
+   "frame_end": 635,
+   "prob": 0.998
+  },
+  {
+   "i": 71,
+   "word": "freezing",
+   "start": 21.16,
+   "end": 21.56,
+   "frame_start": 635,
+   "frame_end": 647,
+   "prob": 0.993
+  },
+  {
+   "i": 72,
+   "word": "wind",
+   "start": 21.56,
+   "end": 21.84,
+   "frame_start": 647,
+   "frame_end": 656,
+   "prob": 0.986
+  },
+  {
+   "i": 73,
+   "word": "screams",
+   "start": 21.84,
+   "end": 22.26,
+   "frame_start": 656,
+   "frame_end": 668,
+   "prob": 0.996
+  },
+  {
+   "i": 74,
+   "word": "through",
+   "start": 22.26,
+   "end": 22.54,
+   "frame_start": 668,
+   "frame_end": 677,
+   "prob": 0.997
+  },
+  {
+   "i": 75,
+   "word": "the",
+   "start": 22.54,
+   "end": 22.66,
+   "frame_start": 677,
+   "frame_end": 680,
+   "prob": 0.999
+  },
+  {
+   "i": 76,
+   "word": "open",
+   "start": 22.66,
+   "end": 22.96,
+   "frame_start": 680,
+   "frame_end": 689,
+   "prob": 0.998
+  },
+  {
+   "i": 77,
+   "word": "mouth.",
+   "start": 22.96,
+   "end": 23.28,
+   "frame_start": 689,
+   "frame_end": 699,
+   "prob": 0.999
+  },
+  {
+   "i": 78,
+   "word": "So",
+   "start": 23.52,
+   "end": 23.72,
+   "frame_start": 706,
+   "frame_end": 712,
+   "prob": 0.994
+  },
+  {
+   "i": 79,
+   "word": "you",
+   "start": 23.72,
+   "end": 23.96,
+   "frame_start": 712,
+   "frame_end": 719,
+   "prob": 0.988
+  },
+  {
+   "i": 80,
+   "word": "mortar",
+   "start": 23.96,
+   "end": 24.16,
+   "frame_start": 719,
+   "frame_end": 725,
+   "prob": 0.991
+  },
+  {
+   "i": 81,
+   "word": "a",
+   "start": 24.16,
+   "end": 24.48,
+   "frame_start": 725,
+   "frame_end": 735,
+   "prob": 0.998
+  },
+  {
+   "i": 82,
+   "word": "thick",
+   "start": 24.48,
+   "end": 24.68,
+   "frame_start": 735,
+   "frame_end": 741,
+   "prob": 0.998
+  },
+  {
+   "i": 83,
+   "word": "stone",
+   "start": 24.68,
+   "end": 24.98,
+   "frame_start": 741,
+   "frame_end": 750,
+   "prob": 0.991
+  },
+  {
+   "i": 84,
+   "word": "wall",
+   "start": 24.98,
+   "end": 25.22,
+   "frame_start": 750,
+   "frame_end": 757,
+   "prob": 0.99
+  },
+  {
+   "i": 85,
+   "word": "across",
+   "start": 25.22,
+   "end": 25.54,
+   "frame_start": 757,
+   "frame_end": 767,
+   "prob": 0.998
+  },
+  {
+   "i": 86,
+   "word": "the",
+   "start": 25.54,
+   "end": 25.8,
+   "frame_start": 767,
+   "frame_end": 775,
+   "prob": 0.999
+  },
+  {
+   "i": 87,
+   "word": "front",
+   "start": 25.8,
+   "end": 25.94,
+   "frame_start": 775,
+   "frame_end": 779,
+   "prob": 0.999
+  },
+  {
+   "i": 88,
+   "word": "with",
+   "start": 25.94,
+   "end": 26.1,
+   "frame_start": 779,
+   "frame_end": 784,
+   "prob": 0.985
+  },
+  {
+   "i": 89,
+   "word": "an",
+   "start": 26.1,
+   "end": 26.34,
+   "frame_start": 784,
+   "frame_end": 791,
+   "prob": 0.997
+  },
+  {
+   "i": 90,
+   "word": "oak",
+   "start": 26.34,
+   "end": 26.56,
+   "frame_start": 791,
+   "frame_end": 797,
+   "prob": 0.994
+  },
+  {
+   "i": 91,
+   "word": "door",
+   "start": 26.56,
+   "end": 26.8,
+   "frame_start": 797,
+   "frame_end": 805,
+   "prob": 0.998
+  },
+  {
+   "i": 92,
+   "word": "and",
+   "start": 26.8,
+   "end": 27.06,
+   "frame_start": 805,
+   "frame_end": 812,
+   "prob": 0.996
+  },
+  {
+   "i": 93,
+   "word": "recessed",
+   "start": 27.06,
+   "end": 27.52,
+   "frame_start": 812,
+   "frame_end": 826,
+   "prob": 0.998
+  },
+  {
+   "i": 94,
+   "word": "glass.",
+   "start": 27.52,
+   "end": 27.86,
+   "frame_start": 826,
+   "frame_end": 836,
+   "prob": 0.999
+  },
+  {
+   "i": 95,
+   "word": "The",
+   "start": 27.86,
+   "end": 28.28,
+   "frame_start": 836,
+   "frame_end": 849,
+   "prob": 0.914
+  },
+  {
+   "i": 96,
+   "word": "wind",
+   "start": 28.28,
+   "end": 28.48,
+   "frame_start": 849,
+   "frame_end": 855,
+   "prob": 0.997
+  },
+  {
+   "i": 97,
+   "word": "dies,",
+   "start": 28.48,
+   "end": 28.84,
+   "frame_start": 855,
+   "frame_end": 866,
+   "prob": 0.986
+  },
+  {
+   "i": 98,
+   "word": "so",
+   "start": 28.96,
+   "end": 29.12,
+   "frame_start": 869,
+   "frame_end": 874,
+   "prob": 0.995
+  },
+  {
+   "i": 99,
+   "word": "you",
+   "start": 29.12,
+   "end": 29.3,
+   "frame_start": 874,
+   "frame_end": 880,
+   "prob": 0.997
+  },
+  {
+   "i": 100,
+   "word": "light",
+   "start": 29.3,
+   "end": 29.38,
+   "frame_start": 880,
+   "frame_end": 882,
+   "prob": 0.997
+  },
+  {
+   "i": 101,
+   "word": "a",
+   "start": 29.38,
+   "end": 29.62,
+   "frame_start": 882,
+   "frame_end": 889,
+   "prob": 0.997
+  },
+  {
+   "i": 102,
+   "word": "fire",
+   "start": 29.62,
+   "end": 29.8,
+   "frame_start": 889,
+   "frame_end": 895,
+   "prob": 0.999
+  },
+  {
+   "i": 103,
+   "word": "to",
+   "start": 29.8,
+   "end": 29.98,
+   "frame_start": 895,
+   "frame_end": 900,
+   "prob": 0.996
+  },
+  {
+   "i": 104,
+   "word": "beat",
+   "start": 29.98,
+   "end": 30.14,
+   "frame_start": 900,
+   "frame_end": 905,
+   "prob": 0.994
+  },
+  {
+   "i": 105,
+   "word": "the",
+   "start": 30.14,
+   "end": 30.38,
+   "frame_start": 905,
+   "frame_end": 912,
+   "prob": 0.999
+  },
+  {
+   "i": 106,
+   "word": "chill.",
+   "start": 30.38,
+   "end": 30.64,
+   "frame_start": 912,
+   "frame_end": 920,
+   "prob": 0.998
+  },
+  {
+   "i": 107,
+   "word": "Big",
+   "start": 31.0,
+   "end": 31.18,
+   "frame_start": 931,
+   "frame_end": 936,
+   "prob": 0.977
+  },
+  {
+   "i": 108,
+   "word": "mistake.",
+   "start": 31.18,
+   "end": 31.62,
+   "frame_start": 936,
+   "frame_end": 949,
+   "prob": 0.995
+  },
+  {
+   "i": 109,
+   "word": "With",
+   "start": 31.98,
+   "end": 32.14,
+   "frame_start": 960,
+   "frame_end": 965,
+   "prob": 0.99
+  },
+  {
+   "i": 110,
+   "word": "the",
+   "start": 32.14,
+   "end": 32.32,
+   "frame_start": 965,
+   "frame_end": 970,
+   "prob": 0.973
+  },
+  {
+   "i": 111,
+   "word": "mouth",
+   "start": 32.32,
+   "end": 32.54,
+   "frame_start": 970,
+   "frame_end": 977,
+   "prob": 0.996
+  },
+  {
+   "i": 112,
+   "word": "sealed",
+   "start": 32.54,
+   "end": 32.86,
+   "frame_start": 977,
+   "frame_end": 986,
+   "prob": 0.967
+  },
+  {
+   "i": 113,
+   "word": "tight,",
+   "start": 32.86,
+   "end": 33.14,
+   "frame_start": 986,
+   "frame_end": 995,
+   "prob": 0.988
+  },
+  {
+   "i": 114,
+   "word": "invisible",
+   "start": 33.5,
+   "end": 33.84,
+   "frame_start": 1006,
+   "frame_end": 1016,
+   "prob": 0.983
+  },
+  {
+   "i": 115,
+   "word": "carbon",
+   "start": 33.84,
+   "end": 34.24,
+   "frame_start": 1016,
+   "frame_end": 1028,
+   "prob": 0.991
+  },
+  {
+   "i": 116,
+   "word": "monoxide",
+   "start": 34.24,
+   "end": 34.78,
+   "frame_start": 1028,
+   "frame_end": 1044,
+   "prob": 0.983
+  },
+  {
+   "i": 117,
+   "word": "traps",
+   "start": 34.78,
+   "end": 35.04,
+   "frame_start": 1044,
+   "frame_end": 1052,
+   "prob": 0.994
+  },
+  {
+   "i": 118,
+   "word": "inside,",
+   "start": 35.04,
+   "end": 35.64,
+   "frame_start": 1052,
+   "frame_end": 1070,
+   "prob": 0.995
+  },
+  {
+   "i": 119,
+   "word": "enough",
+   "start": 35.94,
+   "end": 36.12,
+   "frame_start": 1079,
+   "frame_end": 1084,
+   "prob": 0.995
+  },
+  {
+   "i": 120,
+   "word": "to",
+   "start": 36.12,
+   "end": 36.34,
+   "frame_start": 1084,
+   "frame_end": 1091,
+   "prob": 1.0
+  },
+  {
+   "i": 121,
+   "word": "kill",
+   "start": 36.34,
+   "end": 36.48,
+   "frame_start": 1091,
+   "frame_end": 1095,
+   "prob": 0.997
+  },
+  {
+   "i": 122,
+   "word": "you",
+   "start": 36.48,
+   "end": 36.66,
+   "frame_start": 1095,
+   "frame_end": 1100,
+   "prob": 0.999
+  },
+  {
+   "i": 123,
+   "word": "in",
+   "start": 36.66,
+   "end": 36.74,
+   "frame_start": 1100,
+   "frame_end": 1103,
+   "prob": 0.995
+  },
+  {
+   "i": 124,
+   "word": "your",
+   "start": 36.74,
+   "end": 36.98,
+   "frame_start": 1103,
+   "frame_end": 1110,
+   "prob": 0.999
+  },
+  {
+   "i": 125,
+   "word": "sleep.",
+   "start": 36.98,
+   "end": 37.18,
+   "frame_start": 1110,
+   "frame_end": 1116,
+   "prob": 0.999
+  },
+  {
+   "i": 126,
+   "word": "So",
+   "start": 37.5,
+   "end": 37.68,
+   "frame_start": 1126,
+   "frame_end": 1131,
+   "prob": 0.993
+  },
+  {
+   "i": 127,
+   "word": "you",
+   "start": 37.68,
+   "end": 37.86,
+   "frame_start": 1131,
+   "frame_end": 1136,
+   "prob": 0.883
+  },
+  {
+   "i": 128,
+   "word": "bore",
+   "start": 37.86,
+   "end": 38.04,
+   "frame_start": 1136,
+   "frame_end": 1142,
+   "prob": 0.993
+  },
+  {
+   "i": 129,
+   "word": "a",
+   "start": 38.04,
+   "end": 38.34,
+   "frame_start": 1142,
+   "frame_end": 1151,
+   "prob": 0.997
+  },
+  {
+   "i": 130,
+   "word": "vertical",
+   "start": 38.34,
+   "end": 38.68,
+   "frame_start": 1151,
+   "frame_end": 1161,
+   "prob": 0.998
+  },
+  {
+   "i": 131,
+   "word": "chimney",
+   "start": 38.68,
+   "end": 39.1,
+   "frame_start": 1161,
+   "frame_end": 1174,
+   "prob": 0.993
+  },
+  {
+   "i": 132,
+   "word": "flue",
+   "start": 39.1,
+   "end": 39.34,
+   "frame_start": 1174,
+   "frame_end": 1181,
+   "prob": 0.932
+  },
+  {
+   "i": 133,
+   "word": "straight",
+   "start": 39.34,
+   "end": 39.7,
+   "frame_start": 1181,
+   "frame_end": 1192,
+   "prob": 0.988
+  },
+  {
+   "i": 134,
+   "word": "through",
+   "start": 39.7,
+   "end": 39.9,
+   "frame_start": 1192,
+   "frame_end": 1198,
+   "prob": 0.995
+  },
+  {
+   "i": 135,
+   "word": "the",
+   "start": 39.9,
+   "end": 40.12,
+   "frame_start": 1198,
+   "frame_end": 1204,
+   "prob": 0.999
+  },
+  {
+   "i": 136,
+   "word": "cliff",
+   "start": 40.12,
+   "end": 40.32,
+   "frame_start": 1204,
+   "frame_end": 1210,
+   "prob": 0.997
+  },
+  {
+   "i": 137,
+   "word": "and",
+   "start": 40.32,
+   "end": 40.72,
+   "frame_start": 1210,
+   "frame_end": 1222,
+   "prob": 0.622
+  },
+  {
+   "i": 138,
+   "word": "tuck",
+   "start": 40.72,
+   "end": 40.88,
+   "frame_start": 1222,
+   "frame_end": 1227,
+   "prob": 0.991
+  },
+  {
+   "i": 139,
+   "word": "a",
+   "start": 40.88,
+   "end": 41.1,
+   "frame_start": 1227,
+   "frame_end": 1234,
+   "prob": 0.998
+  },
+  {
+   "i": 140,
+   "word": "low",
+   "start": 41.1,
+   "end": 41.34,
+   "frame_start": 1234,
+   "frame_end": 1241,
+   "prob": 0.996
+  },
+  {
+   "i": 141,
+   "word": "intake",
+   "start": 41.34,
+   "end": 41.68,
+   "frame_start": 1241,
+   "frame_end": 1251,
+   "prob": 0.687
+  },
+  {
+   "i": 142,
+   "word": "vent",
+   "start": 41.68,
+   "end": 41.94,
+   "frame_start": 1251,
+   "frame_end": 1259,
+   "prob": 0.999
+  },
+  {
+   "i": 143,
+   "word": "under",
+   "start": 41.94,
+   "end": 42.2,
+   "frame_start": 1259,
+   "frame_end": 1267,
+   "prob": 0.994
+  },
+  {
+   "i": 144,
+   "word": "the",
+   "start": 42.2,
+   "end": 42.42,
+   "frame_start": 1267,
+   "frame_end": 1273,
+   "prob": 0.998
+  },
+  {
+   "i": 145,
+   "word": "hearth",
+   "start": 42.42,
+   "end": 42.62,
+   "frame_start": 1273,
+   "frame_end": 1279,
+   "prob": 0.995
+  },
+  {
+   "i": 146,
+   "word": "to",
+   "start": 42.62,
+   "end": 42.86,
+   "frame_start": 1279,
+   "frame_end": 1286,
+   "prob": 0.993
+  },
+  {
+   "i": 147,
+   "word": "feed",
+   "start": 42.86,
+   "end": 42.98,
+   "frame_start": 1286,
+   "frame_end": 1290,
+   "prob": 0.999
+  },
+  {
+   "i": 148,
+   "word": "it",
+   "start": 42.98,
+   "end": 43.28,
+   "frame_start": 1290,
+   "frame_end": 1299,
+   "prob": 0.996
+  },
+  {
+   "i": 149,
+   "word": "fresh",
+   "start": 43.28,
+   "end": 43.48,
+   "frame_start": 1299,
+   "frame_end": 1305,
+   "prob": 0.997
+  },
+  {
+   "i": 150,
+   "word": "air.",
+   "start": 43.48,
+   "end": 43.76,
+   "frame_start": 1305,
+   "frame_end": 1313,
+   "prob": 1.0
+  },
+  {
+   "i": 151,
+   "word": "Now",
+   "start": 44.1,
+   "end": 44.34,
+   "frame_start": 1324,
+   "frame_end": 1331,
+   "prob": 0.994
+  },
+  {
+   "i": 152,
+   "word": "10",
+   "start": 44.34,
+   "end": 44.58,
+   "frame_start": 1331,
+   "frame_end": 1338,
+   "prob": 0.606
+  },
+  {
+   "i": 153,
+   "word": "feet",
+   "start": 44.58,
+   "end": 44.8,
+   "frame_start": 1338,
+   "frame_end": 1345,
+   "prob": 0.91
+  },
+  {
+   "i": 154,
+   "word": "of",
+   "start": 44.8,
+   "end": 45.02,
+   "frame_start": 1345,
+   "frame_end": 1351,
+   "prob": 0.999
+  },
+  {
+   "i": 155,
+   "word": "bedrock",
+   "start": 45.02,
+   "end": 45.36,
+   "frame_start": 1351,
+   "frame_end": 1361,
+   "prob": 0.995
+  },
+  {
+   "i": 156,
+   "word": "turns",
+   "start": 45.36,
+   "end": 45.66,
+   "frame_start": 1361,
+   "frame_end": 1370,
+   "prob": 0.996
+  },
+  {
+   "i": 157,
+   "word": "into",
+   "start": 45.66,
+   "end": 45.94,
+   "frame_start": 1370,
+   "frame_end": 1379,
+   "prob": 0.998
+  },
+  {
+   "i": 158,
+   "word": "a",
+   "start": 45.94,
+   "end": 46.16,
+   "frame_start": 1379,
+   "frame_end": 1385,
+   "prob": 0.996
+  },
+  {
+   "i": 159,
+   "word": "giant",
+   "start": 46.16,
+   "end": 46.46,
+   "frame_start": 1385,
+   "frame_end": 1394,
+   "prob": 0.997
+  },
+  {
+   "i": 160,
+   "word": "thermal",
+   "start": 46.46,
+   "end": 46.84,
+   "frame_start": 1394,
+   "frame_end": 1406,
+   "prob": 0.99
+  },
+  {
+   "i": 161,
+   "word": "battery,",
+   "start": 46.84,
+   "end": 47.28,
+   "frame_start": 1406,
+   "frame_end": 1419,
+   "prob": 0.998
+  },
+  {
+   "i": 162,
+   "word": "holding",
+   "start": 47.52,
+   "end": 47.8,
+   "frame_start": 1426,
+   "frame_end": 1435,
+   "prob": 0.997
+  },
+  {
+   "i": 163,
+   "word": "your",
+   "start": 47.8,
+   "end": 48.08,
+   "frame_start": 1435,
+   "frame_end": 1443,
+   "prob": 0.998
+  },
+  {
+   "i": 164,
+   "word": "fire's",
+   "start": 48.08,
+   "end": 48.56,
+   "frame_start": 1443,
+   "frame_end": 1457,
+   "prob": 0.97
+  },
+  {
+   "i": 165,
+   "word": "warmth",
+   "start": 48.56,
+   "end": 48.74,
+   "frame_start": 1457,
+   "frame_end": 1463,
+   "prob": 0.998
+  },
+  {
+   "i": 166,
+   "word": "for",
+   "start": 48.74,
+   "end": 49.02,
+   "frame_start": 1463,
+   "frame_end": 1471,
+   "prob": 0.999
+  },
+  {
+   "i": 167,
+   "word": "days.",
+   "start": 49.02,
+   "end": 49.4,
+   "frame_start": 1471,
+   "frame_end": 1483,
+   "prob": 0.999
+  },
+  {
+   "i": 168,
+   "word": "Lay",
+   "start": 49.78,
+   "end": 49.94,
+   "frame_start": 1494,
+   "frame_end": 1499,
+   "prob": 0.993
+  },
+  {
+   "i": 169,
+   "word": "gravel",
+   "start": 49.94,
+   "end": 50.32,
+   "frame_start": 1499,
+   "frame_end": 1510,
+   "prob": 0.997
+  },
+  {
+   "i": 170,
+   "word": "and",
+   "start": 50.32,
+   "end": 50.56,
+   "frame_start": 1510,
+   "frame_end": 1517,
+   "prob": 0.99
+  },
+  {
+   "i": 171,
+   "word": "dry",
+   "start": 50.56,
+   "end": 50.82,
+   "frame_start": 1517,
+   "frame_end": 1525,
+   "prob": 0.995
+  },
+  {
+   "i": 172,
+   "word": "timber",
+   "start": 50.82,
+   "end": 51.2,
+   "frame_start": 1525,
+   "frame_end": 1537,
+   "prob": 0.987
+  },
+  {
+   "i": 173,
+   "word": "floorboards,",
+   "start": 51.2,
+   "end": 51.9,
+   "frame_start": 1537,
+   "frame_end": 1558,
+   "prob": 0.967
+  },
+  {
+   "i": 174,
+   "word": "coat",
+   "start": 52.2,
+   "end": 52.32,
+   "frame_start": 1567,
+   "frame_end": 1570,
+   "prob": 0.993
+  },
+  {
+   "i": 175,
+   "word": "the",
+   "start": 52.32,
+   "end": 52.54,
+   "frame_start": 1570,
+   "frame_end": 1577,
+   "prob": 0.999
+  },
+  {
+   "i": 176,
+   "word": "dark",
+   "start": 52.54,
+   "end": 52.8,
+   "frame_start": 1577,
+   "frame_end": 1585,
+   "prob": 0.997
+  },
+  {
+   "i": 177,
+   "word": "stone",
+   "start": 52.8,
+   "end": 53.06,
+   "frame_start": 1585,
+   "frame_end": 1592,
+   "prob": 0.953
+  },
+  {
+   "i": 178,
+   "word": "in",
+   "start": 53.06,
+   "end": 53.34,
+   "frame_start": 1592,
+   "frame_end": 1601,
+   "prob": 0.986
+  },
+  {
+   "i": 179,
+   "word": "bright",
+   "start": 53.34,
+   "end": 53.62,
+   "frame_start": 1601,
+   "frame_end": 1609,
+   "prob": 0.996
+  },
+  {
+   "i": 180,
+   "word": "lime",
+   "start": 53.62,
+   "end": 53.92,
+   "frame_start": 1609,
+   "frame_end": 1618,
+   "prob": 0.986
+  },
+  {
+   "i": 181,
+   "word": "plaster",
+   "start": 53.92,
+   "end": 54.22,
+   "frame_start": 1618,
+   "frame_end": 1627,
+   "prob": 0.992
+  },
+  {
+   "i": 182,
+   "word": "to",
+   "start": 54.22,
+   "end": 54.5,
+   "frame_start": 1627,
+   "frame_end": 1636,
+   "prob": 0.997
+  },
+  {
+   "i": 183,
+   "word": "double",
+   "start": 54.5,
+   "end": 54.68,
+   "frame_start": 1636,
+   "frame_end": 1641,
+   "prob": 0.999
+  },
+  {
+   "i": 184,
+   "word": "the",
+   "start": 54.68,
+   "end": 54.94,
+   "frame_start": 1641,
+   "frame_end": 1649,
+   "prob": 0.999
+  },
+  {
+   "i": 185,
+   "word": "firelight,",
+   "start": 54.94,
+   "end": 55.3,
+   "frame_start": 1649,
+   "frame_end": 1660,
+   "prob": 0.89
+  },
+  {
+   "i": 186,
+   "word": "and",
+   "start": 55.58,
+   "end": 55.76,
+   "frame_start": 1668,
+   "frame_end": 1673,
+   "prob": 0.995
+  },
+  {
+   "i": 187,
+   "word": "roll",
+   "start": 55.76,
+   "end": 55.9,
+   "frame_start": 1673,
+   "frame_end": 1678,
+   "prob": 0.999
+  },
+  {
+   "i": 188,
+   "word": "out",
+   "start": 55.9,
+   "end": 56.1,
+   "frame_start": 1678,
+   "frame_end": 1684,
+   "prob": 0.995
+  },
+  {
+   "i": 189,
+   "word": "a",
+   "start": 56.1,
+   "end": 56.26,
+   "frame_start": 1684,
+   "frame_end": 1688,
+   "prob": 0.998
+  },
+  {
+   "i": 190,
+   "word": "wool",
+   "start": 56.26,
+   "end": 56.42,
+   "frame_start": 1688,
+   "frame_end": 1693,
+   "prob": 0.997
+  },
+  {
+   "i": 191,
+   "word": "rug.",
+   "start": 56.42,
+   "end": 56.72,
+   "frame_start": 1693,
+   "frame_end": 1702,
+   "prob": 0.998
+  },
+  {
+   "i": 192,
+   "word": "Outside,",
+   "start": 56.72,
+   "end": 57.54,
+   "frame_start": 1702,
+   "frame_end": 1727,
+   "prob": 0.733
+  },
+  {
+   "i": 193,
+   "word": "the",
+   "start": 57.98,
+   "end": 58.1,
+   "frame_start": 1740,
+   "frame_end": 1744,
+   "prob": 0.992
+  },
+  {
+   "i": 194,
+   "word": "blizzard",
+   "start": 58.1,
+   "end": 58.4,
+   "frame_start": 1744,
+   "frame_end": 1753,
+   "prob": 0.968
+  },
+  {
+   "i": 195,
+   "word": "buries",
+   "start": 58.4,
+   "end": 58.78,
+   "frame_start": 1753,
+   "frame_end": 1764,
+   "prob": 0.982
+  },
+  {
+   "i": 196,
+   "word": "the",
+   "start": 58.78,
+   "end": 59.0,
+   "frame_start": 1764,
+   "frame_end": 1771,
+   "prob": 0.999
+  },
+  {
+   "i": 197,
+   "word": "cliff.",
+   "start": 59.0,
+   "end": 59.22,
+   "frame_start": 1771,
+   "frame_end": 1777,
+   "prob": 0.999
+  },
+  {
+   "i": 198,
+   "word": "Inside,",
+   "start": 59.64,
+   "end": 60.1,
+   "frame_start": 1790,
+   "frame_end": 1804,
+   "prob": 0.999
+  },
+  {
+   "i": 199,
+   "word": "a",
+   "start": 60.46,
+   "end": 60.6,
+   "frame_start": 1814,
+   "frame_end": 1819,
+   "prob": 0.997
+  },
+  {
+   "i": 200,
+   "word": "kettle",
+   "start": 60.6,
+   "end": 60.78,
+   "frame_start": 1819,
+   "frame_end": 1824,
+   "prob": 0.993
+  },
+  {
+   "i": 201,
+   "word": "steams",
+   "start": 60.78,
+   "end": 61.18,
+   "frame_start": 1824,
+   "frame_end": 1836,
+   "prob": 0.988
+  },
+  {
+   "i": 202,
+   "word": "over",
+   "start": 61.18,
+   "end": 61.4,
+   "frame_start": 1836,
+   "frame_end": 1843,
+   "prob": 0.998
+  },
+  {
+   "i": 203,
+   "word": "the",
+   "start": 61.4,
+   "end": 61.58,
+   "frame_start": 1843,
+   "frame_end": 1848,
+   "prob": 0.996
+  },
+  {
+   "i": 204,
+   "word": "hearth",
+   "start": 61.58,
+   "end": 61.82,
+   "frame_start": 1848,
+   "frame_end": 1855,
+   "prob": 0.996
+  },
+  {
+   "i": 205,
+   "word": "beside",
+   "start": 61.82,
+   "end": 62.16,
+   "frame_start": 1855,
+   "frame_end": 1865,
+   "prob": 0.831
+  },
+  {
+   "i": 206,
+   "word": "stacked",
+   "start": 62.16,
+   "end": 62.56,
+   "frame_start": 1865,
+   "frame_end": 1877,
+   "prob": 0.992
+  },
+  {
+   "i": 207,
+   "word": "firewood",
+   "start": 62.56,
+   "end": 63.12,
+   "frame_start": 1877,
+   "frame_end": 1894,
+   "prob": 0.992
+  },
+  {
+   "i": 208,
+   "word": "and",
+   "start": 63.12,
+   "end": 63.56,
+   "frame_start": 1894,
+   "frame_end": 1907,
+   "prob": 0.925
+  },
+  {
+   "i": 209,
+   "word": "glowing",
+   "start": 63.56,
+   "end": 63.88,
+   "frame_start": 1907,
+   "frame_end": 1917,
+   "prob": 0.999
+  },
+  {
+   "i": 210,
+   "word": "shelves.",
+   "start": 63.88,
+   "end": 64.28,
+   "frame_start": 1917,
+   "frame_end": 1929,
+   "prob": 0.996
+  },
+  {
+   "i": 211,
+   "word": "That's",
+   "start": 64.66,
+   "end": 64.92,
+   "frame_start": 1940,
+   "frame_end": 1948,
+   "prob": 0.995
+  },
+  {
+   "i": 212,
+   "word": "how",
+   "start": 64.92,
+   "end": 65.12,
+   "frame_start": 1948,
+   "frame_end": 1954,
+   "prob": 0.999
+  },
+  {
+   "i": 213,
+   "word": "a",
+   "start": 65.12,
+   "end": 65.28,
+   "frame_start": 1954,
+   "frame_end": 1959,
+   "prob": 0.998
+  },
+  {
+   "i": 214,
+   "word": "cave",
+   "start": 65.28,
+   "end": 65.46,
+   "frame_start": 1959,
+   "frame_end": 1964,
+   "prob": 0.998
+  },
+  {
+   "i": 215,
+   "word": "becomes",
+   "start": 65.46,
+   "end": 65.84,
+   "frame_start": 1964,
+   "frame_end": 1976,
+   "prob": 0.997
+  },
+  {
+   "i": 216,
+   "word": "a",
+   "start": 65.84,
+   "end": 66.02,
+   "frame_start": 1976,
+   "frame_end": 1981,
+   "prob": 0.991
+  },
+  {
+   "i": 217,
+   "word": "home.",
+   "start": 66.02,
+   "end": 66.16,
+   "frame_start": 1981,
+   "frame_end": 1985,
+   "prob": 0.999
+  }
+ ],
+ "chains": [
+  {
+   "id": "C1",
+   "name": "Collapse",
+   "problem": {
+    "text": "freezing air cracks the ceiling",
+    "t_start": 2.64,
+    "t_end": 3.88,
+    "frame_start": 80,
+    "frame_end": 117
+   },
+   "fix": {
+    "text": "so you pry away",
+    "t_start": 6.36,
+    "t_end": 7.2,
+    "frame_start": 191,
+    "frame_end": 217
+   },
+   "key_nouns": [
+    {
+     "stone arch": "stone arch",
+     "t_start": 8.8,
+     "frame_start": 265,
+     "frame_end": 280
+    }
+   ],
+   "frame_end": 322
+  },
+  {
+   "id": "C2",
+   "name": "Groundwater",
+   "problem": {
+    "text": "but groundwater still bleeds",
+    "t_start": 10.86,
+    "t_end": 12.18,
+    "frame_start": 326,
+    "frame_end": 366
+   },
+   "fix": {
+    "text": "so you chisel",
+    "t_start": 14.62,
+    "t_end": 15.28,
+    "frame_start": 439,
+    "frame_end": 459
+   },
+   "key_nouns": [
+    {
+     "drain trench": "drain trench",
+     "t_start": 16.0,
+     "frame_start": 481,
+     "frame_end": 496
+    }
+   ],
+   "frame_end": 616
+  },
+  {
+   "id": "C3",
+   "name": "Wind",
+   "problem": {
+    "text": "until freezing wind screams",
+    "t_start": 20.84,
+    "t_end": 22.26,
+    "frame_start": 626,
+    "frame_end": 668
+   },
+   "fix": {
+    "text": "so you mortar",
+    "t_start": 23.52,
+    "t_end": 24.16,
+    "frame_start": 706,
+    "frame_end": 725
+   },
+   "key_nouns": [
+    {
+     "stone wall": "stone wall",
+     "t_start": 24.68,
+     "frame_start": 741,
+     "frame_end": 757
+    },
+    {
+     "oak door": "oak door",
+     "t_start": 26.34,
+     "frame_start": 791,
+     "frame_end": 805
+    },
+    {
+     "recessed glass": "recessed glass",
+     "t_start": 27.06,
+     "frame_start": 812,
+     "frame_end": 836
+    }
+   ],
+   "frame_end": 836
+  },
+  {
+   "id": "C4",
+   "name": "Cold",
+   "problem": {
+    "text": "the wind dies",
+    "t_start": 27.86,
+    "t_end": 28.84,
+    "frame_start": 836,
+    "frame_end": 866
+   },
+   "fix": {
+    "text": "so you light a fire",
+    "t_start": 28.96,
+    "t_end": 29.8,
+    "frame_start": 869,
+    "frame_end": 895
+   },
+   "key_nouns": [
+    {
+     "fire": "fire",
+     "t_start": 29.62,
+     "frame_start": 889,
+     "frame_end": 895
+    }
+   ],
+   "frame_end": 920
+  },
+  {
+   "id": "C5",
+   "name": "Carbon monoxide",
+   "problem": {
+    "text": "big mistake",
+    "t_start": 31.0,
+    "t_end": 31.62,
+    "frame_start": 931,
+    "frame_end": 949
+   },
+   "fix": {
+    "text": "so you bore",
+    "t_start": 37.5,
+    "t_end": 38.04,
+    "frame_start": 1126,
+    "frame_end": 1142
+   },
+   "key_nouns": [
+    {
+     "chimney flue": "chimney flue",
+     "t_start": 38.68,
+     "frame_start": 1161,
+     "frame_end": 1181
+    },
+    {
+     "intake vent": "intake vent",
+     "t_start": 41.34,
+     "frame_start": 1241,
+     "frame_end": 1259
+    }
+   ],
+   "frame_end": 1313
+  },
+  {
+   "id": "C6",
+   "name": "Thermal mass",
+   "problem": {
+    "text": "now 10 feet of bedrock",
+    "t_start": 44.1,
+    "t_end": 45.36,
+    "frame_start": 1324,
+    "frame_end": 1361
+   },
+   "fix": {
+    "text": "turns into a giant",
+    "t_start": 45.36,
+    "t_end": 46.46,
+    "frame_start": 1361,
+    "frame_end": 1394
+   },
+   "key_nouns": [
+    {
+     "10 feet": "10 feet",
+     "t_start": 44.34,
+     "frame_start": 1331,
+     "frame_end": 1345
+    },
+    {
+     "thermal battery": "thermal battery",
+     "t_start": 46.46,
+     "frame_start": 1394,
+     "frame_end": 1419
+    }
+   ],
+   "frame_end": 1483
+  },
+  {
+   "id": "C7",
+   "name": "Finish",
+   "problem": {
+    "text": "lay gravel",
+    "t_start": 49.78,
+    "t_end": 50.32,
+    "frame_start": 1494,
+    "frame_end": 1510
+   },
+   "fix": {
+    "text": "coat the dark stone",
+    "t_start": 52.2,
+    "t_end": 53.06,
+    "frame_start": 1567,
+    "frame_end": 1592
+   },
+   "key_nouns": [
+    {
+     "floorboards": "floorboards",
+     "t_start": 51.2,
+     "frame_start": 1537,
+     "frame_end": 1558
+    },
+    {
+     "lime plaster": "lime plaster",
+     "t_start": 53.62,
+     "frame_start": 1609,
+     "frame_end": 1627
+    },
+    {
+     "wool rug": "wool rug",
+     "t_start": 56.26,
+     "frame_start": 1688,
+     "frame_end": 1702
+    }
+   ],
+   "frame_end": 1702
+  }
+ ],
+ "peach_terms": [
+  {
+   "text": "stone arch",
+   "t_start": 8.8,
+   "t_end": 9.3,
+   "frame_start": 265,
+   "frame_end": 280
+  },
+  {
+   "text": "drain trench",
+   "t_start": 16.0,
+   "t_end": 16.5,
+   "frame_start": 481,
+   "frame_end": 496
+  },
+  {
+   "text": "chimney flue",
+   "t_start": 38.68,
+   "t_end": 39.34,
+   "frame_start": 1161,
+   "frame_end": 1181
+  },
+  {
+   "text": "lime plaster",
+   "t_start": 53.62,
+   "t_end": 54.22,
+   "frame_start": 1609,
+   "frame_end": 1627
+  }
+ ],
+ "stat_yellow": {
+  "text": "10 feet",
+  "t_start": 44.34,
+  "t_end": 44.8,
+  "frame_start": 1331,
+  "frame_end": 1345
+ },
+ "dead_silence_kill_you": {
+  "centre_s": 36.5,
+  "t_start": 36.325,
+  "t_end": 36.675,
+  "frame_start": 1090,
+  "frame_end_inclusive": 1101,
+  "note": "music/ambience/SFX hard-muted in this window; VO only"
+ },
+ "payoff": {
+  "outside": {
+   "text": "outside the blizzard",
+   "t_start": 56.72,
+   "t_end": 58.4,
+   "frame_start": 1702,
+   "frame_end": 1753
+  },
+  "inside": {
+   "text": "inside a kettle",
+   "t_start": 59.64,
+   "t_end": 60.78,
+   "frame_start": 1790,
+   "frame_end": 1824
+  },
+  "home_line": {
+   "text": "thats how a cave becomes a home",
+   "t_start": 64.66,
+   "t_end": 66.16,
+   "frame_start": 1940,
+   "frame_end": 1985
+  }
+ }
+}

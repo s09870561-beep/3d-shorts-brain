@@ -1,0 +1,51 @@
+start,end,dur,move,mean_speed,peak_speed,unit,total,peak_at_pct,also
+0.0,2.0,2.0,hold,,,,,,push IN 1.3%/s; roll CCW 1.1deg/s
+2.0,3.23,1.23,roll CCW,12.9,18.4,deg/s,15.9,64,truck/pan LEFT 6.2%W/s; tilt/pedestal UP 6.9%H/s; push IN 11.6%/s
+3.23,3.77,0.53,truck/pan LEFT,12.9,22.9,%W/s,6.9,27,tilt/pedestal UP 4.5%H/s; pull OUT 5.7%/s; roll CCW 1.7deg/s
+3.77,4.7,0.93,hold,,,,,,push IN 1.8%/s; roll CW 0.9deg/s
+4.7,7.0,2.3,push IN,17.3,37.4,%/s,39.7,53,tilt/pedestal DOWN 9.7%H/s; roll CW 6.9deg/s
+7.0,8.4,1.4,hold,,,,,,push IN 1.6%/s
+8.4,9.33,0.93,push IN,7.3,10.0,%/s,6.8,78,roll CCW 1.5deg/s
+9.33,9.6,0.27,roll CCW,10.0,16.1,deg/s,2.7,100,tilt/pedestal UP 4.0%H/s; pull OUT 5.9%/s
+9.6,12.2,2.6,pull OUT,8.4,42.2,%/s,21.9,9,truck/pan LEFT 0.8%W/s; tilt/pedestal UP 8.8%H/s; roll CCW 2.6deg/s
+12.2,13.0,0.8,truck/pan RIGHT,17.7,22.8,%W/s,14.2,87,tilt/pedestal UP 1.0%H/s; pull OUT 0.7%/s; roll CCW 1.4deg/s
+13.0,13.87,0.87,pull OUT,20.1,29.8,%/s,17.4,20,truck/pan RIGHT 10.4%W/s; tilt/pedestal DOWN 12.1%H/s; roll CW 7.8deg/s
+13.87,14.13,0.27,roll CW,2.1,3.0,deg/s,0.6,0,pull OUT 0.6%/s
+14.13,15.27,1.13,hold,,,,,,push IN 1.3%/s; roll CW 1.1deg/s
+15.27,17.97,2.7,pull OUT,3.2,22.8,%/s,8.6,35,truck/pan RIGHT 3.2%W/s; tilt/pedestal DOWN 8.0%H/s; roll CW 0.5deg/s
+17.97,20.07,2.1,roll CW,5.2,15.8,deg/s,11.0,16,push IN 0.7%/s
+20.07,20.43,0.37,pull OUT,10.7,17.3,%/s,3.9,100,truck/pan LEFT 12.5%W/s; roll CW 2.0deg/s
+20.43,21.43,1.0,truck/pan LEFT,58.1,76.8,%W/s,58.1,48,tilt/pedestal UP 6.1%H/s; pull OUT 23.1%/s; roll CCW 3.1deg/s
+21.43,21.67,0.23,pull OUT,6.4,10.4,%/s,1.5,0,truck/pan LEFT 11.5%W/s; tilt/pedestal UP 4.7%H/s
+21.67,22.83,1.17,hold,,,,,,truck/pan LEFT 2.9%W/s; push IN 1.4%/s; roll CCW 1.0deg/s
+22.83,24.03,1.2,push IN,64.2,108.4,%/s,77.0,89,truck/pan RIGHT 103.0%W/s; tilt/pedestal DOWN 19.4%H/s; roll CW 3.5deg/s
+24.03,24.3,0.27,truck/pan RIGHT,120.7,177.5,%W/s,32.2,0,tilt/pedestal DOWN 24.6%H/s; push IN 55.8%/s; roll CW 4.7deg/s
+24.3,27.27,2.97,pull OUT,29.3,102.6,%/s,86.9,62,truck/pan RIGHT 28.6%W/s; tilt/pedestal UP 6.7%H/s; roll CCW 0.5deg/s
+27.27,29.43,2.17,hold,,,,,,
+29.43,30.5,1.07,push IN,8.0,10.5,%/s,8.6,68,truck/pan LEFT 0.6%W/s
+30.5,31.7,1.2,truck/pan RIGHT,96.8,147.1,%W/s,116.1,51,tilt/pedestal UP 10.3%H/s; pull OUT 20.5%/s; roll CCW 5.6deg/s
+31.7,32.53,0.83,pull OUT,10.2,21.3,%/s,8.5,0,truck/pan RIGHT 12.1%W/s; roll CW 0.9deg/s
+32.53,33.73,1.2,hold,,,,,,
+33.73,38.73,5.0,push IN,95.9,294.9,%/s,479.4,40,truck/pan RIGHT 4.7%W/s; tilt/pedestal UP 10.5%H/s; roll CCW 4.5deg/s
+38.73,39.17,0.43,roll CCW,13.8,19.4,deg/s,6.0,42,truck/pan RIGHT 5.9%W/s; tilt/pedestal UP 23.2%H/s; push IN 8.3%/s
+39.17,39.63,0.47,truck/pan LEFT,75.9,93.1,%W/s,35.4,46,tilt/pedestal DOWN 29.2%H/s; push IN 24.9%/s; roll CW 12.9deg/s
+39.63,40.3,0.67,push IN,25.5,29.4,%/s,17.0,58,truck/pan LEFT 20.1%W/s; tilt/pedestal DOWN 8.4%H/s; roll CW 0.5deg/s
+40.3,41.23,0.93,truck/pan LEFT,109.1,145.1,%W/s,101.8,63,tilt/pedestal DOWN 6.0%H/s; pull OUT 34.2%/s; roll CW 9.1deg/s
+41.23,42.1,0.87,pull OUT,5.4,43.4,%/s,4.7,0,truck/pan LEFT 23.7%W/s; tilt/pedestal DOWN 0.4%H/s; roll CCW 3.3deg/s
+42.1,42.43,0.33,truck/pan LEFT,54.8,61.9,%W/s,18.3,33,tilt/pedestal UP 5.7%H/s; push IN 21.9%/s; roll CCW 9.8deg/s
+42.43,42.87,0.43,push IN,15.7,19.2,%/s,6.8,0,truck/pan LEFT 8.7%W/s; roll CCW 9.3deg/s
+42.87,44.4,1.53,truck/pan RIGHT,5.8,59.5,%W/s,8.9,20,tilt/pedestal UP 0.4%H/s; push IN 1.3%/s; roll CCW 1.0deg/s
+44.4,44.83,0.43,tilt/pedestal DOWN,13.4,17.7,%H/s,5.8,58,truck/pan RIGHT 11.1%W/s; pull OUT 3.6%/s
+44.83,45.13,0.3,pull OUT,4.5,5.4,%/s,1.3,25,truck/pan RIGHT 3.7%W/s; tilt/pedestal DOWN 2.6%H/s; roll CCW 1.1deg/s
+45.13,45.33,0.2,hold,,,,,,
+45.33,56.83,11.5,pull OUT,15.8,152.3,%/s,181.9,53,truck/pan RIGHT 12.6%W/s; tilt/pedestal DOWN 2.5%H/s
+56.83,57.13,0.3,hold,,,,,,roll CW 1.0deg/s
+57.13,60.73,3.6,push IN,43.1,97.1,%/s,155.2,62,truck/pan LEFT 3.9%W/s; tilt/pedestal UP 3.1%H/s; roll CW 0.8deg/s
+60.73,61.97,1.23,hold,,,,,,truck/pan LEFT 2.7%W/s
+61.97,62.67,0.7,pull OUT,13.5,21.9,%/s,9.4,80,truck/pan LEFT 10.5%W/s; tilt/pedestal DOWN 9.5%H/s
+62.67,63.47,0.8,tilt/pedestal DOWN,25.6,36.6,%H/s,20.5,22,truck/pan LEFT 17.7%W/s; pull OUT 0.4%/s
+63.47,64.8,1.33,push IN,2.2,2.5,%/s,2.9,0,
+64.8,65.0,0.2,hold,,,,,,
+65.0,66.87,1.87,pull OUT,27.9,75.3,%/s,52.1,36,truck/pan RIGHT 5.1%W/s; tilt/pedestal UP 6.6%H/s; roll CCW 2.8deg/s
+66.87,68.6,1.73,hold,,,,,,
+68.6,70.43,1.83,pull OUT,6.3,10.5,%/s,11.6,50,truck/pan RIGHT 8.3%W/s

@@ -1,0 +1,1288 @@
+{
+ "audio": "D:\\3d shorts\\freefall\\freefall_vo_LOCKED.wav",
+ "audio_sha256": "b1c17c11c1235dfdbfeb1688b74a369b8c63bf45bc43bc04876fa05bf0b0018d",
+ "script": "freefall\\vo_clean.txt (SCRIPT.md v1)",
+ "hook": {
+  "note": "hook A spliced from separate energetic take",
+  "take": "hookA_s11 (stab 0.5)",
+  "body": "body_s11 (stab 0.75)",
+  "splice": "freefall\\vo_takes\\natural\\spl_A.json"
+ },
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1097,
+ "duration_s": 36.5667,
+ "speech_end_s": 36.303,
+ "speech_end_frame": 1090,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 1.4
+ },
+ "tempo": 1.0,
+ "process": "finish.py: pauses shortened only, no tempo change",
+ "method": "wav2vec2 CTC forced alignment, then acoustic onset rules (refine.py), then 14 starts corrected by hand from spectrograms",
+ "word_count": 107,
+ "words": [
+  {
+   "i": 0,
+   "word": "The",
+   "start": 0.035,
+   "end": 0.115,
+   "frame_start": 2,
+   "frame_end": 4
+  },
+  {
+   "i": 1,
+   "word": "ground",
+   "start": 0.115,
+   "end": 0.46,
+   "frame_start": 4,
+   "frame_end": 14
+  },
+  {
+   "i": 2,
+   "word": "hits",
+   "start": 0.46,
+   "end": 0.72,
+   "frame_start": 14,
+   "frame_end": 22
+  },
+  {
+   "i": 3,
+   "word": "you",
+   "start": 0.72,
+   "end": 0.88,
+   "frame_start": 22,
+   "frame_end": 27
+  },
+  {
+   "i": 4,
+   "word": "in",
+   "start": 0.88,
+   "end": 1.11,
+   "frame_start": 27,
+   "frame_end": 34
+  },
+  {
+   "i": 5,
+   "word": "eighty",
+   "start": 1.235,
+   "end": 1.52,
+   "frame_start": 38,
+   "frame_end": 46
+  },
+  {
+   "i": 6,
+   "word": "seconds.",
+   "start": 1.52,
+   "end": 2.2,
+   "frame_start": 46,
+   "frame_end": 67
+  },
+  {
+   "i": 7,
+   "word": "Unless",
+   "start": 2.415,
+   "end": 2.66,
+   "frame_start": 73,
+   "frame_end": 80
+  },
+  {
+   "i": 8,
+   "word": "you",
+   "start": 2.66,
+   "end": 2.76,
+   "frame_start": 80,
+   "frame_end": 83
+  },
+  {
+   "i": 9,
+   "word": "hit",
+   "start": 2.76,
+   "end": 2.9,
+   "frame_start": 83,
+   "frame_end": 88
+  },
+  {
+   "i": 10,
+   "word": "something",
+   "start": 2.9,
+   "end": 3.22,
+   "frame_start": 88,
+   "frame_end": 97
+  },
+  {
+   "i": 11,
+   "word": "else",
+   "start": 3.22,
+   "end": 3.38,
+   "frame_start": 97,
+   "frame_end": 102
+  },
+  {
+   "i": 12,
+   "word": "first.",
+   "start": 3.38,
+   "end": 3.945,
+   "frame_start": 102,
+   "frame_end": 119
+  },
+  {
+   "i": 13,
+   "word": "You",
+   "start": 4.255,
+   "end": 4.401,
+   "frame_start": 128,
+   "frame_end": 133
+  },
+  {
+   "i": 14,
+   "word": "just",
+   "start": 4.401,
+   "end": 4.54,
+   "frame_start": 133,
+   "frame_end": 137
+  },
+  {
+   "i": 15,
+   "word": "fell",
+   "start": 4.54,
+   "end": 4.8,
+   "frame_start": 137,
+   "frame_end": 145
+  },
+  {
+   "i": 16,
+   "word": "out",
+   "start": 4.8,
+   "end": 4.92,
+   "frame_start": 145,
+   "frame_end": 148
+  },
+  {
+   "i": 17,
+   "word": "of",
+   "start": 4.92,
+   "end": 5.0,
+   "frame_start": 148,
+   "frame_end": 151
+  },
+  {
+   "i": 18,
+   "word": "a",
+   "start": 5.0,
+   "end": 5.201,
+   "frame_start": 151,
+   "frame_end": 157
+  },
+  {
+   "i": 19,
+   "word": "bomber,",
+   "start": 5.201,
+   "end": 5.65,
+   "frame_start": 157,
+   "frame_end": 170
+  },
+  {
+   "i": 20,
+   "word": "four",
+   "start": 5.75,
+   "end": 6.06,
+   "frame_start": 173,
+   "frame_end": 182
+  },
+  {
+   "i": 21,
+   "word": "miles",
+   "start": 6.06,
+   "end": 6.455,
+   "frame_start": 182,
+   "frame_end": 194
+  },
+  {
+   "i": 22,
+   "word": "up.",
+   "start": 6.455,
+   "end": 6.755,
+   "frame_start": 194,
+   "frame_end": 203
+  },
+  {
+   "i": 23,
+   "word": "No",
+   "start": 6.96,
+   "end": 7.181,
+   "frame_start": 209,
+   "frame_end": 216
+  },
+  {
+   "i": 24,
+   "word": "parachute.",
+   "start": 7.181,
+   "end": 7.705,
+   "frame_start": 216,
+   "frame_end": 232
+  },
+  {
+   "i": 25,
+   "word": "Sixty",
+   "start": 7.995,
+   "end": 8.4,
+   "frame_start": 240,
+   "frame_end": 253
+  },
+  {
+   "i": 26,
+   "word": "seconds.",
+   "start": 8.4,
+   "end": 8.985,
+   "frame_start": 253,
+   "frame_end": 270
+  },
+  {
+   "i": 27,
+   "word": "You're",
+   "start": 9.17,
+   "end": 9.322,
+   "frame_start": 276,
+   "frame_end": 280
+  },
+  {
+   "i": 28,
+   "word": "doing",
+   "start": 9.322,
+   "end": 9.602,
+   "frame_start": 280,
+   "frame_end": 289
+  },
+  {
+   "i": 29,
+   "word": "two",
+   "start": 9.602,
+   "end": 9.78,
+   "frame_start": 289,
+   "frame_end": 294
+  },
+  {
+   "i": 30,
+   "word": "hundred",
+   "start": 9.78,
+   "end": 10.18,
+   "frame_start": 294,
+   "frame_end": 306
+  },
+  {
+   "i": 31,
+   "word": "miles",
+   "start": 10.18,
+   "end": 10.48,
+   "frame_start": 306,
+   "frame_end": 315
+  },
+  {
+   "i": 32,
+   "word": "an",
+   "start": 10.48,
+   "end": 10.56,
+   "frame_start": 315,
+   "frame_end": 317
+  },
+  {
+   "i": 33,
+   "word": "hour.",
+   "start": 10.56,
+   "end": 10.95,
+   "frame_start": 317,
+   "frame_end": 329
+  },
+  {
+   "i": 34,
+   "word": "Then",
+   "start": 11.215,
+   "end": 11.69,
+   "frame_start": 337,
+   "frame_end": 351
+  },
+  {
+   "i": 35,
+   "word": "something",
+   "start": 11.69,
+   "end": 12.06,
+   "frame_start": 351,
+   "frame_end": 362
+  },
+  {
+   "i": 36,
+   "word": "strange.",
+   "start": 12.06,
+   "end": 12.745,
+   "frame_start": 362,
+   "frame_end": 383
+  },
+  {
+   "i": 37,
+   "word": "You",
+   "start": 12.97,
+   "end": 13.04,
+   "frame_start": 390,
+   "frame_end": 392
+  },
+  {
+   "i": 38,
+   "word": "start",
+   "start": 13.04,
+   "end": 13.305,
+   "frame_start": 392,
+   "frame_end": 400
+  },
+  {
+   "i": 39,
+   "word": "slowing",
+   "start": 13.305,
+   "end": 13.763,
+   "frame_start": 400,
+   "frame_end": 413
+  },
+  {
+   "i": 40,
+   "word": "down.",
+   "start": 13.763,
+   "end": 14.16,
+   "frame_start": 413,
+   "frame_end": 425
+  },
+  {
+   "i": 41,
+   "word": "The",
+   "start": 14.425,
+   "end": 14.585,
+   "frame_start": 433,
+   "frame_end": 438
+  },
+  {
+   "i": 42,
+   "word": "air",
+   "start": 14.585,
+   "end": 14.785,
+   "frame_start": 438,
+   "frame_end": 444
+  },
+  {
+   "i": 43,
+   "word": "is",
+   "start": 14.785,
+   "end": 14.963,
+   "frame_start": 444,
+   "frame_end": 449
+  },
+  {
+   "i": 44,
+   "word": "getting",
+   "start": 14.963,
+   "end": 15.165,
+   "frame_start": 449,
+   "frame_end": 455
+  },
+  {
+   "i": 45,
+   "word": "thicker.",
+   "start": 15.165,
+   "end": 15.685,
+   "frame_start": 455,
+   "frame_end": 471
+  },
+  {
+   "i": 46,
+   "word": "So",
+   "start": 15.94,
+   "end": 16.07,
+   "frame_start": 479,
+   "frame_end": 483
+  },
+  {
+   "i": 47,
+   "word": "spread",
+   "start": 16.07,
+   "end": 16.445,
+   "frame_start": 483,
+   "frame_end": 494
+  },
+  {
+   "i": 48,
+   "word": "your",
+   "start": 16.445,
+   "end": 16.605,
+   "frame_start": 494,
+   "frame_end": 499
+  },
+  {
+   "i": 49,
+   "word": "arms",
+   "start": 16.605,
+   "end": 16.865,
+   "frame_start": 499,
+   "frame_end": 506
+  },
+  {
+   "i": 50,
+   "word": "and",
+   "start": 16.865,
+   "end": 16.985,
+   "frame_start": 506,
+   "frame_end": 510
+  },
+  {
+   "i": 51,
+   "word": "legs.",
+   "start": 16.985,
+   "end": 17.4,
+   "frame_start": 510,
+   "frame_end": 523
+  },
+  {
+   "i": 52,
+   "word": "That",
+   "start": 17.61,
+   "end": 17.843,
+   "frame_start": 529,
+   "frame_end": 536
+  },
+  {
+   "i": 53,
+   "word": "cuts",
+   "start": 17.843,
+   "end": 18.025,
+   "frame_start": 536,
+   "frame_end": 541
+  },
+  {
+   "i": 54,
+   "word": "the",
+   "start": 18.025,
+   "end": 18.125,
+   "frame_start": 541,
+   "frame_end": 544
+  },
+  {
+   "i": 55,
+   "word": "impact",
+   "start": 18.125,
+   "end": 18.54,
+   "frame_start": 544,
+   "frame_end": 557
+  },
+  {
+   "i": 56,
+   "word": "in",
+   "start": 18.54,
+   "end": 18.625,
+   "frame_start": 557,
+   "frame_end": 559
+  },
+  {
+   "i": 57,
+   "word": "half.",
+   "start": 18.625,
+   "end": 19.175,
+   "frame_start": 559,
+   "frame_end": 576
+  },
+  {
+   "i": 58,
+   "word": "Now",
+   "start": 19.46,
+   "end": 19.78,
+   "frame_start": 584,
+   "frame_end": 594
+  },
+  {
+   "i": 59,
+   "word": "aim.",
+   "start": 19.78,
+   "end": 20.15,
+   "frame_start": 594,
+   "frame_end": 605
+  },
+  {
+   "i": 60,
+   "word": "Not",
+   "start": 20.34,
+   "end": 20.525,
+   "frame_start": 611,
+   "frame_end": 616
+  },
+  {
+   "i": 61,
+   "word": "for",
+   "start": 20.525,
+   "end": 20.615,
+   "frame_start": 616,
+   "frame_end": 619
+  },
+  {
+   "i": 62,
+   "word": "water.",
+   "start": 20.615,
+   "end": 21.09,
+   "frame_start": 619,
+   "frame_end": 633
+  },
+  {
+   "i": 63,
+   "word": "It",
+   "start": 21.28,
+   "end": 21.444,
+   "frame_start": 639,
+   "frame_end": 644
+  },
+  {
+   "i": 64,
+   "word": "can't",
+   "start": 21.444,
+   "end": 21.665,
+   "frame_start": 644,
+   "frame_end": 650
+  },
+  {
+   "i": 65,
+   "word": "move",
+   "start": 21.665,
+   "end": 21.845,
+   "frame_start": 650,
+   "frame_end": 656
+  },
+  {
+   "i": 66,
+   "word": "aside",
+   "start": 21.845,
+   "end": 22.165,
+   "frame_start": 656,
+   "frame_end": 665
+  },
+  {
+   "i": 67,
+   "word": "fast",
+   "start": 22.165,
+   "end": 22.505,
+   "frame_start": 665,
+   "frame_end": 676
+  },
+  {
+   "i": 68,
+   "word": "enough.",
+   "start": 22.505,
+   "end": 22.85,
+   "frame_start": 676,
+   "frame_end": 686
+  },
+  {
+   "i": 69,
+   "word": "You",
+   "start": 23.135,
+   "end": 23.265,
+   "frame_start": 695,
+   "frame_end": 698
+  },
+  {
+   "i": 70,
+   "word": "need",
+   "start": 23.265,
+   "end": 23.445,
+   "frame_start": 698,
+   "frame_end": 704
+  },
+  {
+   "i": 71,
+   "word": "something",
+   "start": 23.445,
+   "end": 23.785,
+   "frame_start": 704,
+   "frame_end": 714
+  },
+  {
+   "i": 72,
+   "word": "that",
+   "start": 23.785,
+   "end": 24.004,
+   "frame_start": 714,
+   "frame_end": 721
+  },
+  {
+   "i": 73,
+   "word": "breaks",
+   "start": 24.004,
+   "end": 24.344,
+   "frame_start": 721,
+   "frame_end": 731
+  },
+  {
+   "i": 74,
+   "word": "before",
+   "start": 24.344,
+   "end": 24.645,
+   "frame_start": 731,
+   "frame_end": 740
+  },
+  {
+   "i": 75,
+   "word": "you",
+   "start": 24.645,
+   "end": 24.905,
+   "frame_start": 740,
+   "frame_end": 748
+  },
+  {
+   "i": 76,
+   "word": "do.",
+   "start": 24.905,
+   "end": 25.11,
+   "frame_start": 748,
+   "frame_end": 754
+  },
+  {
+   "i": 77,
+   "word": "Ten",
+   "start": 25.44,
+   "end": 25.625,
+   "frame_start": 764,
+   "frame_end": 769
+  },
+  {
+   "i": 78,
+   "word": "seconds.",
+   "start": 25.625,
+   "end": 26.21,
+   "frame_start": 769,
+   "frame_end": 787
+  },
+  {
+   "i": 79,
+   "word": "In",
+   "start": 26.64,
+   "end": 26.725,
+   "frame_start": 800,
+   "frame_end": 802
+  },
+  {
+   "i": 80,
+   "word": "nineteen",
+   "start": 26.725,
+   "end": 27.105,
+   "frame_start": 802,
+   "frame_end": 814
+  },
+  {
+   "i": 81,
+   "word": "forty-three,",
+   "start": 27.105,
+   "end": 27.96,
+   "frame_start": 814,
+   "frame_end": 839
+  },
+  {
+   "i": 82,
+   "word": "Alan",
+   "start": 27.96,
+   "end": 28.225,
+   "frame_start": 839,
+   "frame_end": 847
+  },
+  {
+   "i": 83,
+   "word": "Magee",
+   "start": 28.225,
+   "end": 28.565,
+   "frame_start": 847,
+   "frame_end": 857
+  },
+  {
+   "i": 84,
+   "word": "fell",
+   "start": 28.565,
+   "end": 28.865,
+   "frame_start": 857,
+   "frame_end": 866
+  },
+  {
+   "i": 85,
+   "word": "this",
+   "start": 28.865,
+   "end": 29.165,
+   "frame_start": 866,
+   "frame_end": 875
+  },
+  {
+   "i": 86,
+   "word": "far.",
+   "start": 29.165,
+   "end": 29.585,
+   "frame_start": 875,
+   "frame_end": 888
+  },
+  {
+   "i": 87,
+   "word": "Straight",
+   "start": 29.775,
+   "end": 30.255,
+   "frame_start": 894,
+   "frame_end": 908
+  },
+  {
+   "i": 88,
+   "word": "through",
+   "start": 30.255,
+   "end": 30.425,
+   "frame_start": 908,
+   "frame_end": 913
+  },
+  {
+   "i": 89,
+   "word": "a",
+   "start": 30.425,
+   "end": 30.546,
+   "frame_start": 913,
+   "frame_end": 917
+  },
+  {
+   "i": 90,
+   "word": "glass",
+   "start": 30.546,
+   "end": 30.845,
+   "frame_start": 917,
+   "frame_end": 926
+  },
+  {
+   "i": 91,
+   "word": "roof.",
+   "start": 30.845,
+   "end": 31.285,
+   "frame_start": 926,
+   "frame_end": 939
+  },
+  {
+   "i": 92,
+   "word": "And",
+   "start": 31.65,
+   "end": 31.745,
+   "frame_start": 950,
+   "frame_end": 953
+  },
+  {
+   "i": 93,
+   "word": "he",
+   "start": 31.745,
+   "end": 31.845,
+   "frame_start": 953,
+   "frame_end": 956
+  },
+  {
+   "i": 94,
+   "word": "lived.",
+   "start": 31.845,
+   "end": 32.365,
+   "frame_start": 956,
+   "frame_end": 971
+  },
+  {
+   "i": 95,
+   "word": "But",
+   "start": 32.665,
+   "end": 32.745,
+   "frame_start": 980,
+   "frame_end": 983
+  },
+  {
+   "i": 96,
+   "word": "he",
+   "start": 32.745,
+   "end": 32.845,
+   "frame_start": 983,
+   "frame_end": 986
+  },
+  {
+   "i": 97,
+   "word": "was",
+   "start": 32.845,
+   "end": 32.985,
+   "frame_start": 986,
+   "frame_end": 990
+  },
+  {
+   "i": 98,
+   "word": "unconscious.",
+   "start": 32.985,
+   "end": 33.705,
+   "frame_start": 990,
+   "frame_end": 1012
+  },
+  {
+   "i": 99,
+   "word": "He",
+   "start": 33.935,
+   "end": 34.005,
+   "frame_start": 1019,
+   "frame_end": 1021
+  },
+  {
+   "i": 100,
+   "word": "never",
+   "start": 34.005,
+   "end": 34.385,
+   "frame_start": 1021,
+   "frame_end": 1032
+  },
+  {
+   "i": 101,
+   "word": "saw",
+   "start": 34.385,
+   "end": 34.585,
+   "frame_start": 1032,
+   "frame_end": 1038
+  },
+  {
+   "i": 102,
+   "word": "the",
+   "start": 34.585,
+   "end": 34.766,
+   "frame_start": 1038,
+   "frame_end": 1043
+  },
+  {
+   "i": 103,
+   "word": "ground",
+   "start": 34.766,
+   "end": 35.026,
+   "frame_start": 1043,
+   "frame_end": 1051
+  },
+  {
+   "i": 104,
+   "word": "coming.",
+   "start": 35.026,
+   "end": 35.355,
+   "frame_start": 1051,
+   "frame_end": 1061
+  },
+  {
+   "i": 105,
+   "word": "You",
+   "start": 35.72,
+   "end": 35.905,
+   "frame_start": 1072,
+   "frame_end": 1078
+  },
+  {
+   "i": 106,
+   "word": "will.",
+   "start": 35.905,
+   "end": 36.303,
+   "frame_start": 1078,
+   "frame_end": 1090
+  }
+ ],
+ "beats": [
+  {
+   "id": "B01",
+   "name": "Hook: the ground, 1:20 clock, glass roof glint",
+   "frame_start": 1,
+   "frame_end": 127,
+   "speech_end_frame": 119,
+   "text": "The ground hits you in eighty seconds. Unless you hit something else first."
+  },
+  {
+   "id": "B02",
+   "name": "Fell out of the bomber, 22,000 ft",
+   "frame_start": 128,
+   "frame_end": 239,
+   "speech_end_frame": 232,
+   "text": "You just fell out of a bomber, four miles up. No parachute."
+  },
+  {
+   "id": "B03",
+   "name": "1:00, 200 mph feet-first dive",
+   "frame_start": 240,
+   "frame_end": 336,
+   "speech_end_frame": 329,
+   "text": "Sixty seconds. You're doing two hundred miles an hour."
+  },
+  {
+   "id": "B04",
+   "name": "Speed stalls and drops",
+   "frame_start": 337,
+   "frame_end": 432,
+   "speech_end_frame": 425,
+   "text": "Then something strange. You start slowing down."
+  },
+  {
+   "id": "B05",
+   "name": "Thicker air",
+   "frame_start": 433,
+   "frame_end": 478,
+   "speech_end_frame": 471,
+   "text": "The air is getting thicker."
+  },
+  {
+   "id": "B06",
+   "name": "Spread: impact halves, clock jumps +20 s",
+   "frame_start": 479,
+   "frame_end": 583,
+   "speech_end_frame": 576,
+   "text": "So spread your arms and legs. That cuts the impact in half."
+  },
+  {
+   "id": "B07",
+   "name": "Aim, not water",
+   "frame_start": 584,
+   "frame_end": 694,
+   "speech_end_frame": 686,
+   "text": "Now aim. Not for water. It can't move aside fast enough."
+  },
+  {
+   "id": "B08",
+   "name": "Something that breaks",
+   "frame_start": 695,
+   "frame_end": 763,
+   "speech_end_frame": 754,
+   "text": "You need something that breaks before you do."
+  },
+  {
+   "id": "B09",
+   "name": "0:10 tension hold",
+   "frame_start": 764,
+   "frame_end": 799,
+   "speech_end_frame": 787,
+   "text": "Ten seconds."
+  },
+  {
+   "id": "B10",
+   "name": "1943, through the glass roof",
+   "frame_start": 800,
+   "frame_end": 949,
+   "speech_end_frame": 939,
+   "text": "In nineteen forty-three, Alan Magee fell this far. Straight through a glass roof."
+  },
+  {
+   "id": "B11",
+   "name": "And he lived",
+   "frame_start": 950,
+   "frame_end": 979,
+   "speech_end_frame": 971,
+   "text": "And he lived."
+  },
+  {
+   "id": "B12",
+   "name": "Unconscious, look up through the hole",
+   "frame_start": 980,
+   "frame_end": 1071,
+   "speech_end_frame": 1061,
+   "text": "But he was unconscious. He never saw the ground coming."
+  },
+  {
+   "id": "B13",
+   "name": "You will: loops to frame 1",
+   "frame_start": 1072,
+   "frame_end": 1097,
+   "speech_end_frame": 1090,
+   "text": "You will."
+  }
+ ],
+ "impact_cues": [
+  {
+   "name": "ground: g burst (threat)",
+   "t": 0.115,
+   "frame": 4
+  },
+  {
+   "name": "eighty: vowel (1:20 pop)",
+   "t": 1.235,
+   "frame": 38
+  },
+  {
+   "name": "first: f (riddle, glint)",
+   "t": 3.38,
+   "frame": 102
+  },
+  {
+   "name": "fell: f",
+   "t": 4.54,
+   "frame": 137
+  },
+  {
+   "name": "bomber: b burst",
+   "t": 5.201,
+   "frame": 157
+  },
+  {
+   "name": "four: f (22,000 ft pop)",
+   "t": 5.75,
+   "frame": 173
+  },
+  {
+   "name": "parachute: p burst (torn pack)",
+   "t": 7.181,
+   "frame": 216
+  },
+  {
+   "name": "Sixty: s (1:00)",
+   "t": 7.995,
+   "frame": 240
+  },
+  {
+   "name": "two: t burst (200 mph pop)",
+   "t": 9.602,
+   "frame": 289
+  },
+  {
+   "name": "strange: s (music hiccup)",
+   "t": 12.06,
+   "frame": 362
+  },
+  {
+   "name": "slowing: s (speed number drops)",
+   "t": 13.305,
+   "frame": 400
+  },
+  {
+   "name": "thicker: th (dense layer)",
+   "t": 15.165,
+   "frame": 455
+  },
+  {
+   "name": "spread: s (arms snap open, clock +20)",
+   "t": 16.07,
+   "frame": 483
+  },
+  {
+   "name": "cuts: k burst",
+   "t": 17.843,
+   "frame": 536
+  },
+  {
+   "name": "half: h (impact bar halves)",
+   "t": 18.625,
+   "frame": 559
+  },
+  {
+   "name": "aim: vowel",
+   "t": 19.78,
+   "frame": 594
+  },
+  {
+   "name": "water: w (red X)",
+   "t": 20.615,
+   "frame": 619
+  },
+  {
+   "name": "fast: f",
+   "t": 22.165,
+   "frame": 665
+  },
+  {
+   "name": "breaks: b burst (branch snap)",
+   "t": 24.004,
+   "frame": 721
+  },
+  {
+   "name": "Ten: t burst (0:10 red, music out)",
+   "t": 25.44,
+   "frame": 764
+  },
+  {
+   "name": "nineteen: n (1943 pop)",
+   "t": 26.725,
+   "frame": 802
+  },
+  {
+   "name": "Alan: vowel (name)",
+   "t": 27.96,
+   "frame": 839
+  },
+  {
+   "name": "Straight: s",
+   "t": 29.775,
+   "frame": 894
+  },
+  {
+   "name": "glass: g burst (ROOF SMASH)",
+   "t": 30.546,
+   "frame": 917
+  },
+  {
+   "name": "roof: r",
+   "t": 30.845,
+   "frame": 926
+  },
+  {
+   "name": "lived: l",
+   "t": 31.845,
+   "frame": 956
+  },
+  {
+   "name": "unconscious: vowel",
+   "t": 32.985,
+   "frame": 990
+  },
+  {
+   "name": "ground: g burst",
+   "t": 34.766,
+   "frame": 1043
+  },
+  {
+   "name": "You: y (rush up)",
+   "t": 35.72,
+   "frame": 1072
+  },
+  {
+   "name": "will: w (loop)",
+   "t": 35.905,
+   "frame": 1078
+  }
+ ],
+ "silences": [
+  {
+   "start": 1.11,
+   "end": 1.235,
+   "frame_start": 34,
+   "frame_end": 38
+  },
+  {
+   "start": 2.2,
+   "end": 2.415,
+   "frame_start": 67,
+   "frame_end": 73
+  },
+  {
+   "start": 3.945,
+   "end": 4.255,
+   "frame_start": 119,
+   "frame_end": 128
+  },
+  {
+   "start": 5.65,
+   "end": 5.75,
+   "frame_start": 170,
+   "frame_end": 173
+  },
+  {
+   "start": 6.755,
+   "end": 6.96,
+   "frame_start": 203,
+   "frame_end": 209
+  },
+  {
+   "start": 7.705,
+   "end": 7.995,
+   "frame_start": 232,
+   "frame_end": 240
+  },
+  {
+   "start": 8.985,
+   "end": 9.18,
+   "frame_start": 270,
+   "frame_end": 276
+  },
+  {
+   "start": 10.95,
+   "end": 11.215,
+   "frame_start": 329,
+   "frame_end": 337
+  },
+  {
+   "start": 12.745,
+   "end": 12.97,
+   "frame_start": 383,
+   "frame_end": 390
+  },
+  {
+   "start": 14.16,
+   "end": 14.425,
+   "frame_start": 425,
+   "frame_end": 433
+  },
+  {
+   "start": 15.685,
+   "end": 15.94,
+   "frame_start": 471,
+   "frame_end": 479
+  },
+  {
+   "start": 17.4,
+   "end": 17.61,
+   "frame_start": 523,
+   "frame_end": 529
+  },
+  {
+   "start": 19.175,
+   "end": 19.46,
+   "frame_start": 576,
+   "frame_end": 584
+  },
+  {
+   "start": 20.15,
+   "end": 20.34,
+   "frame_start": 605,
+   "frame_end": 611
+  },
+  {
+   "start": 21.09,
+   "end": 21.28,
+   "frame_start": 633,
+   "frame_end": 639
+  },
+  {
+   "start": 22.85,
+   "end": 23.135,
+   "frame_start": 686,
+   "frame_end": 695
+  },
+  {
+   "start": 25.11,
+   "end": 25.44,
+   "frame_start": 754,
+   "frame_end": 764
+  },
+  {
+   "start": 26.21,
+   "end": 26.645,
+   "frame_start": 787,
+   "frame_end": 800
+  },
+  {
+   "start": 29.585,
+   "end": 29.775,
+   "frame_start": 888,
+   "frame_end": 894
+  },
+  {
+   "start": 31.285,
+   "end": 31.65,
+   "frame_start": 939,
+   "frame_end": 950
+  },
+  {
+   "start": 32.365,
+   "end": 32.675,
+   "frame_start": 971,
+   "frame_end": 981
+  },
+  {
+   "start": 33.705,
+   "end": 33.935,
+   "frame_start": 1012,
+   "frame_end": 1019
+  },
+  {
+   "start": 35.355,
+   "end": 35.7,
+   "frame_start": 1061,
+   "frame_end": 1072
+  },
+  {
+   "start": 36.29,
+   "end": 36.57,
+   "frame_start": 1089,
+   "frame_end": 1098
+  }
+ ]
+}

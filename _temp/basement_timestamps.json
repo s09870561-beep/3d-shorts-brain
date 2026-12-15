@@ -1,0 +1,3216 @@
+{
+ "audio": "D:\\3d shorts\\basement\\basement_vo.wav",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "duration_s": 71.995,
+ "speech_start_s": 0.0,
+ "speech_end_s": 71.8,
+ "word_count": 270,
+ "wps_speech": 3.76,
+ "words": [
+  {
+   "i": 0,
+   "word": "If",
+   "start": 0.0,
+   "end": 0.22,
+   "frame_start": 1,
+   "frame_end": 7,
+   "prob": 0.731
+  },
+  {
+   "i": 1,
+   "word": "you",
+   "start": 0.22,
+   "end": 0.4,
+   "frame_start": 7,
+   "frame_end": 13,
+   "prob": 0.991
+  },
+  {
+   "i": 2,
+   "word": "dig",
+   "start": 0.4,
+   "end": 0.6,
+   "frame_start": 13,
+   "frame_end": 19,
+   "prob": 0.995
+  },
+  {
+   "i": 3,
+   "word": "a",
+   "start": 0.6,
+   "end": 0.78,
+   "frame_start": 19,
+   "frame_end": 24,
+   "prob": 0.995
+  },
+  {
+   "i": 4,
+   "word": "hole",
+   "start": 0.78,
+   "end": 0.88,
+   "frame_start": 24,
+   "frame_end": 27,
+   "prob": 0.997
+  },
+  {
+   "i": 5,
+   "word": "to",
+   "start": 0.88,
+   "end": 1.06,
+   "frame_start": 27,
+   "frame_end": 32,
+   "prob": 0.992
+  },
+  {
+   "i": 6,
+   "word": "hide",
+   "start": 1.06,
+   "end": 1.28,
+   "frame_start": 32,
+   "frame_end": 39,
+   "prob": 0.998
+  },
+  {
+   "i": 7,
+   "word": "from",
+   "start": 1.28,
+   "end": 1.48,
+   "frame_start": 39,
+   "frame_end": 45,
+   "prob": 0.993
+  },
+  {
+   "i": 8,
+   "word": "tornadoes,",
+   "start": 1.48,
+   "end": 2.16,
+   "frame_start": 45,
+   "frame_end": 65,
+   "prob": 0.944
+  },
+  {
+   "i": 9,
+   "word": "you",
+   "start": 2.38,
+   "end": 2.4,
+   "frame_start": 72,
+   "frame_end": 73,
+   "prob": 0.98
+  },
+  {
+   "i": 10,
+   "word": "have",
+   "start": 2.4,
+   "end": 2.58,
+   "frame_start": 73,
+   "frame_end": 78,
+   "prob": 0.996
+  },
+  {
+   "i": 11,
+   "word": "a",
+   "start": 2.58,
+   "end": 2.74,
+   "frame_start": 78,
+   "frame_end": 83,
+   "prob": 0.998
+  },
+  {
+   "i": 12,
+   "word": "pit.",
+   "start": 2.74,
+   "end": 2.88,
+   "frame_start": 83,
+   "frame_end": 87,
+   "prob": 0.997
+  },
+  {
+   "i": 13,
+   "word": "But",
+   "start": 3.22,
+   "end": 3.24,
+   "frame_start": 97,
+   "frame_end": 98,
+   "prob": 0.929
+  },
+  {
+   "i": 14,
+   "word": "one",
+   "start": 3.24,
+   "end": 3.52,
+   "frame_start": 98,
+   "frame_end": 106,
+   "prob": 0.963
+  },
+  {
+   "i": 15,
+   "word": "rainstorm",
+   "start": 3.52,
+   "end": 4.0,
+   "frame_start": 106,
+   "frame_end": 121,
+   "prob": 0.962
+  },
+  {
+   "i": 16,
+   "word": "turns",
+   "start": 4.0,
+   "end": 4.32,
+   "frame_start": 121,
+   "frame_end": 130,
+   "prob": 0.994
+  },
+  {
+   "i": 17,
+   "word": "your",
+   "start": 4.32,
+   "end": 4.6,
+   "frame_start": 130,
+   "frame_end": 139,
+   "prob": 0.995
+  },
+  {
+   "i": 18,
+   "word": "walls",
+   "start": 4.6,
+   "end": 4.76,
+   "frame_start": 139,
+   "frame_end": 143,
+   "prob": 0.992
+  },
+  {
+   "i": 19,
+   "word": "into",
+   "start": 4.76,
+   "end": 5.08,
+   "frame_start": 143,
+   "frame_end": 153,
+   "prob": 0.996
+  },
+  {
+   "i": 20,
+   "word": "sliding",
+   "start": 5.08,
+   "end": 5.36,
+   "frame_start": 153,
+   "frame_end": 161,
+   "prob": 0.994
+  },
+  {
+   "i": 21,
+   "word": "mud.",
+   "start": 5.36,
+   "end": 5.64,
+   "frame_start": 161,
+   "frame_end": 170,
+   "prob": 0.999
+  },
+  {
+   "i": 22,
+   "word": "So",
+   "start": 5.82,
+   "end": 5.98,
+   "frame_start": 175,
+   "frame_end": 180,
+   "prob": 0.979
+  },
+  {
+   "i": 23,
+   "word": "you",
+   "start": 5.98,
+   "end": 6.12,
+   "frame_start": 180,
+   "frame_end": 184,
+   "prob": 0.923
+  },
+  {
+   "i": 24,
+   "word": "pour",
+   "start": 6.12,
+   "end": 6.34,
+   "frame_start": 184,
+   "frame_end": 191,
+   "prob": 0.989
+  },
+  {
+   "i": 25,
+   "word": "concrete",
+   "start": 6.34,
+   "end": 6.86,
+   "frame_start": 191,
+   "frame_end": 206,
+   "prob": 0.999
+  },
+  {
+   "i": 26,
+   "word": "walls",
+   "start": 6.86,
+   "end": 7.12,
+   "frame_start": 206,
+   "frame_end": 214,
+   "prob": 0.997
+  },
+  {
+   "i": 27,
+   "word": "around",
+   "start": 7.12,
+   "end": 7.46,
+   "frame_start": 214,
+   "frame_end": 224,
+   "prob": 0.998
+  },
+  {
+   "i": 28,
+   "word": "it.",
+   "start": 7.46,
+   "end": 7.6,
+   "frame_start": 224,
+   "frame_end": 229,
+   "prob": 0.996
+  },
+  {
+   "i": 29,
+   "word": "But",
+   "start": 7.94,
+   "end": 8.04,
+   "frame_start": 239,
+   "frame_end": 242,
+   "prob": 0.982
+  },
+  {
+   "i": 30,
+   "word": "they're",
+   "start": 8.04,
+   "end": 8.26,
+   "frame_start": 242,
+   "frame_end": 248,
+   "prob": 0.978
+  },
+  {
+   "i": 31,
+   "word": "so",
+   "start": 8.26,
+   "end": 8.5,
+   "frame_start": 248,
+   "frame_end": 256,
+   "prob": 0.999
+  },
+  {
+   "i": 32,
+   "word": "heavy",
+   "start": 8.5,
+   "end": 8.72,
+   "frame_start": 256,
+   "frame_end": 262,
+   "prob": 0.999
+  },
+  {
+   "i": 33,
+   "word": "they",
+   "start": 8.72,
+   "end": 8.98,
+   "frame_start": 262,
+   "frame_end": 270,
+   "prob": 0.621
+  },
+  {
+   "i": 34,
+   "word": "sink",
+   "start": 8.98,
+   "end": 9.24,
+   "frame_start": 270,
+   "frame_end": 278,
+   "prob": 0.995
+  },
+  {
+   "i": 35,
+   "word": "into",
+   "start": 9.24,
+   "end": 9.48,
+   "frame_start": 278,
+   "frame_end": 285,
+   "prob": 0.991
+  },
+  {
+   "i": 36,
+   "word": "the",
+   "start": 9.48,
+   "end": 9.72,
+   "frame_start": 285,
+   "frame_end": 292,
+   "prob": 0.994
+  },
+  {
+   "i": 37,
+   "word": "soft",
+   "start": 9.72,
+   "end": 9.92,
+   "frame_start": 292,
+   "frame_end": 298,
+   "prob": 0.997
+  },
+  {
+   "i": 38,
+   "word": "dirt.",
+   "start": 9.92,
+   "end": 10.22,
+   "frame_start": 298,
+   "frame_end": 307,
+   "prob": 0.999
+  },
+  {
+   "i": 39,
+   "word": "So",
+   "start": 10.42,
+   "end": 10.58,
+   "frame_start": 313,
+   "frame_end": 318,
+   "prob": 0.988
+  },
+  {
+   "i": 40,
+   "word": "you",
+   "start": 10.58,
+   "end": 10.84,
+   "frame_start": 318,
+   "frame_end": 326,
+   "prob": 0.989
+  },
+  {
+   "i": 41,
+   "word": "stand",
+   "start": 10.84,
+   "end": 11.04,
+   "frame_start": 326,
+   "frame_end": 332,
+   "prob": 0.989
+  },
+  {
+   "i": 42,
+   "word": "them",
+   "start": 11.04,
+   "end": 11.24,
+   "frame_start": 332,
+   "frame_end": 338,
+   "prob": 0.997
+  },
+  {
+   "i": 43,
+   "word": "on",
+   "start": 11.24,
+   "end": 11.6,
+   "frame_start": 338,
+   "frame_end": 349,
+   "prob": 0.999
+  },
+  {
+   "i": 44,
+   "word": "wide",
+   "start": 11.6,
+   "end": 11.84,
+   "frame_start": 349,
+   "frame_end": 356,
+   "prob": 0.985
+  },
+  {
+   "i": 45,
+   "word": "concrete",
+   "start": 11.84,
+   "end": 12.36,
+   "frame_start": 356,
+   "frame_end": 371,
+   "prob": 0.95
+  },
+  {
+   "i": 46,
+   "word": "feet.",
+   "start": 12.36,
+   "end": 12.68,
+   "frame_start": 371,
+   "frame_end": 381,
+   "prob": 0.994
+  },
+  {
+   "i": 47,
+   "word": "This",
+   "start": 13.04,
+   "end": 13.24,
+   "frame_start": 392,
+   "frame_end": 398,
+   "prob": 0.988
+  },
+  {
+   "i": 48,
+   "word": "is",
+   "start": 13.24,
+   "end": 13.44,
+   "frame_start": 398,
+   "frame_end": 404,
+   "prob": 0.999
+  },
+  {
+   "i": 49,
+   "word": "a",
+   "start": 13.44,
+   "end": 13.62,
+   "frame_start": 404,
+   "frame_end": 409,
+   "prob": 0.998
+  },
+  {
+   "i": 50,
+   "word": "footing.",
+   "start": 13.62,
+   "end": 13.84,
+   "frame_start": 409,
+   "frame_end": 416,
+   "prob": 0.995
+  },
+  {
+   "i": 51,
+   "word": "But",
+   "start": 14.16,
+   "end": 14.26,
+   "frame_start": 425,
+   "frame_end": 428,
+   "prob": 0.952
+  },
+  {
+   "i": 52,
+   "word": "wet",
+   "start": 14.26,
+   "end": 14.5,
+   "frame_start": 428,
+   "frame_end": 436,
+   "prob": 0.996
+  },
+  {
+   "i": 53,
+   "word": "soil",
+   "start": 14.5,
+   "end": 14.82,
+   "frame_start": 436,
+   "frame_end": 445,
+   "prob": 0.99
+  },
+  {
+   "i": 54,
+   "word": "shoves",
+   "start": 14.82,
+   "end": 15.22,
+   "frame_start": 445,
+   "frame_end": 457,
+   "prob": 0.993
+  },
+  {
+   "i": 55,
+   "word": "one",
+   "start": 15.22,
+   "end": 15.54,
+   "frame_start": 457,
+   "frame_end": 467,
+   "prob": 0.987
+  },
+  {
+   "i": 56,
+   "word": "long",
+   "start": 15.54,
+   "end": 15.86,
+   "frame_start": 467,
+   "frame_end": 476,
+   "prob": 0.996
+  },
+  {
+   "i": 57,
+   "word": "wall",
+   "start": 15.86,
+   "end": 16.08,
+   "frame_start": 476,
+   "frame_end": 483,
+   "prob": 0.999
+  },
+  {
+   "i": 58,
+   "word": "with",
+   "start": 16.08,
+   "end": 16.36,
+   "frame_start": 483,
+   "frame_end": 491,
+   "prob": 0.983
+  },
+  {
+   "i": 59,
+   "word": "40",
+   "start": 16.36,
+   "end": 16.68,
+   "frame_start": 491,
+   "frame_end": 501,
+   "prob": 0.901
+  },
+  {
+   "i": 60,
+   "word": "tons",
+   "start": 16.68,
+   "end": 16.96,
+   "frame_start": 501,
+   "frame_end": 509,
+   "prob": 0.92
+  },
+  {
+   "i": 61,
+   "word": "of",
+   "start": 16.96,
+   "end": 17.24,
+   "frame_start": 509,
+   "frame_end": 518,
+   "prob": 0.999
+  },
+  {
+   "i": 62,
+   "word": "force.",
+   "start": 17.24,
+   "end": 17.52,
+   "frame_start": 518,
+   "frame_end": 526,
+   "prob": 0.989
+  },
+  {
+   "i": 63,
+   "word": "So",
+   "start": 17.76,
+   "end": 17.9,
+   "frame_start": 533,
+   "frame_end": 538,
+   "prob": 0.993
+  },
+  {
+   "i": 64,
+   "word": "you",
+   "start": 17.9,
+   "end": 18.12,
+   "frame_start": 538,
+   "frame_end": 544,
+   "prob": 0.992
+  },
+  {
+   "i": 65,
+   "word": "hide",
+   "start": 18.12,
+   "end": 18.36,
+   "frame_start": 544,
+   "frame_end": 551,
+   "prob": 0.998
+  },
+  {
+   "i": 66,
+   "word": "steel",
+   "start": 18.36,
+   "end": 18.68,
+   "frame_start": 551,
+   "frame_end": 561,
+   "prob": 0.984
+  },
+  {
+   "i": 67,
+   "word": "rebar",
+   "start": 18.68,
+   "end": 19.02,
+   "frame_start": 561,
+   "frame_end": 571,
+   "prob": 0.996
+  },
+  {
+   "i": 68,
+   "word": "inside",
+   "start": 19.02,
+   "end": 19.5,
+   "frame_start": 571,
+   "frame_end": 586,
+   "prob": 0.998
+  },
+  {
+   "i": 69,
+   "word": "and",
+   "start": 19.5,
+   "end": 20.04,
+   "frame_start": 586,
+   "frame_end": 602,
+   "prob": 0.598
+  },
+  {
+   "i": 70,
+   "word": "paint",
+   "start": 20.04,
+   "end": 20.26,
+   "frame_start": 602,
+   "frame_end": 608,
+   "prob": 0.998
+  },
+  {
+   "i": 71,
+   "word": "the",
+   "start": 20.26,
+   "end": 20.52,
+   "frame_start": 608,
+   "frame_end": 616,
+   "prob": 0.999
+  },
+  {
+   "i": 72,
+   "word": "outside",
+   "start": 20.52,
+   "end": 20.88,
+   "frame_start": 616,
+   "frame_end": 627,
+   "prob": 0.999
+  },
+  {
+   "i": 73,
+   "word": "in",
+   "start": 20.88,
+   "end": 21.18,
+   "frame_start": 627,
+   "frame_end": 636,
+   "prob": 0.902
+  },
+  {
+   "i": 74,
+   "word": "sticky",
+   "start": 21.18,
+   "end": 21.42,
+   "frame_start": 636,
+   "frame_end": 643,
+   "prob": 0.988
+  },
+  {
+   "i": 75,
+   "word": "black",
+   "start": 21.42,
+   "end": 21.76,
+   "frame_start": 643,
+   "frame_end": 653,
+   "prob": 0.969
+  },
+  {
+   "i": 76,
+   "word": "tar.",
+   "start": 21.76,
+   "end": 22.06,
+   "frame_start": 653,
+   "frame_end": 662,
+   "prob": 0.995
+  },
+  {
+   "i": 77,
+   "word": "But",
+   "start": 22.5,
+   "end": 22.72,
+   "frame_start": 676,
+   "frame_end": 682,
+   "prob": 0.991
+  },
+  {
+   "i": 78,
+   "word": "rain",
+   "start": 22.72,
+   "end": 22.96,
+   "frame_start": 682,
+   "frame_end": 689,
+   "prob": 0.992
+  },
+  {
+   "i": 79,
+   "word": "still",
+   "start": 22.96,
+   "end": 23.32,
+   "frame_start": 689,
+   "frame_end": 700,
+   "prob": 0.999
+  },
+  {
+   "i": 80,
+   "word": "soaks",
+   "start": 23.32,
+   "end": 23.54,
+   "frame_start": 700,
+   "frame_end": 707,
+   "prob": 0.992
+  },
+  {
+   "i": 81,
+   "word": "down",
+   "start": 23.54,
+   "end": 23.8,
+   "frame_start": 707,
+   "frame_end": 715,
+   "prob": 0.999
+  },
+  {
+   "i": 82,
+   "word": "and",
+   "start": 23.8,
+   "end": 24.04,
+   "frame_start": 715,
+   "frame_end": 722,
+   "prob": 0.993
+  },
+  {
+   "i": 83,
+   "word": "piles",
+   "start": 24.04,
+   "end": 24.22,
+   "frame_start": 722,
+   "frame_end": 727,
+   "prob": 0.998
+  },
+  {
+   "i": 84,
+   "word": "up",
+   "start": 24.22,
+   "end": 24.4,
+   "frame_start": 727,
+   "frame_end": 733,
+   "prob": 0.999
+  },
+  {
+   "i": 85,
+   "word": "at",
+   "start": 24.4,
+   "end": 24.54,
+   "frame_start": 733,
+   "frame_end": 737,
+   "prob": 0.996
+  },
+  {
+   "i": 86,
+   "word": "the",
+   "start": 24.54,
+   "end": 24.7,
+   "frame_start": 737,
+   "frame_end": 742,
+   "prob": 1.0
+  },
+  {
+   "i": 87,
+   "word": "bottom",
+   "start": 24.7,
+   "end": 24.86,
+   "frame_start": 742,
+   "frame_end": 746,
+   "prob": 1.0
+  },
+  {
+   "i": 88,
+   "word": "of",
+   "start": 24.86,
+   "end": 25.02,
+   "frame_start": 746,
+   "frame_end": 751,
+   "prob": 0.999
+  },
+  {
+   "i": 89,
+   "word": "the",
+   "start": 25.02,
+   "end": 25.2,
+   "frame_start": 751,
+   "frame_end": 757,
+   "prob": 1.0
+  },
+  {
+   "i": 90,
+   "word": "walls.",
+   "start": 25.2,
+   "end": 25.42,
+   "frame_start": 757,
+   "frame_end": 763,
+   "prob": 0.998
+  },
+  {
+   "i": 91,
+   "word": "So",
+   "start": 25.6,
+   "end": 25.84,
+   "frame_start": 769,
+   "frame_end": 776,
+   "prob": 0.997
+  },
+  {
+   "i": 92,
+   "word": "you",
+   "start": 25.84,
+   "end": 26.1,
+   "frame_start": 776,
+   "frame_end": 784,
+   "prob": 0.995
+  },
+  {
+   "i": 93,
+   "word": "bury",
+   "start": 26.1,
+   "end": 26.26,
+   "frame_start": 784,
+   "frame_end": 788,
+   "prob": 0.997
+  },
+  {
+   "i": 94,
+   "word": "a",
+   "start": 26.26,
+   "end": 26.52,
+   "frame_start": 788,
+   "frame_end": 796,
+   "prob": 0.999
+  },
+  {
+   "i": 95,
+   "word": "pipe",
+   "start": 26.52,
+   "end": 26.66,
+   "frame_start": 796,
+   "frame_end": 800,
+   "prob": 0.997
+  },
+  {
+   "i": 96,
+   "word": "full",
+   "start": 26.66,
+   "end": 26.88,
+   "frame_start": 800,
+   "frame_end": 807,
+   "prob": 0.993
+  },
+  {
+   "i": 97,
+   "word": "of",
+   "start": 26.88,
+   "end": 27.08,
+   "frame_start": 807,
+   "frame_end": 813,
+   "prob": 0.999
+  },
+  {
+   "i": 98,
+   "word": "holes",
+   "start": 27.08,
+   "end": 27.26,
+   "frame_start": 813,
+   "frame_end": 818,
+   "prob": 0.999
+  },
+  {
+   "i": 99,
+   "word": "in",
+   "start": 27.26,
+   "end": 27.52,
+   "frame_start": 818,
+   "frame_end": 826,
+   "prob": 0.878
+  },
+  {
+   "i": 100,
+   "word": "gravel.",
+   "start": 27.52,
+   "end": 27.78,
+   "frame_start": 826,
+   "frame_end": 834,
+   "prob": 0.998
+  },
+  {
+   "i": 101,
+   "word": "This",
+   "start": 28.14,
+   "end": 28.32,
+   "frame_start": 845,
+   "frame_end": 850,
+   "prob": 0.997
+  },
+  {
+   "i": 102,
+   "word": "is",
+   "start": 28.32,
+   "end": 28.5,
+   "frame_start": 850,
+   "frame_end": 856,
+   "prob": 0.999
+  },
+  {
+   "i": 103,
+   "word": "a",
+   "start": 28.5,
+   "end": 28.68,
+   "frame_start": 856,
+   "frame_end": 861,
+   "prob": 0.998
+  },
+  {
+   "i": 104,
+   "word": "French",
+   "start": 28.68,
+   "end": 28.88,
+   "frame_start": 861,
+   "frame_end": 867,
+   "prob": 0.979
+  },
+  {
+   "i": 105,
+   "word": "drain.",
+   "start": 28.88,
+   "end": 29.22,
+   "frame_start": 867,
+   "frame_end": 877,
+   "prob": 0.975
+  },
+  {
+   "i": 106,
+   "word": "But",
+   "start": 29.22,
+   "end": 29.52,
+   "frame_start": 877,
+   "frame_end": 886,
+   "prob": 0.621
+  },
+  {
+   "i": 107,
+   "word": "the",
+   "start": 29.52,
+   "end": 29.72,
+   "frame_start": 886,
+   "frame_end": 892,
+   "prob": 0.972
+  },
+  {
+   "i": 108,
+   "word": "water",
+   "start": 29.72,
+   "end": 29.92,
+   "frame_start": 892,
+   "frame_end": 898,
+   "prob": 0.998
+  },
+  {
+   "i": 109,
+   "word": "needs",
+   "start": 29.92,
+   "end": 30.2,
+   "frame_start": 898,
+   "frame_end": 907,
+   "prob": 0.99
+  },
+  {
+   "i": 110,
+   "word": "somewhere",
+   "start": 30.2,
+   "end": 30.52,
+   "frame_start": 907,
+   "frame_end": 916,
+   "prob": 0.986
+  },
+  {
+   "i": 111,
+   "word": "to",
+   "start": 30.52,
+   "end": 30.74,
+   "frame_start": 916,
+   "frame_end": 923,
+   "prob": 0.998
+  },
+  {
+   "i": 112,
+   "word": "go.",
+   "start": 30.74,
+   "end": 30.98,
+   "frame_start": 923,
+   "frame_end": 930,
+   "prob": 0.999
+  },
+  {
+   "i": 113,
+   "word": "So",
+   "start": 31.3,
+   "end": 31.4,
+   "frame_start": 940,
+   "frame_end": 943,
+   "prob": 0.955
+  },
+  {
+   "i": 114,
+   "word": "you",
+   "start": 31.4,
+   "end": 31.58,
+   "frame_start": 943,
+   "frame_end": 948,
+   "prob": 0.906
+  },
+  {
+   "i": 115,
+   "word": "dig",
+   "start": 31.58,
+   "end": 31.74,
+   "frame_start": 948,
+   "frame_end": 953,
+   "prob": 0.996
+  },
+  {
+   "i": 116,
+   "word": "a",
+   "start": 31.74,
+   "end": 31.98,
+   "frame_start": 953,
+   "frame_end": 960,
+   "prob": 0.997
+  },
+  {
+   "i": 117,
+   "word": "corner",
+   "start": 31.98,
+   "end": 32.16,
+   "frame_start": 960,
+   "frame_end": 965,
+   "prob": 0.993
+  },
+  {
+   "i": 118,
+   "word": "pit",
+   "start": 32.16,
+   "end": 32.34,
+   "frame_start": 965,
+   "frame_end": 971,
+   "prob": 0.982
+  },
+  {
+   "i": 119,
+   "word": "and",
+   "start": 32.34,
+   "end": 32.56,
+   "frame_start": 971,
+   "frame_end": 977,
+   "prob": 0.971
+  },
+  {
+   "i": 120,
+   "word": "drop",
+   "start": 32.56,
+   "end": 32.76,
+   "frame_start": 977,
+   "frame_end": 983,
+   "prob": 0.996
+  },
+  {
+   "i": 121,
+   "word": "in",
+   "start": 32.76,
+   "end": 32.92,
+   "frame_start": 983,
+   "frame_end": 988,
+   "prob": 0.994
+  },
+  {
+   "i": 122,
+   "word": "a",
+   "start": 32.92,
+   "end": 33.06,
+   "frame_start": 988,
+   "frame_end": 992,
+   "prob": 0.995
+  },
+  {
+   "i": 123,
+   "word": "pump.",
+   "start": 33.06,
+   "end": 33.22,
+   "frame_start": 992,
+   "frame_end": 997,
+   "prob": 0.997
+  },
+  {
+   "i": 124,
+   "word": "This",
+   "start": 33.62,
+   "end": 33.78,
+   "frame_start": 1009,
+   "frame_end": 1014,
+   "prob": 0.985
+  },
+  {
+   "i": 125,
+   "word": "is",
+   "start": 33.78,
+   "end": 33.98,
+   "frame_start": 1014,
+   "frame_end": 1020,
+   "prob": 0.997
+  },
+  {
+   "i": 126,
+   "word": "a",
+   "start": 33.98,
+   "end": 34.1,
+   "frame_start": 1020,
+   "frame_end": 1024,
+   "prob": 0.991
+  },
+  {
+   "i": 127,
+   "word": "sump",
+   "start": 34.1,
+   "end": 34.3,
+   "frame_start": 1024,
+   "frame_end": 1030,
+   "prob": 0.998
+  },
+  {
+   "i": 128,
+   "word": "pump.",
+   "start": 34.3,
+   "end": 34.56,
+   "frame_start": 1030,
+   "frame_end": 1037,
+   "prob": 0.998
+  },
+  {
+   "i": 129,
+   "word": "But",
+   "start": 34.86,
+   "end": 35.02,
+   "frame_start": 1046,
+   "frame_end": 1051,
+   "prob": 0.986
+  },
+  {
+   "i": 130,
+   "word": "storms",
+   "start": 35.02,
+   "end": 35.34,
+   "frame_start": 1051,
+   "frame_end": 1061,
+   "prob": 0.992
+  },
+  {
+   "i": 131,
+   "word": "kill",
+   "start": 35.34,
+   "end": 35.64,
+   "frame_start": 1061,
+   "frame_end": 1070,
+   "prob": 0.991
+  },
+  {
+   "i": 132,
+   "word": "the",
+   "start": 35.64,
+   "end": 35.86,
+   "frame_start": 1070,
+   "frame_end": 1076,
+   "prob": 0.996
+  },
+  {
+   "i": 133,
+   "word": "power",
+   "start": 35.86,
+   "end": 36.06,
+   "frame_start": 1076,
+   "frame_end": 1082,
+   "prob": 0.998
+  },
+  {
+   "i": 134,
+   "word": "right",
+   "start": 36.06,
+   "end": 36.32,
+   "frame_start": 1082,
+   "frame_end": 1090,
+   "prob": 0.984
+  },
+  {
+   "i": 135,
+   "word": "when",
+   "start": 36.32,
+   "end": 36.46,
+   "frame_start": 1090,
+   "frame_end": 1094,
+   "prob": 0.998
+  },
+  {
+   "i": 136,
+   "word": "the",
+   "start": 36.46,
+   "end": 36.64,
+   "frame_start": 1094,
+   "frame_end": 1100,
+   "prob": 0.997
+  },
+  {
+   "i": 137,
+   "word": "pit",
+   "start": 36.64,
+   "end": 36.76,
+   "frame_start": 1100,
+   "frame_end": 1103,
+   "prob": 0.986
+  },
+  {
+   "i": 138,
+   "word": "fills.",
+   "start": 36.76,
+   "end": 37.16,
+   "frame_start": 1103,
+   "frame_end": 1115,
+   "prob": 0.997
+  },
+  {
+   "i": 139,
+   "word": "So",
+   "start": 37.54,
+   "end": 37.7,
+   "frame_start": 1127,
+   "frame_end": 1132,
+   "prob": 0.987
+  },
+  {
+   "i": 140,
+   "word": "you",
+   "start": 37.7,
+   "end": 37.9,
+   "frame_start": 1132,
+   "frame_end": 1138,
+   "prob": 0.98
+  },
+  {
+   "i": 141,
+   "word": "hook",
+   "start": 37.9,
+   "end": 38.06,
+   "frame_start": 1138,
+   "frame_end": 1142,
+   "prob": 0.995
+  },
+  {
+   "i": 142,
+   "word": "the",
+   "start": 38.06,
+   "end": 38.28,
+   "frame_start": 1142,
+   "frame_end": 1149,
+   "prob": 0.995
+  },
+  {
+   "i": 143,
+   "word": "pump",
+   "start": 38.28,
+   "end": 38.4,
+   "frame_start": 1149,
+   "frame_end": 1153,
+   "prob": 0.999
+  },
+  {
+   "i": 144,
+   "word": "to",
+   "start": 38.4,
+   "end": 38.6,
+   "frame_start": 1153,
+   "frame_end": 1159,
+   "prob": 0.994
+  },
+  {
+   "i": 145,
+   "word": "a",
+   "start": 38.6,
+   "end": 38.78,
+   "frame_start": 1159,
+   "frame_end": 1164,
+   "prob": 0.995
+  },
+  {
+   "i": 146,
+   "word": "backup",
+   "start": 38.78,
+   "end": 39.02,
+   "frame_start": 1164,
+   "frame_end": 1171,
+   "prob": 0.933
+  },
+  {
+   "i": 147,
+   "word": "battery.",
+   "start": 39.02,
+   "end": 39.48,
+   "frame_start": 1171,
+   "frame_end": 1185,
+   "prob": 0.995
+  },
+  {
+   "i": 148,
+   "word": "Then",
+   "start": 39.68,
+   "end": 39.84,
+   "frame_start": 1191,
+   "frame_end": 1196,
+   "prob": 0.989
+  },
+  {
+   "i": 149,
+   "word": "you",
+   "start": 39.84,
+   "end": 40.04,
+   "frame_start": 1196,
+   "frame_end": 1202,
+   "prob": 0.981
+  },
+  {
+   "i": 150,
+   "word": "build",
+   "start": 40.04,
+   "end": 40.18,
+   "frame_start": 1202,
+   "frame_end": 1206,
+   "prob": 0.999
+  },
+  {
+   "i": 151,
+   "word": "your",
+   "start": 40.18,
+   "end": 40.36,
+   "frame_start": 1206,
+   "frame_end": 1211,
+   "prob": 0.997
+  },
+  {
+   "i": 152,
+   "word": "house",
+   "start": 40.36,
+   "end": 40.6,
+   "frame_start": 1211,
+   "frame_end": 1219,
+   "prob": 0.998
+  },
+  {
+   "i": 153,
+   "word": "on",
+   "start": 40.6,
+   "end": 40.86,
+   "frame_start": 1219,
+   "frame_end": 1226,
+   "prob": 0.998
+  },
+  {
+   "i": 154,
+   "word": "top.",
+   "start": 40.86,
+   "end": 41.04,
+   "frame_start": 1226,
+   "frame_end": 1232,
+   "prob": 0.995
+  },
+  {
+   "i": 155,
+   "word": "And",
+   "start": 41.32,
+   "end": 41.44,
+   "frame_start": 1240,
+   "frame_end": 1244,
+   "prob": 0.952
+  },
+  {
+   "i": 156,
+   "word": "a",
+   "start": 41.44,
+   "end": 41.64,
+   "frame_start": 1244,
+   "frame_end": 1250,
+   "prob": 0.988
+  },
+  {
+   "i": 157,
+   "word": "white",
+   "start": 41.64,
+   "end": 41.82,
+   "frame_start": 1250,
+   "frame_end": 1255,
+   "prob": 0.997
+  },
+  {
+   "i": 158,
+   "word": "pipe",
+   "start": 41.82,
+   "end": 42.06,
+   "frame_start": 1255,
+   "frame_end": 1262,
+   "prob": 0.997
+  },
+  {
+   "i": 159,
+   "word": "climbs",
+   "start": 42.06,
+   "end": 42.36,
+   "frame_start": 1262,
+   "frame_end": 1271,
+   "prob": 0.998
+  },
+  {
+   "i": 160,
+   "word": "up",
+   "start": 42.36,
+   "end": 42.56,
+   "frame_start": 1271,
+   "frame_end": 1277,
+   "prob": 0.992
+  },
+  {
+   "i": 161,
+   "word": "its",
+   "start": 42.56,
+   "end": 42.78,
+   "frame_start": 1277,
+   "frame_end": 1284,
+   "prob": 0.929
+  },
+  {
+   "i": 162,
+   "word": "outside",
+   "start": 42.78,
+   "end": 43.1,
+   "frame_start": 1284,
+   "frame_end": 1294,
+   "prob": 0.998
+  },
+  {
+   "i": 163,
+   "word": "wall.",
+   "start": 43.1,
+   "end": 43.44,
+   "frame_start": 1294,
+   "frame_end": 1304,
+   "prob": 0.999
+  },
+  {
+   "i": 164,
+   "word": "But",
+   "start": 43.6,
+   "end": 43.78,
+   "frame_start": 1309,
+   "frame_end": 1314,
+   "prob": 0.992
+  },
+  {
+   "i": 165,
+   "word": "down",
+   "start": 43.78,
+   "end": 44.06,
+   "frame_start": 1314,
+   "frame_end": 1322,
+   "prob": 0.993
+  },
+  {
+   "i": 166,
+   "word": "here,",
+   "start": 44.06,
+   "end": 44.28,
+   "frame_start": 1322,
+   "frame_end": 1329,
+   "prob": 0.998
+  },
+  {
+   "i": 167,
+   "word": "it's",
+   "start": 44.28,
+   "end": 44.56,
+   "frame_start": 1329,
+   "frame_end": 1337,
+   "prob": 0.98
+  },
+  {
+   "i": 168,
+   "word": "pitch",
+   "start": 44.56,
+   "end": 44.76,
+   "frame_start": 1337,
+   "frame_end": 1343,
+   "prob": 0.999
+  },
+  {
+   "i": 169,
+   "word": "black,",
+   "start": 44.76,
+   "end": 45.2,
+   "frame_start": 1343,
+   "frame_end": 1357,
+   "prob": 0.907
+  },
+  {
+   "i": 170,
+   "word": "even",
+   "start": 45.36,
+   "end": 45.58,
+   "frame_start": 1361,
+   "frame_end": 1368,
+   "prob": 0.993
+  },
+  {
+   "i": 171,
+   "word": "at",
+   "start": 45.58,
+   "end": 45.8,
+   "frame_start": 1368,
+   "frame_end": 1375,
+   "prob": 0.999
+  },
+  {
+   "i": 172,
+   "word": "noon.",
+   "start": 45.8,
+   "end": 46.02,
+   "frame_start": 1375,
+   "frame_end": 1381,
+   "prob": 0.998
+  },
+  {
+   "i": 173,
+   "word": "So",
+   "start": 46.28,
+   "end": 46.44,
+   "frame_start": 1389,
+   "frame_end": 1394,
+   "prob": 0.989
+  },
+  {
+   "i": 174,
+   "word": "you",
+   "start": 46.44,
+   "end": 46.68,
+   "frame_start": 1394,
+   "frame_end": 1401,
+   "prob": 0.984
+  },
+  {
+   "i": 175,
+   "word": "hang",
+   "start": 46.68,
+   "end": 46.76,
+   "frame_start": 1401,
+   "frame_end": 1403,
+   "prob": 0.998
+  },
+  {
+   "i": 176,
+   "word": "a",
+   "start": 46.76,
+   "end": 47.04,
+   "frame_start": 1403,
+   "frame_end": 1412,
+   "prob": 0.998
+  },
+  {
+   "i": 177,
+   "word": "shop",
+   "start": 47.04,
+   "end": 47.2,
+   "frame_start": 1412,
+   "frame_end": 1417,
+   "prob": 0.987
+  },
+  {
+   "i": 178,
+   "word": "lamp",
+   "start": 47.2,
+   "end": 47.42,
+   "frame_start": 1417,
+   "frame_end": 1423,
+   "prob": 0.61
+  },
+  {
+   "i": 179,
+   "word": "over",
+   "start": 47.42,
+   "end": 47.74,
+   "frame_start": 1423,
+   "frame_end": 1433,
+   "prob": 0.998
+  },
+  {
+   "i": 180,
+   "word": "wooden",
+   "start": 47.74,
+   "end": 48.04,
+   "frame_start": 1433,
+   "frame_end": 1442,
+   "prob": 0.997
+  },
+  {
+   "i": 181,
+   "word": "stairs.",
+   "start": 48.04,
+   "end": 48.46,
+   "frame_start": 1442,
+   "frame_end": 1454,
+   "prob": 0.994
+  },
+  {
+   "i": 182,
+   "word": "And",
+   "start": 48.68,
+   "end": 48.86,
+   "frame_start": 1461,
+   "frame_end": 1466,
+   "prob": 0.992
+  },
+  {
+   "i": 183,
+   "word": "that",
+   "start": 48.86,
+   "end": 49.12,
+   "frame_start": 1466,
+   "frame_end": 1474,
+   "prob": 0.998
+  },
+  {
+   "i": 184,
+   "word": "white",
+   "start": 49.12,
+   "end": 49.36,
+   "frame_start": 1474,
+   "frame_end": 1481,
+   "prob": 0.998
+  },
+  {
+   "i": 185,
+   "word": "pipe",
+   "start": 49.36,
+   "end": 49.6,
+   "frame_start": 1481,
+   "frame_end": 1489,
+   "prob": 0.992
+  },
+  {
+   "i": 186,
+   "word": "is",
+   "start": 49.6,
+   "end": 49.86,
+   "frame_start": 1489,
+   "frame_end": 1496,
+   "prob": 0.996
+  },
+  {
+   "i": 187,
+   "word": "not",
+   "start": 49.86,
+   "end": 50.08,
+   "frame_start": 1496,
+   "frame_end": 1503,
+   "prob": 0.995
+  },
+  {
+   "i": 188,
+   "word": "there",
+   "start": 50.08,
+   "end": 50.26,
+   "frame_start": 1503,
+   "frame_end": 1508,
+   "prob": 0.999
+  },
+  {
+   "i": 189,
+   "word": "by",
+   "start": 50.26,
+   "end": 50.48,
+   "frame_start": 1508,
+   "frame_end": 1515,
+   "prob": 0.982
+  },
+  {
+   "i": 190,
+   "word": "mistake.",
+   "start": 50.48,
+   "end": 50.88,
+   "frame_start": 1515,
+   "frame_end": 1527,
+   "prob": 0.999
+  },
+  {
+   "i": 191,
+   "word": "The",
+   "start": 51.06,
+   "end": 51.24,
+   "frame_start": 1532,
+   "frame_end": 1538,
+   "prob": 0.99
+  },
+  {
+   "i": 192,
+   "word": "ground",
+   "start": 51.24,
+   "end": 51.5,
+   "frame_start": 1538,
+   "frame_end": 1546,
+   "prob": 0.999
+  },
+  {
+   "i": 193,
+   "word": "leaks",
+   "start": 51.5,
+   "end": 51.74,
+   "frame_start": 1546,
+   "frame_end": 1553,
+   "prob": 0.993
+  },
+  {
+   "i": 194,
+   "word": "a",
+   "start": 51.74,
+   "end": 51.98,
+   "frame_start": 1553,
+   "frame_end": 1560,
+   "prob": 0.953
+  },
+  {
+   "i": 195,
+   "word": "gas",
+   "start": 51.98,
+   "end": 52.16,
+   "frame_start": 1560,
+   "frame_end": 1565,
+   "prob": 0.999
+  },
+  {
+   "i": 196,
+   "word": "you",
+   "start": 52.16,
+   "end": 52.32,
+   "frame_start": 1565,
+   "frame_end": 1570,
+   "prob": 0.981
+  },
+  {
+   "i": 197,
+   "word": "can't",
+   "start": 52.32,
+   "end": 52.66,
+   "frame_start": 1570,
+   "frame_end": 1580,
+   "prob": 0.998
+  },
+  {
+   "i": 198,
+   "word": "see",
+   "start": 52.66,
+   "end": 52.8,
+   "frame_start": 1580,
+   "frame_end": 1585,
+   "prob": 0.999
+  },
+  {
+   "i": 199,
+   "word": "or",
+   "start": 52.8,
+   "end": 53.08,
+   "frame_start": 1585,
+   "frame_end": 1593,
+   "prob": 0.996
+  },
+  {
+   "i": 200,
+   "word": "smell.",
+   "start": 53.08,
+   "end": 53.32,
+   "frame_start": 1593,
+   "frame_end": 1600,
+   "prob": 0.999
+  },
+  {
+   "i": 201,
+   "word": "It's",
+   "start": 53.68,
+   "end": 53.98,
+   "frame_start": 1611,
+   "frame_end": 1620,
+   "prob": 0.996
+  },
+  {
+   "i": 202,
+   "word": "called",
+   "start": 53.98,
+   "end": 54.2,
+   "frame_start": 1620,
+   "frame_end": 1627,
+   "prob": 0.999
+  },
+  {
+   "i": 203,
+   "word": "radon.",
+   "start": 54.2,
+   "end": 54.68,
+   "frame_start": 1627,
+   "frame_end": 1641,
+   "prob": 0.97
+  },
+  {
+   "i": 204,
+   "word": "And",
+   "start": 54.98,
+   "end": 55.16,
+   "frame_start": 1650,
+   "frame_end": 1655,
+   "prob": 0.994
+  },
+  {
+   "i": 205,
+   "word": "years",
+   "start": 55.16,
+   "end": 55.36,
+   "frame_start": 1655,
+   "frame_end": 1661,
+   "prob": 0.998
+  },
+  {
+   "i": 206,
+   "word": "of",
+   "start": 55.36,
+   "end": 55.48,
+   "frame_start": 1661,
+   "frame_end": 1665,
+   "prob": 0.999
+  },
+  {
+   "i": 207,
+   "word": "it",
+   "start": 55.48,
+   "end": 55.6,
+   "frame_start": 1665,
+   "frame_end": 1669,
+   "prob": 0.999
+  },
+  {
+   "i": 208,
+   "word": "can",
+   "start": 55.6,
+   "end": 55.82,
+   "frame_start": 1669,
+   "frame_end": 1675,
+   "prob": 0.997
+  },
+  {
+   "i": 209,
+   "word": "cause",
+   "start": 55.82,
+   "end": 56.0,
+   "frame_start": 1675,
+   "frame_end": 1681,
+   "prob": 0.999
+  },
+  {
+   "i": 210,
+   "word": "lung",
+   "start": 56.0,
+   "end": 56.26,
+   "frame_start": 1681,
+   "frame_end": 1688,
+   "prob": 0.999
+  },
+  {
+   "i": 211,
+   "word": "cancer.",
+   "start": 56.26,
+   "end": 56.66,
+   "frame_start": 1688,
+   "frame_end": 1700,
+   "prob": 0.999
+  },
+  {
+   "i": 212,
+   "word": "So",
+   "start": 56.66,
+   "end": 57.1,
+   "frame_start": 1700,
+   "frame_end": 1714,
+   "prob": 0.214
+  },
+  {
+   "i": 213,
+   "word": "a",
+   "start": 57.1,
+   "end": 57.34,
+   "frame_start": 1714,
+   "frame_end": 1721,
+   "prob": 0.8
+  },
+  {
+   "i": 214,
+   "word": "fan",
+   "start": 57.34,
+   "end": 57.52,
+   "frame_start": 1721,
+   "frame_end": 1726,
+   "prob": 0.998
+  },
+  {
+   "i": 215,
+   "word": "pulls",
+   "start": 57.52,
+   "end": 57.82,
+   "frame_start": 1726,
+   "frame_end": 1735,
+   "prob": 0.997
+  },
+  {
+   "i": 216,
+   "word": "it",
+   "start": 57.82,
+   "end": 58.02,
+   "frame_start": 1735,
+   "frame_end": 1741,
+   "prob": 0.996
+  },
+  {
+   "i": 217,
+   "word": "from",
+   "start": 58.02,
+   "end": 58.2,
+   "frame_start": 1741,
+   "frame_end": 1747,
+   "prob": 0.991
+  },
+  {
+   "i": 218,
+   "word": "under",
+   "start": 58.2,
+   "end": 58.38,
+   "frame_start": 1747,
+   "frame_end": 1752,
+   "prob": 0.991
+  },
+  {
+   "i": 219,
+   "word": "the",
+   "start": 58.38,
+   "end": 58.66,
+   "frame_start": 1752,
+   "frame_end": 1760,
+   "prob": 0.998
+  },
+  {
+   "i": 220,
+   "word": "floor",
+   "start": 58.66,
+   "end": 58.86,
+   "frame_start": 1760,
+   "frame_end": 1766,
+   "prob": 0.999
+  },
+  {
+   "i": 221,
+   "word": "and",
+   "start": 58.86,
+   "end": 59.12,
+   "frame_start": 1766,
+   "frame_end": 1774,
+   "prob": 0.974
+  },
+  {
+   "i": 222,
+   "word": "out",
+   "start": 59.12,
+   "end": 59.24,
+   "frame_start": 1774,
+   "frame_end": 1778,
+   "prob": 0.996
+  },
+  {
+   "i": 223,
+   "word": "above",
+   "start": 59.24,
+   "end": 59.44,
+   "frame_start": 1778,
+   "frame_end": 1784,
+   "prob": 0.973
+  },
+  {
+   "i": 224,
+   "word": "the",
+   "start": 59.44,
+   "end": 59.64,
+   "frame_start": 1784,
+   "frame_end": 1790,
+   "prob": 0.998
+  },
+  {
+   "i": 225,
+   "word": "roof.",
+   "start": 59.64,
+   "end": 59.8,
+   "frame_start": 1790,
+   "frame_end": 1795,
+   "prob": 0.997
+  },
+  {
+   "i": 226,
+   "word": "This",
+   "start": 60.22,
+   "end": 60.4,
+   "frame_start": 1807,
+   "frame_end": 1813,
+   "prob": 0.994
+  },
+  {
+   "i": 227,
+   "word": "is",
+   "start": 60.4,
+   "end": 60.6,
+   "frame_start": 1813,
+   "frame_end": 1819,
+   "prob": 0.999
+  },
+  {
+   "i": 228,
+   "word": "a",
+   "start": 60.6,
+   "end": 60.72,
+   "frame_start": 1819,
+   "frame_end": 1822,
+   "prob": 0.997
+  },
+  {
+   "i": 229,
+   "word": "radon",
+   "start": 60.72,
+   "end": 61.06,
+   "frame_start": 1822,
+   "frame_end": 1832,
+   "prob": 0.89
+  },
+  {
+   "i": 230,
+   "word": "vent.",
+   "start": 61.06,
+   "end": 61.28,
+   "frame_start": 1832,
+   "frame_end": 1839,
+   "prob": 0.997
+  },
+  {
+   "i": 231,
+   "word": "Now",
+   "start": 61.54,
+   "end": 61.7,
+   "frame_start": 1847,
+   "frame_end": 1852,
+   "prob": 0.993
+  },
+  {
+   "i": 232,
+   "word": "when",
+   "start": 61.7,
+   "end": 61.88,
+   "frame_start": 1852,
+   "frame_end": 1857,
+   "prob": 0.72
+  },
+  {
+   "i": 233,
+   "word": "a",
+   "start": 61.88,
+   "end": 62.02,
+   "frame_start": 1857,
+   "frame_end": 1861,
+   "prob": 0.994
+  },
+  {
+   "i": 234,
+   "word": "tornado",
+   "start": 62.02,
+   "end": 62.28,
+   "frame_start": 1861,
+   "frame_end": 1869,
+   "prob": 0.997
+  },
+  {
+   "i": 235,
+   "word": "hits,",
+   "start": 62.28,
+   "end": 62.66,
+   "frame_start": 1869,
+   "frame_end": 1880,
+   "prob": 0.999
+  },
+  {
+   "i": 236,
+   "word": "you're",
+   "start": 63.02,
+   "end": 63.14,
+   "frame_start": 1891,
+   "frame_end": 1895,
+   "prob": 0.973
+  },
+  {
+   "i": 237,
+   "word": "in",
+   "start": 63.14,
+   "end": 63.28,
+   "frame_start": 1895,
+   "frame_end": 1899,
+   "prob": 0.998
+  },
+  {
+   "i": 238,
+   "word": "the",
+   "start": 63.28,
+   "end": 63.46,
+   "frame_start": 1899,
+   "frame_end": 1904,
+   "prob": 0.999
+  },
+  {
+   "i": 239,
+   "word": "safest",
+   "start": 63.46,
+   "end": 63.68,
+   "frame_start": 1904,
+   "frame_end": 1911,
+   "prob": 0.997
+  },
+  {
+   "i": 240,
+   "word": "spot",
+   "start": 63.68,
+   "end": 63.92,
+   "frame_start": 1911,
+   "frame_end": 1918,
+   "prob": 0.998
+  },
+  {
+   "i": 241,
+   "word": "in",
+   "start": 63.92,
+   "end": 64.08,
+   "frame_start": 1918,
+   "frame_end": 1923,
+   "prob": 0.995
+  },
+  {
+   "i": 242,
+   "word": "the",
+   "start": 64.08,
+   "end": 64.22,
+   "frame_start": 1923,
+   "frame_end": 1927,
+   "prob": 0.999
+  },
+  {
+   "i": 243,
+   "word": "house.",
+   "start": 64.22,
+   "end": 64.46,
+   "frame_start": 1927,
+   "frame_end": 1934,
+   "prob": 0.999
+  },
+  {
+   "i": 244,
+   "word": "Add",
+   "start": 64.88,
+   "end": 64.94,
+   "frame_start": 1947,
+   "frame_end": 1949,
+   "prob": 0.986
+  },
+  {
+   "i": 245,
+   "word": "a",
+   "start": 64.94,
+   "end": 65.12,
+   "frame_start": 1949,
+   "frame_end": 1954,
+   "prob": 0.998
+  },
+  {
+   "i": 246,
+   "word": "lumpy",
+   "start": 65.12,
+   "end": 65.42,
+   "frame_start": 1954,
+   "frame_end": 1963,
+   "prob": 0.994
+  },
+  {
+   "i": 247,
+   "word": "old",
+   "start": 65.42,
+   "end": 65.58,
+   "frame_start": 1963,
+   "frame_end": 1968,
+   "prob": 0.974
+  },
+  {
+   "i": 248,
+   "word": "couch,",
+   "start": 65.58,
+   "end": 65.92,
+   "frame_start": 1968,
+   "frame_end": 1978,
+   "prob": 0.998
+  },
+  {
+   "i": 249,
+   "word": "a",
+   "start": 66.22,
+   "end": 66.34,
+   "frame_start": 1987,
+   "frame_end": 1991,
+   "prob": 0.988
+  },
+  {
+   "i": 250,
+   "word": "shelf",
+   "start": 66.34,
+   "end": 66.5,
+   "frame_start": 1991,
+   "frame_end": 1996,
+   "prob": 0.998
+  },
+  {
+   "i": 251,
+   "word": "of",
+   "start": 66.5,
+   "end": 66.74,
+   "frame_start": 1996,
+   "frame_end": 2003,
+   "prob": 0.997
+  },
+  {
+   "i": 252,
+   "word": "jam",
+   "start": 66.74,
+   "end": 66.96,
+   "frame_start": 2003,
+   "frame_end": 2009,
+   "prob": 0.969
+  },
+  {
+   "i": 253,
+   "word": "jars,",
+   "start": 66.96,
+   "end": 67.22,
+   "frame_start": 2009,
+   "frame_end": 2017,
+   "prob": 0.981
+  },
+  {
+   "i": 254,
+   "word": "and",
+   "start": 67.7,
+   "end": 67.8,
+   "frame_start": 2032,
+   "frame_end": 2035,
+   "prob": 0.988
+  },
+  {
+   "i": 255,
+   "word": "a",
+   "start": 67.8,
+   "end": 67.98,
+   "frame_start": 2035,
+   "frame_end": 2040,
+   "prob": 0.997
+  },
+  {
+   "i": 256,
+   "word": "cat",
+   "start": 67.98,
+   "end": 68.1,
+   "frame_start": 2040,
+   "frame_end": 2043,
+   "prob": 0.999
+  },
+  {
+   "i": 257,
+   "word": "who",
+   "start": 68.1,
+   "end": 68.3,
+   "frame_start": 2043,
+   "frame_end": 2050,
+   "prob": 0.994
+  },
+  {
+   "i": 258,
+   "word": "naps",
+   "start": 68.3,
+   "end": 68.54,
+   "frame_start": 2050,
+   "frame_end": 2057,
+   "prob": 0.995
+  },
+  {
+   "i": 259,
+   "word": "on",
+   "start": 68.54,
+   "end": 68.72,
+   "frame_start": 2057,
+   "frame_end": 2062,
+   "prob": 0.999
+  },
+  {
+   "i": 260,
+   "word": "the",
+   "start": 68.72,
+   "end": 68.84,
+   "frame_start": 2062,
+   "frame_end": 2066,
+   "prob": 0.998
+  },
+  {
+   "i": 261,
+   "word": "humming",
+   "start": 68.84,
+   "end": 69.06,
+   "frame_start": 2066,
+   "frame_end": 2072,
+   "prob": 0.964
+  },
+  {
+   "i": 262,
+   "word": "pump",
+   "start": 69.06,
+   "end": 69.38,
+   "frame_start": 2072,
+   "frame_end": 2082,
+   "prob": 0.96
+  },
+  {
+   "i": 263,
+   "word": "lid.",
+   "start": 69.38,
+   "end": 69.52,
+   "frame_start": 2082,
+   "frame_end": 2086,
+   "prob": 0.991
+  },
+  {
+   "i": 264,
+   "word": "Congratulations,",
+   "start": 70.0,
+   "end": 70.4,
+   "frame_start": 2101,
+   "frame_end": 2113,
+   "prob": 0.997
+  },
+  {
+   "i": 265,
+   "word": "you",
+   "start": 70.86,
+   "end": 71.0,
+   "frame_start": 2126,
+   "frame_end": 2131,
+   "prob": 0.995
+  },
+  {
+   "i": 266,
+   "word": "have",
+   "start": 71.0,
+   "end": 71.18,
+   "frame_start": 2131,
+   "frame_end": 2136,
+   "prob": 0.996
+  },
+  {
+   "i": 267,
+   "word": "built",
+   "start": 71.18,
+   "end": 71.36,
+   "frame_start": 2136,
+   "frame_end": 2141,
+   "prob": 0.994
+  },
+  {
+   "i": 268,
+   "word": "a",
+   "start": 71.36,
+   "end": 71.54,
+   "frame_start": 2141,
+   "frame_end": 2147,
+   "prob": 0.998
+  },
+  {
+   "i": 269,
+   "word": "basement.",
+   "start": 71.54,
+   "end": 71.8,
+   "frame_start": 2147,
+   "frame_end": 2155,
+   "prob": 0.996
+  }
+ ],
+ "beats": [
+  {
+   "beat": "B01",
+   "line": "If you dig a hole to hide from tornadoes, you have a pit.",
+   "t_start": 0.0,
+   "t_end": 2.88,
+   "frame_start": 1,
+   "frame_end": 87,
+   "key_nouns": [
+    {
+     "beat": "B01",
+     "noun": "hole",
+     "t": 0.78,
+     "frame": 24
+    },
+    {
+     "beat": "B01",
+     "noun": "tornadoes",
+     "t": 1.48,
+     "frame": 45
+    },
+    {
+     "beat": "B01",
+     "noun": "pit",
+     "t": 2.74,
+     "frame": 83
+    }
+   ]
+  },
+  {
+   "beat": "B02",
+   "line": "But one rainstorm turns your walls into sliding mud.",
+   "t_start": 3.22,
+   "t_end": 5.64,
+   "frame_start": 97,
+   "frame_end": 170,
+   "key_nouns": [
+    {
+     "beat": "B02",
+     "noun": "mud",
+     "t": 5.36,
+     "frame": 161
+    }
+   ]
+  },
+  {
+   "beat": "B03",
+   "line": "So you pour concrete walls around it.",
+   "t_start": 5.82,
+   "t_end": 7.6,
+   "frame_start": 175,
+   "frame_end": 229,
+   "key_nouns": [
+    {
+     "beat": "B03",
+     "noun": "walls",
+     "t": 6.86,
+     "frame": 206
+    }
+   ]
+  },
+  {
+   "beat": "B04",
+   "line": "But they're so heavy they sink into the soft dirt.",
+   "t_start": 7.94,
+   "t_end": 10.22,
+   "frame_start": 239,
+   "frame_end": 307,
+   "key_nouns": [
+    {
+     "beat": "B04",
+     "noun": "sink",
+     "t": 8.98,
+     "frame": 270
+    }
+   ]
+  },
+  {
+   "beat": "B05",
+   "line": "So you stand them on wide concrete feet. This is a footing.",
+   "t_start": 10.42,
+   "t_end": 13.84,
+   "frame_start": 313,
+   "frame_end": 416,
+   "key_nouns": [
+    {
+     "beat": "B05",
+     "noun": "feet",
+     "t": 12.36,
+     "frame": 371
+    },
+    {
+     "beat": "B05",
+     "noun": "footing",
+     "t": 13.62,
+     "frame": 409
+    }
+   ]
+  },
+  {
+   "beat": "B06",
+   "line": "But wet soil shoves one long wall with 40 tons of force.",
+   "t_start": 14.16,
+   "t_end": 17.52,
+   "frame_start": 425,
+   "frame_end": 526,
+   "key_nouns": [
+    {
+     "beat": "B06",
+     "noun": "40",
+     "t": 16.36,
+     "frame": 491
+    },
+    {
+     "beat": "B06",
+     "noun": "tons",
+     "t": 16.68,
+     "frame": 501
+    }
+   ]
+  },
+  {
+   "beat": "B07",
+   "line": "So you hide steel rebar inside and paint the outside in sticky black tar.",
+   "t_start": 17.76,
+   "t_end": 22.06,
+   "frame_start": 533,
+   "frame_end": 662,
+   "key_nouns": [
+    {
+     "beat": "B07",
+     "noun": "rebar",
+     "t": 18.68,
+     "frame": 561
+    },
+    {
+     "beat": "B07",
+     "noun": "tar",
+     "t": 21.76,
+     "frame": 653
+    }
+   ]
+  },
+  {
+   "beat": "B08",
+   "line": "But rain still soaks down and piles up at the bottom of the walls.",
+   "t_start": 22.5,
+   "t_end": 25.42,
+   "frame_start": 676,
+   "frame_end": 763,
+   "key_nouns": [
+    {
+     "beat": "B08",
+     "noun": "bottom",
+     "t": 24.7,
+     "frame": 742
+    }
+   ]
+  },
+  {
+   "beat": "B09",
+   "line": "So you bury a pipe full of holes in gravel. This is a French drain.",
+   "t_start": 25.6,
+   "t_end": 29.22,
+   "frame_start": 769,
+   "frame_end": 877,
+   "key_nouns": [
+    {
+     "beat": "B09",
+     "noun": "pipe",
+     "t": 26.52,
+     "frame": 796
+    },
+    {
+     "beat": "B09",
+     "noun": "gravel",
+     "t": 27.52,
+     "frame": 826
+    },
+    {
+     "beat": "B09",
+     "noun": "French",
+     "t": 28.68,
+     "frame": 861
+    }
+   ]
+  },
+  {
+   "beat": "B10",
+   "line": "But the water needs somewhere to go.",
+   "t_start": 29.22,
+   "t_end": 30.98,
+   "frame_start": 877,
+   "frame_end": 930,
+   "key_nouns": [
+    {
+     "beat": "B10",
+     "noun": "go",
+     "t": 30.74,
+     "frame": 923
+    }
+   ]
+  },
+  {
+   "beat": "B11",
+   "line": "So you dig a corner pit and drop in a pump. This is a sump pump.",
+   "t_start": 31.3,
+   "t_end": 34.56,
+   "frame_start": 940,
+   "frame_end": 1037,
+   "key_nouns": [
+    {
+     "beat": "B11",
+     "noun": "pit",
+     "t": 32.16,
+     "frame": 965
+    },
+    {
+     "beat": "B11",
+     "noun": "pump",
+     "t": 33.06,
+     "frame": 992
+    },
+    {
+     "beat": "B11",
+     "noun": "sump",
+     "t": 34.1,
+     "frame": 1024
+    }
+   ]
+  },
+  {
+   "beat": "B12",
+   "line": "But storms kill the power right when the pit fills.",
+   "t_start": 34.86,
+   "t_end": 37.16,
+   "frame_start": 1046,
+   "frame_end": 1115,
+   "key_nouns": [
+    {
+     "beat": "B12",
+     "noun": "power",
+     "t": 35.86,
+     "frame": 1076
+    },
+    {
+     "beat": "B12",
+     "noun": "fills",
+     "t": 36.76,
+     "frame": 1103
+    }
+   ]
+  },
+  {
+   "beat": "B13",
+   "line": "So you hook the pump to a backup battery.",
+   "t_start": 37.54,
+   "t_end": 39.48,
+   "frame_start": 1127,
+   "frame_end": 1185,
+   "key_nouns": [
+    {
+     "beat": "B13",
+     "noun": "battery",
+     "t": 39.02,
+     "frame": 1171
+    }
+   ]
+  },
+  {
+   "beat": "B14",
+   "line": "Then you build your house on top.",
+   "t_start": 39.68,
+   "t_end": 41.04,
+   "frame_start": 1191,
+   "frame_end": 1232,
+   "key_nouns": [
+    {
+     "beat": "B14",
+     "noun": "house",
+     "t": 40.36,
+     "frame": 1211
+    }
+   ]
+  },
+  {
+   "beat": "B15",
+   "line": "And a white pipe climbs up its outside wall.",
+   "t_start": 41.32,
+   "t_end": 43.44,
+   "frame_start": 1240,
+   "frame_end": 1304,
+   "key_nouns": [
+    {
+     "beat": "B15",
+     "noun": "white",
+     "t": 41.64,
+     "frame": 1250
+    },
+    {
+     "beat": "B15",
+     "noun": "pipe",
+     "t": 41.82,
+     "frame": 1255
+    }
+   ]
+  },
+  {
+   "beat": "B16",
+   "line": "But down here, it's pitch black, even at noon.",
+   "t_start": 43.6,
+   "t_end": 46.02,
+   "frame_start": 1309,
+   "frame_end": 1381,
+   "key_nouns": [
+    {
+     "beat": "B16",
+     "noun": "pitch",
+     "t": 44.56,
+     "frame": 1337
+    },
+    {
+     "beat": "B16",
+     "noun": "noon",
+     "t": 45.8,
+     "frame": 1375
+    }
+   ]
+  },
+  {
+   "beat": "B17",
+   "line": "So you hang a shop lamp over wooden stairs.",
+   "t_start": 46.28,
+   "t_end": 48.46,
+   "frame_start": 1389,
+   "frame_end": 1454,
+   "key_nouns": [
+    {
+     "beat": "B17",
+     "noun": "lamp",
+     "t": 47.2,
+     "frame": 1417
+    },
+    {
+     "beat": "B17",
+     "noun": "stairs",
+     "t": 48.04,
+     "frame": 1442
+    }
+   ]
+  },
+  {
+   "beat": "B18",
+   "line": "And that white pipe is not there by mistake.",
+   "t_start": 48.68,
+   "t_end": 50.88,
+   "frame_start": 1461,
+   "frame_end": 1527,
+   "key_nouns": [
+    {
+     "beat": "B18",
+     "noun": "pipe",
+     "t": 49.36,
+     "frame": 1481
+    },
+    {
+     "beat": "B18",
+     "noun": "mistake",
+     "t": 50.48,
+     "frame": 1515
+    }
+   ]
+  },
+  {
+   "beat": "B19",
+   "line": "The ground leaks a gas you can't see or smell. It's called radon. And years of it can cause lung cancer.",
+   "t_start": 51.06,
+   "t_end": 56.66,
+   "frame_start": 1532,
+   "frame_end": 1700,
+   "key_nouns": [
+    {
+     "beat": "B19",
+     "noun": "gas",
+     "t": 51.98,
+     "frame": 1560
+    },
+    {
+     "beat": "B19",
+     "noun": "radon",
+     "t": 54.2,
+     "frame": 1627
+    },
+    {
+     "beat": "B19",
+     "noun": "cancer",
+     "t": 56.26,
+     "frame": 1688
+    }
+   ]
+  },
+  {
+   "beat": "B20",
+   "line": "So a fan pulls it from under the floor and out above the roof. This is a radon vent.",
+   "t_start": 56.66,
+   "t_end": 61.28,
+   "frame_start": 1700,
+   "frame_end": 1839,
+   "key_nouns": [
+    {
+     "beat": "B20",
+     "noun": "fan",
+     "t": 57.34,
+     "frame": 1721
+    },
+    {
+     "beat": "B20",
+     "noun": "floor",
+     "t": 58.66,
+     "frame": 1760
+    },
+    {
+     "beat": "B20",
+     "noun": "roof",
+     "t": 59.64,
+     "frame": 1790
+    },
+    {
+     "beat": "B20",
+     "noun": "vent",
+     "t": 61.06,
+     "frame": 1832
+    }
+   ]
+  },
+  {
+   "beat": "B21",
+   "line": "Now when a tornado hits, you're in the safest spot in the house.",
+   "t_start": 61.54,
+   "t_end": 64.46,
+   "frame_start": 1847,
+   "frame_end": 1934,
+   "key_nouns": [
+    {
+     "beat": "B21",
+     "noun": "tornado",
+     "t": 62.02,
+     "frame": 1861
+    }
+   ]
+  },
+  {
+   "beat": "B22",
+   "line": "Add a lumpy old couch, a shelf of jam jars, and a cat who naps on the humming pump lid.",
+   "t_start": 64.88,
+   "t_end": 69.52,
+   "frame_start": 1947,
+   "frame_end": 2086,
+   "key_nouns": [
+    {
+     "beat": "B22",
+     "noun": "couch",
+     "t": 65.58,
+     "frame": 1968
+    },
+    {
+     "beat": "B22",
+     "noun": "jars",
+     "t": 66.96,
+     "frame": 2009
+    },
+    {
+     "beat": "B22",
+     "noun": "cat",
+     "t": 67.98,
+     "frame": 2040
+    },
+    {
+     "beat": "B22",
+     "noun": "lid",
+     "t": 69.38,
+     "frame": 2082
+    }
+   ]
+  },
+  {
+   "beat": "B23",
+   "line": "Congratulations, you have built a basement.",
+   "t_start": 70.0,
+   "t_end": 71.8,
+   "frame_start": 2101,
+   "frame_end": 2155,
+   "key_nouns": [
+    {
+     "beat": "B23",
+     "noun": "basement",
+     "t": 71.54,
+     "frame": 2147
+    }
+   ]
+  }
+ ],
+ "triggers": [
+  {
+   "beat": "B01",
+   "noun": "hole",
+   "t": 0.78,
+   "frame": 24
+  },
+  {
+   "beat": "B01",
+   "noun": "tornadoes",
+   "t": 1.48,
+   "frame": 45
+  },
+  {
+   "beat": "B01",
+   "noun": "pit",
+   "t": 2.74,
+   "frame": 83
+  },
+  {
+   "beat": "B02",
+   "noun": "mud",
+   "t": 5.36,
+   "frame": 161
+  },
+  {
+   "beat": "B03",
+   "noun": "walls",
+   "t": 6.86,
+   "frame": 206
+  },
+  {
+   "beat": "B04",
+   "noun": "sink",
+   "t": 8.98,
+   "frame": 270
+  },
+  {
+   "beat": "B05",
+   "noun": "feet",
+   "t": 12.36,
+   "frame": 371
+  },
+  {
+   "beat": "B05",
+   "noun": "footing",
+   "t": 13.62,
+   "frame": 409
+  },
+  {
+   "beat": "B06",
+   "noun": "40",
+   "t": 16.36,
+   "frame": 491
+  },
+  {
+   "beat": "B06",
+   "noun": "tons",
+   "t": 16.68,
+   "frame": 501
+  },
+  {
+   "beat": "B07",
+   "noun": "rebar",
+   "t": 18.68,
+   "frame": 561
+  },
+  {
+   "beat": "B07",
+   "noun": "tar",
+   "t": 21.76,
+   "frame": 653
+  },
+  {
+   "beat": "B08",
+   "noun": "bottom",
+   "t": 24.7,
+   "frame": 742
+  },
+  {
+   "beat": "B09",
+   "noun": "pipe",
+   "t": 26.52,
+   "frame": 796
+  },
+  {
+   "beat": "B09",
+   "noun": "gravel",
+   "t": 27.52,
+   "frame": 826
+  },
+  {
+   "beat": "B09",
+   "noun": "French",
+   "t": 28.68,
+   "frame": 861
+  },
+  {
+   "beat": "B10",
+   "noun": "go",
+   "t": 30.74,
+   "frame": 923
+  },
+  {
+   "beat": "B11",
+   "noun": "pit",
+   "t": 32.16,
+   "frame": 965
+  },
+  {
+   "beat": "B11",
+   "noun": "pump",
+   "t": 33.06,
+   "frame": 992
+  },
+  {
+   "beat": "B11",
+   "noun": "sump",
+   "t": 34.1,
+   "frame": 1024
+  },
+  {
+   "beat": "B12",
+   "noun": "power",
+   "t": 35.86,
+   "frame": 1076
+  },
+  {
+   "beat": "B12",
+   "noun": "fills",
+   "t": 36.76,
+   "frame": 1103
+  },
+  {
+   "beat": "B13",
+   "noun": "battery",
+   "t": 39.02,
+   "frame": 1171
+  },
+  {
+   "beat": "B14",
+   "noun": "house",
+   "t": 40.36,
+   "frame": 1211
+  },
+  {
+   "beat": "B15",
+   "noun": "white",
+   "t": 41.64,
+   "frame": 1250
+  },
+  {
+   "beat": "B15",
+   "noun": "pipe",
+   "t": 41.82,
+   "frame": 1255
+  },
+  {
+   "beat": "B16",
+   "noun": "pitch",
+   "t": 44.56,
+   "frame": 1337
+  },
+  {
+   "beat": "B16",
+   "noun": "noon",
+   "t": 45.8,
+   "frame": 1375
+  },
+  {
+   "beat": "B17",
+   "noun": "lamp",
+   "t": 47.2,
+   "frame": 1417
+  },
+  {
+   "beat": "B17",
+   "noun": "stairs",
+   "t": 48.04,
+   "frame": 1442
+  },
+  {
+   "beat": "B18",
+   "noun": "pipe",
+   "t": 49.36,
+   "frame": 1481
+  },
+  {
+   "beat": "B18",
+   "noun": "mistake",
+   "t": 50.48,
+   "frame": 1515
+  },
+  {
+   "beat": "B19",
+   "noun": "gas",
+   "t": 51.98,
+   "frame": 1560
+  },
+  {
+   "beat": "B19",
+   "noun": "radon",
+   "t": 54.2,
+   "frame": 1627
+  },
+  {
+   "beat": "B19",
+   "noun": "cancer",
+   "t": 56.26,
+   "frame": 1688
+  },
+  {
+   "beat": "B20",
+   "noun": "fan",
+   "t": 57.34,
+   "frame": 1721
+  },
+  {
+   "beat": "B20",
+   "noun": "floor",
+   "t": 58.66,
+   "frame": 1760
+  },
+  {
+   "beat": "B20",
+   "noun": "roof",
+   "t": 59.64,
+   "frame": 1790
+  },
+  {
+   "beat": "B20",
+   "noun": "vent",
+   "t": 61.06,
+   "frame": 1832
+  },
+  {
+   "beat": "B21",
+   "noun": "tornado",
+   "t": 62.02,
+   "frame": 1861
+  },
+  {
+   "beat": "B22",
+   "noun": "couch",
+   "t": 65.58,
+   "frame": 1968
+  },
+  {
+   "beat": "B22",
+   "noun": "jars",
+   "t": 66.96,
+   "frame": 2009
+  },
+  {
+   "beat": "B22",
+   "noun": "cat",
+   "t": 67.98,
+   "frame": 2040
+  },
+  {
+   "beat": "B22",
+   "noun": "lid",
+   "t": 69.38,
+   "frame": 2082
+  },
+  {
+   "beat": "B23",
+   "noun": "basement",
+   "t": 71.54,
+   "frame": 2147
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+# Shared "team brain" only: rules, lessons, scripts, shot tables, notes.
+# Heavy media (blend, renders, frames, audio, models, textures) stays local
+# and is shared by Google Drive when needed.
+
+# 1) Ignore everything...
+*
+# 2) ...but keep walking into folders
+!*/
+
+# 3) Text we share
+!*.md
+!*.py
+!*.txt
+!*.json
+!*.csv
+!*.srt
+!*.ass
+!*.vtt
+!*.ps1
+!*.sh
+!*.bat
+!.gitignore
+!.gitattributes
+!.claude/rules
+
+# 4) Text we don't share (big, generated or machine-specific)
+*.info.json
+*.log
+*render_log*.txt
+*.out
+__pycache__/
+*.pyc
+renders/
+**/renders/
+**/frames*/
+**/sheets*/
+.claude/settings.local.json
+*venv*/
+**/site-packages/
+node_modules/
+_temp/whisper_models/

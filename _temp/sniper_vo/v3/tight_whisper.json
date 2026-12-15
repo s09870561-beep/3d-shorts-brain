@@ -1,0 +1,1155 @@
+{
+"text": " This bullet hits you in nine seconds, unless you do one tiny thing. It was fired from over two miles away, faster than sound, so you hear nothing. But the rifle was never aimed at you. It was aimed at empty sky, higher than the Great Pyramid, because gravity drags the bullet down over 200 meters. Six seconds. A gentle breeze shoves it 10 meters sideways. Four seconds. Even the earth turns underneath it. Enough to miss. Impossible? In 2017, a Canadian sniper hit from this far. One second. Gravity, wind, the whole planet, all solved. Except you. You take one step. It misses. Then you hear the shot, and the sniper has already fired again.",
+"segments": [
+{
+"id": 0,
+"seek": 0,
+"start": 0.0,
+"end": 3.96,
+"text": " This bullet hits you in nine seconds, unless you do one tiny thing.",
+"tokens": [
+50364,
+639,
+11632,
+8664,
+291,
+294,
+4949,
+3949,
+11,
+5969,
+291,
+360,
+472,
+5870,
+551,
+13,
+50564
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " This",
+"start": 0.0,
+"end": 0.34,
+"probability": 0.8792068362236023
+},
+{
+"word": " bullet",
+"start": 0.34,
+"end": 0.58,
+"probability": 0.9974851608276367
+},
+{
+"word": " hits",
+"start": 0.58,
+"end": 0.8,
+"probability": 0.9952758550643921
+},
+{
+"word": " you",
+"start": 0.8,
+"end": 0.98,
+"probability": 0.9978759288787842
+},
+{
+"word": " in",
+"start": 0.98,
+"end": 1.18,
+"probability": 0.9972308278083801
+},
+{
+"word": " nine",
+"start": 1.18,
+"end": 1.54,
+"probability": 0.5093955397605896
+},
+{
+"word": " seconds,",
+"start": 1.54,
+"end": 1.98,
+"probability": 0.9980438947677612
+},
+{
+"word": " unless",
+"start": 2.16,
+"end": 2.42,
+"probability": 0.9934715032577515
+},
+{
+"word": " you",
+"start": 2.42,
+"end": 2.56,
+"probability": 0.9987321496009827
+},
+{
+"word": " do",
+"start": 2.56,
+"end": 2.82,
+"probability": 0.9984157085418701
+},
+{
+"word": " one",
+"start": 2.82,
+"end": 3.22,
+"probability": 0.9858424067497253
+},
+{
+"word": " tiny",
+"start": 3.22,
+"end": 3.62,
+"probability": 0.9867269396781921
+},
+{
+"word": " thing.",
+"start": 3.62,
+"end": 3.96,
+"probability": 0.9986372590065002
+}
+]
+},
+{
+"id": 1,
+"seek": 0,
+"start": 4.32,
+"end": 8.54,
+"text": " It was fired from over two miles away, faster than sound, so you hear nothing.",
+"tokens": [
+50564,
+467,
+390,
+11777,
+490,
+670,
+732,
+6193,
+1314,
+11,
+4663,
+813,
+1626,
+11,
+370,
+291,
+1568,
+1825,
+13,
+50794
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " It",
+"start": 4.32,
+"end": 4.42,
+"probability": 0.9886964559555054
+},
+{
+"word": " was",
+"start": 4.42,
+"end": 4.68,
+"probability": 0.9987607002258301
+},
+{
+"word": " fired",
+"start": 4.68,
+"end": 4.88,
+"probability": 0.9993544220924377
+},
+{
+"word": " from",
+"start": 4.88,
+"end": 5.06,
+"probability": 0.9964225888252258
+},
+{
+"word": " over",
+"start": 5.06,
+"end": 5.36,
+"probability": 0.9968286156654358
+},
+{
+"word": " two",
+"start": 5.36,
+"end": 5.6,
+"probability": 0.8880686163902283
+},
+{
+"word": " miles",
+"start": 5.6,
+"end": 5.92,
+"probability": 0.9982947707176208
+},
+{
+"word": " away,",
+"start": 5.92,
+"end": 6.22,
+"probability": 0.99845290184021
+},
+{
+"word": " faster",
+"start": 6.52,
+"end": 6.76,
+"probability": 0.9970113039016724
+},
+{
+"word": " than",
+"start": 6.76,
+"end": 7.08,
+"probability": 0.9909472465515137
+},
+{
+"word": " sound,",
+"start": 7.08,
+"end": 7.36,
+"probability": 0.9982810020446777
+},
+{
+"word": " so",
+"start": 7.5,
+"end": 7.66,
+"probability": 0.995395839214325
+},
+{
+"word": " you",
+"start": 7.66,
+"end": 7.86,
+"probability": 0.996404767036438
+},
+{
+"word": " hear",
+"start": 7.86,
+"end": 8.08,
+"probability": 0.9962872266769409
+},
+{
+"word": " nothing.",
+"start": 8.08,
+"end": 8.54,
+"probability": 0.9960203766822815
+}
+]
+},
+{
+"id": 2,
+"seek": 0,
+"start": 8.84,
+"end": 10.7,
+"text": " But the rifle was never aimed at you.",
+"tokens": [
+50794,
+583,
+264,
+18008,
+390,
+1128,
+20540,
+412,
+291,
+13,
+50904
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " But",
+"start": 8.84,
+"end": 8.94,
+"probability": 0.9896008372306824
+},
+{
+"word": " the",
+"start": 8.94,
+"end": 9.12,
+"probability": 0.9880347847938538
+},
+{
+"word": " rifle",
+"start": 9.12,
+"end": 9.4,
+"probability": 0.9957630634307861
+},
+{
+"word": " was",
+"start": 9.4,
+"end": 9.7,
+"probability": 0.9976673722267151
+},
+{
+"word": " never",
+"start": 9.7,
+"end": 9.94,
+"probability": 0.9983232617378235
+},
+{
+"word": " aimed",
+"start": 9.94,
+"end": 10.16,
+"probability": 0.9994470477104187
+},
+{
+"word": " at",
+"start": 10.16,
+"end": 10.42,
+"probability": 0.9988983869552612
+},
+{
+"word": " you.",
+"start": 10.42,
+"end": 10.7,
+"probability": 0.9911630153656006
+}
+]
+},
+{
+"id": 3,
+"seek": 0,
+"start": 10.92,
+"end": 14.0,
+"text": " It was aimed at empty sky, higher than the Great Pyramid,",
+"tokens": [
+50904,
+467,
+390,
+20540,
+412,
+6707,
+5443,
+11,
+2946,
+813,
+264,
+3769,
+9953,
+2356,
+327,
+11,
+51064
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " It",
+"start": 10.92,
+"end": 11.02,
+"probability": 0.995717465877533
+},
+{
+"word": " was",
+"start": 11.02,
+"end": 11.24,
+"probability": 0.999231219291687
+},
+{
+"word": " aimed",
+"start": 11.24,
+"end": 11.42,
+"probability": 0.9995633959770203
+},
+{
+"word": " at",
+"start": 11.42,
+"end": 11.68,
+"probability": 0.998673677444458
+},
+{
+"word": " empty",
+"start": 11.68,
+"end": 11.98,
+"probability": 0.9862698912620544
+},
+{
+"word": " sky,",
+"start": 11.98,
+"end": 12.38,
+"probability": 0.9977009892463684
+},
+{
+"word": " higher",
+"start": 12.7,
+"end": 12.94,
+"probability": 0.9970357418060303
+},
+{
+"word": " than",
+"start": 12.94,
+"end": 13.08,
+"probability": 0.9976523518562317
+},
+{
+"word": " the",
+"start": 13.08,
+"end": 13.3,
+"probability": 0.9519936442375183
+},
+{
+"word": " Great",
+"start": 13.3,
+"end": 13.46,
+"probability": 0.8934295773506165
+},
+{
+"word": " Pyramid,",
+"start": 13.46,
+"end": 14.0,
+"probability": 0.997750461101532
+}
+]
+},
+{
+"id": 4,
+"seek": 0,
+"start": 14.24,
+"end": 17.3,
+"text": " because gravity drags the bullet down over 200 meters.",
+"tokens": [
+51064,
+570,
+12110,
+5286,
+82,
+264,
+11632,
+760,
+670,
+2331,
+8146,
+13,
+51234
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " because",
+"start": 14.24,
+"end": 14.42,
+"probability": 0.9923267960548401
+},
+{
+"word": " gravity",
+"start": 14.42,
+"end": 14.86,
+"probability": 0.996775209903717
+},
+{
+"word": " drags",
+"start": 14.86,
+"end": 15.32,
+"probability": 0.9944227039813995
+},
+{
+"word": " the",
+"start": 15.32,
+"end": 15.44,
+"probability": 0.9959141612052917
+},
+{
+"word": " bullet",
+"start": 15.44,
+"end": 15.58,
+"probability": 0.9987479448318481
+},
+{
+"word": " down",
+"start": 15.58,
+"end": 15.86,
+"probability": 0.9957236051559448
+},
+{
+"word": " over",
+"start": 15.86,
+"end": 16.22,
+"probability": 0.994848906993866
+},
+{
+"word": " 200",
+"start": 16.22,
+"end": 16.78,
+"probability": 0.8530305027961731
+},
+{
+"word": " meters.",
+"start": 16.78,
+"end": 17.3,
+"probability": 0.8463335037231445
+}
+]
+},
+{
+"id": 5,
+"seek": 0,
+"start": 17.66,
+"end": 18.34,
+"text": " Six seconds.",
+"tokens": [
+51234,
+11678,
+3949,
+13,
+51284
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " Six",
+"start": 17.66,
+"end": 17.84,
+"probability": 0.45251357555389404
+},
+{
+"word": " seconds.",
+"start": 17.84,
+"end": 18.34,
+"probability": 0.9971503615379333
+}
+]
+},
+{
+"id": 6,
+"seek": 0,
+"start": 18.6,
+"end": 20.84,
+"text": " A gentle breeze shoves it 10 meters sideways.",
+"tokens": [
+51284,
+316,
+6424,
+24532,
+2223,
+977,
+309,
+1266,
+8146,
+26092,
+13,
+51414
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " A",
+"start": 18.6,
+"end": 18.7,
+"probability": 0.8246970176696777
+},
+{
+"word": " gentle",
+"start": 18.7,
+"end": 19.04,
+"probability": 0.9995323419570923
+},
+{
+"word": " breeze",
+"start": 19.04,
+"end": 19.34,
+"probability": 0.9985600113868713
+},
+{
+"word": " shoves",
+"start": 19.34,
+"end": 19.6,
+"probability": 0.994362473487854
+},
+{
+"word": " it",
+"start": 19.6,
+"end": 19.84,
+"probability": 0.957434356212616
+},
+{
+"word": " 10",
+"start": 19.84,
+"end": 20.04,
+"probability": 0.7221052646636963
+},
+{
+"word": " meters",
+"start": 20.04,
+"end": 20.36,
+"probability": 0.9728702902793884
+},
+{
+"word": " sideways.",
+"start": 20.36,
+"end": 20.84,
+"probability": 0.9848516583442688
+}
+]
+},
+{
+"id": 7,
+"seek": 0,
+"start": 21.2,
+"end": 21.92,
+"text": " Four seconds.",
+"tokens": [
+51414,
+7451,
+3949,
+13,
+51464
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " Four",
+"start": 21.2,
+"end": 21.48,
+"probability": 0.9898208379745483
+},
+{
+"word": " seconds.",
+"start": 21.48,
+"end": 21.92,
+"probability": 0.999208390712738
+}
+]
+},
+{
+"id": 8,
+"seek": 0,
+"start": 22.14,
+"end": 23.66,
+"text": " Even the earth turns underneath it.",
+"tokens": [
+51464,
+2754,
+264,
+4120,
+4523,
+7223,
+309,
+13,
+51544
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " Even",
+"start": 22.14,
+"end": 22.32,
+"probability": 0.9984315037727356
+},
+{
+"word": " the",
+"start": 22.32,
+"end": 22.56,
+"probability": 0.9986603260040283
+},
+{
+"word": " earth",
+"start": 22.56,
+"end": 22.74,
+"probability": 0.5234054923057556
+},
+{
+"word": " turns",
+"start": 22.74,
+"end": 23.04,
+"probability": 0.9965760111808777
+},
+{
+"word": " underneath",
+"start": 23.04,
+"end": 23.38,
+"probability": 0.996032178401947
+},
+{
+"word": " it.",
+"start": 23.38,
+"end": 23.66,
+"probability": 0.998225748538971
+}
+]
+},
+{
+"id": 9,
+"seek": 0,
+"start": 23.78,
+"end": 24.58,
+"text": " Enough to miss.",
+"tokens": [
+51544,
+19401,
+281,
+1713,
+13,
+51599
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " Enough",
+"start": 23.78,
+"end": 24.06,
+"probability": 0.9869903922080994
+},
+{
+"word": " to",
+"start": 24.06,
+"end": 24.32,
+"probability": 0.9997444748878479
+},
+{
+"word": " miss.",
+"start": 24.32,
+"end": 24.58,
+"probability": 0.9980878233909607
+}
+]
+},
+{
+"id": 10,
+"seek": 0,
+"start": 24.9,
+"end": 25.42,
+"text": " Impossible?",
+"tokens": [
+51599,
+36808,
+30,
+51644
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " Impossible?",
+"start": 24.9,
+"end": 25.42,
+"probability": 0.9867881536483765
+}
+]
+},
+{
+"id": 11,
+"seek": 0,
+"start": 25.74,
+"end": 28.7,
+"text": " In 2017, a Canadian sniper hit from this far.",
+"tokens": [
+51644,
+682,
+6591,
+11,
+257,
+12641,
+32441,
+2045,
+490,
+341,
+1400,
+13,
+51804
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " In",
+"start": 25.74,
+"end": 25.9,
+"probability": 0.9953221678733826
+},
+{
+"word": " 2017,",
+"start": 25.9,
+"end": 26.58,
+"probability": 0.9979208111763
+},
+{
+"word": " a",
+"start": 26.78,
+"end": 26.92,
+"probability": 0.9979820251464844
+},
+{
+"word": " Canadian",
+"start": 26.92,
+"end": 27.3,
+"probability": 0.9960154891014099
+},
+{
+"word": " sniper",
+"start": 27.3,
+"end": 27.68,
+"probability": 0.9629085659980774
+},
+{
+"word": " hit",
+"start": 27.68,
+"end": 27.88,
+"probability": 0.9971191883087158
+},
+{
+"word": " from",
+"start": 27.88,
+"end": 28.14,
+"probability": 0.9982386827468872
+},
+{
+"word": " this",
+"start": 28.14,
+"end": 28.44,
+"probability": 0.9976233839988708
+},
+{
+"word": " far.",
+"start": 28.44,
+"end": 28.7,
+"probability": 0.9997695088386536
+}
+]
+},
+{
+"id": 12,
+"seek": 0,
+"start": 28.94,
+"end": 29.66,
+"text": " One second.",
+"tokens": [
+51804,
+1485,
+1150,
+13,
+51849
+],
+"temperature": 0,
+"avg_logprob": -0.14665482884688344,
+"compression_ratio": 1.64,
+"no_speech_prob": 0.006239099893718958,
+"words": [
+{
+"word": " One",
+"start": 28.94,
+"end": 29.28,
+"probability": 0.9950012564659119
+},
+{
+"word": " second.",
+"start": 29.28,
+"end": 29.66,
+"probability": 0.9987088441848755
+}
+]
+},
+{
+"id": 13,
+"seek": 2966,
+"start": 29.66,
+"end": 32.56,
+"text": " Gravity, wind, the whole planet, all solved.",
+"tokens": [
+50364,
+49478,
+11,
+2468,
+11,
+264,
+1379,
+5054,
+11,
+439,
+13041,
+13,
+50516
+],
+"temperature": 0,
+"avg_logprob": -0.3028806929892682,
+"compression_ratio": 1.2396694214876034,
+"no_speech_prob": 0.10275375097990036,
+"words": [
+{
+"word": " Gravity,",
+"start": 29.66,
+"end": 30.3,
+"probability": 0.879473865032196
+},
+{
+"word": " wind,",
+"start": 30.56,
+"end": 30.78,
+"probability": 0.8333356380462646
+},
+{
+"word": " the",
+"start": 31.02,
+"end": 31.14,
+"probability": 0.9900409579277039
+},
+{
+"word": " whole",
+"start": 31.14,
+"end": 31.36,
+"probability": 0.9645583629608154
+},
+{
+"word": " planet,",
+"start": 31.36,
+"end": 31.74,
+"probability": 0.9978415966033936
+},
+{
+"word": " all",
+"start": 32.02,
+"end": 32.18,
+"probability": 0.9935601949691772
+},
+{
+"word": " solved.",
+"start": 32.18,
+"end": 32.56,
+"probability": 0.9939987659454346
+}
+]
+},
+{
+"id": 14,
+"seek": 2966,
+"start": 33.0,
+"end": 33.74,
+"text": " Except you.",
+"tokens": [
+50516,
+16192,
+291,
+13,
+50580
+],
+"temperature": 0,
+"avg_logprob": -0.3028806929892682,
+"compression_ratio": 1.2396694214876034,
+"no_speech_prob": 0.10275375097990036,
+"words": [
+{
+"word": " Except",
+"start": 33.0,
+"end": 33.26,
+"probability": 0.9765493869781494
+},
+{
+"word": " you.",
+"start": 33.26,
+"end": 33.74,
+"probability": 0.9482053518295288
+}
+]
+},
+{
+"id": 15,
+"seek": 2966,
+"start": 34.14,
+"end": 35.1,
+"text": " You take one step.",
+"tokens": [
+50580,
+509,
+747,
+472,
+1823,
+13,
+50644
+],
+"temperature": 0,
+"avg_logprob": -0.3028806929892682,
+"compression_ratio": 1.2396694214876034,
+"no_speech_prob": 0.10275375097990036,
+"words": [
+{
+"word": " You",
+"start": 34.14,
+"end": 34.28,
+"probability": 0.9958708882331848
+},
+{
+"word": " take",
+"start": 34.28,
+"end": 34.52,
+"probability": 0.9986492991447449
+},
+{
+"word": " one",
+"start": 34.52,
+"end": 34.84,
+"probability": 0.9874774217605591
+},
+{
+"word": " step.",
+"start": 34.84,
+"end": 35.1,
+"probability": 0.9983780384063721
+}
+]
+},
+{
+"id": 16,
+"seek": 2966,
+"start": 35.38,
+"end": 35.92,
+"text": " It misses.",
+"tokens": [
+50644,
+467,
+29394,
+13,
+50688
+],
+"temperature": 0,
+"avg_logprob": -0.3028806929892682,
+"compression_ratio": 1.2396694214876034,
+"no_speech_prob": 0.10275375097990036,
+"words": [
+{
+"word": " It",
+"start": 35.38,
+"end": 35.58,
+"probability": 0.9961439371109009
+},
+{
+"word": " misses.",
+"start": 35.58,
+"end": 35.92,
+"probability": 0.9984858632087708
+}
+]
+},
+{
+"id": 17,
+"seek": 2966,
+"start": 36.34,
+"end": 39.22,
+"text": " Then you hear the shot, and the sniper has already fired again.",
+"tokens": [
+50688,
+1396,
+291,
+1568,
+264,
+3347,
+11,
+293,
+264,
+32441,
+575,
+1217,
+11777,
+797,
+13,
+50852
+],
+"temperature": 0,
+"avg_logprob": -0.3028806929892682,
+"compression_ratio": 1.2396694214876034,
+"no_speech_prob": 0.10275375097990036,
+"words": [
+{
+"word": " Then",
+"start": 36.34,
+"end": 36.52,
+"probability": 0.9929677248001099
+},
+{
+"word": " you",
+"start": 36.52,
+"end": 36.7,
+"probability": 0.9730759859085083
+},
+{
+"word": " hear",
+"start": 36.7,
+"end": 36.8,
+"probability": 0.9984612464904785
+},
+{
+"word": " the",
+"start": 36.8,
+"end": 37.06,
+"probability": 0.9964239001274109
+},
+{
+"word": " shot,",
+"start": 37.06,
+"end": 37.22,
+"probability": 0.9957001209259033
+},
+{
+"word": " and",
+"start": 37.48,
+"end": 37.58,
+"probability": 0.9945744872093201
+},
+{
+"word": " the",
+"start": 37.58,
+"end": 37.74,
+"probability": 0.9947296380996704
+},
+{
+"word": " sniper",
+"start": 37.74,
+"end": 37.98,
+"probability": 0.9661624431610107
+},
+{
+"word": " has",
+"start": 37.98,
+"end": 38.28,
+"probability": 0.9927046895027161
+},
+{
+"word": " already",
+"start": 38.28,
+"end": 38.62,
+"probability": 0.9981867671012878
+},
+{
+"word": " fired",
+"start": 38.62,
+"end": 38.88,
+"probability": 0.9980822801589966
+},
+{
+"word": " again.",
+"start": 38.88,
+"end": 39.22,
+"probability": 0.9959815740585327
+}
+]
+}
+],
+"language": "en"
+}

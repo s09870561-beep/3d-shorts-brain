@@ -1,0 +1,2 @@
+load("common2","sdf","set_a2","anim_a","set_b2","pus2","anim_b")
+for f in(925,929,933,938,944,949,952): t=time.time(); view_b(f); print(round(time.time()-t,1)); shot2(TMP+f"v2/t/f_{f:04d}.png",40,10)

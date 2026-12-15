@@ -1,0 +1,72 @@
+# FINAL water: ONE continuous, gently winding glossy stream -- along the chiselled trench, up a smooth ramp over the
+# sealed outlet lip and down the soft groove on the mossy slope (no tube, no L-bend, no step, no separate patches).
+st_xy, u0 = S.wall_cross()
+dpath = S.drain_path()
+def chaikin(P, it=2, c=0.18):
+    for _ in range(it):
+        Q = [P[0]]
+        for a, b in zip(P, P[1:]): Q += [a.lerp(b, c), a.lerp(b, 1 - c)]
+        Q.append(P[-1]); P = Q
+    return P
+tp = [Vector(p) for p in S.TRENCH_PATH[:-2]] + [Vector((st_xy.x, st_xy.y, S.TRENCH_PATH[-3][2] + (S.TRENCH_PATH[-2][2] - S.TRENCH_PATH[-3][2]) * u0))]
+tp = chaikin(tp)
+inner = []
+for a, b in zip(tp, tp[1:]):
+    n_ = max(1, int((b - a).length / 0.05))
+    for i in range(n_): inner.append(a.lerp(b, i / n_))
+inner = [Vector((p.x, p.y, p.z * 0.45)) for p in inner]
+outer = [Vector((q.x, q.y, S.outlet_ground(q.x, q.y) - 0.040)) for q in dpath]
+rpts = inner + outer
+L_ = [0.0]
+for a, b in zip(rpts, rpts[1:]): L_.append(L_[-1] + (Vector(b[:2]) - Vector(a[:2])).length)
+s_wall = L_[len(inner) - 1]
+zs = [p.z for p in rpts]                                    # gaussian-smoothed surface (0.18 m sigma) around the lip
+for i in range(len(rpts)):
+    if abs(L_[i] - s_wall) > 0.9: continue
+    ws = [(math.exp(-((L_[j] - L_[i]) / 0.18) ** 2), zs[j]) for j in range(len(rpts)) if abs(L_[j] - L_[i]) < 0.6]
+    rpts[i].z = sum(a * b for a, b in ws) / sum(a for a, b in ws)
+# plug under the lip: from 0.5 m up the trench to past the chiselled stub, top = water surface - 1.4 cm + groove shape
+ta_, tb_ = Vector(S.TRENCH_PATH[-3][:2]), Vector(S.TRENCH_PATH[-2][:2])
+s_stub = s_wall + (tb_ + (tb_ - ta_).normalized() * 0.16 - st_xy).length + 0.05
+bm = bmesh.new(); rows = []
+lats = (-0.15, -0.10, -0.05, 0.0, 0.05, 0.10, 0.15)
+for i, p in enumerate(rpts):
+    if not (s_wall - 0.5 <= L_[i] <= s_stub): continue
+    dq = (Vector(rpts[min(i + 1, len(rpts) - 1)][:2]) - Vector(rpts[max(i - 1, 0)][:2])).normalized(); nrm2 = Vector((-dq.y, dq.x))
+    zc = p.z - 0.014; gl = S.outlet_ground(p.x, p.y)
+    top = [bm.verts.new((p.x + nrm2.x * l, p.y + nrm2.y * l, min(zc + S.groove_dz(l) - S.groove_dz(0.0), gl + S.groove_dz(l)) + 0.001)) for l in lats]
+    bot = [bm.verts.new((p.x + nrm2.x * l, p.y + nrm2.y * l, gl - 0.45)) for l in (lats[-1], lats[0])]
+    rows.append(top + bot)
+nr = len(rows[0])
+for r0_, r1_ in zip(rows, rows[1:]):
+    for k_ in range(nr): bm.faces.new((r0_[k_], r0_[(k_ + 1) % nr], r1_[(k_ + 1) % nr], r1_[k_]))
+bm.faces.new(rows[0][::-1]); bm.faces.new(rows[-1])
+bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+plug = mesh_obj("FXA_OutletPlug", bm, bpy.data.materials["M_Limestone"], "01_Terrain")
+for p_ in plug.data.polygons: p_.use_smooth = True
+vis(plug, [(482, N)])
+log(f"outlet plug: {len(rows)} stations (ramped, groove-surface top)")
+hw = [0.075] * len(inner) + [0.075 + 0.025 * min(1.0, i / 12) for i in range(len(outer))]
+wr_m = bpy.data.materials.get("M_FXA_WaterRibbon")
+if wr_m is None:
+    wr_m, nt_, b_ = C.new_mat("M_FXA_WaterRibbon"); g_ = C.NB(nt_); out_ = next(n for n in nt_.nodes if n.type == "OUTPUT_MATERIAL")
+    b_.inputs["Base Color"].default_value = (0.030, 0.036, 0.040, 1); b_.inputs["Roughness"].default_value = 0.03
+    b_.inputs["IOR"].default_value = 1.33; b_.inputs["Coat Weight"].default_value = 0.7; b_.inputs["Coat Roughness"].default_value = 0.02
+    b_.inputs["Emission Color"].default_value = (0.07, 0.22, 0.34, 1); b_.inputs["Emission Strength"].default_value = 0.10
+    mk_, sp_ = reveal_nodes(g_, soft=0.02)
+    side = g_.math("POWER", g_.math("SUBTRACT", 1.0, g_.math("ABSOLUTE", g_.math("SUBTRACT", g_.math("MULTIPLY", sp_.outputs[1], 2.0), 1.0))), 0.35)
+    tr_ = g_.n("ShaderNodeBsdfTransparent"); mx_ = g_.n("ShaderNodeMixShader")
+    g_.l(g_.math("MULTIPLY", mk_, side), mx_.inputs[0]); g_.l(tr_.outputs[0], mx_.inputs[1]); g_.l(b_.outputs[0], mx_.inputs[2]); g_.l(mx_.outputs[0], out_.inputs[0])
+ribbon = strip_mesh("FXA_Water_Stream", rpts, hw, wr_m, (0, 0, 1))
+for p_ in ribbon.data.polygons: p_.use_smooth = True
+u_wall = s_wall / L_[-1]
+K(ribbon, '["head"]', 505, 0.0, interp="LINEAR"); K(ribbon, '["head"]', 578, 1.02, easing="EASE_OUT")
+K(ribbon, '["tail"]', 596, 0.0, easing="EASE_IN"); K(ribbon, '["tail"]', 640, u_wall)
+K(ribbon, '["tail"]', 800, u_wall, easing="EASE_IN"); K(ribbon, '["tail"]', 832, 1.02)
+vis(ribbon, [(505, 832)])
+log(f"water stream: {len(rpts)} stations, {L_[-1]:.2f} m, wall at u={u_wall:.3f}")
+# sleek FLAT icy-blue flow arrows hugging the stream surface
+blue = glow_mat("M_Arrow_FlowFlat", (0.10, 0.48, 1.0), 0.75)
+i_c = min(range(len(inner)), key=lambda i: (Vector(inner[i][:2]) - Vector(S.TRENCH_PATH[-3][:2])).length)   # last trench corner
+apts = [p + Vector((0, 0, 0.012)) for p in rpts[i_c:]]
+arrows_along("Drain", apts, blue, [522, 532, 542, 552, 564], 40, size=1.0, maker=arrow_flat)   # last spawn would pass under the lens

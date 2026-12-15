@@ -1,0 +1,680 @@
+[
+{
+"w": "Pick",
+"s": 0.055,
+"ctc": 0.06,
+"rule": "pause:walkback"
+},
+{
+"w": "a",
+"s": 0.2,
+"ctc": 0.26,
+"rule": "prev_end"
+},
+{
+"w": "spot",
+"s": 0.28,
+"ctc": 0.34,
+"rule": "prev_end"
+},
+{
+"w": "to",
+"s": 0.6,
+"ctc": 0.6,
+"rule": "stop:ctc"
+},
+{
+"w": "swim.",
+"s": 0.66,
+"ctc": 0.74,
+"rule": "prev_end"
+},
+{
+"w": "The",
+"s": 1.4,
+"ctc": 1.401,
+"rule": "pause:walkback"
+},
+{
+"w": "wrong",
+"s": 1.48,
+"ctc": 1.561,
+"rule": "prev_end"
+},
+{
+"w": "one",
+"s": 1.8,
+"ctc": 1.921,
+"rule": "prev_end"
+},
+{
+"w": "drags",
+"s": 2.081,
+"ctc": 2.081,
+"rule": "stop:ctc"
+},
+{
+"w": "you",
+"s": 2.38,
+"ctc": 2.421,
+"rule": "prev_end"
+},
+{
+"w": "out",
+"s": 2.5,
+"ctc": 2.541,
+"rule": "prev_end"
+},
+{
+"w": "to",
+"s": 2.681,
+"ctc": 2.681,
+"rule": "stop:ctc"
+},
+{
+"w": "sea",
+"s": 2.72,
+"ctc": 2.801,
+"rule": "prev_end"
+},
+{
+"w": "in",
+"s": 2.98,
+"ctc": 3.101,
+"rule": "prev_end"
+},
+{
+"w": "sixty",
+"s": 3.16,
+"ctc": 3.361,
+"rule": "prev_end"
+},
+{
+"w": "seconds.",
+"s": 3.7,
+"ctc": 3.841,
+"rule": "prev_end"
+},
+{
+"w": "You",
+"s": 4.62,
+"ctc": 4.622,
+"rule": "pause:walkback"
+},
+{
+"w": "picked",
+"s": 4.742,
+"ctc": 4.742,
+"rule": "stop:ctc"
+},
+{
+"w": "the",
+"s": 4.91,
+"ctc": 4.922,
+"rule": "gap:onset"
+},
+{
+"w": "calm",
+"s": 5.022,
+"ctc": 5.022,
+"rule": "stop:ctc"
+},
+{
+"w": "one.",
+"s": 5.24,
+"ctc": 5.382,
+"rule": "prev_end"
+},
+{
+"w": "That's",
+"s": 5.74,
+"ctc": 5.742,
+"rule": "pause:walkback"
+},
+{
+"w": "the",
+"s": 6.035,
+"ctc": 6.042,
+"rule": "gap:onset"
+},
+{
+"w": "trap.",
+"s": 6.162,
+"ctc": 6.162,
+"rule": "stop:ctc"
+},
+{
+"w": "Four",
+"s": 6.915,
+"ctc": 6.983,
+"rule": "pause:walkback"
+},
+{
+"w": "out",
+"s": 7.165,
+"ctc": 7.223,
+"rule": "prev_end"
+},
+{
+"w": "of",
+"s": 7.305,
+"ctc": 7.343,
+"rule": "prev_end"
+},
+{
+"w": "five",
+"s": 7.385,
+"ctc": 7.503,
+"rule": "prev_end"
+},
+{
+"w": "people",
+"s": 7.843,
+"ctc": 7.843,
+"rule": "stop:ctc"
+},
+{
+"w": "miss",
+"s": 8.065,
+"ctc": 8.163,
+"rule": "prev_end"
+},
+{
+"w": "it.",
+"s": 8.325,
+"ctc": 8.403,
+"rule": "prev_end"
+},
+{
+"w": "Every",
+"s": 8.805,
+"ctc": 8.863,
+"rule": "pause:walkback"
+},
+{
+"w": "wave",
+"s": 9.085,
+"ctc": 9.163,
+"rule": "prev_end"
+},
+{
+"w": "pushes",
+"s": 9.503,
+"ctc": 9.503,
+"rule": "stop:ctc"
+},
+{
+"w": "water",
+"s": 9.785,
+"ctc": 9.884,
+"rule": "prev_end"
+},
+{
+"w": "up",
+"s": 10.265,
+"ctc": 10.324,
+"rule": "gap:onset"
+},
+{
+"w": "the",
+"s": 10.464,
+"ctc": 10.464,
+"rule": "gap:onset"
+},
+{
+"w": "beach.",
+"s": 10.604,
+"ctc": 10.604,
+"rule": "stop:ctc"
+},
+{
+"w": "It",
+"s": 11.16,
+"ctc": 11.204,
+"rule": "pause:walkback"
+},
+{
+"w": "all",
+"s": 11.38,
+"ctc": 11.484,
+"rule": "gap:onset"
+},
+{
+"w": "has",
+"s": 11.605,
+"ctc": 11.704,
+"rule": "prev_end"
+},
+{
+"w": "to",
+"s": 11.884,
+"ctc": 11.884,
+"rule": "stop:ctc"
+},
+{
+"w": "get",
+"s": 11.984,
+"ctc": 11.984,
+"rule": "stop:ctc"
+},
+{
+"w": "back",
+"s": 12.144,
+"ctc": 12.144,
+"rule": "stop:ctc"
+},
+{
+"w": "out.",
+"s": 12.325,
+"ctc": 12.464,
+"rule": "prev_end"
+},
+{
+"w": "And",
+"s": 12.84,
+"ctc": 12.845,
+"rule": "pause:walkback"
+},
+{
+"w": "you're",
+"s": 12.925,
+"ctc": 12.985,
+"rule": "prev_end"
+},
+{
+"w": "standing",
+"s": 13.185,
+"ctc": 13.245,
+"rule": "prev_end"
+},
+{
+"w": "in",
+"s": 13.565,
+"ctc": 13.585,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 13.625,
+"ctc": 13.665,
+"rule": "prev_end"
+},
+{
+"w": "exit.",
+"s": 13.725,
+"ctc": 13.805,
+"rule": "prev_end"
+},
+{
+"w": "Thirty",
+"s": 14.46,
+"ctc": 14.525,
+"rule": "pause:walkback"
+},
+{
+"w": "seconds.",
+"s": 14.765,
+"ctc": 14.845,
+"rule": "prev_end"
+},
+{
+"w": "You",
+"s": 15.505,
+"ctc": 15.506,
+"rule": "pause:walkback"
+},
+{
+"w": "swim",
+"s": 15.585,
+"ctc": 15.666,
+"rule": "prev_end"
+},
+{
+"w": "for",
+"s": 15.865,
+"ctc": 15.926,
+"rule": "prev_end"
+},
+{
+"w": "shore.",
+"s": 16.025,
+"ctc": 16.086,
+"rule": "prev_end"
+},
+{
+"w": "You",
+"s": 16.625,
+"ctc": 16.626,
+"rule": "pause:walkback"
+},
+{
+"w": "go",
+"s": 16.746,
+"ctc": 16.746,
+"rule": "stop:ctc"
+},
+{
+"w": "backwards.",
+"s": 16.886,
+"ctc": 16.886,
+"rule": "stop:ctc"
+},
+{
+"w": "So",
+"s": 17.79,
+"ctc": 17.826,
+"rule": "pause:walkback"
+},
+{
+"w": "stop.",
+"s": 17.905,
+"ctc": 18.026,
+"rule": "prev_end"
+},
+{
+"w": "It",
+"s": 18.725,
+"ctc": 18.767,
+"rule": "pause:walkback"
+},
+{
+"w": "won't",
+"s": 18.825,
+"ctc": 18.967,
+"rule": "prev_end"
+},
+{
+"w": "pull",
+"s": 19.227,
+"ctc": 19.227,
+"rule": "stop:ctc"
+},
+{
+"w": "you",
+"s": 19.385,
+"ctc": 19.447,
+"rule": "prev_end"
+},
+{
+"w": "under.",
+"s": 19.525,
+"ctc": 19.627,
+"rule": "prev_end"
+},
+{
+"w": "Float,",
+"s": 20.16,
+"ctc": 20.227,
+"rule": "pause:walkback"
+},
+{
+"w": "then",
+"s": 20.815,
+"ctc": 20.867,
+"rule": "pause:walkback"
+},
+{
+"w": "swim",
+"s": 21.03,
+"ctc": 21.148,
+"rule": "prev_end"
+},
+{
+"w": "sideways.",
+"s": 21.35,
+"ctc": 21.448,
+"rule": "prev_end"
+},
+{
+"w": "It's",
+"s": 22.3,
+"ctc": 22.328,
+"rule": "pause:walkback"
+},
+{
+"w": "only",
+"s": 22.47,
+"ctc": 22.528,
+"rule": "gap:onset"
+},
+{
+"w": "one",
+"s": 22.67,
+"ctc": 22.888,
+"rule": "prev_end"
+},
+{
+"w": "pool",
+"s": 23.048,
+"ctc": 23.048,
+"rule": "stop:ctc"
+},
+{
+"w": "length",
+"s": 23.25,
+"ctc": 23.308,
+"rule": "prev_end"
+},
+{
+"w": "wide.",
+"s": 23.51,
+"ctc": 23.548,
+"rule": "prev_end"
+},
+{
+"w": "In",
+"s": 24.215,
+"ctc": 24.249,
+"rule": "pause:walkback"
+},
+{
+"w": "Florida,",
+"s": 24.29,
+"ctc": 24.389,
+"rule": "prev_end"
+},
+{
+"w": "two",
+"s": 24.995,
+"ctc": 25.009,
+"rule": "pause:walkback"
+},
+{
+"w": "boys",
+"s": 25.249,
+"ctc": 25.249,
+"rule": "stop:ctc"
+},
+{
+"w": "got",
+"s": 25.529,
+"ctc": 25.529,
+"rule": "stop:ctc"
+},
+{
+"w": "caught.",
+"s": 25.729,
+"ctc": 25.729,
+"rule": "stop:ctc"
+},
+{
+"w": "Seven",
+"s": 26.3,
+"ctc": 26.369,
+"rule": "pause:walkback"
+},
+{
+"w": "people",
+"s": 26.71,
+"ctc": 26.71,
+"rule": "stop:ctc"
+},
+{
+"w": "swam",
+"s": 27.01,
+"ctc": 27.09,
+"rule": "prev_end"
+},
+{
+"w": "out",
+"s": 27.33,
+"ctc": 27.41,
+"rule": "prev_end"
+},
+{
+"w": "to",
+"s": 27.53,
+"ctc": 27.53,
+"rule": "stop:ctc"
+},
+{
+"w": "save",
+"s": 27.59,
+"ctc": 27.67,
+"rule": "prev_end"
+},
+{
+"w": "them.",
+"s": 27.89,
+"ctc": 27.93,
+"rule": "prev_end"
+},
+{
+"w": "All",
+"s": 28.365,
+"ctc": 28.43,
+"rule": "pause:walkback"
+},
+{
+"w": "nine",
+"s": 28.55,
+"ctc": 28.69,
+"rule": "prev_end"
+},
+{
+"w": "got",
+"s": 29.03,
+"ctc": 29.03,
+"rule": "stop:ctc"
+},
+{
+"w": "trapped.",
+"s": 29.231,
+"ctc": 29.231,
+"rule": "stop:ctc"
+},
+{
+"w": "Then",
+"s": 29.985,
+"ctc": 30.011,
+"rule": "pause:walkback"
+},
+{
+"w": "eighty",
+"s": 30.285,
+"ctc": 30.351,
+"rule": "gap:onset"
+},
+{
+"w": "strangers",
+"s": 30.55,
+"ctc": 30.631,
+"rule": "prev_end"
+},
+{
+"w": "linked",
+"s": 31.09,
+"ctc": 31.211,
+"rule": "prev_end"
+},
+{
+"w": "arms",
+"s": 31.43,
+"ctc": 31.571,
+"rule": "prev_end"
+},
+{
+"w": "and",
+"s": 31.845,
+"ctc": 31.871,
+"rule": "gap:onset"
+},
+{
+"w": "walked",
+"s": 31.95,
+"ctc": 32.052,
+"rule": "prev_end"
+},
+{
+"w": "into",
+"s": 32.33,
+"ctc": 32.372,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 32.51,
+"ctc": 32.572,
+"rule": "prev_end"
+},
+{
+"w": "sea.",
+"s": 32.63,
+"ctc": 32.692,
+"rule": "prev_end"
+},
+{
+"w": "Everyone",
+"s": 33.345,
+"ctc": 33.412,
+"rule": "pause:walkback"
+},
+{
+"w": "lived.",
+"s": 33.77,
+"ctc": 33.852,
+"rule": "prev_end"
+},
+{
+"w": "Tomorrow,",
+"s": 34.515,
+"ctc": 34.532,
+"rule": "pause:walkback"
+},
+{
+"w": "the",
+"s": 35.255,
+"ctc": 35.253,
+"rule": "pause:walkback"
+},
+{
+"w": "water",
+"s": 35.315,
+"ctc": 35.373,
+"rule": "prev_end"
+},
+{
+"w": "looks",
+"s": 35.595,
+"ctc": 35.633,
+"rule": "prev_end"
+},
+{
+"w": "calm",
+"s": 35.873,
+"ctc": 35.873,
+"rule": "stop:ctc"
+},
+{
+"w": "again.",
+"s": 36.075,
+"ctc": 36.113,
+"rule": "prev_end"
+},
+{
+"w": "So...",
+"s": 36.66,
+"ctc": 36.713,
+"rule": "pause:walkback"
+}
+]

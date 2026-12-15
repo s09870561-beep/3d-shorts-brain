@@ -1,0 +1,250 @@
+"""World, lights, volumes, blizzard FX and LOCKED production render settings for cave.blend."""
+import bpy, math, os
+from mathutils import Vector
+import cv_common as C
+from cv_common import coll, NB, kelvin, new_mat, box_bm, obj_from_bm
+import bmesh
+
+HDRI = os.path.join(C.PH, "hdri", "kloofendal_overcast_puresky_2k.hdr")
+
+
+def world():
+    w = bpy.data.worlds.get("W_Blizzard") or bpy.data.worlds.new("W_Blizzard")
+    bpy.context.scene.world = w; w.use_nodes = True; nt = w.node_tree
+    for n in list(nt.nodes): nt.nodes.remove(n)
+    g = NB(nt)
+    out = g.n("ShaderNodeOutputWorld")
+    tc = g.n("ShaderNodeTexCoord")
+    env = g.n("ShaderNodeTexEnvironment"); env.image = bpy.data.images.load(HDRI, check_existing=True)
+    g.l(tc.outputs["Generated"], env.inputs[0])
+    clamp = g.n("ShaderNodeVectorMath", operation="MINIMUM"); clamp.inputs[1].default_value = (6, 6, 6)
+    g.l(env.outputs[0], clamp.inputs[0])
+    tint = g.mix(1.0, clamp.outputs[0], (0.86, 0.93, 1.06), "MULTIPLY")
+    light_bg = g.n("ShaderNodeBackground"); light_bg.inputs[1].default_value = 0.20; g.l(tint, light_bg.inputs[0])
+    # camera-ray storm sky gradient (cool, bright enough to pop on mobile)
+    sep = g.n("ShaderNodeSeparateXYZ"); g.l(tc.outputs["Generated"], sep.inputs[0])
+    nz = g.n("ShaderNodeTexNoise", Scale=2.5); nz.inputs["Detail"].default_value = 6; g.l(tc.outputs["Generated"], nz.inputs["Vector"])
+    h = g.math("ADD", sep.outputs[2], g.math("MULTIPLY", g.math("SUBTRACT", nz.outputs[0], 0.5), 0.25))
+    sky = g.ramp(g.maprange(h, -0.05, 0.75, 0, 1), [(0.0, (0.50, 0.56, 0.64)), (0.3, (0.33, 0.39, 0.49)), (0.75, (0.15, 0.19, 0.27)), (1.0, (0.08, 0.10, 0.16))])
+    cam_bg = g.n("ShaderNodeBackground"); cam_bg.inputs[1].default_value = 1.0; g.l(sky, cam_bg.inputs[0])
+    lp = g.n("ShaderNodeLightPath"); mx = g.n("ShaderNodeMixShader")
+    g.l(lp.outputs["Is Camera Ray"], mx.inputs[0]); g.l(light_bg.outputs[0], mx.inputs[1]); g.l(cam_bg.outputs[0], mx.inputs[2])
+    g.l(mx.outputs[0], out.inputs[0])
+    try: w.sun_threshold = 1000.0
+    except AttributeError: pass
+    return w
+
+
+def light(name, kind, loc, energy, temp, size=0.1, rot=None, direction=None, spot=None, shadow=True):
+    old = bpy.data.objects.get(name)
+    if old: bpy.data.objects.remove(old, do_unlink=True)
+    ld = bpy.data.lights.get(name)
+    if ld: bpy.data.lights.remove(ld)
+    ld = bpy.data.lights.new(name, kind); ld.energy = energy; ld.color = kelvin(temp)
+    if kind == "SUN": ld.angle = math.radians(size)
+    elif kind == "AREA": ld.shape = "RECTANGLE"; ld.size, ld.size_y = (size if isinstance(size, tuple) else (size, size))
+    else: ld.shadow_soft_size = size
+    if kind == "SPOT" and spot: ld.spot_size = math.radians(spot[0]); ld.spot_blend = spot[1]
+    ld.use_shadow = shadow
+    try: ld.shadow_resolution_limit = 0.02 if kind != "SUN" else 0.0
+    except AttributeError: pass
+    o = bpy.data.objects.new(name, ld); o.location = loc; coll("06_Lights").objects.link(o)
+    if direction is not None:
+        o.rotation_mode = "QUATERNION"; o.rotation_quaternion = Vector(direction).normalized().to_track_quat("-Z", "Y")
+    elif rot is not None:
+        o.rotation_euler = [math.radians(a) for a in rot]
+    o["base_energy"] = energy
+    return o
+
+
+def lights(fx, flue_xy, niches, window_center, window_normal):
+    L = {}
+    L["sun"] = light("SUN_Key", "SUN", (6, -6, 14), 3.6, 7200, size=2.0, direction=(-0.50, 0.45, -0.74))
+    L["rim"] = light("SUN_Rim_Cool", "SUN", (-6, 20, 14), 1.1, 9000, size=4.0, direction=(0.30, -0.80, -0.50))
+    L["int_cool"] = light("AREA_Interior_Cool", "AREA", (-0.2, 0.6, 2.7), 60.0, 8500, size=(3.6, 2.6), direction=(0.05, 0.35, -1))
+    L["mouth"] = light("AREA_Mouth_Cool", "AREA", (-2.95, 1.3, 1.3), 90.0, 9000, size=(2.4, 2.0), direction=(1, -0.15, -0.15))
+    L["window"] = light("AREA_Window", "AREA", tuple(window_center), 0.0, 9000, size=(0.55, 0.6), direction=tuple(window_normal))
+    cx, cy = flue_xy
+    L["fire_a"] = light("POINT_Fire_A", "POINT", (cx, 0.40, 0.62), 0.0, 2100, size=0.14)
+    L["fire_b"] = light("POINT_Fire_B", "POINT", (cx + 0.08, 0.55, 0.95), 0.0, 2400, size=0.22)
+    L["fire_front"] = light("POINT_Fire_Spill", "POINT", (cx, -0.25, 0.7), 0.0, 2200, size=0.3, shadow=False)
+    L["bounce"] = light("AREA_Plaster_Bounce", "AREA", (-0.2, 2.2, 2.6), 0.0, 2700, size=(3.4, 3.4), direction=(0, 0, -1))
+    for k, (x, y, z) in enumerate(niches):
+        L[f"candle{k}"] = light(f"POINT_Candle_{k+1}", "POINT", (x, y, z), 0.0, 2300, size=0.05)
+    for k in ("int_cool", "mouth", "window", "fire_a", "fire_b", "fire_front", "bounce"):
+        try: L[k].data.use_soft_falloff = True
+        except AttributeError: pass
+    return L
+
+
+def light_blocker():
+    """Camera-invisible shadow caster exactly filling the cutaway opening (intersection of the chamber/mouth
+    cutters with a thin slab just in front of Y=0), so the sun stays out of the interior without shadowing the cut face."""
+    out = bmesh.new(); tmp = bpy.data.meshes.new("_tmp_blk")
+    for cname in ("CUT_Chamber", "CUT_Mouth"):
+        bm = bmesh.new(); box_bm(bm, -8, 6, -0.05, -0.03, -0.02, 4.5)
+        o = obj_from_bm("_blk_" + cname, bm, "06_Lights", None)
+        C.apply_boolean(o, [bpy.data.objects[cname]], "INTERSECT")
+        out.from_mesh(o.data); bpy.data.objects.remove(o, do_unlink=True)
+    o = obj_from_bm("FX_SunBlocker", out, "06_Lights", None); bpy.data.meshes.remove(tmp)
+    o.visible_camera = False; o.visible_diffuse = False; o.visible_glossy = False
+    o.visible_transmission = False; o.visible_volume_scatter = False; o.visible_shadow = True
+    return o
+
+
+def vol_mat(name, col, dens, aniso, noise_scale=0.0, ramps=(), emit=None):
+    m = bpy.data.materials.get(name)
+    if m: bpy.data.materials.remove(m)
+    m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree
+    for n in list(nt.nodes):
+        if n.type != "OUTPUT_MATERIAL": nt.nodes.remove(n)
+    out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+    g = NB(nt); pv = g.n("ShaderNodeVolumePrincipled")
+    pv.inputs["Color"].default_value = (*col, 1); pv.inputs["Anisotropy"].default_value = aniso
+    if name == "M_Vol_CO":
+        pv.inputs["Absorption Color"].default_value = (0.45, 0.30, 0.28, 1)
+        pv.inputs["Emission Color"].default_value = (0.55, 0.42, 0.40, 1); pv.inputs["Emission Strength"].default_value = 0.06
+    d = dens
+    tc = g.n("ShaderNodeTexCoord")
+    if noise_scale:
+        nz = g.n("ShaderNodeTexNoise", noise_dimensions="4D", Scale=noise_scale); nz.name = "VOL_NOISE"; nz.inputs["Detail"].default_value = 2
+        g.l(tc.outputs["Object"], nz.inputs["Vector"])
+        d = g.math("MULTIPLY", g.maprange(nz.outputs[0], 0.3, 0.75, 0.25, 1.6), dens)
+    if ramps:
+        sep = g.n("ShaderNodeSeparateXYZ"); g.l(tc.outputs["Object"], sep.inputs[0])
+        for ax, a0, a1 in ramps:
+            rz = g.maprange(sep.outputs[ax], a0, a1, 0.0, 1.0)
+            d = g.math("MULTIPLY", rz, d if not isinstance(d, float) else dens)
+    dv = g.n("ShaderNodeValue"); dv.name = dv.label = "DENSITY_SCALE"; dv.outputs[0].default_value = 1.0
+    dd = g.math("MULTIPLY", dv.outputs[0], d if not isinstance(d, float) else dens)
+    g.l(dd, pv.inputs["Density"])
+    g.l(pv.outputs[0], out.inputs["Volume"])
+    return m
+
+
+def volumes():
+    V = {}
+    def vbox(name, b, mat):
+        bm = bmesh.new(); box_bm(bm, *b)
+        o = obj_from_bm(name, bm, "07_FX_Overlays", mat)   # NOT 'BOUNDS': EEVEE skips Bounds/Wire objects in renders
+        o.visible_shadow = False
+        return o
+    ext = vol_mat("M_Vol_Blizzard", (0.80, 0.86, 0.96), 0.011, 0.25, noise_scale=0.18)
+    V["ext_left"] = vbox("VOL_Blizzard_Left", (-26, -3.6, -2.0, 45.0, -4.0, 22.0), ext)
+    V["ext_top"] = vbox("VOL_Blizzard_Top", (-3.6, 20.0, 0.25, 45.0, 6.6, 22.0), ext)
+    V["int"] = vbox("VOL_Interior_Haze", (-2.6, 2.1, 0.06, 4.9, 0.0, 3.05), vol_mat("M_Vol_Interior", (0.92, 0.9, 0.86), 0.012, 0.6, ramps=((1, 0.7, 1.6),)))
+    co = vol_mat("M_Vol_CO", (0.22, 0.17, 0.16), 7.0, 0.1, noise_scale=0.9, ramps=((2, 1.45, 1.85), (1, 0.25, 0.6)))
+    V["co"] = vbox("VOL_CarbonMonoxide", (-2.3, 1.95, 0.12, 4.7, 1.1, 3.0), co)
+    return V
+
+
+def _sock(socks, name, typ):
+    return next(x for x in socks if x.name == name and x.type == typ)
+
+
+def blizzard():
+    """GN snow streaks: wrapped wind-advected points outside the rock + in front of the exterior."""
+    name = "GN_Blizzard"
+    ng = bpy.data.node_groups.get(name)
+    if ng: bpy.data.node_groups.remove(ng)
+    ng = bpy.data.node_groups.new(name, "GeometryNodeTree")
+    ng.interface.new_socket("Geometry", in_out="INPUT", socket_type="NodeSocketGeometry")
+    ng.interface.new_socket("Geometry", in_out="OUTPUT", socket_type="NodeSocketGeometry")
+    N = ng.nodes; Lk = ng.links.new
+    gi = N.new("NodeGroupInput"); go = N.new("NodeGroupOutput")
+    lo, hi = Vector((-14.0, -2.5, -2.5)), Vector((10.0, 24.0, 15.0))
+    pts = N.new("GeometryNodePoints"); pts.inputs["Count"].default_value = 30000
+    rv = N.new("FunctionNodeRandomValue"); rv.data_type = "FLOAT_VECTOR"
+    _sock(rv.inputs, "Min", "VECTOR").default_value = lo; _sock(rv.inputs, "Max", "VECTOR").default_value = hi
+    st = N.new("GeometryNodeInputSceneTime")
+    wind = Vector((3.6, 0.9, -1.7))
+    sc = N.new("ShaderNodeVectorMath"); sc.operation = "SCALE"; sc.inputs[0].default_value = wind
+    Lk(st.outputs["Seconds"], sc.inputs["Scale"])
+    # per-point speed variation
+    rs = N.new("FunctionNodeRandomValue"); rs.data_type = "FLOAT"; _sock(rs.inputs, "Min", "VALUE").default_value = 0.7; _sock(rs.inputs, "Max", "VALUE").default_value = 1.4
+    rs.inputs["Seed"].default_value = 3
+    sc2 = N.new("ShaderNodeVectorMath"); sc2.operation = "SCALE"; Lk(sc.outputs[0], sc2.inputs[0]); Lk(_sock(rs.outputs, "Value", "VALUE"), sc2.inputs["Scale"])
+    add = N.new("ShaderNodeVectorMath"); add.operation = "ADD"; Lk(rv.outputs[0], add.inputs[0]); Lk(sc2.outputs[0], add.inputs[1])
+    wrap = N.new("ShaderNodeVectorMath"); wrap.operation = "WRAP"; Lk(add.outputs[0], wrap.inputs[0])
+    wrap.inputs[1].default_value = hi; wrap.inputs[2].default_value = lo
+    Lk(wrap.outputs[0], pts.inputs["Position"])
+    # NO deletion (keeps instance indices stable for motion blur): fade scale to 0 inside the keep-out zone
+    # (in front of / inside the rock) and within 1 m of every wrap boundary, so wraps never streak.
+    pos = N.new("GeometryNodeInputPosition"); sp = N.new("ShaderNodeSeparateXYZ"); Lk(pos.outputs[0], sp.inputs[0])
+    def mr(sock, a0, a1):
+        m = N.new("ShaderNodeMapRange"); m.clamp = True; Lk(sock, m.inputs[0])
+        m.inputs[1].default_value, m.inputs[2].default_value, m.inputs[3].default_value, m.inputs[4].default_value = a0, a1, 0.0, 1.0
+        return m.outputs[0]
+    def mul(a, b):
+        m = N.new("ShaderNodeMath"); m.operation = "MULTIPLY"; Lk(a, m.inputs[0]); Lk(b, m.inputs[1]); return m.outputs[0]
+    def mx(a, b):
+        m = N.new("ShaderNodeMath"); m.operation = "MAXIMUM"; Lk(a, m.inputs[0]); Lk(b, m.inputs[1]); return m.outputs[0]
+    keep = mx(mr(sp.outputs[0], -3.4, -4.0), mr(sp.outputs[2], 6.4, 7.0))       # outside the rock/chamber block
+    edge = mul(mul(mr(sp.outputs[0], lo.x, lo.x + 1.0), mr(sp.outputs[0], hi.x, hi.x - 1.0)),
+               mul(mul(mr(sp.outputs[2], lo.z, lo.z + 1.0), mr(sp.outputs[2], hi.z, hi.z - 1.0)),
+                   mul(mr(sp.outputs[1], lo.y, lo.y + 1.0), mr(sp.outputs[1], hi.y, hi.y - 1.0))))
+    fade = mul(keep, edge)
+    dl = pts
+    ico = N.new("GeometryNodeMeshIcoSphere"); ico.inputs["Radius"].default_value = 0.011; ico.inputs["Subdivisions"].default_value = 1
+    al = N.new("FunctionNodeAlignRotationToVector"); al.axis = "Z"; al.inputs["Vector"].default_value = wind
+    ip = N.new("GeometryNodeInstanceOnPoints"); Lk(pts.outputs[0], ip.inputs["Points"]); Lk(ico.outputs[0], ip.inputs["Instance"])
+    Lk(al.outputs[0], ip.inputs["Rotation"])
+    rsz = N.new("FunctionNodeRandomValue"); rsz.data_type = "FLOAT"; _sock(rsz.inputs, "Min", "VALUE").default_value = 0.6; _sock(rsz.inputs, "Max", "VALUE").default_value = 1.5
+    rsz.inputs["Seed"].default_value = 9
+    rszo = _sock(rsz.outputs, "Value", "VALUE"); cs = N.new("ShaderNodeCombineXYZ"); Lk(rszo, cs.inputs[0]); Lk(rszo, cs.inputs[1])
+    mz = N.new("ShaderNodeMath"); mz.operation = "MULTIPLY"; Lk(rszo, mz.inputs[0]); mz.inputs[1].default_value = 3.2
+    Lk(mz.outputs[0], cs.inputs[2])
+    fs = N.new("ShaderNodeVectorMath"); fs.operation = "SCALE"; Lk(cs.outputs[0], fs.inputs[0]); Lk(fade, fs.inputs["Scale"])
+    Lk(fs.outputs[0], ip.inputs["Scale"])
+    sm = N.new("GeometryNodeSetMaterial")
+    mat = bpy.data.materials.get("M_SnowFlake") or C.flat_mat("M_SnowFlake", (0.80, 0.82, 0.86), rough=0.6, emit=(0.85, 0.9, 1.0), estr=0.6)
+    sm.inputs["Material"].default_value = mat
+    Lk(ip.outputs[0], sm.inputs[0]); Lk(sm.outputs[0], go.inputs[0])
+    me = bpy.data.meshes.get("FX_Blizzard") or bpy.data.meshes.new("FX_Blizzard")
+    old = bpy.data.objects.get("FX_Blizzard")
+    if old: bpy.data.objects.remove(old, do_unlink=True)
+    o = bpy.data.objects.new("FX_Blizzard", me); coll("07_FX_Overlays").objects.link(o)
+    md = o.modifiers.new("blizzard", "NODES"); md.node_group = ng
+    o.visible_shadow = False
+    return o
+
+
+def set_engine(scene):
+    for e in ("BLENDER_EEVEE_NEXT", "BLENDER_EEVEE"):
+        try:
+            scene.render.engine = e; return e
+        except TypeError:
+            continue
+
+
+def render_settings(scene, N):
+    r = scene.render; ee = scene.eevee
+    eng = set_engine(scene)
+    r.resolution_x, r.resolution_y, r.resolution_percentage = 1080, 1920, 100
+    r.fps, r.fps_base = 30, 1.0
+    scene.frame_start, scene.frame_end = 1, N
+    ee.taa_render_samples = 24; ee.taa_samples = 16
+    ee.volumetric_samples = 64; ee.volumetric_tile_size = "8"; ee.volumetric_end = 90.0
+    try: ee.volumetric_shadow_samples = 16
+    except AttributeError: pass
+    ee.use_raytracing = True
+    try: ee.ray_tracing_options.resolution_scale = "2"
+    except (AttributeError, TypeError): pass
+    try: ee.shadow_pool_size = "512"
+    except (AttributeError, TypeError): pass
+    try: ee.use_shadows = True
+    except AttributeError: pass
+    r.use_motion_blur = True; r.motion_blur_shutter = 0.5
+    r.use_overwrite = False; r.use_placeholder = False
+    r.filepath = os.path.join(C.CAVE, "frames", "frame_####")
+    ims = r.image_settings
+    try: ims.media_type = "IMAGE"
+    except (AttributeError, TypeError): pass
+    ims.file_format = "PNG"; ims.color_mode = "RGB"; ims.color_depth = "8"; ims.compression = 15
+    try: ims.color_management = "FOLLOW_SCENE"
+    except (AttributeError, TypeError): pass
+    vs = scene.view_settings; scene.display_settings.display_device = "sRGB"
+    vs.view_transform = "AgX"; vs.look = "AgX - Medium High Contrast"; vs.exposure = 0.0; vs.gamma = 1.0
+    try: bpy.context.preferences.addons["cycles"]  # noqa (EEVEE is GPU-only; nothing to set)
+    except KeyError: pass
+    return eng

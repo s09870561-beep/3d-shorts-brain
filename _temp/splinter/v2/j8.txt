@@ -1,0 +1,5 @@
+load("common2","sdf","set_a2","anim_a","set_b2","pus2","anim_b")
+PLANK.hide_render=False; view_a(36); shot2(TMP+"v2/t/f_0011.png",100,24); PLANK.hide_render=True
+for f,n in((858,12),(820,13),(944,14),(108,15)): t=time.time(); view_b(f); print("build",round(time.time()-t,1)); shot2(TMP+f"v2/t/f_{n:04d}.png",100,24)
+load("common2","sdf","set_c2","set_d2")
+view_d(1042); shot2(TMP+"v2/t/f_0016.png",100,24); view_d(990); shot2(TMP+"v2/t/f_0017.png",100,24)

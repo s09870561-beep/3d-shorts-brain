@@ -1,0 +1,1403 @@
+{
+ "audio": "D:\\3d shorts\\ripcurrent\\ripcurrent_vo_LOCKED.wav",
+ "audio_sha256": "5718c9cfe7ef3b8b56b99c5d9fc24e5b78b91a67a5dd49cd7ed3ee0f27365f02",
+ "script": "ripcurrent\\vo_clean.txt (SCRIPT.md v1)",
+ "hook": {
+  "note": "hook A spliced from separate energetic take",
+  "take": "hook_s23 (stab 0.5)",
+  "body": "body_s23 (stab 0.75)",
+  "splice": "ripcurrent\\vo_takes\\natural\\spl_A.json"
+ },
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1117,
+ "duration_s": 37.2333,
+ "speech_end_s": 36.984,
+ "speech_end_frame": 1110,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 2.1
+ },
+ "tempo": 1.0,
+ "process": "finish.py: pauses shortened only, no tempo change",
+ "method": "wav2vec2 CTC forced alignment, then acoustic onset rules (refine.py), then 35 starts corrected by hand from spectrograms",
+ "word_count": 113,
+ "words": [
+  {
+   "i": 0,
+   "word": "Pick",
+   "start": 0.055,
+   "end": 0.22,
+   "frame_start": 2,
+   "frame_end": 7
+  },
+  {
+   "i": 1,
+   "word": "a",
+   "start": 0.22,
+   "end": 0.28,
+   "frame_start": 7,
+   "frame_end": 9
+  },
+  {
+   "i": 2,
+   "word": "spot",
+   "start": 0.28,
+   "end": 0.59,
+   "frame_start": 9,
+   "frame_end": 18
+  },
+  {
+   "i": 3,
+   "word": "to",
+   "start": 0.59,
+   "end": 0.66,
+   "frame_start": 18,
+   "frame_end": 20
+  },
+  {
+   "i": 4,
+   "word": "swim.",
+   "start": 0.66,
+   "end": 1.17,
+   "frame_start": 20,
+   "frame_end": 36
+  },
+  {
+   "i": 5,
+   "word": "The",
+   "start": 1.4,
+   "end": 1.48,
+   "frame_start": 43,
+   "frame_end": 45
+  },
+  {
+   "i": 6,
+   "word": "wrong",
+   "start": 1.48,
+   "end": 1.85,
+   "frame_start": 45,
+   "frame_end": 56
+  },
+  {
+   "i": 7,
+   "word": "one",
+   "start": 1.85,
+   "end": 2.06,
+   "frame_start": 56,
+   "frame_end": 62
+  },
+  {
+   "i": 8,
+   "word": "drags",
+   "start": 2.06,
+   "end": 2.43,
+   "frame_start": 62,
+   "frame_end": 73
+  },
+  {
+   "i": 9,
+   "word": "you",
+   "start": 2.43,
+   "end": 2.54,
+   "frame_start": 73,
+   "frame_end": 77
+  },
+  {
+   "i": 10,
+   "word": "out",
+   "start": 2.54,
+   "end": 2.65,
+   "frame_start": 77,
+   "frame_end": 80
+  },
+  {
+   "i": 11,
+   "word": "to",
+   "start": 2.65,
+   "end": 2.73,
+   "frame_start": 80,
+   "frame_end": 82
+  },
+  {
+   "i": 12,
+   "word": "sea",
+   "start": 2.73,
+   "end": 3.06,
+   "frame_start": 82,
+   "frame_end": 92
+  },
+  {
+   "i": 13,
+   "word": "in",
+   "start": 3.06,
+   "end": 3.17,
+   "frame_start": 92,
+   "frame_end": 96
+  },
+  {
+   "i": 14,
+   "word": "sixty",
+   "start": 3.17,
+   "end": 3.7,
+   "frame_start": 96,
+   "frame_end": 112
+  },
+  {
+   "i": 15,
+   "word": "seconds.",
+   "start": 3.7,
+   "end": 4.315,
+   "frame_start": 112,
+   "frame_end": 130
+  },
+  {
+   "i": 16,
+   "word": "You",
+   "start": 4.62,
+   "end": 4.742,
+   "frame_start": 139,
+   "frame_end": 143
+  },
+  {
+   "i": 17,
+   "word": "picked",
+   "start": 4.742,
+   "end": 4.91,
+   "frame_start": 143,
+   "frame_end": 148
+  },
+  {
+   "i": 18,
+   "word": "the",
+   "start": 4.91,
+   "end": 5.005,
+   "frame_start": 148,
+   "frame_end": 151
+  },
+  {
+   "i": 19,
+   "word": "calm",
+   "start": 5.005,
+   "end": 5.24,
+   "frame_start": 151,
+   "frame_end": 158
+  },
+  {
+   "i": 20,
+   "word": "one.",
+   "start": 5.24,
+   "end": 5.545,
+   "frame_start": 158,
+   "frame_end": 167
+  },
+  {
+   "i": 21,
+   "word": "That's",
+   "start": 5.74,
+   "end": 6.035,
+   "frame_start": 173,
+   "frame_end": 182
+  },
+  {
+   "i": 22,
+   "word": "the",
+   "start": 6.035,
+   "end": 6.135,
+   "frame_start": 182,
+   "frame_end": 185
+  },
+  {
+   "i": 23,
+   "word": "trap.",
+   "start": 6.135,
+   "end": 6.595,
+   "frame_start": 185,
+   "frame_end": 198
+  },
+  {
+   "i": 24,
+   "word": "Four",
+   "start": 6.9,
+   "end": 7.165,
+   "frame_start": 208,
+   "frame_end": 215
+  },
+  {
+   "i": 25,
+   "word": "out",
+   "start": 7.165,
+   "end": 7.305,
+   "frame_start": 215,
+   "frame_end": 220
+  },
+  {
+   "i": 26,
+   "word": "of",
+   "start": 7.305,
+   "end": 7.37,
+   "frame_start": 220,
+   "frame_end": 222
+  },
+  {
+   "i": 27,
+   "word": "five",
+   "start": 7.37,
+   "end": 7.843,
+   "frame_start": 222,
+   "frame_end": 236
+  },
+  {
+   "i": 28,
+   "word": "people",
+   "start": 7.843,
+   "end": 8.065,
+   "frame_start": 236,
+   "frame_end": 242
+  },
+  {
+   "i": 29,
+   "word": "miss",
+   "start": 8.065,
+   "end": 8.34,
+   "frame_start": 242,
+   "frame_end": 251
+  },
+  {
+   "i": 30,
+   "word": "it.",
+   "start": 8.34,
+   "end": 8.515,
+   "frame_start": 251,
+   "frame_end": 256
+  },
+  {
+   "i": 31,
+   "word": "Every",
+   "start": 8.805,
+   "end": 9.085,
+   "frame_start": 265,
+   "frame_end": 273
+  },
+  {
+   "i": 32,
+   "word": "wave",
+   "start": 9.085,
+   "end": 9.503,
+   "frame_start": 273,
+   "frame_end": 286
+  },
+  {
+   "i": 33,
+   "word": "pushes",
+   "start": 9.503,
+   "end": 9.84,
+   "frame_start": 286,
+   "frame_end": 296
+  },
+  {
+   "i": 34,
+   "word": "water",
+   "start": 9.84,
+   "end": 10.265,
+   "frame_start": 296,
+   "frame_end": 308
+  },
+  {
+   "i": 35,
+   "word": "up",
+   "start": 10.265,
+   "end": 10.464,
+   "frame_start": 308,
+   "frame_end": 314
+  },
+  {
+   "i": 36,
+   "word": "the",
+   "start": 10.464,
+   "end": 10.604,
+   "frame_start": 314,
+   "frame_end": 319
+  },
+  {
+   "i": 37,
+   "word": "beach.",
+   "start": 10.604,
+   "end": 10.975,
+   "frame_start": 319,
+   "frame_end": 330
+  },
+  {
+   "i": 38,
+   "word": "It",
+   "start": 11.16,
+   "end": 11.275,
+   "frame_start": 335,
+   "frame_end": 339
+  },
+  {
+   "i": 39,
+   "word": "all",
+   "start": 11.38,
+   "end": 11.605,
+   "frame_start": 342,
+   "frame_end": 349
+  },
+  {
+   "i": 40,
+   "word": "has",
+   "start": 11.605,
+   "end": 11.884,
+   "frame_start": 349,
+   "frame_end": 357
+  },
+  {
+   "i": 41,
+   "word": "to",
+   "start": 11.884,
+   "end": 11.984,
+   "frame_start": 357,
+   "frame_end": 360
+  },
+  {
+   "i": 42,
+   "word": "get",
+   "start": 11.984,
+   "end": 12.144,
+   "frame_start": 360,
+   "frame_end": 365
+  },
+  {
+   "i": 43,
+   "word": "back",
+   "start": 12.144,
+   "end": 12.345,
+   "frame_start": 365,
+   "frame_end": 371
+  },
+  {
+   "i": 44,
+   "word": "out.",
+   "start": 12.345,
+   "end": 12.63,
+   "frame_start": 371,
+   "frame_end": 379
+  },
+  {
+   "i": 45,
+   "word": "And",
+   "start": 12.84,
+   "end": 12.925,
+   "frame_start": 386,
+   "frame_end": 388
+  },
+  {
+   "i": 46,
+   "word": "you're",
+   "start": 12.925,
+   "end": 13.185,
+   "frame_start": 388,
+   "frame_end": 396
+  },
+  {
+   "i": 47,
+   "word": "standing",
+   "start": 13.185,
+   "end": 13.565,
+   "frame_start": 396,
+   "frame_end": 407
+  },
+  {
+   "i": 48,
+   "word": "in",
+   "start": 13.565,
+   "end": 13.625,
+   "frame_start": 407,
+   "frame_end": 409
+  },
+  {
+   "i": 49,
+   "word": "the",
+   "start": 13.625,
+   "end": 13.725,
+   "frame_start": 409,
+   "frame_end": 412
+  },
+  {
+   "i": 50,
+   "word": "exit.",
+   "start": 13.725,
+   "end": 14.11,
+   "frame_start": 412,
+   "frame_end": 424
+  },
+  {
+   "i": 51,
+   "word": "Thirty",
+   "start": 14.46,
+   "end": 14.765,
+   "frame_start": 434,
+   "frame_end": 443
+  },
+  {
+   "i": 52,
+   "word": "seconds.",
+   "start": 14.765,
+   "end": 15.32,
+   "frame_start": 443,
+   "frame_end": 460
+  },
+  {
+   "i": 53,
+   "word": "You",
+   "start": 15.505,
+   "end": 15.585,
+   "frame_start": 466,
+   "frame_end": 468
+  },
+  {
+   "i": 54,
+   "word": "swim",
+   "start": 15.585,
+   "end": 15.865,
+   "frame_start": 468,
+   "frame_end": 476
+  },
+  {
+   "i": 55,
+   "word": "for",
+   "start": 15.865,
+   "end": 16.025,
+   "frame_start": 476,
+   "frame_end": 481
+  },
+  {
+   "i": 56,
+   "word": "shore.",
+   "start": 16.025,
+   "end": 16.43,
+   "frame_start": 481,
+   "frame_end": 493
+  },
+  {
+   "i": 57,
+   "word": "You",
+   "start": 16.625,
+   "end": 16.746,
+   "frame_start": 499,
+   "frame_end": 503
+  },
+  {
+   "i": 58,
+   "word": "go",
+   "start": 16.746,
+   "end": 16.886,
+   "frame_start": 503,
+   "frame_end": 507
+  },
+  {
+   "i": 59,
+   "word": "backwards.",
+   "start": 16.886,
+   "end": 17.45,
+   "frame_start": 507,
+   "frame_end": 524
+  },
+  {
+   "i": 60,
+   "word": "So",
+   "start": 17.79,
+   "end": 17.905,
+   "frame_start": 534,
+   "frame_end": 538
+  },
+  {
+   "i": 61,
+   "word": "stop.",
+   "start": 17.905,
+   "end": 18.41,
+   "frame_start": 538,
+   "frame_end": 553
+  },
+  {
+   "i": 62,
+   "word": "It",
+   "start": 18.725,
+   "end": 18.825,
+   "frame_start": 562,
+   "frame_end": 565
+  },
+  {
+   "i": 63,
+   "word": "won't",
+   "start": 18.825,
+   "end": 19.227,
+   "frame_start": 565,
+   "frame_end": 577
+  },
+  {
+   "i": 64,
+   "word": "pull",
+   "start": 19.227,
+   "end": 19.385,
+   "frame_start": 577,
+   "frame_end": 582
+  },
+  {
+   "i": 65,
+   "word": "you",
+   "start": 19.385,
+   "end": 19.525,
+   "frame_start": 582,
+   "frame_end": 586
+  },
+  {
+   "i": 66,
+   "word": "under.",
+   "start": 19.525,
+   "end": 19.91,
+   "frame_start": 586,
+   "frame_end": 598
+  },
+  {
+   "i": 67,
+   "word": "Float,",
+   "start": 20.135,
+   "end": 20.575,
+   "frame_start": 605,
+   "frame_end": 618
+  },
+  {
+   "i": 68,
+   "word": "then",
+   "start": 20.815,
+   "end": 21.06,
+   "frame_start": 625,
+   "frame_end": 632
+  },
+  {
+   "i": 69,
+   "word": "swim",
+   "start": 21.06,
+   "end": 21.365,
+   "frame_start": 632,
+   "frame_end": 641
+  },
+  {
+   "i": 70,
+   "word": "sideways.",
+   "start": 21.365,
+   "end": 22.035,
+   "frame_start": 641,
+   "frame_end": 662
+  },
+  {
+   "i": 71,
+   "word": "It's",
+   "start": 22.3,
+   "end": 22.47,
+   "frame_start": 670,
+   "frame_end": 675
+  },
+  {
+   "i": 72,
+   "word": "only",
+   "start": 22.47,
+   "end": 22.7,
+   "frame_start": 675,
+   "frame_end": 682
+  },
+  {
+   "i": 73,
+   "word": "one",
+   "start": 22.7,
+   "end": 23.048,
+   "frame_start": 682,
+   "frame_end": 692
+  },
+  {
+   "i": 74,
+   "word": "pool",
+   "start": 23.048,
+   "end": 23.25,
+   "frame_start": 692,
+   "frame_end": 698
+  },
+  {
+   "i": 75,
+   "word": "length",
+   "start": 23.25,
+   "end": 23.51,
+   "frame_start": 698,
+   "frame_end": 706
+  },
+  {
+   "i": 76,
+   "word": "wide.",
+   "start": 23.51,
+   "end": 23.885,
+   "frame_start": 706,
+   "frame_end": 717
+  },
+  {
+   "i": 77,
+   "word": "In",
+   "start": 24.215,
+   "end": 24.29,
+   "frame_start": 727,
+   "frame_end": 729
+  },
+  {
+   "i": 78,
+   "word": "Florida,",
+   "start": 24.29,
+   "end": 24.885,
+   "frame_start": 729,
+   "frame_end": 747
+  },
+  {
+   "i": 79,
+   "word": "two",
+   "start": 24.995,
+   "end": 25.249,
+   "frame_start": 750,
+   "frame_end": 758
+  },
+  {
+   "i": 80,
+   "word": "boys",
+   "start": 25.249,
+   "end": 25.515,
+   "frame_start": 758,
+   "frame_end": 766
+  },
+  {
+   "i": 81,
+   "word": "got",
+   "start": 25.515,
+   "end": 25.715,
+   "frame_start": 766,
+   "frame_end": 772
+  },
+  {
+   "i": 82,
+   "word": "caught.",
+   "start": 25.715,
+   "end": 26.025,
+   "frame_start": 772,
+   "frame_end": 781
+  },
+  {
+   "i": 83,
+   "word": "Seven",
+   "start": 26.215,
+   "end": 26.71,
+   "frame_start": 787,
+   "frame_end": 802
+  },
+  {
+   "i": 84,
+   "word": "people",
+   "start": 26.71,
+   "end": 27.01,
+   "frame_start": 802,
+   "frame_end": 811
+  },
+  {
+   "i": 85,
+   "word": "swam",
+   "start": 27.01,
+   "end": 27.33,
+   "frame_start": 811,
+   "frame_end": 820
+  },
+  {
+   "i": 86,
+   "word": "out",
+   "start": 27.33,
+   "end": 27.515,
+   "frame_start": 820,
+   "frame_end": 826
+  },
+  {
+   "i": 87,
+   "word": "to",
+   "start": 27.515,
+   "end": 27.59,
+   "frame_start": 826,
+   "frame_end": 828
+  },
+  {
+   "i": 88,
+   "word": "save",
+   "start": 27.59,
+   "end": 27.89,
+   "frame_start": 828,
+   "frame_end": 837
+  },
+  {
+   "i": 89,
+   "word": "them.",
+   "start": 27.89,
+   "end": 28.13,
+   "frame_start": 837,
+   "frame_end": 844
+  },
+  {
+   "i": 90,
+   "word": "All",
+   "start": 28.33,
+   "end": 28.55,
+   "frame_start": 850,
+   "frame_end": 857
+  },
+  {
+   "i": 91,
+   "word": "nine",
+   "start": 28.55,
+   "end": 29.03,
+   "frame_start": 857,
+   "frame_end": 871
+  },
+  {
+   "i": 92,
+   "word": "got",
+   "start": 29.03,
+   "end": 29.205,
+   "frame_start": 871,
+   "frame_end": 877
+  },
+  {
+   "i": 93,
+   "word": "trapped.",
+   "start": 29.205,
+   "end": 29.645,
+   "frame_start": 877,
+   "frame_end": 890
+  },
+  {
+   "i": 94,
+   "word": "Then",
+   "start": 29.985,
+   "end": 30.175,
+   "frame_start": 900,
+   "frame_end": 906
+  },
+  {
+   "i": 95,
+   "word": "eighty",
+   "start": 30.285,
+   "end": 30.55,
+   "frame_start": 909,
+   "frame_end": 917
+  },
+  {
+   "i": 96,
+   "word": "strangers",
+   "start": 30.55,
+   "end": 31.12,
+   "frame_start": 917,
+   "frame_end": 934
+  },
+  {
+   "i": 97,
+   "word": "linked",
+   "start": 31.12,
+   "end": 31.41,
+   "frame_start": 934,
+   "frame_end": 943
+  },
+  {
+   "i": 98,
+   "word": "arms",
+   "start": 31.41,
+   "end": 31.845,
+   "frame_start": 943,
+   "frame_end": 956
+  },
+  {
+   "i": 99,
+   "word": "and",
+   "start": 31.845,
+   "end": 31.95,
+   "frame_start": 956,
+   "frame_end": 959
+  },
+  {
+   "i": 100,
+   "word": "walked",
+   "start": 31.95,
+   "end": 32.31,
+   "frame_start": 959,
+   "frame_end": 970
+  },
+  {
+   "i": 101,
+   "word": "into",
+   "start": 32.31,
+   "end": 32.55,
+   "frame_start": 970,
+   "frame_end": 977
+  },
+  {
+   "i": 102,
+   "word": "the",
+   "start": 32.55,
+   "end": 32.62,
+   "frame_start": 977,
+   "frame_end": 979
+  },
+  {
+   "i": 103,
+   "word": "sea.",
+   "start": 32.62,
+   "end": 32.975,
+   "frame_start": 979,
+   "frame_end": 990
+  },
+  {
+   "i": 104,
+   "word": "Everyone",
+   "start": 33.345,
+   "end": 33.77,
+   "frame_start": 1001,
+   "frame_end": 1014
+  },
+  {
+   "i": 105,
+   "word": "lived.",
+   "start": 33.77,
+   "end": 34.165,
+   "frame_start": 1014,
+   "frame_end": 1025
+  },
+  {
+   "i": 106,
+   "word": "Tomorrow,",
+   "start": 34.515,
+   "end": 35.015,
+   "frame_start": 1036,
+   "frame_end": 1051
+  },
+  {
+   "i": 107,
+   "word": "the",
+   "start": 35.255,
+   "end": 35.34,
+   "frame_start": 1058,
+   "frame_end": 1061
+  },
+  {
+   "i": 108,
+   "word": "water",
+   "start": 35.34,
+   "end": 35.56,
+   "frame_start": 1061,
+   "frame_end": 1067
+  },
+  {
+   "i": 109,
+   "word": "looks",
+   "start": 35.56,
+   "end": 35.85,
+   "frame_start": 1067,
+   "frame_end": 1076
+  },
+  {
+   "i": 110,
+   "word": "calm",
+   "start": 35.85,
+   "end": 36.075,
+   "frame_start": 1076,
+   "frame_end": 1083
+  },
+  {
+   "i": 111,
+   "word": "again.",
+   "start": 36.075,
+   "end": 36.415,
+   "frame_start": 1083,
+   "frame_end": 1093
+  },
+  {
+   "i": 112,
+   "word": "So...",
+   "start": 36.66,
+   "end": 36.984,
+   "frame_start": 1100,
+   "frame_end": 1110
+  }
+ ],
+ "beats": [
+  {
+   "id": "B01",
+   "name": "Hook: pick a spot, dragged out, 0:60 clock",
+   "frame_start": 1,
+   "frame_end": 138,
+   "speech_end_frame": 130,
+   "text": "Pick a spot to swim. The wrong one drags you out to sea in sixty seconds."
+  },
+  {
+   "id": "B02",
+   "name": "You picked the calm one, trap",
+   "frame_start": 139,
+   "frame_end": 207,
+   "speech_end_frame": 198,
+   "text": "You picked the calm one. That's the trap."
+  },
+  {
+   "id": "B03",
+   "name": "Four in five miss it",
+   "frame_start": 208,
+   "frame_end": 264,
+   "speech_end_frame": 256,
+   "text": "Four out of five people miss it."
+  },
+  {
+   "id": "B04",
+   "name": "Hero cutaway: waves in, channel out, you in the exit",
+   "frame_start": 265,
+   "frame_end": 433,
+   "speech_end_frame": 424,
+   "text": "Every wave pushes water up the beach. It all has to get back out. And you're standing in the exit."
+  },
+  {
+   "id": "B05",
+   "name": "0:30, swim for shore, go backwards",
+   "frame_start": 434,
+   "frame_end": 533,
+   "speech_end_frame": 524,
+   "text": "Thirty seconds. You swim for shore. You go backwards."
+  },
+  {
+   "id": "B06",
+   "name": "Stop, float, swim sideways",
+   "frame_start": 534,
+   "frame_end": 669,
+   "speech_end_frame": 662,
+   "text": "So stop. It won't pull you under. Float, then swim sideways."
+  },
+  {
+   "id": "B07",
+   "name": "One pool length wide",
+   "frame_start": 670,
+   "frame_end": 726,
+   "speech_end_frame": 717,
+   "text": "It's only one pool length wide."
+  },
+  {
+   "id": "B08",
+   "name": "Florida: two, seven, nine trapped",
+   "frame_start": 727,
+   "frame_end": 899,
+   "speech_end_frame": 890,
+   "text": "In Florida, two boys got caught. Seven people swam out to save them. All nine got trapped."
+  },
+  {
+   "id": "B09",
+   "name": "Eighty strangers link arms",
+   "frame_start": 900,
+   "frame_end": 1000,
+   "speech_end_frame": 990,
+   "text": "Then eighty strangers linked arms and walked into the sea."
+  },
+  {
+   "id": "B10",
+   "name": "Everyone lived",
+   "frame_start": 1001,
+   "frame_end": 1035,
+   "speech_end_frame": 1025,
+   "text": "Everyone lived."
+  },
+  {
+   "id": "B11",
+   "name": "Tomorrow calm again, So: loops to frame 1",
+   "frame_start": 1036,
+   "frame_end": 1117,
+   "speech_end_frame": 1110,
+   "text": "Tomorrow, the water looks calm again. So..."
+  }
+ ],
+ "impact_cues": [
+  {
+   "name": "Pick: p burst (rings slam on)",
+   "t": 0.055,
+   "frame": 2
+  },
+  {
+   "name": "spot: s",
+   "t": 0.28,
+   "frame": 9
+  },
+  {
+   "name": "wrong: r",
+   "t": 1.48,
+   "frame": 45
+  },
+  {
+   "name": "drags: d burst (rip yank)",
+   "t": 2.06,
+   "frame": 62
+  },
+  {
+   "name": "sea: s (shore shrinks)",
+   "t": 2.73,
+   "frame": 82
+  },
+  {
+   "name": "sixty: s (0:60 clock)",
+   "t": 3.17,
+   "frame": 96
+  },
+  {
+   "name": "picked: p burst",
+   "t": 4.742,
+   "frame": 143
+  },
+  {
+   "name": "calm: k burst",
+   "t": 5.005,
+   "frame": 151
+  },
+  {
+   "name": "trap: t burst (sand gives way)",
+   "t": 6.135,
+   "frame": 185
+  },
+  {
+   "name": "Four: f (4 in 5 pop)",
+   "t": 6.9,
+   "frame": 208
+  },
+  {
+   "name": "miss: m",
+   "t": 8.065,
+   "frame": 242
+  },
+  {
+   "name": "wave: w (wave hits)",
+   "t": 9.085,
+   "frame": 273
+  },
+  {
+   "name": "pushes: p burst (arrows climb)",
+   "t": 9.503,
+   "frame": 286
+  },
+  {
+   "name": "beach: b burst",
+   "t": 10.604,
+   "frame": 319
+  },
+  {
+   "name": "back: b burst (flow turns)",
+   "t": 12.144,
+   "frame": 365
+  },
+  {
+   "name": "out: vowel (flow pours out)",
+   "t": 12.345,
+   "frame": 371
+  },
+  {
+   "name": "standing: s",
+   "t": 13.185,
+   "frame": 396
+  },
+  {
+   "name": "exit: vowel (channel outline)",
+   "t": 13.725,
+   "frame": 412
+  },
+  {
+   "name": "Thirty: th (0:30)",
+   "t": 14.46,
+   "frame": 434
+  },
+  {
+   "name": "swim: s",
+   "t": 15.585,
+   "frame": 468
+  },
+  {
+   "name": "go: g burst",
+   "t": 16.746,
+   "frame": 503
+  },
+  {
+   "name": "backwards: b burst",
+   "t": 16.886,
+   "frame": 507
+  },
+  {
+   "name": "stop: s (everything quiet)",
+   "t": 17.905,
+   "frame": 538
+  },
+  {
+   "name": "pull: p burst",
+   "t": 19.227,
+   "frame": 577
+  },
+  {
+   "name": "Float: f (roll onto back)",
+   "t": 20.135,
+   "frame": 605
+  },
+  {
+   "name": "sideways: s (turn along beach)",
+   "t": 21.365,
+   "frame": 641
+  },
+  {
+   "name": "pool: p burst (80 ft ruler)",
+   "t": 23.048,
+   "frame": 692
+  },
+  {
+   "name": "wide: w",
+   "t": 23.51,
+   "frame": 706
+  },
+  {
+   "name": "Florida: f (2017)",
+   "t": 24.29,
+   "frame": 729
+  },
+  {
+   "name": "two: t burst (2)",
+   "t": 24.995,
+   "frame": 750
+  },
+  {
+   "name": "caught: k burst",
+   "t": 25.715,
+   "frame": 772
+  },
+  {
+   "name": "Seven: s (+7)",
+   "t": 26.215,
+   "frame": 787
+  },
+  {
+   "name": "nine: n (9)",
+   "t": 28.55,
+   "frame": 857
+  },
+  {
+   "name": "trapped: t burst",
+   "t": 29.205,
+   "frame": 877
+  },
+  {
+   "name": "eighty: vowel (80 pop)",
+   "t": 30.285,
+   "frame": 909
+  },
+  {
+   "name": "linked: l (hands lock)",
+   "t": 31.12,
+   "frame": 934
+  },
+  {
+   "name": "walked: w",
+   "t": 31.95,
+   "frame": 959
+  },
+  {
+   "name": "sea: s",
+   "t": 32.62,
+   "frame": 979
+  },
+  {
+   "name": "Everyone: vowel",
+   "t": 33.345,
+   "frame": 1001
+  },
+  {
+   "name": "lived: l (hand grab)",
+   "t": 33.77,
+   "frame": 1014
+  },
+  {
+   "name": "Tomorrow: t burst",
+   "t": 34.515,
+   "frame": 1036
+  },
+  {
+   "name": "calm: k burst",
+   "t": 35.85,
+   "frame": 1076
+  },
+  {
+   "name": "So: s (loop)",
+   "t": 36.66,
+   "frame": 1100
+  }
+ ],
+ "silences": [
+  {
+   "start": 1.17,
+   "end": 1.41,
+   "frame_start": 36,
+   "frame_end": 43
+  },
+  {
+   "start": 4.315,
+   "end": 4.62,
+   "frame_start": 130,
+   "frame_end": 139
+  },
+  {
+   "start": 5.545,
+   "end": 5.76,
+   "frame_start": 167,
+   "frame_end": 173
+  },
+  {
+   "start": 6.595,
+   "end": 6.9,
+   "frame_start": 198,
+   "frame_end": 208
+  },
+  {
+   "start": 8.515,
+   "end": 8.81,
+   "frame_start": 256,
+   "frame_end": 265
+  },
+  {
+   "start": 10.975,
+   "end": 11.16,
+   "frame_start": 330,
+   "frame_end": 335
+  },
+  {
+   "start": 11.275,
+   "end": 11.38,
+   "frame_start": 339,
+   "frame_end": 342
+  },
+  {
+   "start": 12.63,
+   "end": 12.84,
+   "frame_start": 379,
+   "frame_end": 386
+  },
+  {
+   "start": 14.11,
+   "end": 14.455,
+   "frame_start": 424,
+   "frame_end": 434
+  },
+  {
+   "start": 15.32,
+   "end": 15.51,
+   "frame_start": 460,
+   "frame_end": 466
+  },
+  {
+   "start": 16.43,
+   "end": 16.625,
+   "frame_start": 493,
+   "frame_end": 499
+  },
+  {
+   "start": 17.45,
+   "end": 17.79,
+   "frame_start": 524,
+   "frame_end": 534
+  },
+  {
+   "start": 18.41,
+   "end": 18.725,
+   "frame_start": 553,
+   "frame_end": 562
+  },
+  {
+   "start": 19.91,
+   "end": 20.14,
+   "frame_start": 598,
+   "frame_end": 605
+  },
+  {
+   "start": 20.575,
+   "end": 20.815,
+   "frame_start": 618,
+   "frame_end": 625
+  },
+  {
+   "start": 22.035,
+   "end": 22.3,
+   "frame_start": 662,
+   "frame_end": 670
+  },
+  {
+   "start": 23.885,
+   "end": 24.215,
+   "frame_start": 717,
+   "frame_end": 727
+  },
+  {
+   "start": 24.885,
+   "end": 24.995,
+   "frame_start": 747,
+   "frame_end": 750
+  },
+  {
+   "start": 26.025,
+   "end": 26.215,
+   "frame_start": 781,
+   "frame_end": 787
+  },
+  {
+   "start": 28.13,
+   "end": 28.335,
+   "frame_start": 844,
+   "frame_end": 851
+  },
+  {
+   "start": 29.645,
+   "end": 29.99,
+   "frame_start": 890,
+   "frame_end": 900
+  },
+  {
+   "start": 30.175,
+   "end": 30.295,
+   "frame_start": 906,
+   "frame_end": 909
+  },
+  {
+   "start": 32.975,
+   "end": 33.34,
+   "frame_start": 990,
+   "frame_end": 1001
+  },
+  {
+   "start": 34.165,
+   "end": 34.515,
+   "frame_start": 1025,
+   "frame_end": 1036
+  },
+  {
+   "start": 35.015,
+   "end": 35.255,
+   "frame_start": 1051,
+   "frame_end": 1058
+  },
+  {
+   "start": 36.415,
+   "end": 36.665,
+   "frame_start": 1093,
+   "frame_end": 1100
+  },
+  {
+   "start": 36.98,
+   "end": 37.235,
+   "frame_start": 1110,
+   "frame_end": 1118
+  }
+ ]
+}

@@ -1,0 +1,644 @@
+[
+{
+"w": "The",
+"s": 0.035,
+"ctc": 0.04,
+"rule": "pause:walkback"
+},
+{
+"w": "ground",
+"s": 0.18,
+"ctc": 0.18,
+"rule": "stop:ctc"
+},
+{
+"w": "hits",
+"s": 0.46,
+"ctc": 0.54,
+"rule": "prev_end"
+},
+{
+"w": "you",
+"s": 0.72,
+"ctc": 0.78,
+"rule": "prev_end"
+},
+{
+"w": "in",
+"s": 0.88,
+"ctc": 1.02,
+"rule": "prev_end"
+},
+{
+"w": "eighty",
+"s": 1.235,
+"ctc": 1.28,
+"rule": "gap:onset"
+},
+{
+"w": "seconds.",
+"s": 1.52,
+"ctc": 1.64,
+"rule": "prev_end"
+},
+{
+"w": "Unless",
+"s": 2.415,
+"ctc": 2.44,
+"rule": "pause:walkback"
+},
+{
+"w": "you",
+"s": 2.66,
+"ctc": 2.68,
+"rule": "prev_end"
+},
+{
+"w": "hit",
+"s": 2.76,
+"ctc": 2.801,
+"rule": "prev_end"
+},
+{
+"w": "something",
+"s": 2.9,
+"ctc": 2.961,
+"rule": "prev_end"
+},
+{
+"w": "else",
+"s": 3.22,
+"ctc": 3.281,
+"rule": "prev_end"
+},
+{
+"w": "first.",
+"s": 3.44,
+"ctc": 3.541,
+"rule": "prev_end"
+},
+{
+"w": "You",
+"s": 4.255,
+"ctc": 4.261,
+"rule": "pause:walkback"
+},
+{
+"w": "just",
+"s": 4.401,
+"ctc": 4.401,
+"rule": "stop:ctc"
+},
+{
+"w": "fell",
+"s": 4.54,
+"ctc": 4.641,
+"rule": "prev_end"
+},
+{
+"w": "out",
+"s": 4.8,
+"ctc": 4.841,
+"rule": "prev_end"
+},
+{
+"w": "of",
+"s": 4.92,
+"ctc": 4.961,
+"rule": "prev_end"
+},
+{
+"w": "a",
+"s": 5.0,
+"ctc": 5.061,
+"rule": "prev_end"
+},
+{
+"w": "bomber,",
+"s": 5.201,
+"ctc": 5.201,
+"rule": "stop:ctc"
+},
+{
+"w": "four",
+"s": 5.815,
+"ctc": 5.881,
+"rule": "pause:walkback"
+},
+{
+"w": "miles",
+"s": 6.06,
+"ctc": 6.161,
+"rule": "prev_end"
+},
+{
+"w": "up.",
+"s": 6.42,
+"ctc": 6.561,
+"rule": "prev_end"
+},
+{
+"w": "No",
+"s": 6.96,
+"ctc": 7.021,
+"rule": "pause:walkback"
+},
+{
+"w": "parachute.",
+"s": 7.181,
+"ctc": 7.181,
+"rule": "stop:ctc"
+},
+{
+"w": "Sixty",
+"s": 8.035,
+"ctc": 8.101,
+"rule": "pause:walkback"
+},
+{
+"w": "seconds.",
+"s": 8.4,
+"ctc": 8.482,
+"rule": "prev_end"
+},
+{
+"w": "You're",
+"s": 9.14,
+"ctc": 9.142,
+"rule": "pause:walkback"
+},
+{
+"w": "doing",
+"s": 9.322,
+"ctc": 9.322,
+"rule": "stop:ctc"
+},
+{
+"w": "two",
+"s": 9.602,
+"ctc": 9.602,
+"rule": "stop:ctc"
+},
+{
+"w": "hundred",
+"s": 9.78,
+"ctc": 9.942,
+"rule": "prev_end"
+},
+{
+"w": "miles",
+"s": 10.18,
+"ctc": 10.242,
+"rule": "prev_end"
+},
+{
+"w": "an",
+"s": 10.48,
+"ctc": 10.522,
+"rule": "prev_end"
+},
+{
+"w": "hour.",
+"s": 10.56,
+"ctc": 10.662,
+"rule": "prev_end"
+},
+{
+"w": "Then",
+"s": 11.215,
+"ctc": 11.262,
+"rule": "pause:walkback"
+},
+{
+"w": "something",
+"s": 11.715,
+"ctc": 11.782,
+"rule": "pause:walkback"
+},
+{
+"w": "strange.",
+"s": 12.06,
+"ctc": 12.162,
+"rule": "prev_end"
+},
+{
+"w": "You",
+"s": 12.94,
+"ctc": 12.942,
+"rule": "pause:walkback"
+},
+{
+"w": "start",
+"s": 13.04,
+"ctc": 13.102,
+"rule": "prev_end"
+},
+{
+"w": "slowing",
+"s": 13.305,
+"ctc": 13.382,
+"rule": "gap:onset"
+},
+{
+"w": "down.",
+"s": 13.763,
+"ctc": 13.763,
+"rule": "stop:ctc"
+},
+{
+"w": "The",
+"s": 14.425,
+"ctc": 14.423,
+"rule": "pause:walkback"
+},
+{
+"w": "air",
+"s": 14.585,
+"ctc": 14.703,
+"rule": "gap:onset"
+},
+{
+"w": "is",
+"s": 14.785,
+"ctc": 14.863,
+"rule": "prev_end"
+},
+{
+"w": "getting",
+"s": 14.963,
+"ctc": 14.963,
+"rule": "stop:ctc"
+},
+{
+"w": "thicker.",
+"s": 15.165,
+"ctc": 15.303,
+"rule": "prev_end"
+},
+{
+"w": "So",
+"s": 15.94,
+"ctc": 15.963,
+"rule": "pause:walkback"
+},
+{
+"w": "spread",
+"s": 16.045,
+"ctc": 16.163,
+"rule": "prev_end"
+},
+{
+"w": "your",
+"s": 16.445,
+"ctc": 16.483,
+"rule": "prev_end"
+},
+{
+"w": "arms",
+"s": 16.605,
+"ctc": 16.703,
+"rule": "prev_end"
+},
+{
+"w": "and",
+"s": 16.865,
+"ctc": 16.903,
+"rule": "prev_end"
+},
+{
+"w": "legs.",
+"s": 16.985,
+"ctc": 17.043,
+"rule": "prev_end"
+},
+{
+"w": "That",
+"s": 17.61,
+"ctc": 17.643,
+"rule": "pause:walkback"
+},
+{
+"w": "cuts",
+"s": 17.843,
+"ctc": 17.843,
+"rule": "stop:ctc"
+},
+{
+"w": "the",
+"s": 18.025,
+"ctc": 18.063,
+"rule": "prev_end"
+},
+{
+"w": "impact",
+"s": 18.125,
+"ctc": 18.203,
+"rule": "prev_end"
+},
+{
+"w": "in",
+"s": 18.505,
+"ctc": 18.583,
+"rule": "prev_end"
+},
+{
+"w": "half.",
+"s": 18.625,
+"ctc": 18.763,
+"rule": "prev_end"
+},
+{
+"w": "Now",
+"s": 19.46,
+"ctc": 19.504,
+"rule": "pause:walkback"
+},
+{
+"w": "aim.",
+"s": 19.855,
+"ctc": 19.924,
+"rule": "pause:walkback"
+},
+{
+"w": "Not",
+"s": 20.34,
+"ctc": 20.384,
+"rule": "pause:walkback"
+},
+{
+"w": "for",
+"s": 20.525,
+"ctc": 20.584,
+"rule": "prev_end"
+},
+{
+"w": "water.",
+"s": 20.685,
+"ctc": 20.744,
+"rule": "prev_end"
+},
+{
+"w": "It",
+"s": 21.28,
+"ctc": 21.324,
+"rule": "pause:walkback"
+},
+{
+"w": "can't",
+"s": 21.444,
+"ctc": 21.444,
+"rule": "stop:ctc"
+},
+{
+"w": "move",
+"s": 21.665,
+"ctc": 21.704,
+"rule": "prev_end"
+},
+{
+"w": "aside",
+"s": 21.845,
+"ctc": 21.884,
+"rule": "prev_end"
+},
+{
+"w": "fast",
+"s": 22.165,
+"ctc": 22.244,
+"rule": "prev_end"
+},
+{
+"w": "enough.",
+"s": 22.505,
+"ctc": 22.564,
+"rule": "prev_end"
+},
+{
+"w": "You",
+"s": 23.135,
+"ctc": 23.184,
+"rule": "pause:walkback"
+},
+{
+"w": "need",
+"s": 23.265,
+"ctc": 23.344,
+"rule": "prev_end"
+},
+{
+"w": "something",
+"s": 23.445,
+"ctc": 23.524,
+"rule": "prev_end"
+},
+{
+"w": "that",
+"s": 23.785,
+"ctc": 23.824,
+"rule": "prev_end"
+},
+{
+"w": "breaks",
+"s": 24.004,
+"ctc": 24.004,
+"rule": "stop:ctc"
+},
+{
+"w": "before",
+"s": 24.344,
+"ctc": 24.344,
+"rule": "stop:ctc"
+},
+{
+"w": "you",
+"s": 24.645,
+"ctc": 24.725,
+"rule": "prev_end"
+},
+{
+"w": "do.",
+"s": 24.905,
+"ctc": 24.905,
+"rule": "stop:ctc"
+},
+{
+"w": "Ten",
+"s": 25.44,
+"ctc": 25.445,
+"rule": "pause:walkback"
+},
+{
+"w": "seconds.",
+"s": 25.625,
+"ctc": 25.725,
+"rule": "prev_end"
+},
+{
+"w": "In",
+"s": 26.64,
+"ctc": 26.685,
+"rule": "pause:walkback"
+},
+{
+"w": "nineteen",
+"s": 26.725,
+"ctc": 26.805,
+"rule": "prev_end"
+},
+{
+"w": "forty-three,",
+"s": 27.105,
+"ctc": 27.185,
+"rule": "prev_end"
+},
+{
+"w": "Alan",
+"s": 27.96,
+"ctc": 28.025,
+"rule": "pause:walkback"
+},
+{
+"w": "Magee",
+"s": 28.225,
+"ctc": 28.265,
+"rule": "prev_end"
+},
+{
+"w": "fell",
+"s": 28.565,
+"ctc": 28.685,
+"rule": "prev_end"
+},
+{
+"w": "this",
+"s": 28.865,
+"ctc": 28.985,
+"rule": "prev_end"
+},
+{
+"w": "far.",
+"s": 29.165,
+"ctc": 29.285,
+"rule": "prev_end"
+},
+{
+"w": "Straight",
+"s": 29.82,
+"ctc": 29.885,
+"rule": "pause:walkback"
+},
+{
+"w": "through",
+"s": 30.205,
+"ctc": 30.246,
+"rule": "prev_end"
+},
+{
+"w": "a",
+"s": 30.425,
+"ctc": 30.466,
+"rule": "prev_end"
+},
+{
+"w": "glass",
+"s": 30.546,
+"ctc": 30.546,
+"rule": "stop:ctc"
+},
+{
+"w": "roof.",
+"s": 30.845,
+"ctc": 30.946,
+"rule": "prev_end"
+},
+{
+"w": "And",
+"s": 31.65,
+"ctc": 31.666,
+"rule": "pause:walkback"
+},
+{
+"w": "he",
+"s": 31.745,
+"ctc": 31.786,
+"rule": "prev_end"
+},
+{
+"w": "lived.",
+"s": 31.845,
+"ctc": 31.966,
+"rule": "prev_end"
+},
+{
+"w": "But",
+"s": 32.665,
+"ctc": 32.666,
+"rule": "pause:walkback"
+},
+{
+"w": "he",
+"s": 32.745,
+"ctc": 32.786,
+"rule": "prev_end"
+},
+{
+"w": "was",
+"s": 32.845,
+"ctc": 32.886,
+"rule": "prev_end"
+},
+{
+"w": "unconscious.",
+"s": 32.985,
+"ctc": 33.046,
+"rule": "prev_end"
+},
+{
+"w": "He",
+"s": 33.935,
+"ctc": 33.946,
+"rule": "pause:walkback"
+},
+{
+"w": "never",
+"s": 34.005,
+"ctc": 34.186,
+"rule": "prev_end"
+},
+{
+"w": "saw",
+"s": 34.385,
+"ctc": 34.466,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 34.585,
+"ctc": 34.646,
+"rule": "prev_end"
+},
+{
+"w": "ground",
+"s": 34.766,
+"ctc": 34.766,
+"rule": "stop:ctc"
+},
+{
+"w": "coming.",
+"s": 35.026,
+"ctc": 35.026,
+"rule": "stop:ctc"
+},
+{
+"w": "You",
+"s": 35.72,
+"ctc": 35.787,
+"rule": "pause:walkback"
+},
+{
+"w": "will.",
+"s": 35.905,
+"ctc": 36.007,
+"rule": "prev_end"
+}
+]

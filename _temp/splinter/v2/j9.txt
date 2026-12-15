@@ -1,0 +1,3 @@
+load("common2","sdf","set_a2","anim_a","set_b2","pus2","anim_b")
+for f in(902,908,914,918,924): view_b(f); shot2(TMP+f"v2/t/f_{f:04d}.png",33,8)
+for f in(944,953): view_b(f); shot2(TMP+f"v2/t/f_{f:04d}.png",100,24)

@@ -1,0 +1,25 @@
+---
+name: reference-studies
+description: "Where the reference-short frame studies live (youmadeit3d, Dr. Tie dragon, Moodie sniper, Zack D. Films splinter) and the reusable analysis scripts"
+metadata:
+  node_type: memory
+  type: reference
+  originSessionId: f58ae697-6518-4d4b-9f6d-dcd8746609fd
+  modified: 2026-12-10T05:43:35.491Z
+---
+
+Reference frame studies (30 fps frames, contact sheets, Whisper transcripts):
+- @youmadeit3d (Cu Chi Tunnels 7J2V-np5Bks, Cave Home 0qy8Q1-CGaA): `reference\STUDY.md`, sources in `reference\<id>\`
+- Dr. Tie dragon fire (3kNwqcY18fg): `reference\3kNwqcY18fg\STUDY.md`
+- Moodie sniper (7By-JrhAuO0): `reference\7By-JrhAuO0\STUDY.md`
+- Zack D. Films splinter (yGw0nhlUtkQ): `reference\yGw0nhlUtkQ\STUDY.md`
+- Zack D. Films blown veins (J9t9XfHG1lc, read 2026-12-09): `reference\J9t9XfHG1lc\STUDY.md`; user wants to beat it on animation, sound and script
+
+- Zack D. Films cactus spines (-PFDUOFCMl0, read 2026-12-10): `reference\-PFDUOFCMl0\STUDY.md`; draft script `cactus\SCRIPT.md`; user wants to beat it on hook, retention, animation, sound, VO and script
+
+- Zack D. Films stitches (ttuKeS5k4Uo, read 2026-12-11): `reference\ttuKeS5k4Uo\STUDY.md`
+
+Reusable analysis scripts in `_temp`: `analyze_ref.py`, `ref_motion.py`, `ref_strip.py`, `ref_audio.py`.
+Whisper medium model is cached at `_temp\whisper_models` (`--model_dir`); faster_whisper lives in `_temp\stt_venv\Scripts\python.exe`. On 2026-12-09 it hung on an HF Hub check (set `HF_HUB_OFFLINE=1`); YouTube auto-subs (`--write-auto-subs`) give per-word timings as a fallback.
+
+Use studies as background only, never as targets: [[feedback-original-direction]].

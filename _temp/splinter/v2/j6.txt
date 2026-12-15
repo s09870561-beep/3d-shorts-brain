@@ -1,0 +1,7 @@
+load("common2","sdf","set_c2","cells_c","anim_c")
+a=[]
+for f in range(214,360):
+    a.append(cells(f,O_)[0][:NR].copy())
+dd=np.linalg.norm(np.diff(np.array(a),n=2,axis=0),axis=-1); print("jerk99",np.percentile(dd,99,axis=1).round(2)[::6])
+for f in(235,244,250,254,260,268,276,300,330,362,378,396,411,418,450,552,562): view_c(f); shot2(TMP+f"v2/t/f_{f:04d}.png",33,8)
+view_c(330); shot2(TMP+"v2/t/f_0002.png",100,32); view_c(256); shot2(TMP+"v2/t/f_0003.png",100,32); shot2(TMP+"v2/t/f_0004.png",100,20)

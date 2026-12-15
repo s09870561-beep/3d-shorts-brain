@@ -1,0 +1,978 @@
+{
+ "AST_boulder_01__main": {
+  "faces": 66122,
+  "size": [
+   1.27,
+   1.83,
+   1.0
+  ]
+ },
+ "AST_celandine_01__a_LOD0": {
+  "faces": 622,
+  "size": [
+   0.28,
+   0.23,
+   0.19
+  ]
+ },
+ "AST_celandine_01__b_LOD0": {
+  "faces": 599,
+  "size": [
+   0.25,
+   0.31,
+   0.14
+  ]
+ },
+ "AST_celandine_01__c_LOD0": {
+  "faces": 4301,
+  "size": [
+   0.26,
+   0.19,
+   0.18
+  ]
+ },
+ "AST_celandine_01__d_LOD0": {
+  "faces": 3002,
+  "size": [
+   0.19,
+   0.22,
+   0.15
+  ]
+ },
+ "AST_celandine_01__e_LOD0": {
+  "faces": 442,
+  "size": [
+   0.19,
+   0.22,
+   0.12
+  ]
+ },
+ "AST_dandelion_01__a_LOD0": {
+  "faces": 23542,
+  "size": [
+   0.22,
+   0.26,
+   0.16
+  ]
+ },
+ "AST_dandelion_01__b_LOD0": {
+  "faces": 23358,
+  "size": [
+   0.2,
+   0.22,
+   0.11
+  ]
+ },
+ "AST_dandelion_01__c_LOD0": {
+  "faces": 3180,
+  "size": [
+   0.17,
+   0.17,
+   0.1
+  ]
+ },
+ "AST_dandelion_01__d_LOD0": {
+  "faces": 2604,
+  "size": [
+   0.12,
+   0.14,
+   0.06
+  ]
+ },
+ "AST_dandelion_01__e_LOD0": {
+  "faces": 2080,
+  "size": [
+   0.21,
+   0.21,
+   0.05
+  ]
+ },
+ "AST_fern_02__a": {
+  "faces": 784,
+  "size": [
+   0.55,
+   0.61,
+   0.29
+  ]
+ },
+ "AST_fern_02__b": {
+  "faces": 2384,
+  "size": [
+   0.99,
+   0.89,
+   0.43
+  ]
+ },
+ "AST_fern_02__c": {
+  "faces": 2248,
+  "size": [
+   0.87,
+   0.77,
+   0.35
+  ]
+ },
+ "AST_fern_02__d": {
+  "faces": 816,
+  "size": [
+   0.57,
+   0.59,
+   0.21
+  ]
+ },
+ "AST_fir_sapling__a": {
+  "faces": 157402,
+  "size": [
+   0.86,
+   0.82,
+   1.3
+  ]
+ },
+ "AST_fir_sapling__b": {
+  "faces": 150876,
+  "size": [
+   0.64,
+   0.82,
+   0.95
+  ]
+ },
+ "AST_fir_sapling__c": {
+  "faces": 124743,
+  "size": [
+   0.62,
+   0.63,
+   0.74
+  ]
+ },
+ "AST_fir_sapling_medium__a_LOD0": {
+  "faces": 685046,
+  "size": [
+   4.99,
+   5.28,
+   8.83
+  ]
+ },
+ "AST_fir_sapling_medium__b_LOD0": {
+  "faces": 420822,
+  "size": [
+   4.27,
+   3.96,
+   7.8
+  ]
+ },
+ "AST_fir_sapling_medium__c_LOD0": {
+  "faces": 427645,
+  "size": [
+   4.31,
+   4.01,
+   5.91
+  ]
+ },
+ "AST_grass_bermuda_01__dead_a": {
+  "faces": 12,
+  "size": [
+   0.07,
+   0.08,
+   0.02
+  ]
+ },
+ "AST_grass_bermuda_01__dead_b": {
+  "faces": 12,
+  "size": [
+   0.07,
+   0.06,
+   0.04
+  ]
+ },
+ "AST_grass_bermuda_01__flattened_a": {
+  "faces": 19,
+  "size": [
+   0.04,
+   0.07,
+   0.04
+  ]
+ },
+ "AST_grass_bermuda_01__medium_a": {
+  "faces": 17,
+  "size": [
+   0.04,
+   0.03,
+   0.1
+  ]
+ },
+ "AST_grass_bermuda_01__medium_b": {
+  "faces": 8,
+  "size": [
+   0.05,
+   0.02,
+   0.07
+  ]
+ },
+ "AST_grass_bermuda_01__medium_c": {
+  "faces": 20,
+  "size": [
+   0.06,
+   0.09,
+   0.07
+  ]
+ },
+ "AST_grass_bermuda_01__medium_d": {
+  "faces": 14,
+  "size": [
+   0.05,
+   0.02,
+   0.1
+  ]
+ },
+ "AST_grass_bermuda_01__medium_e": {
+  "faces": 24,
+  "size": [
+   0.07,
+   0.04,
+   0.08
+  ]
+ },
+ "AST_grass_bermuda_01__medium_f": {
+  "faces": 30,
+  "size": [
+   0.04,
+   0.03,
+   0.11
+  ]
+ },
+ "AST_grass_bermuda_01__seedling_a": {
+  "faces": 147,
+  "size": [
+   0.07,
+   0.05,
+   0.15
+  ]
+ },
+ "AST_grass_bermuda_01__seedling_b": {
+  "faces": 140,
+  "size": [
+   0.08,
+   0.05,
+   0.13
+  ]
+ },
+ "AST_grass_bermuda_01__seedling_c": {
+  "faces": 128,
+  "size": [
+   0.04,
+   0.04,
+   0.09
+  ]
+ },
+ "AST_grass_bermuda_01__seedling_d": {
+  "faces": 268,
+  "size": [
+   0.07,
+   0.08,
+   0.15
+  ]
+ },
+ "AST_grass_bermuda_01__single_a": {
+  "faces": 15,
+  "size": [
+   0.0,
+   0.01,
+   0.15
+  ]
+ },
+ "AST_grass_bermuda_01__single_b": {
+  "faces": 15,
+  "size": [
+   0.0,
+   0.01,
+   0.15
+  ]
+ },
+ "AST_grass_bermuda_01__small_a": {
+  "faces": 12,
+  "size": [
+   0.08,
+   0.03,
+   0.03
+  ]
+ },
+ "AST_grass_bermuda_01__small_b": {
+  "faces": 12,
+  "size": [
+   0.08,
+   0.04,
+   0.05
+  ]
+ },
+ "AST_grass_bermuda_01__small_c": {
+  "faces": 18,
+  "size": [
+   0.05,
+   0.04,
+   0.06
+  ]
+ },
+ "AST_grass_bermuda_01__small_d": {
+  "faces": 10,
+  "size": [
+   0.06,
+   0.03,
+   0.05
+  ]
+ },
+ "AST_grass_bermuda_01__small_e": {
+  "faces": 10,
+  "size": [
+   0.03,
+   0.02,
+   0.09
+  ]
+ },
+ "AST_grass_bermuda_01__small_f": {
+  "faces": 10,
+  "size": [
+   0.04,
+   0.02,
+   0.07
+  ]
+ },
+ "AST_grass_medium_02__a": {
+  "faces": 714,
+  "size": [
+   0.12,
+   0.12,
+   0.16
+  ]
+ },
+ "AST_grass_medium_02__b": {
+  "faces": 1760,
+  "size": [
+   0.18,
+   0.2,
+   0.18
+  ]
+ },
+ "AST_grass_medium_02__c": {
+  "faces": 1215,
+  "size": [
+   0.26,
+   0.25,
+   0.23
+  ]
+ },
+ "AST_grass_medium_02__d": {
+  "faces": 2489,
+  "size": [
+   0.32,
+   0.36,
+   0.26
+  ]
+ },
+ "AST_grass_medium_02__e": {
+  "faces": 1664,
+  "size": [
+   0.36,
+   0.43,
+   0.4
+  ]
+ },
+ "AST_island_tree_02__LOD0": {
+  "faces": 1072212,
+  "size": [
+   4.21,
+   4.07,
+   3.41
+  ]
+ },
+ "AST_moss_01__a_LOD0": {
+  "faces": 24,
+  "size": [
+   0.01,
+   0.02,
+   0.03
+  ]
+ },
+ "AST_moss_01__b_LOD0": {
+  "faces": 16,
+  "size": [
+   0.01,
+   0.01,
+   0.01
+  ]
+ },
+ "AST_moss_01__c_LOD0": {
+  "faces": 24,
+  "size": [
+   0.02,
+   0.01,
+   0.03
+  ]
+ },
+ "AST_moss_01__d_LOD0": {
+  "faces": 16,
+  "size": [
+   0.01,
+   0.02,
+   0.03
+  ]
+ },
+ "AST_moss_01__e_LOD0": {
+  "faces": 20,
+  "size": [
+   0.01,
+   0.01,
+   0.02
+  ]
+ },
+ "AST_moss_01__f_LOD0": {
+  "faces": 20,
+  "size": [
+   0.01,
+   0.01,
+   0.03
+  ]
+ },
+ "AST_moss_01__g_LOD0": {
+  "faces": 16,
+  "size": [
+   0.01,
+   0.01,
+   0.02
+  ]
+ },
+ "AST_moss_01__h_LOD0": {
+  "faces": 6,
+  "size": [
+   0.01,
+   0.01,
+   0.02
+  ]
+ },
+ "AST_moss_01__i_LOD0": {
+  "faces": 6,
+  "size": [
+   0.02,
+   0.01,
+   0.01
+  ]
+ },
+ "AST_moss_01__j_LOD0": {
+  "faces": 8,
+  "size": [
+   0.02,
+   0.02,
+   0.01
+  ]
+ },
+ "AST_moss_01__tall_a_LOD0": {
+  "faces": 24,
+  "size": [
+   0.02,
+   0.01,
+   0.03
+  ]
+ },
+ "AST_moss_01__tall_b_LOD0": {
+  "faces": 24,
+  "size": [
+   0.02,
+   0.01,
+   0.04
+  ]
+ },
+ "AST_mountainside__main": {
+  "faces": 153472,
+  "size": [
+   10.21,
+   5.25,
+   10.52
+  ]
+ },
+ "AST_namaqualand_boulder_02__boulder_02": {
+  "faces": 97964,
+  "size": [
+   2.53,
+   1.23,
+   0.88
+  ]
+ },
+ "AST_namaqualand_boulder_03__boulder_03_LOD0": {
+  "faces": 64826,
+  "size": [
+   2.41,
+   3.07,
+   1.47
+  ]
+ },
+ "AST_namaqualand_boulder_04__boulder_04": {
+  "faces": 59066,
+  "size": [
+   2.52,
+   2.5,
+   1.9
+  ]
+ },
+ "AST_namaqualand_boulder_05__main": {
+  "faces": 89618,
+  "size": [
+   1.36,
+   0.75,
+   0.54
+  ]
+ },
+ "AST_namaqualand_boulder_06__main": {
+  "faces": 109114,
+  "size": [
+   0.67,
+   1.21,
+   0.65
+  ]
+ },
+ "AST_namaqualand_cliff_01__drone_rock_01": {
+  "faces": 94369,
+  "size": [
+   8.28,
+   4.39,
+   4.96
+  ]
+ },
+ "AST_namaqualand_stones_01__a": {
+  "faces": 24220,
+  "size": [
+   0.08,
+   0.06,
+   0.04
+  ]
+ },
+ "AST_namaqualand_stones_01__b": {
+  "faces": 9086,
+  "size": [
+   0.15,
+   0.08,
+   0.08
+  ]
+ },
+ "AST_namaqualand_stones_01__c": {
+  "faces": 19794,
+  "size": [
+   0.1,
+   0.1,
+   0.06
+  ]
+ },
+ "AST_namaqualand_stones_01__d": {
+  "faces": 5864,
+  "size": [
+   0.11,
+   0.08,
+   0.04
+  ]
+ },
+ "AST_namaqualand_stones_01__e": {
+  "faces": 11160,
+  "size": [
+   0.11,
+   0.11,
+   0.08
+  ]
+ },
+ "AST_nettle_plant__medium_a_LOD0": {
+  "faces": 5896,
+  "size": [
+   0.08,
+   0.09,
+   0.13
+  ]
+ },
+ "AST_nettle_plant__medium_b_LOD0": {
+  "faces": 5664,
+  "size": [
+   0.07,
+   0.07,
+   0.1
+  ]
+ },
+ "AST_nettle_plant__small_a_LOD0": {
+  "faces": 3592,
+  "size": [
+   0.06,
+   0.04,
+   0.06
+  ]
+ },
+ "AST_nettle_plant__small_b_LOD0": {
+  "faces": 1088,
+  "size": [
+   0.06,
+   0.04,
+   0.02
+  ]
+ },
+ "AST_nettle_plant__tall_a_LOD0": {
+  "faces": 6984,
+  "size": [
+   0.1,
+   0.09,
+   0.22
+  ]
+ },
+ "AST_nettle_plant__tall_b_LOD0": {
+  "faces": 8080,
+  "size": [
+   0.08,
+   0.09,
+   0.19
+  ]
+ },
+ "AST_pine_roots__a": {
+  "faces": 81625,
+  "size": [
+   1.74,
+   0.83,
+   0.14
+  ]
+ },
+ "AST_pine_roots__b": {
+  "faces": 81068,
+  "size": [
+   1.63,
+   0.99,
+   0.15
+  ]
+ },
+ "AST_pine_sapling_small__a": {
+  "faces": 142506,
+  "size": [
+   0.79,
+   0.73,
+   1.3
+  ]
+ },
+ "AST_pine_sapling_small__b": {
+  "faces": 122235,
+  "size": [
+   0.53,
+   0.73,
+   1.05
+  ]
+ },
+ "AST_pine_sapling_small__c": {
+  "faces": 133403,
+  "size": [
+   0.51,
+   0.58,
+   0.96
+  ]
+ },
+ "AST_rock_07__main": {
+  "faces": 14844,
+  "size": [
+   0.17,
+   0.32,
+   0.14
+  ]
+ },
+ "AST_rock_09__LOD0": {
+  "faces": 12416,
+  "size": [
+   0.07,
+   0.14,
+   0.03
+  ]
+ },
+ "AST_rock_face_01__main": {
+  "faces": 20174,
+  "size": [
+   4.95,
+   3.83,
+   3.56
+  ]
+ },
+ "AST_rock_face_02__main": {
+  "faces": 29566,
+  "size": [
+   2.71,
+   2.13,
+   2.47
+  ]
+ },
+ "AST_rock_moss_set_01__rock01": {
+  "faces": 11000,
+  "size": [
+   2.24,
+   3.37,
+   1.47
+  ]
+ },
+ "AST_rock_moss_set_01__rock02": {
+  "faces": 10996,
+  "size": [
+   2.66,
+   3.26,
+   1.26
+  ]
+ },
+ "AST_rock_moss_set_01__rock03": {
+  "faces": 5000,
+  "size": [
+   2.11,
+   2.08,
+   1.1
+  ]
+ },
+ "AST_rock_moss_set_01__rock04": {
+  "faces": 10589,
+  "size": [
+   2.13,
+   1.96,
+   1.77
+  ]
+ },
+ "AST_rock_moss_set_01__rock05": {
+  "faces": 16548,
+  "size": [
+   1.82,
+   3.0,
+   1.21
+  ]
+ },
+ "AST_rock_moss_set_01__rock06": {
+  "faces": 8994,
+  "size": [
+   2.13,
+   2.76,
+   1.26
+  ]
+ },
+ "AST_rock_moss_set_02__rock07": {
+  "faces": 9826,
+  "size": [
+   1.69,
+   1.22,
+   0.74
+  ]
+ },
+ "AST_rock_moss_set_02__rock08": {
+  "faces": 8000,
+  "size": [
+   1.21,
+   0.98,
+   0.53
+  ]
+ },
+ "AST_rock_moss_set_02__rock09": {
+  "faces": 7894,
+  "size": [
+   1.63,
+   1.01,
+   0.61
+  ]
+ },
+ "AST_rock_moss_set_02__rock10": {
+  "faces": 8000,
+  "size": [
+   2.2,
+   1.55,
+   0.77
+  ]
+ },
+ "AST_rock_moss_set_02__rock11": {
+  "faces": 8000,
+  "size": [
+   1.95,
+   1.53,
+   1.31
+  ]
+ },
+ "AST_rock_moss_set_02__rock12": {
+  "faces": 7999,
+  "size": [
+   1.58,
+   1.44,
+   0.74
+  ]
+ },
+ "AST_rock_moss_set_02__rock13": {
+  "faces": 7928,
+  "size": [
+   2.09,
+   1.14,
+   1.26
+  ]
+ },
+ "AST_root_cluster_01__main": {
+  "faces": 225261,
+  "size": [
+   4.12,
+   2.68,
+   1.51
+  ]
+ },
+ "AST_searsia_lucida__a_LOD0": {
+  "faces": 113405,
+  "size": [
+   1.81,
+   1.97,
+   2.34
+  ]
+ },
+ "AST_searsia_lucida__b_LOD0": {
+  "faces": 88629,
+  "size": [
+   1.46,
+   1.52,
+   1.99
+  ]
+ },
+ "AST_searsia_lucida__c_LOD0": {
+  "faces": 77603,
+  "size": [
+   1.51,
+   1.25,
+   1.68
+  ]
+ },
+ "AST_searsia_lucida__d_LOD0": {
+  "faces": 56320,
+  "size": [
+   1.1,
+   0.95,
+   1.42
+  ]
+ },
+ "AST_searsia_lucida__e_LOD0": {
+  "faces": 27701,
+  "size": [
+   1.03,
+   0.72,
+   1.02
+  ]
+ },
+ "AST_searsia_lucida__f_LOD0": {
+  "faces": 7232,
+  "size": [
+   0.66,
+   0.48,
+   0.74
+  ]
+ },
+ "AST_searsia_lucida__g_LOD0": {
+  "faces": 6302,
+  "size": [
+   0.38,
+   0.32,
+   0.79
+  ]
+ },
+ "AST_shrub_02__a": {
+  "faces": 7590,
+  "size": [
+   1.31,
+   1.64,
+   1.69
+  ]
+ },
+ "AST_shrub_02__b": {
+  "faces": 5242,
+  "size": [
+   1.11,
+   1.28,
+   1.51
+  ]
+ },
+ "AST_shrub_02__c": {
+  "faces": 9234,
+  "size": [
+   1.77,
+   2.29,
+   1.31
+  ]
+ },
+ "AST_shrub_02__d": {
+  "faces": 5188,
+  "size": [
+   1.08,
+   1.1,
+   1.23
+  ]
+ },
+ "AST_shrub_04__main": {
+  "faces": 27327,
+  "size": [
+   0.58,
+   0.15,
+   0.22
+  ]
+ },
+ "AST_stone_01__main": {
+  "faces": 53520,
+  "size": [
+   0.15,
+   0.09,
+   0.07
+  ]
+ },
+ "AST_street_lamp_01__main": {
+  "faces": 30610,
+  "size": [
+   0.7,
+   0.39,
+   3.87
+  ]
+ },
+ "AST_tree_small_02__LOD0": {
+  "faces": 2062487,
+  "size": [
+   2.92,
+   4.29,
+   4.56
+  ]
+ },
+ "AST_tree_stump_01__main": {
+  "faces": 41046,
+  "size": [
+   1.43,
+   1.59,
+   0.57
+  ]
+ },
+ "AST_weed_plant_02__a_LOD0": {
+  "faces": 2967,
+  "size": [
+   0.22,
+   0.29,
+   0.07
+  ]
+ },
+ "AST_weed_plant_02__b_LOD0": {
+  "faces": 2273,
+  "size": [
+   0.19,
+   0.2,
+   0.07
+  ]
+ },
+ "AST_weed_plant_02__c_LOD0": {
+  "faces": 1766,
+  "size": [
+   0.14,
+   0.14,
+   0.05
+  ]
+ },
+ "AST_weed_plant_02__d_LOD0": {
+  "faces": 1928,
+  "size": [
+   0.15,
+   0.11,
+   0.04
+  ]
+ },
+ "AST_weed_plant_02__e_LOD0": {
+  "faces": 2182,
+  "size": [
+   0.12,
+   0.06,
+   0.04
+  ]
+ }
+}

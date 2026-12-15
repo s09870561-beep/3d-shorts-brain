@@ -1,0 +1,121 @@
+{
+ "source": "natural/spl_B.wav",
+ "source_sha256": "6f910f4f2a54c4a53787e36b2e91f5c5ff782ef10907fcb553c098d511329f03",
+ "N": 1090,
+ "duration_s": 36.333333333333336,
+ "speech_end_s": 36.072,
+ "lead_trim_s": 0,
+ "removed_silence_s": 2.201,
+ "pauses": [
+  [
+   "eighty seconds.",
+   0.39,
+   0.2
+  ],
+  [
+   "else first.",
+   0.44,
+   0.3
+  ],
+  [
+   "miles up.",
+   0.28,
+   0.16
+  ],
+  [
+   "No parachute.",
+   0.39,
+   0.28
+  ],
+  [
+   "Sixty seconds.",
+   0.34,
+   0.18
+  ],
+  [
+   "an hour.",
+   0.52,
+   0.26
+  ],
+  [
+   "strange.",
+   0.4,
+   0.22
+  ],
+  [
+   "slowing down.",
+   0.38,
+   0.26
+  ],
+  [
+   "thicker.",
+   0.34,
+   0.24
+  ],
+  [
+   "and legs.",
+   0.2,
+   0.18
+  ],
+  [
+   "in half.",
+   0.38,
+   0.28
+  ],
+  [
+   "Now aim.",
+   0.32,
+   0.18
+  ],
+  [
+   "for water.",
+   0.28,
+   0.18
+  ],
+  [
+   "fast enough.",
+   0.32,
+   0.28
+  ],
+  [
+   "you do.",
+   0.42,
+   0.32
+  ],
+  [
+   "Ten seconds.",
+   0.42,
+   "kept"
+  ],
+  [
+   "this far.",
+   0.27,
+   0.18
+  ],
+  [
+   "glass roof.",
+   0.34,
+   "kept"
+  ],
+  [
+   "he lived.",
+   0.4,
+   0.3
+  ],
+  [
+   "unconscious.",
+   0.27,
+   0.22
+  ],
+  [
+   "ground coming.",
+   0.41,
+   0.34
+  ]
+ ],
+ "worst_join_db": -95.3,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.5,
+ "limiter_max_db": -5.91
+}

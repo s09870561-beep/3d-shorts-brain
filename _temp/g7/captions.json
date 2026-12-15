@@ -1,0 +1,2090 @@
+[
+{
+"f0": 1,
+"f1": 7,
+"text": "IF",
+"w": 85,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 7,
+"f1": 13,
+"text": "YOU",
+"w": 206,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 13,
+"f1": 19,
+"text": "DIG",
+"w": 176,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 19,
+"f1": 24,
+"text": "A",
+"w": 72,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 24,
+"f1": 32,
+"text": "HOLE TO",
+"w": 416,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 32,
+"f1": 39,
+"text": "HIDE",
+"w": 236,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 39,
+"f1": 45,
+"text": "FROM",
+"w": 285,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 45,
+"f1": 72,
+"text": "TORNADOES",
+"w": 603,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 72,
+"f1": 78,
+"text": "YOU HAVE",
+"w": 502,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 78,
+"f1": 83,
+"text": "A",
+"w": 72,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 83,
+"f1": 97,
+"text": "PIT",
+"w": 157,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 97,
+"f1": 106,
+"text": "BUT ONE",
+"w": 429,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 106,
+"f1": 121,
+"text": "RAINSTORM",
+"w": 597,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 121,
+"f1": 130,
+"text": "TURNS",
+"w": 330,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 130,
+"f1": 139,
+"text": "YOUR",
+"w": 271,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 139,
+"f1": 153,
+"text": "WALLS INTO",
+"w": 604,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 153,
+"f1": 161,
+"text": "SLIDING",
+"w": 394,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 161,
+"f1": 175,
+"text": "MUD",
+"w": 239,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 175,
+"f1": 180,
+"text": "SO",
+"w": 128,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 180,
+"f1": 191,
+"text": "YOU POUR",
+"w": 505,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 191,
+"f1": 206,
+"text": "CONCRETE",
+"w": 503,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 206,
+"f1": 214,
+"text": "WALLS",
+"w": 332,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 214,
+"f1": 224,
+"text": "AROUND",
+"w": 432,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 224,
+"f1": 239,
+"text": "IT",
+"w": 94,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 239,
+"f1": 248,
+"text": "BUT THEY'RE",
+"w": 629,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 248,
+"f1": 256,
+"text": "SO",
+"w": 128,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 256,
+"f1": 262,
+"text": "HEAVY",
+"w": 331,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 262,
+"f1": 270,
+"text": "THEY",
+"w": 253,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 270,
+"f1": 278,
+"text": "SINK",
+"w": 232,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 278,
+"f1": 285,
+"text": "INTO",
+"w": 245,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 285,
+"f1": 292,
+"text": "THE",
+"w": 191,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 292,
+"f1": 298,
+"text": "SOFT",
+"w": 241,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 298,
+"f1": 313,
+"text": "DIRT",
+"w": 232,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 313,
+"f1": 318,
+"text": "SO",
+"w": 128,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 318,
+"f1": 326,
+"text": "YOU",
+"w": 206,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 326,
+"f1": 332,
+"text": "STAND",
+"w": 339,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 332,
+"f1": 338,
+"text": "THEM",
+"w": 286,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 338,
+"f1": 349,
+"text": "ON",
+"w": 151,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 349,
+"f1": 356,
+"text": "WIDE",
+"w": 260,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 356,
+"f1": 371,
+"text": "CONCRETE",
+"w": 503,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 371,
+"f1": 392,
+"text": "FEET",
+"w": 219,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 392,
+"f1": 398,
+"text": "THIS",
+"w": 226,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 398,
+"f1": 404,
+"text": "IS",
+"w": 88,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 404,
+"f1": 409,
+"text": "A",
+"w": 72,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 409,
+"f1": 425,
+"text": "FOOTING",
+"w": 440,
+"color": "&H008AB8F5&",
+"x": 540,
+"lines": 1
+},
+{
+"f0": 425,
+"f1": 436,
+"text": "BUT WET",
+"w": 440,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 436,
+"f1": 445,
+"text": "SOIL",
+"w": 213,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 445,
+"f1": 457,
+"text": "SHOVES",
+"w": 380,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 457,
+"f1": 467,
+"text": "ONE",
+"w": 204,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 467,
+"f1": 476,
+"text": "LONG",
+"w": 273,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 476,
+"f1": 483,
+"text": "WALL",
+"w": 277,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 483,
+"f1": 491,
+"text": "WITH",
+"w": 272,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 509,
+"f1": 518,
+"text": "OF",
+"w": 125,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 518,
+"f1": 533,
+"text": "FORCE",
+"w": 303,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 533,
+"f1": 538,
+"text": "SO",
+"w": 128,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 538,
+"f1": 544,
+"text": "YOU",
+"w": 206,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 544,
+"f1": 551,
+"text": "HIDE",
+"w": 236,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 551,
+"f1": 561,
+"text": "STEEL",
+"w": 274,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 561,
+"f1": 571,
+"text": "REBAR",
+"w": 321,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 571,
+"f1": 586,
+"text": "INSIDE",
+"w": 325,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 586,
+"f1": 602,
+"text": "AND",
+"w": 223,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 602,
+"f1": 608,
+"text": "PAINT",
+"w": 307,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 608,
+"f1": 616,
+"text": "THE",
+"w": 191,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 616,
+"f1": 627,
+"text": "OUTSIDE",
+"w": 419,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 627,
+"f1": 636,
+"text": "IN",
+"w": 111,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 636,
+"f1": 643,
+"text": "STICKY",
+"w": 337,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 643,
+"f1": 653,
+"text": "BLACK",
+"w": 316,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 653,
+"f1": 676,
+"text": "TAR",
+"w": 198,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 676,
+"f1": 682,
+"text": "BUT",
+"w": 198,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 682,
+"f1": 689,
+"text": "RAIN",
+"w": 248,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 689,
+"f1": 700,
+"text": "STILL",
+"w": 253,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 700,
+"f1": 707,
+"text": "SOAKS",
+"w": 321,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 707,
+"f1": 715,
+"text": "DOWN",
+"w": 325,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 715,
+"f1": 722,
+"text": "AND",
+"w": 223,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 722,
+"f1": 727,
+"text": "PILES",
+"w": 256,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 727,
+"f1": 733,
+"text": "UP",
+"w": 134,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 733,
+"f1": 742,
+"text": "AT THE",
+"w": 351,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 742,
+"f1": 751,
+"text": "BOTTOM OF",
+"w": 581,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 751,
+"f1": 757,
+"text": "THE",
+"w": 191,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 757,
+"f1": 769,
+"text": "WALLS",
+"w": 332,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 769,
+"f1": 776,
+"text": "SO",
+"w": 128,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 776,
+"f1": 784,
+"text": "YOU",
+"w": 206,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 784,
+"f1": 796,
+"text": "BURY A",
+"w": 363,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 796,
+"f1": 807,
+"text": "PIPE FULL",
+"w": 466,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 807,
+"f1": 813,
+"text": "OF",
+"w": 125,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 813,
+"f1": 818,
+"text": "HOLES",
+"w": 310,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 818,
+"f1": 826,
+"text": "IN",
+"w": 111,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 826,
+"f1": 845,
+"text": "GRAVEL",
+"w": 379,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 845,
+"f1": 850,
+"text": "THIS",
+"w": 226,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 850,
+"f1": 856,
+"text": "IS",
+"w": 88,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 856,
+"f1": 861,
+"text": "A",
+"w": 72,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 861,
+"f1": 877,
+"text": "FRENCH DRAIN",
+"w": 733,
+"color": "&H008AB8F5&",
+"x": 540,
+"lines": 1
+},
+{
+"f0": 877,
+"f1": 886,
+"text": "BUT",
+"w": 198,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 886,
+"f1": 892,
+"text": "THE",
+"w": 191,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 892,
+"f1": 898,
+"text": "WATER",
+"w": 352,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 898,
+"f1": 907,
+"text": "NEEDS",
+"w": 312,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 907,
+"f1": 916,
+"text": "SOMEWHERE",
+"w": 625,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 916,
+"f1": 923,
+"text": "TO",
+"w": 134,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 923,
+"f1": 940,
+"text": "GO",
+"w": 143,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 940,
+"f1": 948,
+"text": "SO YOU",
+"w": 361,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 948,
+"f1": 953,
+"text": "DIG",
+"w": 176,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 953,
+"f1": 960,
+"text": "A",
+"w": 72,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 960,
+"f1": 965,
+"text": "CORNER",
+"w": 394,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 965,
+"f1": 971,
+"text": "PIT",
+"w": 157,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 971,
+"f1": 977,
+"text": "AND",
+"w": 223,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 977,
+"f1": 983,
+"text": "DROP",
+"w": 274,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 983,
+"f1": 988,
+"text": "IN",
+"w": 111,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 988,
+"f1": 1009,
+"text": "A PUMP",
+"w": 391,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1009,
+"f1": 1014,
+"text": "THIS",
+"w": 226,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1014,
+"f1": 1024,
+"text": "IS A",
+"w": 187,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1024,
+"f1": 1046,
+"text": "SUMP PUMP",
+"w": 603,
+"color": "&H008AB8F5&",
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1046,
+"f1": 1051,
+"text": "BUT",
+"w": 198,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1051,
+"f1": 1061,
+"text": "STORMS",
+"w": 404,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1061,
+"f1": 1070,
+"text": "KILL",
+"w": 203,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1070,
+"f1": 1076,
+"text": "THE",
+"w": 191,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1076,
+"f1": 1082,
+"text": "POWER",
+"w": 355,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1082,
+"f1": 1090,
+"text": "RIGHT",
+"w": 306,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1090,
+"f1": 1100,
+"text": "WHEN THE",
+"w": 527,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1100,
+"f1": 1127,
+"text": "PIT FILLS",
+"w": 428,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1127,
+"f1": 1132,
+"text": "SO",
+"w": 128,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1132,
+"f1": 1138,
+"text": "YOU",
+"w": 206,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1138,
+"f1": 1149,
+"text": "HOOK THE",
+"w": 507,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1149,
+"f1": 1159,
+"text": "PUMP TO",
+"w": 453,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1159,
+"f1": 1164,
+"text": "A",
+"w": 72,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1164,
+"f1": 1171,
+"text": "BACKUP",
+"w": 398,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1171,
+"f1": 1191,
+"text": "BATTERY",
+"w": 440,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1191,
+"f1": 1196,
+"text": "THEN",
+"w": 269,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1196,
+"f1": 1202,
+"text": "YOU",
+"w": 206,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1202,
+"f1": 1211,
+"text": "BUILD YOUR",
+"w": 593,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1211,
+"f1": 1219,
+"text": "HOUSE",
+"w": 329,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1219,
+"f1": 1226,
+"text": "ON",
+"w": 151,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1226,
+"f1": 1240,
+"text": "TOP",
+"w": 197,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1240,
+"f1": 1250,
+"text": "AND A",
+"w": 322,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1250,
+"f1": 1255,
+"text": "WHITE",
+"w": 325,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1255,
+"f1": 1262,
+"text": "PIPE",
+"w": 212,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1262,
+"f1": 1271,
+"text": "CLIMBS",
+"w": 361,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1271,
+"f1": 1277,
+"text": "UP",
+"w": 134,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1277,
+"f1": 1284,
+"text": "ITS",
+"w": 149,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1284,
+"f1": 1294,
+"text": "OUTSIDE",
+"w": 419,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1294,
+"f1": 1309,
+"text": "WALL",
+"w": 277,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1309,
+"f1": 1314,
+"text": "BUT",
+"w": 198,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1314,
+"f1": 1322,
+"text": "DOWN",
+"w": 325,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1322,
+"f1": 1329,
+"text": "HERE",
+"w": 248,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1329,
+"f1": 1337,
+"text": "IT'S",
+"w": 182,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1337,
+"f1": 1343,
+"text": "PITCH",
+"w": 294,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1343,
+"f1": 1361,
+"text": "BLACK",
+"w": 316,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1361,
+"f1": 1368,
+"text": "EVEN",
+"w": 251,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1368,
+"f1": 1375,
+"text": "AT",
+"w": 133,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1375,
+"f1": 1389,
+"text": "NOON",
+"w": 302,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1389,
+"f1": 1394,
+"text": "SO",
+"w": 128,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1394,
+"f1": 1401,
+"text": "YOU",
+"w": 206,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1401,
+"f1": 1412,
+"text": "HANG A",
+"w": 396,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1412,
+"f1": 1417,
+"text": "SHOP",
+"w": 268,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1417,
+"f1": 1423,
+"text": "LAMP",
+"w": 282,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1423,
+"f1": 1433,
+"text": "OVER",
+"w": 258,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1433,
+"f1": 1442,
+"text": "WOODEN",
+"w": 451,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1442,
+"f1": 1461,
+"text": "STAIRS",
+"w": 341,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1461,
+"f1": 1466,
+"text": "AND",
+"w": 223,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1466,
+"f1": 1474,
+"text": "THAT",
+"w": 271,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1474,
+"f1": 1481,
+"text": "WHITE",
+"w": 325,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1481,
+"f1": 1489,
+"text": "PIPE",
+"w": 212,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1489,
+"f1": 1496,
+"text": "IS",
+"w": 88,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1496,
+"f1": 1503,
+"text": "NOT",
+"w": 212,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1503,
+"f1": 1508,
+"text": "THERE",
+"w": 309,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1508,
+"f1": 1515,
+"text": "BY",
+"w": 128,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1515,
+"f1": 1532,
+"text": "MISTAKE",
+"w": 435,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1532,
+"f1": 1538,
+"text": "THE",
+"w": 191,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1538,
+"f1": 1546,
+"text": "GROUND",
+"w": 430,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1546,
+"f1": 1553,
+"text": "LEAKS",
+"w": 298,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1553,
+"f1": 1560,
+"text": "A",
+"w": 72,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1560,
+"f1": 1565,
+"text": "GAS",
+"w": 197,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1565,
+"f1": 1570,
+"text": "YOU",
+"w": 206,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1570,
+"f1": 1580,
+"text": "CAN'T",
+"w": 304,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1580,
+"f1": 1585,
+"text": "SEE",
+"w": 161,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1585,
+"f1": 1593,
+"text": "OR",
+"w": 138,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1593,
+"f1": 1611,
+"text": "SMELL",
+"w": 307,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1611,
+"f1": 1620,
+"text": "IT'S",
+"w": 182,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1620,
+"f1": 1627,
+"text": "CALLED",
+"w": 362,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1627,
+"f1": 1650,
+"text": "RADON",
+"w": 361,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1650,
+"f1": 1655,
+"text": "AND",
+"w": 223,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1655,
+"f1": 1661,
+"text": "YEARS",
+"w": 307,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1661,
+"f1": 1669,
+"text": "OF IT",
+"w": 246,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1669,
+"f1": 1675,
+"text": "CAN",
+"w": 210,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1675,
+"f1": 1681,
+"text": "CAUSE",
+"w": 311,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1681,
+"f1": 1700,
+"text": "LUNG CANCER",
+"w": 686,
+"color": "&H006B6BFF&",
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1700,
+"f1": 1714,
+"text": "SO",
+"w": 128,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1714,
+"f1": 1721,
+"text": "A",
+"w": 72,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1721,
+"f1": 1726,
+"text": "FAN",
+"w": 202,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1726,
+"f1": 1735,
+"text": "PULLS",
+"w": 293,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1735,
+"f1": 1741,
+"text": "IT",
+"w": 94,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1741,
+"f1": 1747,
+"text": "FROM",
+"w": 285,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1747,
+"f1": 1752,
+"text": "UNDER",
+"w": 340,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1752,
+"f1": 1760,
+"text": "THE",
+"w": 191,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1760,
+"f1": 1766,
+"text": "FLOOR",
+"w": 315,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1766,
+"f1": 1774,
+"text": "AND",
+"w": 223,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1774,
+"f1": 1784,
+"text": "OUT ABOVE",
+"w": 563,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1784,
+"f1": 1790,
+"text": "THE",
+"w": 191,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1790,
+"f1": 1807,
+"text": "ROOF",
+"w": 263,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1807,
+"f1": 1813,
+"text": "THIS",
+"w": 226,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1813,
+"f1": 1822,
+"text": "IS A",
+"w": 187,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1822,
+"f1": 1847,
+"text": "RADON VENT",
+"w": 361,
+"color": "&H008AB8F5&",
+"x": 270,
+"lines": 2
+},
+{
+"f0": 1847,
+"f1": 1852,
+"text": "NOW",
+"w": 252,
+"color": null,
+"x": 350,
+"lines": 1
+},
+{
+"f0": 1852,
+"f1": 1857,
+"text": "WHEN",
+"w": 309,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1857,
+"f1": 1869,
+"text": "A TORNADO",
+"w": 594,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1869,
+"f1": 1891,
+"text": "HITS",
+"w": 226,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1891,
+"f1": 1899,
+"text": "YOU'RE IN",
+"w": 495,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1899,
+"f1": 1904,
+"text": "THE",
+"w": 191,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1904,
+"f1": 1911,
+"text": "SAFEST",
+"w": 348,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1911,
+"f1": 1918,
+"text": "SPOT",
+"w": 252,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1918,
+"f1": 1923,
+"text": "IN",
+"w": 111,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1923,
+"f1": 1947,
+"text": "THE HOUSE",
+"w": 547,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1947,
+"f1": 1954,
+"text": "ADD A",
+"w": 317,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1954,
+"f1": 1963,
+"text": "LUMPY",
+"w": 343,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1963,
+"f1": 1968,
+"text": "OLD",
+"w": 198,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1968,
+"f1": 1987,
+"text": "COUCH",
+"w": 341,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1987,
+"f1": 1996,
+"text": "A SHELF",
+"w": 388,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 1996,
+"f1": 2003,
+"text": "OF",
+"w": 125,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2003,
+"f1": 2009,
+"text": "JAM",
+"w": 216,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2009,
+"f1": 2032,
+"text": "JARS",
+"w": 241,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2032,
+"f1": 2040,
+"text": "AND A",
+"w": 322,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2040,
+"f1": 2050,
+"text": "CAT WHO",
+"w": 471,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2050,
+"f1": 2057,
+"text": "NAPS",
+"w": 268,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2057,
+"f1": 2062,
+"text": "ON",
+"w": 151,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2062,
+"f1": 2072,
+"text": "THE HUMMING",
+"w": 737,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2072,
+"f1": 2082,
+"text": "PUMP",
+"w": 292,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2082,
+"f1": 2101,
+"text": "LID",
+"w": 158,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2101,
+"f1": 2126,
+"text": "CONGRATULATIONS",
+"w": 930,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2126,
+"f1": 2131,
+"text": "YOU",
+"w": 206,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2131,
+"f1": 2136,
+"text": "HAVE",
+"w": 269,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2136,
+"f1": 2141,
+"text": "BUILT",
+"w": 283,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2141,
+"f1": 2147,
+"text": "A",
+"w": 72,
+"color": null,
+"x": 540,
+"lines": 1
+},
+{
+"f0": 2147,
+"f1": 2172,
+"text": "BASEMENT",
+"w": 533,
+"color": null,
+"x": 540,
+"lines": 1
+}
+]

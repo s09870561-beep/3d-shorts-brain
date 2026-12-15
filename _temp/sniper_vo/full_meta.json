@@ -1,0 +1,15 @@
+{
+ "source": "D:/3d shorts/sniper/vo_takes\\ElevenLabs_2026-12-06T18_36_12_Lawrence - Bright and Informative_pvc_s51_sim75_v4.mp3",
+ "source_sha256": "4e63b3e58645531961cf6898f4b1393d440deaecf2119bb167614119eb24e913",
+ "N": 1514,
+ "duration_s": 50.46666666666667,
+ "speech_end_s": 50.155,
+ "removed_silence_s": 0,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 2.2,
+ "gain_db": 13.1,
+ "limiter_max_gr_db": -5.73,
+ "edits": [],
+ "tempo": 1.0
+}

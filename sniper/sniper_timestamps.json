@@ -1,0 +1,1169 @@
+{
+ "audio": "D:\\3d shorts\\sniper\\sniper_vo_v3_LOCKED.wav",
+ "script": "sniper\\vo_draft_v3.txt",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1185,
+ "duration_s": 39.5,
+ "speech_end_s": 39.26,
+ "speech_end_frame": 1178,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 1.8
+ },
+ "tempo": 1.0,
+ "word_count": 118,
+ "words": [
+  {
+   "i": 0,
+   "word": "This",
+   "start": 0.02,
+   "end": 0.27,
+   "frame_start": 1,
+   "frame_end": 9
+  },
+  {
+   "i": 1,
+   "word": "bullet",
+   "start": 0.27,
+   "end": 0.56,
+   "frame_start": 9,
+   "frame_end": 17
+  },
+  {
+   "i": 2,
+   "word": "hits",
+   "start": 0.56,
+   "end": 0.79,
+   "frame_start": 17,
+   "frame_end": 24
+  },
+  {
+   "i": 3,
+   "word": "you",
+   "start": 0.79,
+   "end": 0.93,
+   "frame_start": 24,
+   "frame_end": 28
+  },
+  {
+   "i": 4,
+   "word": "in",
+   "start": 0.93,
+   "end": 1.12,
+   "frame_start": 28,
+   "frame_end": 34
+  },
+  {
+   "i": 5,
+   "word": "nine",
+   "start": 1.12,
+   "end": 1.42,
+   "frame_start": 34,
+   "frame_end": 43
+  },
+  {
+   "i": 6,
+   "word": "seconds.",
+   "start": 1.42,
+   "end": 2.0,
+   "frame_start": 43,
+   "frame_end": 61
+  },
+  {
+   "i": 7,
+   "word": "Unless",
+   "start": 2.14,
+   "end": 2.42,
+   "frame_start": 65,
+   "frame_end": 73
+  },
+  {
+   "i": 8,
+   "word": "you",
+   "start": 2.42,
+   "end": 2.55,
+   "frame_start": 73,
+   "frame_end": 77
+  },
+  {
+   "i": 9,
+   "word": "do",
+   "start": 2.55,
+   "end": 2.82,
+   "frame_start": 77,
+   "frame_end": 85
+  },
+  {
+   "i": 10,
+   "word": "one",
+   "start": 2.82,
+   "end": 3.17,
+   "frame_start": 85,
+   "frame_end": 96
+  },
+  {
+   "i": 11,
+   "word": "tiny",
+   "start": 3.17,
+   "end": 3.61,
+   "frame_start": 96,
+   "frame_end": 109
+  },
+  {
+   "i": 12,
+   "word": "thing.",
+   "start": 3.61,
+   "end": 3.92,
+   "frame_start": 109,
+   "frame_end": 118
+  },
+  {
+   "i": 13,
+   "word": "It",
+   "start": 4.31,
+   "end": 4.4,
+   "frame_start": 130,
+   "frame_end": 133
+  },
+  {
+   "i": 14,
+   "word": "was",
+   "start": 4.4,
+   "end": 4.56,
+   "frame_start": 133,
+   "frame_end": 137
+  },
+  {
+   "i": 15,
+   "word": "fired",
+   "start": 4.56,
+   "end": 4.85,
+   "frame_start": 137,
+   "frame_end": 146
+  },
+  {
+   "i": 16,
+   "word": "from",
+   "start": 4.85,
+   "end": 5.05,
+   "frame_start": 146,
+   "frame_end": 152
+  },
+  {
+   "i": 17,
+   "word": "over",
+   "start": 5.05,
+   "end": 5.29,
+   "frame_start": 152,
+   "frame_end": 159
+  },
+  {
+   "i": 18,
+   "word": "two",
+   "start": 5.29,
+   "end": 5.57,
+   "frame_start": 159,
+   "frame_end": 168
+  },
+  {
+   "i": 19,
+   "word": "miles",
+   "start": 5.57,
+   "end": 5.86,
+   "frame_start": 168,
+   "frame_end": 176
+  },
+  {
+   "i": 20,
+   "word": "away,",
+   "start": 5.86,
+   "end": 6.2,
+   "frame_start": 176,
+   "frame_end": 187
+  },
+  {
+   "i": 21,
+   "word": "faster",
+   "start": 6.29,
+   "end": 6.74,
+   "frame_start": 189,
+   "frame_end": 203
+  },
+  {
+   "i": 22,
+   "word": "than",
+   "start": 6.74,
+   "end": 6.91,
+   "frame_start": 203,
+   "frame_end": 208
+  },
+  {
+   "i": 23,
+   "word": "sound.",
+   "start": 6.91,
+   "end": 7.35,
+   "frame_start": 208,
+   "frame_end": 221
+  },
+  {
+   "i": 24,
+   "word": "So",
+   "start": 7.49,
+   "end": 7.64,
+   "frame_start": 225,
+   "frame_end": 230
+  },
+  {
+   "i": 25,
+   "word": "you",
+   "start": 7.64,
+   "end": 7.8,
+   "frame_start": 230,
+   "frame_end": 235
+  },
+  {
+   "i": 26,
+   "word": "hear",
+   "start": 7.8,
+   "end": 7.98,
+   "frame_start": 235,
+   "frame_end": 240
+  },
+  {
+   "i": 27,
+   "word": "nothing.",
+   "start": 7.98,
+   "end": 8.525,
+   "frame_start": 240,
+   "frame_end": 256
+  },
+  {
+   "i": 28,
+   "word": "But",
+   "start": 8.835,
+   "end": 8.93,
+   "frame_start": 266,
+   "frame_end": 268
+  },
+  {
+   "i": 29,
+   "word": "the",
+   "start": 8.93,
+   "end": 9.08,
+   "frame_start": 268,
+   "frame_end": 273
+  },
+  {
+   "i": 30,
+   "word": "rifle",
+   "start": 9.08,
+   "end": 9.38,
+   "frame_start": 273,
+   "frame_end": 282
+  },
+  {
+   "i": 31,
+   "word": "was",
+   "start": 9.38,
+   "end": 9.57,
+   "frame_start": 282,
+   "frame_end": 288
+  },
+  {
+   "i": 32,
+   "word": "never",
+   "start": 9.57,
+   "end": 9.93,
+   "frame_start": 288,
+   "frame_end": 298
+  },
+  {
+   "i": 33,
+   "word": "aimed",
+   "start": 9.93,
+   "end": 10.13,
+   "frame_start": 298,
+   "frame_end": 304
+  },
+  {
+   "i": 34,
+   "word": "at",
+   "start": 10.13,
+   "end": 10.27,
+   "frame_start": 304,
+   "frame_end": 309
+  },
+  {
+   "i": 35,
+   "word": "you.",
+   "start": 10.27,
+   "end": 10.71,
+   "frame_start": 309,
+   "frame_end": 322
+  },
+  {
+   "i": 36,
+   "word": "It",
+   "start": 10.91,
+   "end": 11.0,
+   "frame_start": 328,
+   "frame_end": 331
+  },
+  {
+   "i": 37,
+   "word": "was",
+   "start": 11.0,
+   "end": 11.17,
+   "frame_start": 331,
+   "frame_end": 336
+  },
+  {
+   "i": 38,
+   "word": "aimed",
+   "start": 11.17,
+   "end": 11.38,
+   "frame_start": 336,
+   "frame_end": 342
+  },
+  {
+   "i": 39,
+   "word": "at",
+   "start": 11.38,
+   "end": 11.59,
+   "frame_start": 342,
+   "frame_end": 348
+  },
+  {
+   "i": 40,
+   "word": "empty",
+   "start": 11.59,
+   "end": 11.86,
+   "frame_start": 348,
+   "frame_end": 356
+  },
+  {
+   "i": 41,
+   "word": "sky,",
+   "start": 11.86,
+   "end": 12.4,
+   "frame_start": 356,
+   "frame_end": 373
+  },
+  {
+   "i": 42,
+   "word": "higher",
+   "start": 12.55,
+   "end": 12.93,
+   "frame_start": 377,
+   "frame_end": 388
+  },
+  {
+   "i": 43,
+   "word": "than",
+   "start": 12.93,
+   "end": 13.07,
+   "frame_start": 388,
+   "frame_end": 393
+  },
+  {
+   "i": 44,
+   "word": "the",
+   "start": 13.07,
+   "end": 13.16,
+   "frame_start": 393,
+   "frame_end": 395
+  },
+  {
+   "i": 45,
+   "word": "Great",
+   "start": 13.16,
+   "end": 13.43,
+   "frame_start": 395,
+   "frame_end": 403
+  },
+  {
+   "i": 46,
+   "word": "Pyramid.",
+   "start": 13.43,
+   "end": 13.9,
+   "frame_start": 403,
+   "frame_end": 418
+  },
+  {
+   "i": 47,
+   "word": "Because",
+   "start": 14.1,
+   "end": 14.37,
+   "frame_start": 424,
+   "frame_end": 432
+  },
+  {
+   "i": 48,
+   "word": "gravity",
+   "start": 14.37,
+   "end": 14.86,
+   "frame_start": 432,
+   "frame_end": 446
+  },
+  {
+   "i": 49,
+   "word": "drags",
+   "start": 14.86,
+   "end": 15.3,
+   "frame_start": 446,
+   "frame_end": 460
+  },
+  {
+   "i": 50,
+   "word": "the",
+   "start": 15.3,
+   "end": 15.42,
+   "frame_start": 460,
+   "frame_end": 463
+  },
+  {
+   "i": 51,
+   "word": "bullet",
+   "start": 15.42,
+   "end": 15.58,
+   "frame_start": 463,
+   "frame_end": 468
+  },
+  {
+   "i": 52,
+   "word": "down",
+   "start": 15.58,
+   "end": 15.84,
+   "frame_start": 468,
+   "frame_end": 476
+  },
+  {
+   "i": 53,
+   "word": "over",
+   "start": 15.84,
+   "end": 16.16,
+   "frame_start": 476,
+   "frame_end": 485
+  },
+  {
+   "i": 54,
+   "word": "two",
+   "start": 16.16,
+   "end": 16.42,
+   "frame_start": 485,
+   "frame_end": 493
+  },
+  {
+   "i": 55,
+   "word": "hundred",
+   "start": 16.42,
+   "end": 16.76,
+   "frame_start": 493,
+   "frame_end": 503
+  },
+  {
+   "i": 56,
+   "word": "meters.",
+   "start": 16.76,
+   "end": 17.26,
+   "frame_start": 503,
+   "frame_end": 518
+  },
+  {
+   "i": 57,
+   "word": "Six",
+   "start": 17.515,
+   "end": 17.77,
+   "frame_start": 526,
+   "frame_end": 534
+  },
+  {
+   "i": 58,
+   "word": "seconds.",
+   "start": 17.77,
+   "end": 18.345,
+   "frame_start": 534,
+   "frame_end": 551
+  },
+  {
+   "i": 59,
+   "word": "A",
+   "start": 18.525,
+   "end": 18.64,
+   "frame_start": 556,
+   "frame_end": 560
+  },
+  {
+   "i": 60,
+   "word": "gentle",
+   "start": 18.64,
+   "end": 19.02,
+   "frame_start": 560,
+   "frame_end": 571
+  },
+  {
+   "i": 61,
+   "word": "breeze",
+   "start": 19.02,
+   "end": 19.26,
+   "frame_start": 571,
+   "frame_end": 578
+  },
+  {
+   "i": 62,
+   "word": "shoves",
+   "start": 19.26,
+   "end": 19.53,
+   "frame_start": 578,
+   "frame_end": 586
+  },
+  {
+   "i": 63,
+   "word": "it",
+   "start": 19.53,
+   "end": 19.73,
+   "frame_start": 586,
+   "frame_end": 592
+  },
+  {
+   "i": 64,
+   "word": "ten",
+   "start": 19.73,
+   "end": 20.04,
+   "frame_start": 592,
+   "frame_end": 602
+  },
+  {
+   "i": 65,
+   "word": "meters",
+   "start": 20.04,
+   "end": 20.24,
+   "frame_start": 602,
+   "frame_end": 608
+  },
+  {
+   "i": 66,
+   "word": "sideways.",
+   "start": 20.24,
+   "end": 20.92,
+   "frame_start": 608,
+   "frame_end": 628
+  },
+  {
+   "i": 67,
+   "word": "Four",
+   "start": 21.135,
+   "end": 21.46,
+   "frame_start": 635,
+   "frame_end": 644
+  },
+  {
+   "i": 68,
+   "word": "seconds.",
+   "start": 21.46,
+   "end": 21.9,
+   "frame_start": 644,
+   "frame_end": 658
+  },
+  {
+   "i": 69,
+   "word": "Even",
+   "start": 22.095,
+   "end": 22.32,
+   "frame_start": 663,
+   "frame_end": 670
+  },
+  {
+   "i": 70,
+   "word": "the",
+   "start": 22.32,
+   "end": 22.47,
+   "frame_start": 670,
+   "frame_end": 675
+  },
+  {
+   "i": 71,
+   "word": "Earth",
+   "start": 22.47,
+   "end": 22.75,
+   "frame_start": 675,
+   "frame_end": 683
+  },
+  {
+   "i": 72,
+   "word": "turns",
+   "start": 22.75,
+   "end": 23.02,
+   "frame_start": 683,
+   "frame_end": 691
+  },
+  {
+   "i": 73,
+   "word": "underneath",
+   "start": 23.02,
+   "end": 23.38,
+   "frame_start": 691,
+   "frame_end": 702
+  },
+  {
+   "i": 74,
+   "word": "it.",
+   "start": 23.38,
+   "end": 23.57,
+   "frame_start": 702,
+   "frame_end": 708
+  },
+  {
+   "i": 75,
+   "word": "Enough",
+   "start": 23.725,
+   "end": 24.04,
+   "frame_start": 712,
+   "frame_end": 722
+  },
+  {
+   "i": 76,
+   "word": "to",
+   "start": 24.04,
+   "end": 24.25,
+   "frame_start": 722,
+   "frame_end": 728
+  },
+  {
+   "i": 77,
+   "word": "miss.",
+   "start": 24.25,
+   "end": 24.615,
+   "frame_start": 728,
+   "frame_end": 739
+  },
+  {
+   "i": 78,
+   "word": "Impossible?",
+   "start": 24.86,
+   "end": 25.485,
+   "frame_start": 746,
+   "frame_end": 765
+  },
+  {
+   "i": 79,
+   "word": "In",
+   "start": 25.73,
+   "end": 25.84,
+   "frame_start": 772,
+   "frame_end": 776
+  },
+  {
+   "i": 80,
+   "word": "twenty",
+   "start": 25.84,
+   "end": 26.08,
+   "frame_start": 776,
+   "frame_end": 783
+  },
+  {
+   "i": 81,
+   "word": "seventeen,",
+   "start": 26.08,
+   "end": 26.65,
+   "frame_start": 783,
+   "frame_end": 800
+  },
+  {
+   "i": 82,
+   "word": "a",
+   "start": 26.68,
+   "end": 26.79,
+   "frame_start": 801,
+   "frame_end": 804
+  },
+  {
+   "i": 83,
+   "word": "Canadian",
+   "start": 26.79,
+   "end": 27.25,
+   "frame_start": 804,
+   "frame_end": 818
+  },
+  {
+   "i": 84,
+   "word": "sniper",
+   "start": 27.25,
+   "end": 27.59,
+   "frame_start": 818,
+   "frame_end": 828
+  },
+  {
+   "i": 85,
+   "word": "hit",
+   "start": 27.59,
+   "end": 27.83,
+   "frame_start": 828,
+   "frame_end": 835
+  },
+  {
+   "i": 86,
+   "word": "from",
+   "start": 27.83,
+   "end": 28.07,
+   "frame_start": 835,
+   "frame_end": 843
+  },
+  {
+   "i": 87,
+   "word": "this",
+   "start": 28.07,
+   "end": 28.3,
+   "frame_start": 843,
+   "frame_end": 850
+  },
+  {
+   "i": 88,
+   "word": "far.",
+   "start": 28.3,
+   "end": 28.675,
+   "frame_start": 850,
+   "frame_end": 861
+  },
+  {
+   "i": 89,
+   "word": "One",
+   "start": 28.91,
+   "end": 29.17,
+   "frame_start": 868,
+   "frame_end": 876
+  },
+  {
+   "i": 90,
+   "word": "second.",
+   "start": 29.17,
+   "end": 29.625,
+   "frame_start": 876,
+   "frame_end": 889
+  },
+  {
+   "i": 91,
+   "word": "Gravity,",
+   "start": 29.815,
+   "end": 30.4,
+   "frame_start": 895,
+   "frame_end": 913
+  },
+  {
+   "i": 92,
+   "word": "wind,",
+   "start": 30.42,
+   "end": 30.82,
+   "frame_start": 913,
+   "frame_end": 925
+  },
+  {
+   "i": 93,
+   "word": "the",
+   "start": 30.89,
+   "end": 30.98,
+   "frame_start": 927,
+   "frame_end": 930
+  },
+  {
+   "i": 94,
+   "word": "whole",
+   "start": 30.98,
+   "end": 31.32,
+   "frame_start": 930,
+   "frame_end": 940
+  },
+  {
+   "i": 95,
+   "word": "planet,",
+   "start": 31.32,
+   "end": 31.715,
+   "frame_start": 940,
+   "frame_end": 952
+  },
+  {
+   "i": 96,
+   "word": "all",
+   "start": 31.885,
+   "end": 32.09,
+   "frame_start": 957,
+   "frame_end": 963
+  },
+  {
+   "i": 97,
+   "word": "solved.",
+   "start": 32.09,
+   "end": 32.565,
+   "frame_start": 963,
+   "frame_end": 977
+  },
+  {
+   "i": 98,
+   "word": "Except",
+   "start": 32.875,
+   "end": 33.22,
+   "frame_start": 987,
+   "frame_end": 997
+  },
+  {
+   "i": 99,
+   "word": "you.",
+   "start": 33.22,
+   "end": 33.71,
+   "frame_start": 997,
+   "frame_end": 1012
+  },
+  {
+   "i": 100,
+   "word": "You",
+   "start": 34.12,
+   "end": 34.24,
+   "frame_start": 1024,
+   "frame_end": 1028
+  },
+  {
+   "i": 101,
+   "word": "take",
+   "start": 34.24,
+   "end": 34.45,
+   "frame_start": 1028,
+   "frame_end": 1034
+  },
+  {
+   "i": 102,
+   "word": "one",
+   "start": 34.45,
+   "end": 34.72,
+   "frame_start": 1034,
+   "frame_end": 1042
+  },
+  {
+   "i": 103,
+   "word": "step.",
+   "start": 34.72,
+   "end": 35.18,
+   "frame_start": 1042,
+   "frame_end": 1056
+  },
+  {
+   "i": 104,
+   "word": "It",
+   "start": 35.4,
+   "end": 35.5,
+   "frame_start": 1063,
+   "frame_end": 1066
+  },
+  {
+   "i": 105,
+   "word": "misses.",
+   "start": 35.5,
+   "end": 35.97,
+   "frame_start": 1066,
+   "frame_end": 1080
+  },
+  {
+   "i": 106,
+   "word": "Then",
+   "start": 36.28,
+   "end": 36.48,
+   "frame_start": 1089,
+   "frame_end": 1095
+  },
+  {
+   "i": 107,
+   "word": "you",
+   "start": 36.48,
+   "end": 36.62,
+   "frame_start": 1095,
+   "frame_end": 1099
+  },
+  {
+   "i": 108,
+   "word": "hear",
+   "start": 36.62,
+   "end": 36.73,
+   "frame_start": 1099,
+   "frame_end": 1102
+  },
+  {
+   "i": 109,
+   "word": "the",
+   "start": 36.73,
+   "end": 36.8,
+   "frame_start": 1102,
+   "frame_end": 1105
+  },
+  {
+   "i": 110,
+   "word": "shot.",
+   "start": 36.8,
+   "end": 37.225,
+   "frame_start": 1105,
+   "frame_end": 1117
+  },
+  {
+   "i": 111,
+   "word": "And",
+   "start": 37.4,
+   "end": 37.5,
+   "frame_start": 1123,
+   "frame_end": 1126
+  },
+  {
+   "i": 112,
+   "word": "the",
+   "start": 37.5,
+   "end": 37.55,
+   "frame_start": 1126,
+   "frame_end": 1127
+  },
+  {
+   "i": 113,
+   "word": "sniper",
+   "start": 37.55,
+   "end": 37.88,
+   "frame_start": 1127,
+   "frame_end": 1137
+  },
+  {
+   "i": 114,
+   "word": "has",
+   "start": 37.88,
+   "end": 38.22,
+   "frame_start": 1137,
+   "frame_end": 1147
+  },
+  {
+   "i": 115,
+   "word": "already",
+   "start": 38.22,
+   "end": 38.54,
+   "frame_start": 1147,
+   "frame_end": 1157
+  },
+  {
+   "i": 116,
+   "word": "fired",
+   "start": 38.54,
+   "end": 38.85,
+   "frame_start": 1157,
+   "frame_end": 1166
+  },
+  {
+   "i": 117,
+   "word": "again.",
+   "start": 38.85,
+   "end": 39.26,
+   "frame_start": 1166,
+   "frame_end": 1178
+  }
+ ],
+ "beats": [
+  {
+   "id": "B01",
+   "name": "Threat: nine seconds, one tiny thing",
+   "frame_start": 1,
+   "frame_end": 129,
+   "speech_end_frame": 118,
+   "text": "This bullet hits you in nine seconds. Unless you do one tiny thing."
+  },
+  {
+   "id": "B02",
+   "name": "Two miles away, faster than sound",
+   "frame_start": 130,
+   "frame_end": 265,
+   "speech_end_frame": 256,
+   "text": "It was fired from over two miles away, faster than sound. So you hear nothing."
+  },
+  {
+   "id": "B03",
+   "name": "Aimed at empty sky / Great Pyramid",
+   "frame_start": 266,
+   "frame_end": 423,
+   "speech_end_frame": 418,
+   "text": "But the rifle was never aimed at you. It was aimed at empty sky, higher than the Great Pyramid."
+  },
+  {
+   "id": "B04",
+   "name": "Gravity drop 200+ m",
+   "frame_start": 424,
+   "frame_end": 525,
+   "speech_end_frame": 518,
+   "text": "Because gravity drags the bullet down over two hundred meters."
+  },
+  {
+   "id": "B05",
+   "name": "SIX seconds: wind 10 m",
+   "frame_start": 526,
+   "frame_end": 634,
+   "speech_end_frame": 628,
+   "text": "Six seconds. A gentle breeze shoves it ten meters sideways."
+  },
+  {
+   "id": "B06",
+   "name": "FOUR seconds: Earth turns",
+   "frame_start": 635,
+   "frame_end": 745,
+   "speech_end_frame": 739,
+   "text": "Four seconds. Even the Earth turns underneath it. Enough to miss."
+  },
+  {
+   "id": "B07",
+   "name": "Impossible? Iraq 2017",
+   "frame_start": 746,
+   "frame_end": 867,
+   "speech_end_frame": 861,
+   "text": "Impossible? In twenty seventeen, a Canadian sniper hit from this far."
+  },
+  {
+   "id": "B08",
+   "name": "ONE second: all solved",
+   "frame_start": 868,
+   "frame_end": 986,
+   "speech_end_frame": 977,
+   "text": "One second. Gravity, wind, the whole planet, all solved."
+  },
+  {
+   "id": "B09",
+   "name": "Except YOU (quiet)",
+   "frame_start": 987,
+   "frame_end": 1023,
+   "speech_end_frame": 1012,
+   "text": "Except you."
+  },
+  {
+   "id": "B10",
+   "name": "One step, it misses",
+   "frame_start": 1024,
+   "frame_end": 1088,
+   "speech_end_frame": 1080,
+   "text": "You take one step. It misses."
+  },
+  {
+   "id": "B11",
+   "name": "Hear the shot / already fired again (loop)",
+   "frame_start": 1089,
+   "frame_end": 1185,
+   "speech_end_frame": 1178,
+   "text": "Then you hear the shot. And the sniper has already fired again."
+  }
+ ],
+ "silences": [
+  {
+   "start": 3.92,
+   "end": 4.13,
+   "frame_start": 118,
+   "frame_end": 124
+  },
+  {
+   "start": 8.525,
+   "end": 8.835,
+   "frame_start": 256,
+   "frame_end": 266
+  },
+  {
+   "start": 10.71,
+   "end": 10.91,
+   "frame_start": 322,
+   "frame_end": 328
+  },
+  {
+   "start": 17.26,
+   "end": 17.515,
+   "frame_start": 518,
+   "frame_end": 526
+  },
+  {
+   "start": 18.345,
+   "end": 18.525,
+   "frame_start": 551,
+   "frame_end": 556
+  },
+  {
+   "start": 20.92,
+   "end": 21.135,
+   "frame_start": 628,
+   "frame_end": 635
+  },
+  {
+   "start": 21.9,
+   "end": 22.095,
+   "frame_start": 658,
+   "frame_end": 663
+  },
+  {
+   "start": 23.57,
+   "end": 23.725,
+   "frame_start": 708,
+   "frame_end": 712
+  },
+  {
+   "start": 24.615,
+   "end": 24.86,
+   "frame_start": 739,
+   "frame_end": 746
+  },
+  {
+   "start": 25.485,
+   "end": 25.73,
+   "frame_start": 765,
+   "frame_end": 772
+  },
+  {
+   "start": 28.675,
+   "end": 28.91,
+   "frame_start": 861,
+   "frame_end": 868
+  },
+  {
+   "start": 29.625,
+   "end": 29.815,
+   "frame_start": 889,
+   "frame_end": 895
+  },
+  {
+   "start": 31.715,
+   "end": 31.885,
+   "frame_start": 952,
+   "frame_end": 957
+  },
+  {
+   "start": 32.565,
+   "end": 32.875,
+   "frame_start": 977,
+   "frame_end": 987
+  },
+  {
+   "start": 33.71,
+   "end": 34.12,
+   "frame_start": 1012,
+   "frame_end": 1024
+  },
+  {
+   "start": 35.18,
+   "end": 35.4,
+   "frame_start": 1056,
+   "frame_end": 1063
+  },
+  {
+   "start": 35.97,
+   "end": 36.28,
+   "frame_start": 1080,
+   "frame_end": 1089
+  },
+  {
+   "start": 37.225,
+   "end": 37.355,
+   "frame_start": 1117,
+   "frame_end": 1121
+  },
+  {
+   "start": 39.275,
+   "end": 39.5,
+   "frame_start": 1179,
+   "frame_end": 1186
+  }
+ ]
+}

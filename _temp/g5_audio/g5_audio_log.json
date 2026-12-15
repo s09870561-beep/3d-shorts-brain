@@ -1,0 +1,295 @@
+{
+ "log": [
+  "events 69",
+  "ambience built",
+  "score built",
+  "VO loudness -12.5 LUFS (stereo-dup)",
+  "clarity iter 0: bed trim +0.00 dB -> median margin 12.72 dB",
+  "clarity iter 1: bed trim -6.28 dB -> median margin 19.00 dB",
+  "speech windows 467 | VO-minus-bed dB: median 19.0 p10 9.4 min -6.2 | VO-minus-music median 25.1",
+  "master iter 0: gain +0.00 dB -> -12.43 LUFS, TP -1.40 dBTP, max GR -2.53 dB",
+  "master iter 1: gain -3.07 dB -> -15.48 LUFS, TP -1.94 dBTP, max GR 0.00 dB",
+  "bed energy above 8 kHz: 0.0004 %",
+  "music stem in final mix: -38.8 LUFS integrated | B8 payoff f1505-1549 momentary max -27.5 LUFS",
+  "edges: first sample 0.00e+00, last sample 0.00e+00",
+  "final integrated -15.48 LUFS, TP -1.94 dBTP, 2496000 samples = 52.0000 s = 1560.00 frames"
+ ],
+ "events": [
+  [
+   13,
+   "boulder splash + sub-thud #1"
+  ],
+  [
+   24,
+   "boulder splash + sub-thud #2"
+  ],
+  [
+   35,
+   "boulder splash + sub-thud #3"
+  ],
+  [
+   46,
+   "boulder splash + sub-thud #4"
+  ],
+  [
+   57,
+   "boulder splash + sub-thud #5"
+  ],
+  [
+   68,
+   "boulder splash + sub-thud #6"
+  ],
+  [
+   79,
+   "boulder splash + sub-thud #7"
+  ],
+  [
+   90,
+   "boulder splash + sub-thud #8"
+  ],
+  [
+   135,
+   "first jet punch / pressurised hiss rises f135-214"
+  ],
+  [
+   236,
+   "calm deep lake swell rises"
+  ],
+  [
+   238,
+   "wet clay plug thud #1"
+  ],
+  [
+   247,
+   "wet clay plug thud #2"
+  ],
+  [
+   256,
+   "wet clay plug thud #3"
+  ],
+  [
+   265,
+   "wet clay plug thud #4"
+  ],
+  [
+   274,
+   "wet clay plug thud #5"
+  ],
+  [
+   283,
+   "wet clay plug thud #6"
+  ],
+  [
+   407,
+   "overtop rumble"
+  ],
+  [
+   444,
+   "tumbling avalanche + surging washout roar f444-513"
+  ],
+  [
+   444,
+   "washout LOW-END HIT on 'washes'"
+  ],
+  [
+   514,
+   "concrete rise grind f514-532"
+  ],
+  [
+   532,
+   "concrete lock thud"
+  ],
+  [
+   542,
+   "carved stone slide f526-549 (spillway opens)"
+  ],
+  [
+   598,
+   "channeled spillway water rush"
+  ],
+  [
+   732,
+   "concrete course thud"
+  ],
+  [
+   756,
+   "concrete course thud"
+  ],
+  [
+   782,
+   "concrete course thud"
+  ],
+  [
+   806,
+   "hydrostatic sub-hum f806-1003"
+  ],
+  [
+   848,
+   "sonar tick arrow #1"
+  ],
+  [
+   861,
+   "sonar tick arrow #2"
+  ],
+  [
+   874,
+   "sonar tick arrow #3"
+  ],
+  [
+   887,
+   "sonar tick arrow #4"
+  ],
+  [
+   900,
+   "sonar tick arrow #5"
+  ],
+  [
+   913,
+   "sonar tick arrow #6"
+  ],
+  [
+   926,
+   "sonar tick arrow #7"
+  ],
+  [
+   939,
+   "sonar tick arrow #8"
+  ],
+  [
+   985,
+   "stress creak f985-1003"
+  ],
+  [
+   1004,
+   "SHARP bone-rattling crack"
+  ],
+  [
+   1004,
+   "spray hiss bursts f1004-1086"
+  ],
+  [
+   1088,
+   "gravity dam grows f1088-1186"
+  ],
+  [
+   1186,
+   "MASSIVE concrete lock-in thud"
+  ],
+  [
+   1262,
+   "steel/iron assembly clank"
+  ],
+  [
+   1264,
+   "steel/iron assembly clank"
+  ],
+  [
+   1266,
+   "steel/iron assembly clank"
+  ],
+  [
+   1280,
+   "steel/iron assembly clank"
+  ],
+  [
+   1282,
+   "steel/iron assembly clank"
+  ],
+  [
+   1284,
+   "handwheel crank + gate lift f1284-1342"
+  ],
+  [
+   1288,
+   "steel/iron assembly clank"
+  ],
+  [
+   1350,
+   "explosive roaring jet"
+  ],
+  [
+   1356,
+   "jet slams into the buckets + tailrace splash"
+  ],
+  [
+   1410,
+   "turbine whir accelerates, warm dynamo hum f1410-1460"
+  ],
+  [
+   1468,
+   "electrical pulse zips along the cable"
+  ],
+  [
+   1471,
+   "electrical pulse zips along the cable"
+  ],
+  [
+   1474,
+   "electrical pulse zips along the cable"
+  ],
+  [
+   1477,
+   "electrical pulse zips along the cable"
+  ],
+  [
+   1480,
+   "electrical pulse zips along the cable"
+  ],
+  [
+   1483,
+   "electrical pulse zips along the cable"
+  ],
+  [
+   1505,
+   "light-switch click"
+  ],
+  [
+   1506,
+   "light-switch click"
+  ],
+  [
+   1511,
+   "light-switch click"
+  ],
+  [
+   1515,
+   "light-switch click"
+  ],
+  [
+   1516,
+   "light-switch click"
+  ],
+  [
+   1521,
+   "light-switch click"
+  ],
+  [
+   1524,
+   "light-switch click"
+  ],
+  [
+   1526,
+   "light-switch click"
+  ],
+  [
+   1532,
+   "light-switch click"
+  ],
+  [
+   1533,
+   "light-switch click"
+  ],
+  [
+   1537,
+   "light-switch click"
+  ],
+  [
+   1542,
+   "light-switch click"
+  ],
+  [
+   1542,
+   "light-switch click"
+  ]
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "duration_s": 70.43,
+ "frames_30fps": 2113,
+ "hard_cuts": [],
+ "flashes": [],
+ "whips": [],
+ "n_camera_segments": 40,
+ "n_moves": 35,
+ "pct_time_moving": 95.6,
+ "mean_move_dur_s": 1.92,
+ "median_move_dur_s": 1.27,
+ "moves_per_10s": 4.97,
+ "move_type_counts": {
+  "push IN": {
+   "n": 11,
+   "total_s": 39.8
+  },
+  "pull OUT": {
+   "n": 6,
+   "total_s": 9.8
+  },
+  "roll CCW": {
+   "n": 6,
+   "total_s": 6.0
+  },
+  "truck/pan RIGHT": {
+   "n": 5,
+   "total_s": 5.9
+  },
+  "roll CW": {
+   "n": 7,
+   "total_s": 5.9
+  }
+ },
+ "mean_abs_speed": {
+  "cam_x": 17.71,
+  "cam_y": 2.29,
+  "zoom": 17.63,
+  "roll": 5.23
+ },
+ "pct_frames_any_motion_over_threshold": 94.4,
+ "tracking_reliable_pct": 83.3,
+ "color": {
+  "luma_mean": 65.7,
+  "luma_std_mean": 41.0,
+  "luma_p05": 17.1,
+  "luma_p50": 59.3,
+  "luma_p95": 136.1,
+  "shadows_lt64_pct": 63.2,
+  "highlights_gt192_pct": 3.1,
+  "crushed_lt8_pct": 1.83,
+  "clipped_gt250_pct": 0.14,
+  "saturation_pct": 46.1,
+  "cct_K_median": 3877,
+  "mean_rgb": [
+   81.6,
+   63.0,
+   45.6
+  ],
+  "R_minus_B": 36.0,
+  "center_minus_edge_luma": 26.8,
+  "luma_range_over_time": [
+   23.8,
+   135.8
+  ]
+ }
+}

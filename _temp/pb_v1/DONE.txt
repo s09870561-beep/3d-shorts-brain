@@ -1,0 +1,1 @@
+stopped=False left=0 err=0

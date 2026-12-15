@@ -1,0 +1,1 @@
+ffmpeg -hide_banner -i "$1" -af ebur128 -f null - 2>&1 | grep -E "t: *[0-9]" | awk '{for(i=1;i<=NF;i++){if($i=="t:")t=$(i+1);if($i=="S:")s=$(i+1)}; if (int(t*10)%10==0 && t<12) printf "%d:%s ",t,s}'; echo

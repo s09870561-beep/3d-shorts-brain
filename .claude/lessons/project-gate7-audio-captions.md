@@ -1,0 +1,49 @@
+---
+name: project-gate7-audio-captions
+description: "Finishing pipeline lessons: real-recording SFX only, VO ducking, own LUFS/TP master, libass captions with overlap check, encode settings"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: f58ae697-6518-4d4b-9f6d-dcd8746609fd
+  modified: 2026-12-09T09:32:33.742Z
+---
+
+**Sound source rule:** the user rejected all synthesized audio on the dam reel (2026-12-03): use real recordings only (CC0 Freesound, Mixkit, ElevenLabs SFX where needed). The old synth engine (`_temp/g7_audio.py`, `g7c_engine.py`) is retired as a sound source; Basement/Cave used it.
+Never use freesound 399548, 409824, 96176 (not cleared for monetised video).
+
+**Mix (still valid):**
+- Split-band sidechain ducking: bed >600 Hz dips ~10–13 dB under VO, low end only ~3–6 dB. Judge intelligibility on the 600 Hz–5 kHz band, and test with a phone filter (220 Hz–8 kHz, mono) A/B.
+- Retention moves the user liked (cave v2, "perfect"): phone-speaker harmonic layer (110–480 Hz) on big hits, cold-open hit in the first frames, 0.25 s suck-outs before big hits, "fix complete" chime in the gap AFTER the noun, 0.5 s risers into payoffs.
+- Own BS.1770 meter + 4x-oversampled lookahead limiter, cross-check with `ffmpeg ebur128=peak=true`. Mono VO counts +3 dB when duplicated to stereo. AAC can add ~1.3 dB to transients: leave headroom.
+
+**Captions:** ASS + libass (`subtitles=...:fontsdir=<fonts>`, fonts copied locally). Check caption vs 3D overlay overlap at stroke level, not bbox; use a per-caption placement solver (`g7c_place.py`, `g7c_overlap.py` as templates).
+
+**Encode:** CRF16 slow High@4.2, `scale=out_color_matrix=bt709` + bt709 tags.
+
+Related: [[feedback-vo-pick-by-ear]], [[project-blender52-gotchas]]
+- Camera whooshes (user flagged 2026-12-10 "no whoosh on camera movement"): on veins v3 they were placed at -27..-13 dB and then went through the speech ducks too, so they sat 15-30 dB under the mix and couldn't be heard. Fix: give them their own bus with only a -4 dB 1.2-4 kHz carve under the voice, place them at -13..-6 dB by camera speed (-2 under voice), add a slowed whoosh_deep layer below 450 Hz for moves of 0.4 s or more, and give step-pushes explicit whooshes. Check each whoosh's window RMS against the mix (aim for -7..-1 dB), then confirm phone WER is unchanged (it was, 0.9%).
+- Hook sound design (user flagged 2026-12-10 "hook sound is very weak"): on veins v3 the hook SFX and music sat 20-28 dB under the voice in the phone band (300-7000 Hz). The opening "hit" was sub-only, so phones couldn't play it, yet it still filled the LUFS meter. The fix that worked:
+  - a separate hook bus with only a light speech-band carve;
+  - phone-audible impact and heartbeat layers made by saturating the sub into a 150-1400 Hz body;
+  - a reversed slowed-whoosh riser plus a speeding heartbeat into the puncture, with the music cut 0.4 s before it;
+  - no music low-pass during the hook.
+  Targets: hook SFX at about the voice's integrated level, hook 3 s short-term about 3 dB hotter than the body, key hits within about 2 dB of the voice's phone-band peak.
+- ElevenLabs SFX often put the real transient late (the latex_snap and wet_tear peaks are at about 0.65 s). Check the envelope and use t0 plus align="peak", or the cue lands soft and late.
+- **Mono/phone audit (veins v3, 2026-12-10):** the reused sub-hit `fs856174` has uncorrelated lows (corr +0.13 under 140 Hz) and its saturated 150-1400 Hz body comes out anti-phase (corr -0.21). Every hit()/impact() therefore cancels on mono phone speakers, and the seal tear lost about 16-20 dB in mono (SFX L/R corr -0.98). Before using any hit source, sum it to mono, and check the mono fold-down of the whole mix at every big hit. The same audit also found:
+  - The v3 mix had +17.5 dB at 63 Hz relative to 1 kHz (Zack: +4).
+  - The music sat 22-30 dB under the voice in the phone band.
+  - The climax was the loudest moment full-band but the quietest in the phone band.
+  - Audit scripts: `_temp/sd_audit/audit*.py`.
+- **v4 recipe that passed the audit (veins, 2026-12-10)** — `veins/audio/mix_v4.py` is the template:
+  - Every non-ambience cue goes through mono() (corr < .6 -> left channel only).
+  - `monolow` on the master: the side channel is high-passed at 150 Hz.
+  - Sub budget: below 70 Hz passes only in windows around 4 story hits.
+  - Music phone-band sits about 9 dB under the voice in gaps and about 15 dB under while speaking. The split-band duck crosses over at 280 Hz: a dark track's phone energy is at 300-500 Hz, so a 500 Hz split hardly ducks it.
+  - Key cues sit -1 to -5 dB from the voice's phone-band peak, and the climax gets the highest one.
+  - Every cue gets a 3 ms fade-in.
+  - LTAS check: compare against pink noise, which reads +12 dB at 63 Hz relative to 1 kHz on a per-Hz Welch spectrum, not against 0.
+- **Veins CC0 kit** (`assets/veins/sfx/`, `sources.json`, `kit/`): heartbeat 428874 (real field recording, 10 lub-dub slices `hb_XX`), ticks 434841/412751, hospital room tone 670070, ZAZZ impacts 754420-4 (use left channel). Avoid 213181 (anti-phase) and 249716 (looks synthetic).
+- **Meter traps (cactus v6, 2026-12-11):**
+  - A phone-band (300-5000 Hz) cue meter misses bright cues. Raising a 1 s EL ting to match pushed momentary loudness to -5 LUFS and LRA to 5.6. Always check the ebur128 momentary/short-term curve after any level move; S at time t covers t-3..t.
+  - Real impacts keep long 90-150 Hz tails: decay-envelope them (tau 0.4 s).
+  - Whisper on the full file is context-fragile: one word flipped when unrelated windows changed. Judge intelligibility with per-shot excerpt transcription (`_temp/cactus_sd6/local_wer.py`).

@@ -1,0 +1,25 @@
+- [Reel script rules](feedback-reel-script-rules.md) — concrete hook, clever low-tech fixes, famous real reveal, ~110 words under 40 s, fact table
+- [Original direction, not copies](feedback-original-direction.md) — own camera/cuts/storytelling; reference numbers are not targets
+- [Voice-over recipe](feedback-vo-natural-delivery.md) — calm Lawrence v4, one tag, stability 0.75; read VOICEOVER_RECIPE.md first
+- [Hook needs energy](feedback-hook-needs-energy.md) — calm hook rejected; separate punchy hook take (stab 0.5, energetic tag) spliced onto calm body
+- [Hook needs action](feedback-hook-needs-action.md) — static POV hook rejected; picture must act out each phrase from frame 1, change ~every second, end on an open loop
+- [Pick VO by ear](feedback-vo-pick-by-ear.md) — user's ear overrides my audio metrics; locked VO files are never overwritten
+- [Full resolution only](feedback-full-resolution-only.md) — never lower final res; per-frame Blender process + RT scale 2 on 4 GB GPU
+- [Render stability on this PC](project-render-stability.md) — 4 GB GPU, pagefile on D:, TDR 60 s; render with background blender -b
+- [Blender 5.2 gotchas](project-blender52-gotchas.md) — colour-mgmt override, PH textures, booleans, GN sockets, render-cost traps
+- [Finishing pipeline](project-gate7-audio-captions.md) — real-recording SFX only, VO ducking, whoosh bus, own LUFS/TP master, libass captions, MONO/phone-band audit (fs856174 is anti-phase)
+- [Reference studies](reference-studies.md) — where the youmadeit3d/Dr. Tie/Moodie/Zack studies and analysis scripts live
+- [Dam reel](project-dam-pipeline.md) — finished; commit-memory/GPU-timeout crash lessons, DDS textures, music editing
+- [Sniper reel](project-sniper-pipeline.md) — released 2026-12-07, BEST performer (millions of YT views) + why it worked; real SFX sources, Whisper timing, motion-blur/camera lessons
+- [Dragon reel](project-dragon-pipeline.md) — released 2026-12-08; patch single frames, AgX fire rule, banned freesound files
+- [Splinter reel](project-splinter-reel.md) — released 2026-12-09; true sub-frame blur, crowd bake, reusable hand rig
+- [Veins reel](project-veins-reel.md) — v3 director pass 2026-12-09: v3.py patch, sub-frame blur render, mix_v3 sound; v2 preview was the base
+- [Bright, oriented world](feedback-readable-bright-world.md) — anatomy reels need body part + bright sky + anchor in every frame; dark macro voids rejected
+- [Cactus reel](project-cactus-reel.md) — FINAL masters 2026-12-11; sound v6 (picture-locked, real-first, motion whooshes) awaiting ear; bg state-snapshot render + DP caption solver
+- [Stitches reel](project-stitches-reel.md) — vs Zack ttuKeS5k4Uo; SCRIPT v3 + VO LOCKED (26.0 s, N=780); user decided LEG/FOOT, not arm (2026-12-11); leg animation built, half-res preview in stitches/previews; sound v3 matched to sniper 2026-12-13 (mix_st3.py)
+- [Zack channel sample](reference-zack-channel-sample.md) — views vs hook/topic/length for 158 Shorts; consult when picking topics and hooks
+- [Free-fall reel](project-freefall-reel.md) — FINAL rendered 2026-12-14: Alan Magee, FREEFALL_FINAL_1080x1920.mp4 (+ no-captions), N=1097; awaiting user verdict on sound mix v1 and caption height (69 %); charger/sleep + motion-blur lessons
+- [Meteor reel](project-meteor-reel.md) — PAUSED by user 2026-12-14; Chelyabinsk follow-up to sniper; VO = meteor_vo_v3_LOCKED.wav (N=1143); SHOT_TABLE_v1.md APPROVED 2026-12-13; blocking preview METEOR_preview_v1.mp4 awaits Gate 2 verdict (2026-12-14); hero f520/f685/f056 need redo
+- [VO speed limit](feedback-vo-speed-limit.md) — >~1.10x tempo sounds unnatural; cut pauses/words instead; user hears final file before lock
+- [Library assets first](feedback-library-assets-first.md) — stopped me building the world by hand; search Sketchfab/BlenderKit/Poly Haven/HumGen first
+- [Rip current reel](project-ripcurrent-reel.md) — fixes done + FULL-RES render started 2026-12-15 09:15 (render_full, GUI timer, ~8 h); code-driven motion blur via frame handler; VO locked (N=1117)

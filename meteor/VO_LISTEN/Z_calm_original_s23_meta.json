@@ -1,0 +1,121 @@
+{
+ "source": "natural/meteor_v1_s23.mp3",
+ "source_sha256": "ac3d6ba1455d9470f017f462f7174204af3e7d03ab8f4b94a7a8399c8b647d83",
+ "N": 1297,
+ "duration_s": 43.233333333333334,
+ "speech_end_s": 42.968,
+ "lead_trim_s": 0,
+ "removed_silence_s": 2.554,
+ "pauses": [
+  [
+   "hurt you.",
+   0.37,
+   "kept"
+  ],
+  [
+   "window will.",
+   0.41,
+   0.26
+  ],
+  [
+   "three minutes.",
+   0.44,
+   0.32
+  ],
+  [
+   "sniper bullet.",
+   0.44,
+   0.3
+  ],
+  [
+   "than the sun.",
+   0.47,
+   0.3
+  ],
+  [
+   "nothing.",
+   0.45,
+   0.36
+  ],
+  [
+   "instantly.",
+   0.37,
+   0.22
+  ],
+  [
+   "still coming.",
+   0.4,
+   0.32
+  ],
+  [
+   "Two minutes.",
+   0.4,
+   0.2
+  ],
+  [
+   "to look.",
+   0.4,
+   0.3
+  ],
+  [
+   "One minute.",
+   0.41,
+   0.22
+  ],
+  [
+   "one order.",
+   0.29,
+   0.26
+  ],
+  [
+   "your desks.",
+   0.41,
+   0.34
+  ],
+  [
+   "blast hits.",
+   0.36,
+   0.22
+  ],
+  [
+   "the city.",
+   0.37,
+   0.3
+  ],
+  [
+   "people hurt.",
+   0.36,
+   0.21
+  ],
+  [
+   "children.",
+   0.28,
+   0.23
+  ],
+  [
+   "by glass.",
+   0.47,
+   0.32
+  ],
+  [
+   "badly cut.",
+   0.4,
+   0.24
+  ],
+  [
+   "a scratch.",
+   0.49,
+   0.31
+  ],
+  [
+   "twenty thirteen.",
+   0.48,
+   0.3
+  ]
+ ],
+ "worst_join_db": -95.6,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.5,
+ "limiter_max_db": -7.25
+}

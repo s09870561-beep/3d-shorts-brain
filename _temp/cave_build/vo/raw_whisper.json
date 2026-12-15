@@ -1,0 +1,1904 @@
+{
+"text": " If you duck into a cave to survive a blizzard, freezing air cracks the ceiling, dropping jagged rocks straight onto your head. So you pry away every loose slab and lock in a stone arch. That stops the collapse, but groundwater still bleeds through the limestone and pools across the floor. So you chisel a sloped drain trench along the wall to channel every drop outside. Now it stays dry, until freezing wind screams through the open mouth. So, you mortar a thick stone wall across the front with an oak door and recessed glass. The wind dies, so you light a fire to beat the chill. Big mistake. With the mouth sealed tight, invisible carbon monoxide traps inside, enough to kill you in your sleep. So, you bore a vertical chimney flue straight through the cliff and tuck a low intake vent under the hearth to feed it fresh air. Now 10 feet of bedrock turns into a giant thermal battery, holding your fire's warmth for days. Lay gravel and dry timber floorboards, coat the dark stone in bright lime plaster to double the firelight, and roll out a wool rug. Outside, the blizzard buries the cliff. Inside, a kettle steams over the hearth beside stacked firewood and glowing shelves. That's how a cave becomes a home.",
+"segments": [
+{
+"id": 0,
+"seek": 0,
+"start": 0.0,
+"end": 4.52,
+"text": " If you duck into a cave to survive a blizzard, freezing air cracks the ceiling, dropping",
+"tokens": [
+50364,
+759,
+291,
+12482,
+666,
+257,
+11730,
+281,
+7867,
+257,
+888,
+31062,
+11,
+20200,
+1988,
+21770,
+264,
+13655,
+11,
+13601,
+50585
+],
+"temperature": 0,
+"avg_logprob": -0.06805785642851384,
+"compression_ratio": 1.6455223880597014,
+"no_speech_prob": 0.0017721186159178615,
+"words": [
+{
+"word": " If",
+"start": 0.0,
+"end": 0.26,
+"probability": 0.8674750924110413
+},
+{
+"word": " you",
+"start": 0.26,
+"end": 0.42,
+"probability": 0.9988478422164917
+},
+{
+"word": " duck",
+"start": 0.42,
+"end": 0.56,
+"probability": 0.9785355925559998
+},
+{
+"word": " into",
+"start": 0.56,
+"end": 0.82,
+"probability": 0.9931602478027344
+},
+{
+"word": " a",
+"start": 0.82,
+"end": 1.02,
+"probability": 0.9963951706886292
+},
+{
+"word": " cave",
+"start": 1.02,
+"end": 1.14,
+"probability": 0.9981337189674377
+},
+{
+"word": " to",
+"start": 1.14,
+"end": 1.34,
+"probability": 0.9968557357788086
+},
+{
+"word": " survive",
+"start": 1.34,
+"end": 1.64,
+"probability": 0.9968672394752502
+},
+{
+"word": " a",
+"start": 1.64,
+"end": 1.88,
+"probability": 0.9985073208808899
+},
+{
+"word": " blizzard,",
+"start": 1.88,
+"end": 2.18,
+"probability": 0.9976501166820526
+},
+{
+"word": " freezing",
+"start": 2.72,
+"end": 2.88,
+"probability": 0.9902912974357605
+},
+{
+"word": " air",
+"start": 2.88,
+"end": 3.12,
+"probability": 0.9970734119415283
+},
+{
+"word": " cracks",
+"start": 3.12,
+"end": 3.44,
+"probability": 0.9908512234687805
+},
+{
+"word": " the",
+"start": 3.44,
+"end": 3.68,
+"probability": 0.9989697933197021
+},
+{
+"word": " ceiling,",
+"start": 3.68,
+"end": 3.96,
+"probability": 0.9985262155532837
+},
+{
+"word": " dropping",
+"start": 4.26,
+"end": 4.52,
+"probability": 0.9973698854446411
+}
+]
+},
+{
+"id": 1,
+"seek": 0,
+"start": 4.52,
+"end": 6.24,
+"text": " jagged rocks straight onto your head.",
+"tokens": [
+50585,
+6368,
+3004,
+10989,
+2997,
+3911,
+428,
+1378,
+13,
+50720
+],
+"temperature": 0,
+"avg_logprob": -0.06805785642851384,
+"compression_ratio": 1.6455223880597014,
+"no_speech_prob": 0.0017721186159178615,
+"words": [
+{
+"word": " jagged",
+"start": 4.52,
+"end": 4.94,
+"probability": 0.9982025325298309
+},
+{
+"word": " rocks",
+"start": 4.94,
+"end": 5.2,
+"probability": 0.4616795480251312
+},
+{
+"word": " straight",
+"start": 5.2,
+"end": 5.52,
+"probability": 0.994905948638916
+},
+{
+"word": " onto",
+"start": 5.52,
+"end": 5.78,
+"probability": 0.9428800940513611
+},
+{
+"word": " your",
+"start": 5.78,
+"end": 6.0,
+"probability": 0.9986273050308228
+},
+{
+"word": " head.",
+"start": 6.0,
+"end": 6.24,
+"probability": 0.9996670484542847
+}
+]
+},
+{
+"id": 2,
+"seek": 0,
+"start": 7.02,
+"end": 10.02,
+"text": " So you pry away every loose slab and lock in a stone arch.",
+"tokens": [
+50720,
+407,
+291,
+41902,
+1314,
+633,
+9612,
+38616,
+293,
+4017,
+294,
+257,
+7581,
+3912,
+13,
+50904
+],
+"temperature": 0,
+"avg_logprob": -0.06805785642851384,
+"compression_ratio": 1.6455223880597014,
+"no_speech_prob": 0.0017721186159178615,
+"words": [
+{
+"word": " So",
+"start": 7.02,
+"end": 7.22,
+"probability": 0.9919829964637756
+},
+{
+"word": " you",
+"start": 7.22,
+"end": 7.46,
+"probability": 0.8970018625259399
+},
+{
+"word": " pry",
+"start": 7.46,
+"end": 7.62,
+"probability": 0.9979397654533386
+},
+{
+"word": " away",
+"start": 7.62,
+"end": 7.9,
+"probability": 0.9963732361793518
+},
+{
+"word": " every",
+"start": 7.9,
+"end": 8.24,
+"probability": 0.9982185959815979
+},
+{
+"word": " loose",
+"start": 8.24,
+"end": 8.54,
+"probability": 0.9948294758796692
+},
+{
+"word": " slab",
+"start": 8.54,
+"end": 8.78,
+"probability": 0.9980225563049316
+},
+{
+"word": " and",
+"start": 8.78,
+"end": 9.0,
+"probability": 0.9826343655586243
+},
+{
+"word": " lock",
+"start": 9.0,
+"end": 9.18,
+"probability": 0.9964667558670044
+},
+{
+"word": " in",
+"start": 9.18,
+"end": 9.36,
+"probability": 0.9931136965751648
+},
+{
+"word": " a",
+"start": 9.36,
+"end": 9.5,
+"probability": 0.9992735981941223
+},
+{
+"word": " stone",
+"start": 9.5,
+"end": 9.7,
+"probability": 0.9963250756263733
+},
+{
+"word": " arch.",
+"start": 9.7,
+"end": 10.02,
+"probability": 0.9984639883041382
+}
+]
+},
+{
+"id": 3,
+"seek": 0,
+"start": 10.6,
+"end": 14.86,
+"text": " That stops the collapse, but groundwater still bleeds through the limestone and pools across",
+"tokens": [
+50904,
+663,
+10094,
+264,
+15584,
+11,
+457,
+40511,
+920,
+5408,
+5147,
+807,
+264,
+2364,
+19098,
+293,
+28688,
+2108,
+51102
+],
+"temperature": 0,
+"avg_logprob": -0.06805785642851384,
+"compression_ratio": 1.6455223880597014,
+"no_speech_prob": 0.0017721186159178615,
+"words": [
+{
+"word": " That",
+"start": 10.6,
+"end": 10.92,
+"probability": 0.9969306588172913
+},
+{
+"word": " stops",
+"start": 10.92,
+"end": 11.2,
+"probability": 0.9981564879417419
+},
+{
+"word": " the",
+"start": 11.2,
+"end": 11.5,
+"probability": 0.9994741082191467
+},
+{
+"word": " collapse,",
+"start": 11.5,
+"end": 11.74,
+"probability": 0.9994669556617737
+},
+{
+"word": " but",
+"start": 11.82,
+"end": 12.06,
+"probability": 0.9989132881164551
+},
+{
+"word": " groundwater",
+"start": 12.06,
+"end": 12.52,
+"probability": 0.9186842441558838
+},
+{
+"word": " still",
+"start": 12.52,
+"end": 12.94,
+"probability": 0.9987475872039795
+},
+{
+"word": " bleeds",
+"start": 12.94,
+"end": 13.24,
+"probability": 0.9986980557441711
+},
+{
+"word": " through",
+"start": 13.24,
+"end": 13.46,
+"probability": 0.9963659048080444
+},
+{
+"word": " the",
+"start": 13.46,
+"end": 13.66,
+"probability": 0.9984773993492126
+},
+{
+"word": " limestone",
+"start": 13.66,
+"end": 14.02,
+"probability": 0.9977408051490784
+},
+{
+"word": " and",
+"start": 14.02,
+"end": 14.28,
+"probability": 0.9925087094306946
+},
+{
+"word": " pools",
+"start": 14.28,
+"end": 14.48,
+"probability": 0.9835216999053955
+},
+{
+"word": " across",
+"start": 14.48,
+"end": 14.86,
+"probability": 0.9992446899414062
+}
+]
+},
+{
+"id": 4,
+"seek": 0,
+"start": 14.86,
+"end": 15.34,
+"text": " the floor.",
+"tokens": [
+51102,
+264,
+4123,
+13,
+51167
+],
+"temperature": 0,
+"avg_logprob": -0.06805785642851384,
+"compression_ratio": 1.6455223880597014,
+"no_speech_prob": 0.0017721186159178615,
+"words": [
+{
+"word": " the",
+"start": 14.86,
+"end": 15.12,
+"probability": 0.9996547698974609
+},
+{
+"word": " floor.",
+"start": 15.12,
+"end": 15.34,
+"probability": 0.9989655017852783
+}
+]
+},
+{
+"id": 5,
+"seek": 0,
+"start": 15.98,
+"end": 20.5,
+"text": " So you chisel a sloped drain trench along the wall to channel every drop outside.",
+"tokens": [
+51167,
+407,
+291,
+417,
+39711,
+257,
+21254,
+292,
+12339,
+39052,
+2051,
+264,
+2929,
+281,
+2269,
+633,
+3270,
+2380,
+13,
+51428
+],
+"temperature": 0,
+"avg_logprob": -0.06805785642851384,
+"compression_ratio": 1.6455223880597014,
+"no_speech_prob": 0.0017721186159178615,
+"words": [
+{
+"word": " So",
+"start": 15.98,
+"end": 16.14,
+"probability": 0.9959728121757507
+},
+{
+"word": " you",
+"start": 16.14,
+"end": 16.4,
+"probability": 0.9812326431274414
+},
+{
+"word": " chisel",
+"start": 16.4,
+"end": 16.66,
+"probability": 0.9975026249885559
+},
+{
+"word": " a",
+"start": 16.66,
+"end": 16.98,
+"probability": 0.9985472559928894
+},
+{
+"word": " sloped",
+"start": 16.98,
+"end": 17.36,
+"probability": 0.9987113773822784
+},
+{
+"word": " drain",
+"start": 17.36,
+"end": 17.58,
+"probability": 0.9337290525436401
+},
+{
+"word": " trench",
+"start": 17.58,
+"end": 17.88,
+"probability": 0.9953674077987671
+},
+{
+"word": " along",
+"start": 17.88,
+"end": 18.2,
+"probability": 0.996501088142395
+},
+{
+"word": " the",
+"start": 18.2,
+"end": 18.42,
+"probability": 0.9994445443153381
+},
+{
+"word": " wall",
+"start": 18.42,
+"end": 18.58,
+"probability": 0.9995638728141785
+},
+{
+"word": " to",
+"start": 18.58,
+"end": 19.0,
+"probability": 0.9175498485565186
+},
+{
+"word": " channel",
+"start": 19.0,
+"end": 19.28,
+"probability": 0.9976141452789307
+},
+{
+"word": " every",
+"start": 19.28,
+"end": 19.76,
+"probability": 0.999042809009552
+},
+{
+"word": " drop",
+"start": 19.76,
+"end": 20.0,
+"probability": 0.9993569254875183
+},
+{
+"word": " outside.",
+"start": 20.0,
+"end": 20.5,
+"probability": 0.9981786012649536
+}
+]
+},
+{
+"id": 6,
+"seek": 0,
+"start": 21.18,
+"end": 25.06,
+"text": " Now it stays dry, until freezing wind screams through the open mouth.",
+"tokens": [
+51428,
+823,
+309,
+10834,
+4016,
+11,
+1826,
+20200,
+2468,
+22832,
+807,
+264,
+1269,
+4525,
+13,
+51659
+],
+"temperature": 0,
+"avg_logprob": -0.06805785642851384,
+"compression_ratio": 1.6455223880597014,
+"no_speech_prob": 0.0017721186159178615,
+"words": [
+{
+"word": " Now",
+"start": 21.18,
+"end": 21.42,
+"probability": 0.9966680407524109
+},
+{
+"word": " it",
+"start": 21.42,
+"end": 21.64,
+"probability": 0.9368881583213806
+},
+{
+"word": " stays",
+"start": 21.64,
+"end": 21.84,
+"probability": 0.9988790154457092
+},
+{
+"word": " dry,",
+"start": 21.84,
+"end": 22.3,
+"probability": 0.9997003078460693
+},
+{
+"word": " until",
+"start": 22.58,
+"end": 22.9,
+"probability": 0.9988075494766235
+},
+{
+"word": " freezing",
+"start": 22.9,
+"end": 23.32,
+"probability": 0.9964884519577026
+},
+{
+"word": " wind",
+"start": 23.32,
+"end": 23.6,
+"probability": 0.9857257604598999
+},
+{
+"word": " screams",
+"start": 23.6,
+"end": 24.02,
+"probability": 0.9966340661048889
+},
+{
+"word": " through",
+"start": 24.02,
+"end": 24.3,
+"probability": 0.9981423616409302
+},
+{
+"word": " the",
+"start": 24.3,
+"end": 24.48,
+"probability": 0.9993615746498108
+},
+{
+"word": " open",
+"start": 24.48,
+"end": 24.72,
+"probability": 0.9985144734382629
+},
+{
+"word": " mouth.",
+"start": 24.72,
+"end": 25.06,
+"probability": 0.9991894364356995
+}
+]
+},
+{
+"id": 7,
+"seek": 2506,
+"start": 25.06,
+"end": 30.18,
+"text": " So, you mortar a thick stone wall across the front with an oak door and recessed glass.",
+"tokens": [
+50364,
+407,
+11,
+291,
+33956,
+257,
+5060,
+7581,
+2929,
+2108,
+264,
+1868,
+365,
+364,
+31322,
+2853,
+293,
+16417,
+292,
+4276,
+13,
+50654
+],
+"temperature": 0,
+"avg_logprob": -0.11426772916220068,
+"compression_ratio": 1.587248322147651,
+"no_speech_prob": 0.014674855396151543,
+"words": [
+{
+"word": " So,",
+"start": 25.06,
+"end": 25.94,
+"probability": 0.5490554571151733
+},
+{
+"word": " you",
+"start": 25.96,
+"end": 26.26,
+"probability": 0.9967963099479675
+},
+{
+"word": " mortar",
+"start": 26.26,
+"end": 26.44,
+"probability": 0.9819512367248535
+},
+{
+"word": " a",
+"start": 26.44,
+"end": 26.76,
+"probability": 0.9982806444168091
+},
+{
+"word": " thick",
+"start": 26.76,
+"end": 26.96,
+"probability": 0.9977523684501648
+},
+{
+"word": " stone",
+"start": 26.96,
+"end": 27.28,
+"probability": 0.9769350290298462
+},
+{
+"word": " wall",
+"start": 27.28,
+"end": 27.48,
+"probability": 0.9864870309829712
+},
+{
+"word": " across",
+"start": 27.48,
+"end": 27.82,
+"probability": 0.997634768486023
+},
+{
+"word": " the",
+"start": 27.82,
+"end": 28.1,
+"probability": 0.9975778460502625
+},
+{
+"word": " front",
+"start": 28.1,
+"end": 28.22,
+"probability": 0.9990046620368958
+},
+{
+"word": " with",
+"start": 28.22,
+"end": 28.4,
+"probability": 0.9886645078659058
+},
+{
+"word": " an",
+"start": 28.4,
+"end": 28.64,
+"probability": 0.9967612624168396
+},
+{
+"word": " oak",
+"start": 28.64,
+"end": 28.84,
+"probability": 0.992672324180603
+},
+{
+"word": " door",
+"start": 28.84,
+"end": 29.1,
+"probability": 0.9972589015960693
+},
+{
+"word": " and",
+"start": 29.1,
+"end": 29.36,
+"probability": 0.9963080883026123
+},
+{
+"word": " recessed",
+"start": 29.36,
+"end": 29.82,
+"probability": 0.9979557991027832
+},
+{
+"word": " glass.",
+"start": 29.82,
+"end": 30.18,
+"probability": 0.9993532299995422
+}
+]
+},
+{
+"id": 8,
+"seek": 2506,
+"start": 30.82,
+"end": 33.3,
+"text": " The wind dies, so you light a fire to beat the chill.",
+"tokens": [
+50654,
+440,
+2468,
+2714,
+11,
+370,
+291,
+1442,
+257,
+2610,
+281,
+4224,
+264,
+11355,
+13,
+50820
+],
+"temperature": 0,
+"avg_logprob": -0.11426772916220068,
+"compression_ratio": 1.587248322147651,
+"no_speech_prob": 0.014674855396151543,
+"words": [
+{
+"word": " The",
+"start": 30.82,
+"end": 31.0,
+"probability": 0.9958741068840027
+},
+{
+"word": " wind",
+"start": 31.0,
+"end": 31.16,
+"probability": 0.9983807802200317
+},
+{
+"word": " dies,",
+"start": 31.16,
+"end": 31.54,
+"probability": 0.9821822047233582
+},
+{
+"word": " so",
+"start": 31.62,
+"end": 31.82,
+"probability": 0.9978715181350708
+},
+{
+"word": " you",
+"start": 31.82,
+"end": 32.0,
+"probability": 0.9785181283950806
+},
+{
+"word": " light",
+"start": 32.0,
+"end": 32.08,
+"probability": 0.9989104270935059
+},
+{
+"word": " a",
+"start": 32.08,
+"end": 32.3,
+"probability": 0.9975764155387878
+},
+{
+"word": " fire",
+"start": 32.3,
+"end": 32.5,
+"probability": 0.9991098046302795
+},
+{
+"word": " to",
+"start": 32.5,
+"end": 32.68,
+"probability": 0.996329128742218
+},
+{
+"word": " beat",
+"start": 32.68,
+"end": 32.82,
+"probability": 0.9962653517723083
+},
+{
+"word": " the",
+"start": 32.82,
+"end": 33.06,
+"probability": 0.9987757802009583
+},
+{
+"word": " chill.",
+"start": 33.06,
+"end": 33.3,
+"probability": 0.9979017972946167
+}
+]
+},
+{
+"id": 9,
+"seek": 2506,
+"start": 34.1,
+"end": 34.76,
+"text": " Big mistake.",
+"tokens": [
+50820,
+5429,
+6146,
+13,
+50892
+],
+"temperature": 0,
+"avg_logprob": -0.11426772916220068,
+"compression_ratio": 1.587248322147651,
+"no_speech_prob": 0.014674855396151543,
+"words": [
+{
+"word": " Big",
+"start": 34.1,
+"end": 34.3,
+"probability": 0.9829581379890442
+},
+{
+"word": " mistake.",
+"start": 34.3,
+"end": 34.76,
+"probability": 0.988549530506134
+}
+]
+},
+{
+"id": 10,
+"seek": 2506,
+"start": 35.42,
+"end": 40.4,
+"text": " With the mouth sealed tight, invisible carbon monoxide traps inside, enough to kill you",
+"tokens": [
+50892,
+2022,
+264,
+4525,
+21514,
+4524,
+11,
+14603,
+5954,
+1108,
+46053,
+24173,
+1854,
+11,
+1547,
+281,
+1961,
+291,
+51126
+],
+"temperature": 0,
+"avg_logprob": -0.11426772916220068,
+"compression_ratio": 1.587248322147651,
+"no_speech_prob": 0.014674855396151543,
+"words": [
+{
+"word": " With",
+"start": 35.42,
+"end": 35.68,
+"probability": 0.9917016625404358
+},
+{
+"word": " the",
+"start": 35.68,
+"end": 35.86,
+"probability": 0.9906489253044128
+},
+{
+"word": " mouth",
+"start": 35.86,
+"end": 36.08,
+"probability": 0.9963527917861938
+},
+{
+"word": " sealed",
+"start": 36.08,
+"end": 36.38,
+"probability": 0.9776655435562134
+},
+{
+"word": " tight,",
+"start": 36.38,
+"end": 36.68,
+"probability": 0.9892336130142212
+},
+{
+"word": " invisible",
+"start": 37.14,
+"end": 37.46,
+"probability": 0.9888592958450317
+},
+{
+"word": " carbon",
+"start": 37.46,
+"end": 37.88,
+"probability": 0.9941750168800354
+},
+{
+"word": " monoxide",
+"start": 37.88,
+"end": 38.42,
+"probability": 0.9721905887126923
+},
+{
+"word": " traps",
+"start": 38.42,
+"end": 38.7,
+"probability": 0.9954451322555542
+},
+{
+"word": " inside,",
+"start": 38.7,
+"end": 39.28,
+"probability": 0.9956457018852234
+},
+{
+"word": " enough",
+"start": 39.68,
+"end": 39.86,
+"probability": 0.9968459010124207
+},
+{
+"word": " to",
+"start": 39.86,
+"end": 40.04,
+"probability": 0.9995930790901184
+},
+{
+"word": " kill",
+"start": 40.04,
+"end": 40.22,
+"probability": 0.997424840927124
+},
+{
+"word": " you",
+"start": 40.22,
+"end": 40.4,
+"probability": 0.9991938471794128
+}
+]
+},
+{
+"id": 11,
+"seek": 2506,
+"start": 40.4,
+"end": 40.94,
+"text": " in your sleep.",
+"tokens": [
+51126,
+294,
+428,
+2817,
+13,
+51176
+],
+"temperature": 0,
+"avg_logprob": -0.11426772916220068,
+"compression_ratio": 1.587248322147651,
+"no_speech_prob": 0.014674855396151543,
+"words": [
+{
+"word": " in",
+"start": 40.4,
+"end": 40.48,
+"probability": 0.98945552110672
+},
+{
+"word": " your",
+"start": 40.48,
+"end": 40.72,
+"probability": 0.9988546371459961
+},
+{
+"word": " sleep.",
+"start": 40.72,
+"end": 40.94,
+"probability": 0.9994799494743347
+}
+]
+},
+{
+"id": 12,
+"seek": 2506,
+"start": 41.66,
+"end": 46.3,
+"text": " So, you bore a vertical chimney flue straight through the cliff and tuck a low intake vent",
+"tokens": [
+51176,
+407,
+11,
+291,
+26002,
+257,
+9429,
+45920,
+932,
+622,
+2997,
+807,
+264,
+22316,
+293,
+18457,
+257,
+2295,
+18060,
+6931,
+51426
+],
+"temperature": 0,
+"avg_logprob": -0.11426772916220068,
+"compression_ratio": 1.587248322147651,
+"no_speech_prob": 0.014674855396151543,
+"words": [
+{
+"word": " So,",
+"start": 41.66,
+"end": 41.86,
+"probability": 0.9950586557388306
+},
+{
+"word": " you",
+"start": 41.92,
+"end": 42.08,
+"probability": 0.9989548921585083
+},
+{
+"word": " bore",
+"start": 42.08,
+"end": 42.24,
+"probability": 0.9963899254798889
+},
+{
+"word": " a",
+"start": 42.24,
+"end": 42.5,
+"probability": 0.9981826543807983
+},
+{
+"word": " vertical",
+"start": 42.5,
+"end": 42.88,
+"probability": 0.9986007809638977
+},
+{
+"word": " chimney",
+"start": 42.88,
+"end": 43.3,
+"probability": 0.9952314496040344
+},
+{
+"word": " flue",
+"start": 43.3,
+"end": 43.54,
+"probability": 0.935206800699234
+},
+{
+"word": " straight",
+"start": 43.54,
+"end": 43.9,
+"probability": 0.9929922819137573
+},
+{
+"word": " through",
+"start": 43.9,
+"end": 44.1,
+"probability": 0.9955471754074097
+},
+{
+"word": " the",
+"start": 44.1,
+"end": 44.32,
+"probability": 0.9987962245941162
+},
+{
+"word": " cliff",
+"start": 44.32,
+"end": 44.52,
+"probability": 0.9980547428131104
+},
+{
+"word": " and",
+"start": 44.52,
+"end": 45.08,
+"probability": 0.6243495941162109
+},
+{
+"word": " tuck",
+"start": 45.08,
+"end": 45.26,
+"probability": 0.9955074787139893
+},
+{
+"word": " a",
+"start": 45.26,
+"end": 45.46,
+"probability": 0.9987131357192993
+},
+{
+"word": " low",
+"start": 45.46,
+"end": 45.72,
+"probability": 0.9973750114440918
+},
+{
+"word": " intake",
+"start": 45.72,
+"end": 46.06,
+"probability": 0.5813620686531067
+},
+{
+"word": " vent",
+"start": 46.06,
+"end": 46.3,
+"probability": 0.9993464350700378
+}
+]
+},
+{
+"id": 13,
+"seek": 2506,
+"start": 46.3,
+"end": 48.2,
+"text": " under the hearth to feed it fresh air.",
+"tokens": [
+51426,
+833,
+264,
+1568,
+392,
+281,
+3154,
+309,
+4451,
+1988,
+13,
+51572
+],
+"temperature": 0,
+"avg_logprob": -0.11426772916220068,
+"compression_ratio": 1.587248322147651,
+"no_speech_prob": 0.014674855396151543,
+"words": [
+{
+"word": " under",
+"start": 46.3,
+"end": 46.56,
+"probability": 0.996376097202301
+},
+{
+"word": " the",
+"start": 46.56,
+"end": 46.8,
+"probability": 0.9979283809661865
+},
+{
+"word": " hearth",
+"start": 46.8,
+"end": 47.0,
+"probability": 0.9963879287242889
+},
+{
+"word": " to",
+"start": 47.0,
+"end": 47.24,
+"probability": 0.9956105351448059
+},
+{
+"word": " feed",
+"start": 47.24,
+"end": 47.36,
+"probability": 0.9990779161453247
+},
+{
+"word": " it",
+"start": 47.36,
+"end": 47.66,
+"probability": 0.9965437054634094
+},
+{
+"word": " fresh",
+"start": 47.66,
+"end": 47.86,
+"probability": 0.9956822395324707
+},
+{
+"word": " air.",
+"start": 47.86,
+"end": 48.2,
+"probability": 0.9996262788772583
+}
+]
+},
+{
+"id": 14,
+"seek": 2506,
+"start": 49.16,
+"end": 54.08,
+"text": " Now 10 feet of bedrock turns into a giant thermal battery, holding your fire's warmth",
+"tokens": [
+51572,
+823,
+1266,
+3521,
+295,
+2901,
+17799,
+4523,
+666,
+257,
+7410,
+15070,
+5809,
+11,
+5061,
+428,
+2610,
+311,
+24737,
+51818
+],
+"temperature": 0,
+"avg_logprob": -0.11426772916220068,
+"compression_ratio": 1.587248322147651,
+"no_speech_prob": 0.014674855396151543,
+"words": [
+{
+"word": " Now",
+"start": 49.16,
+"end": 49.44,
+"probability": 0.9951553344726562
+},
+{
+"word": " 10",
+"start": 49.44,
+"end": 49.68,
+"probability": 0.324802428483963
+},
+{
+"word": " feet",
+"start": 49.68,
+"end": 49.9,
+"probability": 0.893601655960083
+},
+{
+"word": " of",
+"start": 49.9,
+"end": 50.12,
+"probability": 0.9984757304191589
+},
+{
+"word": " bedrock",
+"start": 50.12,
+"end": 50.48,
+"probability": 0.9953185617923737
+},
+{
+"word": " turns",
+"start": 50.48,
+"end": 50.78,
+"probability": 0.9967241883277893
+},
+{
+"word": " into",
+"start": 50.78,
+"end": 51.04,
+"probability": 0.997867226600647
+},
+{
+"word": " a",
+"start": 51.04,
+"end": 51.26,
+"probability": 0.9958351850509644
+},
+{
+"word": " giant",
+"start": 51.26,
+"end": 51.58,
+"probability": 0.9971553087234497
+},
+{
+"word": " thermal",
+"start": 51.58,
+"end": 51.96,
+"probability": 0.9891101121902466
+},
+{
+"word": " battery,",
+"start": 51.96,
+"end": 52.4,
+"probability": 0.9986509680747986
+},
+{
+"word": " holding",
+"start": 52.86,
+"end": 53.14,
+"probability": 0.9977343082427979
+},
+{
+"word": " your",
+"start": 53.14,
+"end": 53.42,
+"probability": 0.9977340698242188
+},
+{
+"word": " fire's",
+"start": 53.42,
+"end": 53.9,
+"probability": 0.9782189726829529
+},
+{
+"word": " warmth",
+"start": 53.9,
+"end": 54.08,
+"probability": 0.9954591989517212
+}
+]
+},
+{
+"id": 15,
+"seek": 5408,
+"start": 54.08,
+"end": 60.3,
+"text": " for days. Lay gravel and dry timber floorboards, coat the dark stone in bright lime plaster",
+"tokens": [
+50364,
+337,
+1708,
+13,
+20084,
+30001,
+293,
+4016,
+34671,
+4123,
+17228,
+11,
+10690,
+264,
+2877,
+7581,
+294,
+4730,
+22035,
+34467,
+50674
+],
+"temperature": 0,
+"avg_logprob": -0.13821203280717897,
+"compression_ratio": 1.477832512315271,
+"no_speech_prob": 0.0575309693813324,
+"words": [
+{
+"word": " for",
+"start": 54.08,
+"end": 54.28,
+"probability": 0.792443037033081
+},
+{
+"word": " days.",
+"start": 54.28,
+"end": 54.92,
+"probability": 0.9975044131278992
+},
+{
+"word": " Lay",
+"start": 55.64,
+"end": 55.8,
+"probability": 0.9896464943885803
+},
+{
+"word": " gravel",
+"start": 55.8,
+"end": 56.2,
+"probability": 0.9958284497261047
+},
+{
+"word": " and",
+"start": 56.2,
+"end": 56.44,
+"probability": 0.9859041571617126
+},
+{
+"word": " dry",
+"start": 56.44,
+"end": 56.68,
+"probability": 0.9958224296569824
+},
+{
+"word": " timber",
+"start": 56.68,
+"end": 57.06,
+"probability": 0.989738404750824
+},
+{
+"word": " floorboards,",
+"start": 57.06,
+"end": 57.74,
+"probability": 0.9678905010223389
+},
+{
+"word": " coat",
+"start": 58.22,
+"end": 58.4,
+"probability": 0.9944592714309692
+},
+{
+"word": " the",
+"start": 58.4,
+"end": 58.62,
+"probability": 0.9977484345436096
+},
+{
+"word": " dark",
+"start": 58.62,
+"end": 58.86,
+"probability": 0.9977455735206604
+},
+{
+"word": " stone",
+"start": 58.86,
+"end": 59.12,
+"probability": 0.9556251764297485
+},
+{
+"word": " in",
+"start": 59.12,
+"end": 59.4,
+"probability": 0.9829853177070618
+},
+{
+"word": " bright",
+"start": 59.4,
+"end": 59.68,
+"probability": 0.9964620471000671
+},
+{
+"word": " lime",
+"start": 59.68,
+"end": 60.0,
+"probability": 0.9805322289466858
+},
+{
+"word": " plaster",
+"start": 60.0,
+"end": 60.3,
+"probability": 0.9912449717521667
+}
+]
+},
+{
+"id": 16,
+"seek": 5408,
+"start": 60.3,
+"end": 65.94,
+"text": " to double the firelight, and roll out a wool rug. Outside, the blizzard buries the cliff.",
+"tokens": [
+50674,
+281,
+3834,
+264,
+2610,
+2764,
+11,
+293,
+3373,
+484,
+257,
+24181,
+18329,
+13,
+28218,
+11,
+264,
+888,
+31062,
+2779,
+530,
+264,
+22316,
+13,
+50988
+],
+"temperature": 0,
+"avg_logprob": -0.13821203280717897,
+"compression_ratio": 1.477832512315271,
+"no_speech_prob": 0.0575309693813324,
+"words": [
+{
+"word": " to",
+"start": 60.3,
+"end": 60.58,
+"probability": 0.9972986578941345
+},
+{
+"word": " double",
+"start": 60.58,
+"end": 60.76,
+"probability": 0.9981330037117004
+},
+{
+"word": " the",
+"start": 60.76,
+"end": 61.02,
+"probability": 0.9982923865318298
+},
+{
+"word": " firelight,",
+"start": 61.02,
+"end": 61.36,
+"probability": 0.9208311140537262
+},
+{
+"word": " and",
+"start": 61.82,
+"end": 61.98,
+"probability": 0.9977275729179382
+},
+{
+"word": " roll",
+"start": 61.98,
+"end": 62.16,
+"probability": 0.9989759922027588
+},
+{
+"word": " out",
+"start": 62.16,
+"end": 62.34,
+"probability": 0.9952806830406189
+},
+{
+"word": " a",
+"start": 62.34,
+"end": 62.5,
+"probability": 0.998150110244751
+},
+{
+"word": " wool",
+"start": 62.5,
+"end": 62.66,
+"probability": 0.9975379705429077
+},
+{
+"word": " rug.",
+"start": 62.66,
+"end": 62.92,
+"probability": 0.998526930809021
+},
+{
+"word": " Outside,",
+"start": 63.84,
+"end": 64.34,
+"probability": 0.9931638836860657
+},
+{
+"word": " the",
+"start": 64.68,
+"end": 64.84,
+"probability": 0.9953298568725586
+},
+{
+"word": " blizzard",
+"start": 64.84,
+"end": 65.16,
+"probability": 0.9688119888305664
+},
+{
+"word": " buries",
+"start": 65.16,
+"end": 65.52,
+"probability": 0.9884272515773773
+},
+{
+"word": " the",
+"start": 65.52,
+"end": 65.72,
+"probability": 0.9994547963142395
+},
+{
+"word": " cliff.",
+"start": 65.72,
+"end": 65.94,
+"probability": 0.9990285634994507
+}
+]
+},
+{
+"id": 17,
+"seek": 5408,
+"start": 66.92,
+"end": 72.64,
+"text": " Inside, a kettle steams over the hearth beside stacked firewood and glowing shelves. That's",
+"tokens": [
+50988,
+15123,
+11,
+257,
+39088,
+2126,
+4070,
+670,
+264,
+1568,
+392,
+15726,
+28867,
+2610,
+6092,
+293,
+27064,
+24349,
+13,
+663,
+311,
+51289
+],
+"temperature": 0,
+"avg_logprob": -0.13821203280717897,
+"compression_ratio": 1.477832512315271,
+"no_speech_prob": 0.0575309693813324,
+"words": [
+{
+"word": " Inside,",
+"start": 66.92,
+"end": 67.42,
+"probability": 0.9989056587219238
+},
+{
+"word": " a",
+"start": 67.74,
+"end": 67.9,
+"probability": 0.9977839589118958
+},
+{
+"word": " kettle",
+"start": 67.9,
+"end": 68.06,
+"probability": 0.9969398975372314
+},
+{
+"word": " steams",
+"start": 68.06,
+"end": 68.46,
+"probability": 0.989411473274231
+},
+{
+"word": " over",
+"start": 68.46,
+"end": 68.7,
+"probability": 0.9992194175720215
+},
+{
+"word": " the",
+"start": 68.7,
+"end": 68.86,
+"probability": 0.9974555373191833
+},
+{
+"word": " hearth",
+"start": 68.86,
+"end": 69.12,
+"probability": 0.9947551488876343
+},
+{
+"word": " beside",
+"start": 69.12,
+"end": 69.46,
+"probability": 0.8564529418945312
+},
+{
+"word": " stacked",
+"start": 69.46,
+"end": 69.88,
+"probability": 0.9954533576965332
+},
+{
+"word": " firewood",
+"start": 69.88,
+"end": 70.44,
+"probability": 0.9924141466617584
+},
+{
+"word": " and",
+"start": 70.44,
+"end": 70.86,
+"probability": 0.9792983531951904
+},
+{
+"word": " glowing",
+"start": 70.86,
+"end": 71.18,
+"probability": 0.9990600943565369
+},
+{
+"word": " shelves.",
+"start": 71.18,
+"end": 71.58,
+"probability": 0.9967645406723022
+},
+{
+"word": " That's",
+"start": 72.36,
+"end": 72.64,
+"probability": 0.9932977259159088
+}
+]
+},
+{
+"id": 18,
+"seek": 5408,
+"start": 72.64,
+"end": 73.88,
+"text": " how a cave becomes a home.",
+"tokens": [
+51289,
+577,
+257,
+11730,
+3643,
+257,
+1280,
+13,
+51356
+],
+"temperature": 0,
+"avg_logprob": -0.13821203280717897,
+"compression_ratio": 1.477832512315271,
+"no_speech_prob": 0.0575309693813324,
+"words": [
+{
+"word": " how",
+"start": 72.64,
+"end": 72.82,
+"probability": 0.9990271329879761
+},
+{
+"word": " a",
+"start": 72.82,
+"end": 73.0,
+"probability": 0.9984261989593506
+},
+{
+"word": " cave",
+"start": 73.0,
+"end": 73.18,
+"probability": 0.9979950189590454
+},
+{
+"word": " becomes",
+"start": 73.18,
+"end": 73.56,
+"probability": 0.9971200227737427
+},
+{
+"word": " a",
+"start": 73.56,
+"end": 73.74,
+"probability": 0.9898512363433838
+},
+{
+"word": " home.",
+"start": 73.74,
+"end": 73.88,
+"probability": 0.9991852641105652
+}
+]
+}
+],
+"language": "en"
+}

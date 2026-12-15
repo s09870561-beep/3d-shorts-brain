@@ -1,0 +1,757 @@
+"""Gate 3 + 4: bake the approved S01-S12 CAM_RIG_MASTER move and animate all 7 engineering chains, FX and 3D
+callouts on D:\\3d shorts\\cave\\cave.blend (built by cv_build.py). Rerun-safe: clears its own previous output.
+blender -b "D:/3d shorts/_temp/cave_built.blend" --python cv_anim.py   (ALWAYS from the clean build: the saved
+anim file holds pre-drop offsets at f1, so re-animating it would compound them)
+Frames follow D:\\3d shorts\\_temp\\cave_timestamps.json (30 fps, N = 1999). bpy.data only (no context ops)."""
+import bpy, bmesh, math, json, os, sys, random
+from mathutils import Vector, Matrix, Euler
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+for m_ in [k for k in sys.modules if k.startswith("cv_")]: del sys.modules[m_]
+import cv_common as C, cv_set as S, cv_cam as CM, cv_campath as CP
+
+sc = bpy.context.scene
+TS = json.load(open(r"D:\3d shorts\_temp\cave_timestamps.json", encoding="utf-8"))
+N = TS["N"]
+O = bpy.data.objects.get
+FXC = "07_FX_Overlays"
+LOG = []
+def log(*a): print("[anim]", *a, flush=True); LOG.append(" ".join(str(x) for x in a))
+
+
+# =================================================================== generic keying helpers (legacy + slotted actions)
+def fcurves(id_):
+    ad = getattr(id_, "animation_data", None)
+    if not ad or not ad.action: return []
+    act = ad.action
+    try:
+        return list(act.fcurves)
+    except AttributeError:
+        pass
+    out = []
+    for lay in getattr(act, "layers", []):
+        for st in lay.strips:
+            for cb in st.channelbags: out += list(cb.fcurves)
+    return out
+
+
+def setv(id_, path, v, idx=-1):
+    if path.endswith('"]'):
+        i = path.rindex('["'); own = id_.path_resolve(path[:i]) if i else id_
+        own[path[i + 2:-2]] = v
+        return
+    if "." in path:
+        op, attr = path.rsplit(".", 1); own = id_.path_resolve(op)
+    else:
+        own, attr = id_, path
+    if idx >= 0: getattr(own, attr)[idx] = v
+    else: setattr(own, attr, v)
+
+
+def K(id_, path, f, v=None, idx=-1, interp=None, easing=None):
+    if v is not None: setv(id_, path, v, idx)
+    id_.keyframe_insert(data_path=path, frame=f, index=idx)
+    if interp or easing:
+        for fc in fcurves(id_):
+            if fc.data_path == path and (idx < 0 or fc.array_index == idx):
+                for kp in fc.keyframe_points:
+                    if abs(kp.co.x - f) < 0.01:
+                        if interp: kp.interpolation = interp
+                        if easing: kp.easing = easing
+
+
+def Kvec(id_, path, f, vec, interp=None, easing=None):
+    setv(id_, path, tuple(vec))
+    id_.keyframe_insert(data_path=path, frame=f)
+    if interp or easing:
+        for fc in fcurves(id_):
+            if fc.data_path == path:
+                for kp in fc.keyframe_points:
+                    if abs(kp.co.x - f) < 0.01:
+                        if interp: kp.interpolation = interp
+                        if easing: kp.easing = easing
+
+
+def vis(o, spans):
+    """visible on the inclusive frame spans, hidden elsewhere (render + viewport, constant)."""
+    if o is None: return
+    keys = {1: True}
+    for a, b in spans:
+        keys[max(1, a)] = False
+        if b + 1 <= N + 1: keys[b + 1] = True
+    for f in sorted(keys):
+        for p in ("hide_render", "hide_viewport"):
+            setattr(o, p, keys[f]); o.keyframe_insert(p, frame=f)
+    for fc in fcurves(o):
+        if fc.data_path in ("hide_render", "hide_viewport"):
+            for kp in fc.keyframe_points: kp.interpolation = "CONSTANT"
+
+
+def smooth(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
+
+
+def set_origin(o, p):
+    p = Vector(p); M = o.matrix_world.copy(); loc = M.inverted() @ p
+    o.data.transform(Matrix.Translation(-loc)); o.matrix_world = M @ Matrix.Translation(loc)
+
+
+def mesh_obj(name, bm, mat=None, cname=FXC):
+    o = C.obj_from_bm(name, bm, cname, mat); return o
+
+
+# =================================================================== 0. clean previous run
+for o in [o for o in bpy.data.objects if o.name.startswith("FXA_")]:
+    bpy.data.objects.remove(o, do_unlink=True)
+for m_ in [m for m in bpy.data.materials if m.name in ("M_OVL_Peach", "M_Water", "M_DustPuff", "M_Steam", "M_Ripple", "M_Wind") or m.name.startswith(("M_Arrow_", "M_DustPuff"))]:
+    bpy.data.materials.remove(m_)
+for cu in [c for c in bpy.data.curves if c.name.startswith("FXA_") and c.users == 0]: bpy.data.curves.remove(cu)
+for idb in list(bpy.data.objects) + list(bpy.data.lights) + list(bpy.data.materials) + list(bpy.data.cameras) + list(bpy.data.curves):
+    if getattr(idb, "animation_data", None): idb.animation_data_clear()
+    nt = getattr(idb, "node_tree", None)
+    if nt is not None and nt.animation_data: nt.animation_data_clear()
+for o in bpy.data.objects:
+    if o.type in ("MESH", "EMPTY", "CURVE", "FONT", "LIGHT") and not o.name.startswith(("Earth_Cutaway_Block", "SOIL_Plateau", "SNOW_Plateau", "CUT_")):
+        o.hide_viewport = False
+for n in ("Earth_Cutaway_Block", "SOIL_Plateau", "SNOW_Plateau"):
+    o = O(n); o.hide_render = True; o.hide_viewport = True
+sc.frame_set(1)
+
+
+# =================================================================== shared FX materials
+def peach_mat():
+    m = bpy.data.materials.get("M_OVL_Peach")
+    if m: return m
+    m, nt, b = C.new_mat("M_OVL_Peach"); g = C.NB(nt); out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+    at = g.n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name="alpha")
+    em = g.n("ShaderNodeEmission"); em.inputs["Color"].default_value = (0.913, 0.479, 0.258, 1.0)   # #F5B88A (linear)
+    em.inputs["Strength"].default_value = 0.9           # saturated peach under AgX (2.6 washed to white)
+    tr = g.n("ShaderNodeBsdfTransparent"); mx = g.n("ShaderNodeMixShader")
+    g.l(at.outputs["Fac"], mx.inputs[0]); g.l(tr.outputs[0], mx.inputs[1]); g.l(em.outputs[0], mx.inputs[2])
+    nt.nodes.remove(b); g.l(mx.outputs[0], out.inputs[0])
+    try: m.surface_render_method = "BLENDED"
+    except (AttributeError, TypeError): pass
+    m.use_backface_culling = True
+    return m
+
+
+def glow_mat(name, col, strength=3.0):
+    m = bpy.data.materials.get(name)
+    if m: return m
+    m = C.flat_mat(name, tuple(min(0.8, c) for c in col), rough=0.4, emit=col, estr=strength)
+    return m
+
+
+def water_mat():
+    m = bpy.data.materials.get("M_Water")
+    if m: return m
+    m, nt, b = C.new_mat("M_Water")
+    b.inputs["Base Color"].default_value = (0.012, 0.016, 0.018, 1); b.inputs["Roughness"].default_value = 0.015
+    b.inputs["IOR"].default_value = 1.33; b.inputs["Specular IOR Level"].default_value = 1.0     # dark glossy reflective water
+    b.inputs["Coat Weight"].default_value = 0.6; b.inputs["Coat Roughness"].default_value = 0.02
+    b.inputs["Emission Color"].default_value = (0.06, 0.20, 0.32, 1); b.inputs["Emission Strength"].default_value = 0.12   # faint sheen reads on mobile
+    return m
+
+
+def puff_mat(col=(0.50, 0.42, 0.33)):
+    nm = "M_DustPuff_%02d%02d%02d" % tuple(int(c * 99) for c in col)
+    m = bpy.data.materials.get(nm)
+    if m: return m
+    m = bpy.data.materials.new(nm); m.use_nodes = True; nt = m.node_tree
+    for n in list(nt.nodes):
+        if n.type != "OUTPUT_MATERIAL": nt.nodes.remove(n)
+    out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL"); g = C.NB(nt)
+    pv = g.n("ShaderNodeVolumePrincipled"); pv.inputs["Color"].default_value = (*col, 1); pv.inputs["Anisotropy"].default_value = 0.25
+    tc = g.n("ShaderNodeTexCoord")
+    ln = g.n("ShaderNodeVectorMath", operation="LENGTH"); g.l(tc.outputs["Object"], ln.inputs[0])
+    sph = g.maprange(ln.outputs["Value"], 0.48, 0.12, 0.0, 1.0)
+    nz = g.n("ShaderNodeTexNoise", noise_dimensions="4D", Scale=2.6); nz.inputs["Detail"].default_value = 3; nz.name = "PUFF_NOISE"
+    g.l(tc.outputs["Object"], nz.inputs["Vector"])
+    at = g.n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name="fade")
+    d = g.math("MULTIPLY", g.math("MULTIPLY", sph, g.maprange(nz.outputs[0], 0.35, 0.7, 0.1, 1.0)), at.outputs["Fac"])
+    g.l(g.math("MULTIPLY", d, 9.0), pv.inputs["Density"]); g.l(pv.outputs[0], out.inputs["Volume"])
+    return m
+
+
+PUFFS = []
+def puff(f0, loc, s0=0.5, s1=1.6, dur=26, peak=1.0, name=None, col=(0.50, 0.42, 0.33)):
+    """rock-dust / snow-dust puff: expanding noisy volume blob, fades in 3 frames, out by f0+dur."""
+    bm = bmesh.new(); C.box_bm(bm, -0.5, 0.5, -0.5, 0.5, -0.5, 0.5)
+    o = mesh_obj(name or f"FXA_Puff_{len(PUFFS):02d}", bm, puff_mat(col)); o.visible_shadow = False
+    o.location = loc; o["fade"] = 0.0; PUFFS.append(o)
+    K(o, '["fade"]', f0 - 1, 0.0); K(o, '["fade"]', f0 + 3, peak); K(o, '["fade"]', f0 + dur, 0.0)
+    Kvec(o, "scale", f0 - 1, (s0,) * 3); Kvec(o, "scale", f0 + dur, (s1,) * 3, easing="EASE_OUT")
+    Kvec(o, "location", f0 - 1, loc); Kvec(o, "location", f0 + dur, Vector(loc) + Vector((0, 0, 0.25 * s1)))
+    vis(o, [(f0 - 1, f0 + dur)])
+    return o
+
+
+def arrow_mesh(name, mat, size=1.0):
+    bm = bmesh.new()
+    bmesh.ops.create_cone(bm, cap_ends=True, segments=12, radius1=0.032 * size, radius2=0.032 * size, depth=0.34 * size,
+                          matrix=Matrix.Translation((-0.06 * size, 0, 0)) @ Matrix.Rotation(math.pi / 2, 4, "Y"))
+    bmesh.ops.create_cone(bm, cap_ends=True, segments=16, radius1=0.085 * size, radius2=0.0, depth=0.17 * size,
+                          matrix=Matrix.Translation((0.195 * size, 0, 0)) @ Matrix.Rotation(math.pi / 2, 4, "Y"))
+    o = mesh_obj(name, bm, mat); o.visible_shadow = False
+    for p in o.data.polygons: p.use_smooth = True
+    return o
+
+
+def path_curve(name, pts, cyclic=False):
+    cu = bpy.data.curves.new(name, "CURVE"); cu.dimensions = "3D"
+    sp = cu.splines.new("POLY"); sp.points.add(len(pts) - 1)
+    for p, q in zip(sp.points, pts): p.co = (q[0], q[1], q[2], 1.0)
+    sp.use_cyclic_u = cyclic
+    o = bpy.data.objects.new(name, cu); C.coll(FXC).objects.link(o)
+    return o
+
+
+ARROWS = []
+def arrows_along(tag, pts, mat, starts, travel, size=1.0, vis_curve=False):
+    """3D arrows (round shaft + cone head) riding a poly path (Follow Path, offset keyed linear), pop in/out."""
+    cv = path_curve(f"FXA_Path_{tag}", pts); cv.hide_render = True; cv.data.use_path = True
+    out = []
+    for k, f0 in enumerate(starts):
+        a = arrow_mesh(f"FXA_Arrow_{tag}_{k:02d}", mat, size); a.location = (0, 0, 0)
+        c = a.constraints.new("FOLLOW_PATH"); c.target = cv; c.use_fixed_location = True; c.use_curve_follow = True
+        c.forward_axis = "FORWARD_X"; c.up_axis = "UP_Z"
+        K(a, 'constraints["Follow Path"].offset_factor', f0, 0.0, interp="LINEAR")
+        K(a, 'constraints["Follow Path"].offset_factor', f0 + travel, 1.0, interp="LINEAR")
+        Kvec(a, "scale", f0, (0.01,) * 3); Kvec(a, "scale", f0 + 4, (1.0,) * 3)
+        Kvec(a, "scale", f0 + travel - 5, (1.0,) * 3); Kvec(a, "scale", f0 + travel, (0.01,) * 3)
+        vis(a, [(f0, f0 + travel)]); out.append(a); ARROWS.append(a)
+    return out
+
+
+def tube_curve(name, pts, mat, radius=0.02, cyclic=False):
+    o = path_curve(name, pts, cyclic); cu = o.data
+    cu.bevel_depth = radius; cu.bevel_resolution = 3; cu.use_fill_caps = True; cu.materials.append(mat)
+    o.visible_shadow = False
+    return o
+
+
+def peach_fade(o, f_on, f_end, f_zero):
+    """peach callout: ramps in over 2 frames at the term start, holds to the term end, eases to 0 alpha by f_zero."""
+    o["alpha"] = 0.0
+    K(o, '["alpha"]', f_on - 2, 0.0); K(o, '["alpha"]', f_on + 1, 1.0); K(o, '["alpha"]', f_end, 1.0); K(o, '["alpha"]', f_zero, 0.0)
+    vis(o, [(f_on - 2, f_zero)])
+
+
+# =================================================================== 1. rock mechanical stages (baked variants)
+VSTART = [("A_thin", 1), ("B_cracks", 95), ("C_clean", 266), ("D_t1", 452), ("E_t2", 462), ("F_t3", 472), ("G_trench", 482),
+          ("H_recess", 846), ("I_b1", 1136), ("J_b2", 1146), ("K_b3", 1156), ("L_b4", 1166), ("M_flue", 1175), ("N_cozy", 1697)]
+for k, (vn, f0) in enumerate(VSTART):
+    f1 = VSTART[k + 1][1] - 1 if k + 1 < len(VSTART) else N
+    vis(O("BAKE_Rock_" + vn), [(f0, f1)])
+vis(O("BAKE_SOIL_Plateau_base"), [(1, 1174)]); vis(O("BAKE_SOIL_Plateau_flue"), [(1175, N)])
+for n in ("BAKE_SNOW_Plateau_base", "BAKE_SNOW_Plateau_flue", "SNOW_Terrain"): vis(O(n), [])       # no white blankets
+for kk, ff in (("frost", ((1, 0.0), (1704, 0.0), (1762, 0.75))), ("squall", ((1, 0.0), (1700, 0.0), (1714, 1.0)))):
+    for f_, v_ in ff: K(sc, f'["{kk}"]', f_, v_)
+log("rock stages", [v for v, _ in VSTART])
+
+# camera shake accumulator: frame -> (dx_deg, dz_deg)
+SHAKE = {}
+def shake(f0, dur, amp, freq=1.0, seed=0):
+    r = random.Random(seed)
+    for i in range(dur + 1):
+        d = amp * (1 - i / dur) ** 1.6
+        a, b = SHAKE.get(f0 + i, (0.0, 0.0))
+        SHAKE[f0 + i] = (a + d * math.sin(i * 2.3 * freq + r.uniform(0, 6)), b + d * math.cos(i * 1.9 * freq + r.uniform(0, 6)))
+
+
+# =================================================================== 2. C1 collapse: cracks -> slabs -> rubble cleared -> stone arches
+rock0 = O("BAKE_Rock_A_thin"); dg = bpy.context.evaluated_depsgraph_get()
+def ceiling_z(x, y):
+    ok, loc, nrm, idx = rock0.ray_cast(Vector((x, y, 1.4)), Vector((0, 0, 1)), distance=4.0)
+    return loc.z if ok else None
+
+def inst_world_box(e):
+    pts = []
+    for so in e.instance_collection.all_objects:
+        if so.type != "MESH": continue
+        pts += [e.matrix_world @ (so.matrix_world @ Vector(c)) for c in so.bound_box]
+    lo = Vector([min(p[i] for p in pts) for i in range(3)]); hi = Vector([max(p[i] for p in pts) for i in range(3)])
+    return lo, hi
+
+slabs = sorted([o for o in bpy.data.objects if o.name.startswith("SLAB_")], key=lambda o: o.name)
+IMPACT = [135, 141, 147, 153]                                # "dropping jagged rocks straight onto your head"
+PRY = [196, 202, 208, 214]                                   # "pry away every loose slab" f203-242
+for k, sl in enumerate(slabs):
+    lo, hi = inst_world_box(sl)
+    zs = [ceiling_z(x, y) for x in (lo.x + 0.05, (lo.x + hi.x) / 2, hi.x - 0.05) for y in (lo.y + 0.05, (lo.y + hi.y) / 2, hi.y - 0.05)]
+    zs = [z for z in zs if z is not None and z < 3.15]            # ignore rays that escape up a crack
+    cz = max(zs) if zs else hi.z
+    sl.location.z += (cz + 0.03) - hi.z                        # top tucked 3 cm INTO the ceiling: flush, nothing hovering
+    bpy.context.view_layer.update(); lo, hi = inst_world_box(sl)
+    base = sl.location.copy(); rot0 = Euler(sl.rotation_euler); th = hi.z - lo.z
+    z_rest = th / 2 + 0.005 + (base.z - (lo.z + hi.z) / 2)       # centre offset vs bbox centre
+    fall_h = (lo.z + hi.z) / 2 - th / 2 - 0.005
+    nf = max(8, int(math.ceil(math.sqrt(2 * fall_h / 9.81) * 30)))
+    fi = IMPACT[k]; fd = fi - nf
+    log(f"slab {k}: ceiling {cz:.2f} top {hi.z:.2f} thick {th:.2f} fall {fall_h:.2f} m drop f{fd} impact f{fi}")
+    Kvec(sl, "location", 1, base); Kvec(sl, "rotation_euler", 1, rot0)
+    r = random.Random(40 + k)
+    for f in range(95, fd, 3):                                  # loosening tremble after the crack opens
+        Kvec(sl, "location", f, base + Vector((r.uniform(-1, 1) * 0.006, r.uniform(-1, 1) * 0.006, -0.004 * (f - 95) / max(1, fd - 95))), interp="LINEAR")
+    Kvec(sl, "location", fd, base + Vector((0, 0, -0.01)), interp="LINEAR"); Kvec(sl, "rotation_euler", fd, rot0, interp="LINEAR")
+    drift = Vector((r.uniform(-0.25, 0.25), r.uniform(-0.15, 0.15), 0)); spin = Vector((r.uniform(-0.5, 0.5), r.uniform(-0.6, 0.6), r.uniform(-0.4, 0.4)))
+    for i in range(1, nf + 1):
+        t = i / 30.0; dz = min(0.5 * 9.81 * t * t, fall_h)
+        Kvec(sl, "location", fd + i, base + Vector((0, 0, -0.01 - dz)) + drift * (i / nf), interp="LINEAR")
+        Kvec(sl, "rotation_euler", fd + i, Vector(rot0) + spin * (i / nf), interp="LINEAR")
+    landed = base + Vector((0, 0, -0.01 - fall_h)) + drift
+    rest_rot = Vector((rot0.x * 0.3, rot0.y * 0.3, rot0.z)) + Vector((0, 0, spin.z))
+    Kvec(sl, "location", fi + 2, landed + Vector((0, 0, 0.035)), interp="BEZIER"); Kvec(sl, "rotation_euler", fi + 2, rest_rot)
+    Kvec(sl, "location", fi + 5, landed); Kvec(sl, "location", PRY[k], landed)
+    puff(fi, Vector(((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, 0.18)) + drift, 0.6, 2.1, 28)
+    puff(fd, Vector(((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, hi.z - 0.15)), 0.3, 1.1, 18)      # ceiling dust as it breaks free
+    shake(fi, 10, 0.55, seed=k)
+    # pry away: tip up, slide out toward the mouth, shrink away (rubble cleared)
+    Kvec(sl, "rotation_euler", PRY[k], rest_rot)
+    Kvec(sl, "location", PRY[k] + 4, landed + Vector((-0.1, 0, 0.08)))
+    Kvec(sl, "rotation_euler", PRY[k] + 4, rest_rot + Vector((0.35, 0, 0)))
+    Kvec(sl, "location", PRY[k] + 13, Vector((-3.2, landed.y * 0.5 + 0.6, 0.05)), easing="EASE_IN")
+    Kvec(sl, "scale", PRY[k] + 6, tuple(sl.scale)); Kvec(sl, "scale", PRY[k] + 13, (0.001,) * 3)
+    vis(sl, [(1, PRY[k] + 13)])
+# crack opening (variant swap f95) + ceiling dust trickles + small tremor
+for x in (-1.35, -0.55, 0.25, 1.05):
+    puff(95, (x, 1.3, 2.7), 0.25, 0.9, 22)
+shake(95, 8, 0.25, seed=9)
+
+# stone arches: piers rise course by course from both sides, voussoirs pair inward, keystone drops on f265
+def grow(o, f_land, dur=4):
+    """build-on from the ground: z-scale 0.04 -> 1.02 -> 1 with the bottom face pinned (affine keys, same easing)."""
+    b = o.location.copy(); lo = min((o.matrix_world @ Vector(c)).z for c in o.bound_box); hz = b.z - lo
+    for f, sz in ((f_land - dur, 0.04), (f_land, 1.02), (f_land + 2, 1.0)):
+        Kvec(o, "scale", f, (1.0, 1.0, sz)); Kvec(o, "location", f, (b.x, b.y, lo + hz * sz))
+    for p in [o] + list(o.children): vis(p, [(f_land - dur, N)])
+
+
+def place(o, f_land, off=(0, 0, 0.30), dur=5, settle=0.008):
+    b = o.location.copy()
+    Kvec(o, "location", f_land - dur, b + Vector(off), interp="BEZIER", easing="EASE_IN")
+    Kvec(o, "location", f_land, b + Vector((0, 0, -settle)))
+    Kvec(o, "location", f_land + 2, b)
+    for p in [o] + list(o.children): vis(p, [(f_land - dur, N)])
+
+arch_stones = []; ARCH_X0 = {1: -0.27, 2: -0.85}
+for rib, f_start in ((2, 213), (1, 219)):
+    piers = {s: sorted([o for o in bpy.data.objects if o.name.startswith(f"ARCH_{rib}_P{s}")], key=lambda o: o.location.z) for s in "LR"}
+    for lvl in range(max(len(piers["L"]), len(piers["R"]))):
+        for s in "LR":
+            if lvl < len(piers[s]): place(piers[s][lvl], f_start + 3 * lvl + (1 if s == "R" else 0)); arch_stones.append(piers[s][lvl])
+    vous = sorted([o for o in bpy.data.objects if o.name.startswith(f"ARCH_{rib}_V")], key=lambda o: o.name)
+    n = len(vous); kmid = n // 2; f = f_start + 3 * len(piers["L"]) + 3
+    for i in range(kmid):
+        for v in (vous[i], vous[n - 1 - i]):
+            out = (v.location - Vector((ARCH_X0[rib], v.location.y, 0.95))).normalized()
+            place(v, f, off=tuple(out * 0.22 + Vector((0, 0, 0.12)))); arch_stones.append(v)
+        f += 3 if rib == 1 else 2
+    ks = vous[kmid]; arch_stones.append(ks)
+    if rib == 1:
+        place(ks, 265, off=(0, 0, 0.75), dur=8, settle=0.02)
+        puff(265, ks.location + Vector((0, 0, 0.1)), 0.35, 1.3, 20); shake(265, 6, 0.22, seed=3)
+    else:
+        place(ks, f + 1, off=(0, 0, 0.45), dur=6)
+# peach STONE ARCH hull (inverted shell around every stone of both ribs)
+bm = bmesh.new()
+for st in arch_stones:
+    tmp = bmesh.new(); tmp.from_mesh(st.data); tmp.transform(st.matrix_world)
+    bmesh.ops.recalc_face_normals(tmp, faces=tmp.faces); tmp.normal_update()
+    for v in tmp.verts: v.co += v.normal * 0.024
+    bmesh.ops.reverse_faces(tmp, faces=tmp.faces)
+    me = bpy.data.meshes.new("_tmp_hull"); tmp.to_mesh(me); tmp.free(); bm.from_mesh(me); bpy.data.meshes.remove(me)
+pa = mesh_obj("FXA_Peach_StoneArch", bm, peach_mat()); pa.visible_shadow = False
+pk = TS["peach_terms"][0]; peach_fade(pa, pk["frame_start"], pk["frame_end"], pk["frame_end"] + 10)       # 265 -> 280 -> 0 by 290
+log("arch stones", len(arch_stones))
+
+
+# =================================================================== 3. C2 groundwater: veins seep -> puddle -> trench in 4 bites -> drain out
+LM = bpy.data.materials["M_Limestone"].node_tree
+def Knode(nt, name, f, v, interp=None):
+    K(nt, f'nodes["{name}"].outputs[0].default_value', f, v, interp=interp)
+for f, v in ((1, 0.0), (340, 0.0), (422, 1.0), (520, 1.0), (590, 0.25), (606, 0.0)): Knode(LM, "WET_FAC", f, v)
+# puddle
+bm = bmesh.new(); ring = []
+for i in range(40):
+    a = i / 40 * 2 * math.pi; rr = 1.0 + 0.22 * math.sin(3 * a + 1) + 0.12 * math.sin(7 * a)
+    ring.append(bm.verts.new((rr * math.cos(a) * 0.95, rr * math.sin(a) * 0.75, 0.0)))
+c0 = bm.verts.new((0, 0, 0)); [bm.faces.new((c0, ring[i], ring[(i + 1) % 40])) for i in range(40)]
+pud = mesh_obj("FXA_Puddle", bm, water_mat()); pud.location = (-0.75, 2.75, 0.006); pud.visible_shadow = False
+for f, s in ((397, 0.01), (428, 1.0), (512, 1.0), (548, 0.01)): Kvec(pud, "scale", f, (s, s, 1))
+Kvec(pud, "location", 512, (-0.75, 2.75, 0.006)); Kvec(pud, "location", 548, (-1.55, 2.55, 0.006))
+vis(pud, [(397, 548)])
+rip_m = bpy.data.materials.get("M_Ripple")
+if rip_m is None:
+    rip_m, nt_, b_ = C.new_mat("M_Ripple"); g_ = C.NB(nt_); out_ = next(n for n in nt_.nodes if n.type == "OUTPUT_MATERIAL")
+    at_ = g_.n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name="fade")
+    em_ = g_.n("ShaderNodeEmission"); em_.inputs["Color"].default_value = (0.55, 0.65, 0.72, 1); em_.inputs["Strength"].default_value = 0.9
+    tr_ = g_.n("ShaderNodeBsdfTransparent"); mx_ = g_.n("ShaderNodeMixShader")
+    g_.l(at_.outputs["Fac"], mx_.inputs[0]); g_.l(tr_.outputs[0], mx_.inputs[1]); g_.l(em_.outputs[0], mx_.inputs[2])
+    nt_.nodes.remove(b_); g_.l(mx_.outputs[0], out_.inputs[0])
+    try: rip_m.surface_render_method = "BLENDED"
+    except (AttributeError, TypeError): pass
+rd = random.Random(55)
+for i, fhit in enumerate(range(410, 522, 14)):
+    px, py = -0.75 + rd.uniform(-0.45, 0.45), 2.75 + rd.uniform(-0.3, 0.3)
+    bm = bmesh.new(); bmesh.ops.create_uvsphere(bm, u_segments=8, v_segments=6, radius=0.016)
+    dr = mesh_obj(f"FXA_Drip_{i:02d}", bm, water_mat()); dr.scale = (1, 1, 1.8); dr.visible_shadow = False
+    ztop_ = 2.75; nf_ = int(math.sqrt(2 * (ztop_ - 0.02) / 9.81) * 30)
+    for k in range(nf_ + 1):
+        t = k / 30.0; Kvec(dr, "location", fhit - nf_ + k, (px, py, max(0.02, ztop_ - 0.5 * 9.81 * t * t)), interp="LINEAR")
+    vis(dr, [(fhit - nf_, fhit)])
+    for rr_, dl in ((0, 0), (1, 4)):
+        bm = bmesh.new(); bmesh.ops.create_circle(bm, cap_ends=False, segments=32, radius=1.0)
+        rg_ = mesh_obj(f"FXA_Ripple_{i:02d}_{rr_}", bm, rip_m); rg_.visible_shadow = False
+        sol = rg_.modifiers.new("w", "SOLIDIFY"); sol.thickness = 0.02
+        rg_.location = (px, py, 0.012); rg_["fade"] = 0.0
+        Kvec(rg_, "scale", fhit + dl, (0.02, 0.02, 1)); Kvec(rg_, "scale", fhit + dl + 22, (0.42, 0.42, 1), easing="EASE_OUT")
+        K(rg_, '["fade"]', fhit + dl, 0.85); K(rg_, '["fade"]', fhit + dl + 22, 0.0)
+        vis(rg_, [(fhit + dl, fhit + dl + 22)])
+# trench bites: chips on parabolic arcs + chisel dust
+chip_mat = bpy.data.materials["M_Limestone"]
+BITES = [(452, (-1.70, 4.00)), (462, (-1.93, 3.18)), (472, (-1.71, 2.52)), (482, (-2.75, 1.72))]
+nchip = 0
+for bi, (fb, (bx, by)) in enumerate(BITES):
+    puff(fb, (bx, by, 0.12), 0.25, 0.8, 16)
+    r = random.Random(70 + bi)
+    for j in range(7):
+        bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=1, radius=r.uniform(0.022, 0.04))
+        for v in bm.verts: v.co *= r.uniform(0.7, 1.2)
+        ch = mesh_obj(f"FXA_Chip_{nchip:02d}", bm, chip_mat); nchip += 1
+        p0 = Vector((bx + r.uniform(-0.15, 0.15), by + r.uniform(-0.15, 0.15), 0.02))
+        vel = Vector((r.uniform(-1.3, 1.3), r.uniform(-1.4, 0.6), r.uniform(1.6, 2.6)))
+        spin = Vector((r.uniform(-12, 12), r.uniform(-12, 12), r.uniform(-12, 12)))
+        landed_ = None; fland = None
+        for i in range(0, 22):
+            t = i / 30.0; p = p0 + vel * t + Vector((0, 0, -0.5 * 9.81 * t * t))
+            if landed_ is None and p.z < 0.02 and i > 2: landed_ = Vector((p.x, p.y, 0.02)); fland = fb + i
+            q = landed_ if landed_ is not None else p
+            tt = (fland - fb) / 30.0 if fland is not None else t
+            Kvec(ch, "location", fb + i, q, interp="LINEAR"); Kvec(ch, "rotation_euler", fb + i, spin * tt, interp="LINEAR")
+        vis(ch, [(fb, fb + 26)])
+# water stream in the trench and out of the cliff mouth onto the slope
+wpts = [Vector(p) + Vector((0, 0, 0.075)) for p in S.TRENCH_PATH[:-1]]
+for x, y in ((-3.0, 1.62), (-3.55, 1.42), (-4.0, 1.28), (-4.6, 1.12), (-5.3, 0.98), (-6.1, 0.84)):
+    zz = -0.2 if x > S.xc(y) - 0.35 else S.tz(x, y) + 0.05
+    wpts.append(Vector((x, y, zz)))
+wpts = [p + Vector((0, 0, 0.05)) for p in wpts]
+wat = tube_curve("FXA_Water_Trench", wpts, water_mat(), radius=0.10)
+wat.data.bevel_factor_mapping_end = "SPLINE"; wat.data.bevel_factor_mapping_start = "SPLINE"
+K(wat.data, "bevel_factor_end", 505, 0.0); K(wat.data, "bevel_factor_end", 566, 1.0)
+K(wat.data, "bevel_factor_start", 596, 0.0); K(wat.data, "bevel_factor_start", 640, 1.0)
+vis(wat, [(506, 640)])
+blue = glow_mat("M_Arrow_Blue", (0.20, 0.55, 1.0), 3.2)
+apts = [p + Vector((0, 0, 0.32)) for p in wpts if p.x > -4.35]
+arrows_along("Drain", apts, blue, [512, 522, 532, 542, 552, 564, 576], 40)
+# peach DRAIN TRENCH outline: closed rim loop around the inside part of the trench
+P2 = [Vector(p[:2]) for p in S.TRENCH_PATH[:-1]] + [Vector((-3.25, 1.53))]
+def offs(sgn):
+    out = []
+    for i, p in enumerate(P2):
+        d = (P2[min(i + 1, len(P2) - 1)] - P2[max(i - 1, 0)]).normalized(); nrm = Vector((-d.y, d.x)) * sgn
+        q = p + nrm * 0.17; out.append((q.x, q.y, 0.03))
+    return out
+rim = offs(1) + offs(-1)[::-1]
+pt = tube_curve("FXA_Peach_DrainTrench", rim, peach_mat(), radius=0.022, cyclic=True)
+pk = TS["peach_terms"][1]; peach_fade(pt, pk["frame_start"], pk["frame_end"], pk["frame_end"] + 12)      # 481 -> 496 -> 0 by 508
+
+
+# =================================================================== 4. C3 wind + front wall course by course, door, window
+vis(O("FX_WindStreaks"), [])
+def alpha_glow(name, col, strength, alpha):
+    m = bpy.data.materials.get(name)
+    if m: return m
+    m, nt, b = C.new_mat(name); g = C.NB(nt); out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+    em = g.n("ShaderNodeEmission"); em.inputs["Color"].default_value = (*col, 1); em.inputs["Strength"].default_value = strength
+    tr = g.n("ShaderNodeBsdfTransparent"); mx = g.n("ShaderNodeMixShader"); mx.inputs[0].default_value = alpha
+    g.l(tr.outputs[0], mx.inputs[1]); g.l(em.outputs[0], mx.inputs[2]); nt.nodes.remove(b); g.l(mx.outputs[0], out.inputs[0])
+    try: m.surface_render_method = "BLENDED"
+    except (AttributeError, TypeError): pass
+    return m
+wind_a = alpha_glow("M_Arrow_Wind", (0.16, 0.50, 1.0), 2.2, 0.80)            # icy blue, translucent
+wind_r = alpha_glow("M_Wind", (0.35, 0.65, 1.0), 1.3, 0.42)
+WPATHS = []
+for j, (yb, zb) in enumerate(((0.75, 0.7), (1.35, 1.25), (1.9, 1.8), (1.1, 2.2), (2.2, 0.9))):
+    WPATHS.append([(-4.6, yb - 0.2, zb + 0.12), (-3.6, yb - 0.05, zb + 0.04), (-2.6, yb + 0.08, zb), (-1.5, yb + 0.28, zb - 0.08),
+                   (-0.4, yb + 0.55, zb - 0.1)])
+SEAL = 811
+for j, pts in enumerate(WPATHS):
+    st_ = [f for f in range(638 + 3 * j, 760, 11)]      # done before the door/window push-in
+    arr = arrows_along(f"Wind{j}", pts, wind_a, st_, 18, size=1.15)
+    for a_, f0 in zip(arr, st_): vis(a_, [(f0, min(f0 + 18, SEAL))])     # hard cut the instant the wall seals
+    for k in range(3):                                                 # wispy ribbon streaks riding the same airflow
+        wav = [(x, y, z + 0.05 * math.sin(i * 1.7 + k)) for i, (x, y, z) in enumerate(pts)]
+        rb = tube_curve(f"FXA_WindRibbon_{j}_{k}", wav, wind_r, radius=0.010)
+        rb.data.bevel_factor_mapping_start = "SPLINE"; rb.data.bevel_factor_mapping_end = "SPLINE"
+        ph = 640 + 7 * k + 2 * j
+        K(rb.data, "bevel_factor_end", ph, 0.0, interp="LINEAR"); K(rb.data, "bevel_factor_end", ph + 22, 1.0, interp="LINEAR")
+        K(rb.data, "bevel_factor_start", ph + 8, 0.0, interp="LINEAR"); K(rb.data, "bevel_factor_start", ph + 30, 1.0, interp="LINEAR")
+        for fc in fcurves(rb.data): fc.modifiers.new("CYCLES")
+        vis(rb, [(ph, SEAL)])
+for f in range(642, 722, 4): shake(f, 4, 0.07, freq=0.6, seed=f)
+COURSE = {0: 719, 1: 725, 2: 731, 3: 739, 4: 745, 5: 751, 6: 757, 7: 765, 8: 773, 9: 778}
+for o in bpy.data.objects:
+    if o.name.startswith("WALL_C"):
+        k = int(o.name[6:]); grow(o, COURSE.get(k, 778 + 4 * (k - 9)), dur=4)
+grow(O("WALL_Lintel_Sill"), 735, dur=3); grow(O("WALL_Lintel_Win"), 761, dur=3); grow(O("WALL_Lintel_Door"), 769, dur=3)
+grow(O("DOOR_Frame"), 744, dur=4)
+door = O("DOOR_Oak"); r0 = door.rotation_euler.copy()
+vis(door, [(744, N)]); vis(O("DOOR_Iron"), [(744, N)])
+Kvec(door, "rotation_euler", 744, (r0.x, r0.y, r0.z - math.radians(78)))
+Kvec(door, "rotation_euler", 783, (r0.x, r0.y, r0.z - math.radians(78)), easing="EASE_IN")
+Kvec(door, "rotation_euler", 790, (r0.x, r0.y, r0.z + math.radians(1.6)))
+Kvec(door, "rotation_euler", 793, (r0.x, r0.y, r0.z))
+Kvec(door, "rotation_euler", 795, (r0.x, r0.y, r0.z), interp="CONSTANT"); Kvec(door, "rotation_euler", N, (r0.x, r0.y, r0.z), interp="CONSTANT")
+shake(791, 5, 0.15, seed=21)
+win = O("WINDOW_Frame"); wl = win.location.copy(); nrm_out = -(win.matrix_world.to_3x3() @ Vector((1, 0, 0))).normalized()
+vis(win, [(802, N)]); vis(O("WINDOW_Glass"), [(802, N)])
+Kvec(win, "location", 802, wl + nrm_out * 0.55); Kvec(win, "scale", 802, (0.9, 0.9, 0.9))
+Kvec(win, "location", 811, wl - nrm_out * 0.012); Kvec(win, "scale", 811, (1.0, 1.0, 1.0)); Kvec(win, "location", 814, wl)
+
+
+# =================================================================== 5. C4 hearth, firewood, fire
+puff(848, (S.HX, S.HY + 0.3, 0.9), 0.35, 1.3, 20)                          # recess carved (variant swap f846)
+HS = {0: 855, 1: 858, 2: 860, 3: 863, 4: 866, 5: 869, 6: 871}
+for o in bpy.data.objects:
+    if o.name.startswith("HEARTH_Stone_"): place(o, HS[int(o.name[-2:])], dur=4)
+place(O("HEARTH_Mantel"), 874, dur=4)
+for n in ("HEARTH_Iron", "HEARTH_Grate", "HEARTH_VentHole"): vis(O(n), [(876, N)])
+hatch = O("HEARTH_Hatch"); hl = hatch.location.copy(); vis(hatch, [(876, N)])
+Kvec(hatch, "location", 1233, hl); Kvec(hatch, "location", 1236, hl + Vector((0, 0, 0.05)))
+Kvec(hatch, "location", 1241, hl + Vector((0.50, 0.0, 0.02)), easing="EASE_OUT"); Kvec(hatch, "location", 1243, hl + Vector((0.50, 0.0, -0.01)))
+puff(1241, (S.HX, S.HY - 0.57, 0.22), 0.2, 0.7, 14)
+alc = O("FIREWOOD_Alcove"); place(alc, 862, off=(0, 0, 0.3), dur=4)
+stk = O("FIREWOOD_Stack")
+if stk:
+    lo = min((stk.matrix_world @ Vector(c)).z for c in stk.bound_box)
+    ctr = sum((stk.matrix_world @ Vector(c) for c in stk.bound_box), Vector()) / 8
+    set_origin(stk, (ctr.x, ctr.y, lo)); vis(stk, [(865, N)])
+    Kvec(stk, "scale", 865, (1, 1, 0.02)); Kvec(stk, "scale", 882, (1, 1, 1.0))
+logs = O("FX_CharLogs"); ll = logs.location.copy(); vis(logs, [(878, N)])
+Kvec(logs, "location", 878, ll + Vector((0, 0, 0.45)), easing="EASE_IN"); Kvec(logs, "location", 883, ll + Vector((0, 0, -0.006))); Kvec(logs, "location", 885, ll)
+vis(O("FX_Embers"), [(886, N)])
+fl = O("FX_Flames"); set_origin(fl, (S.HX, S.HY + 0.18, 0.18)); vis(fl, [(887, N)])
+for f, s in ((887, (0.15, 0.15, 0.02)), (891, (0.9, 0.9, 1.25)), (895, (1, 1, 1))): Kvec(fl, "scale", f, s)
+FM = bpy.data.materials["M_FlameCard"].node_tree
+K(FM, 'nodes["FLAME_NOISE"].inputs["W"].default_value', 1, 0.0, interp="LINEAR"); K(FM, 'nodes["FLAME_NOISE"].inputs["W"].default_value', N, 95.0, interp="LINEAR")
+
+
+# =================================================================== 6. C5 carbon monoxide + chimney bore + intake vent + draft
+co = O("VOL_CarbonMonoxide"); vis(co, [(931, 1322)])
+CO = bpy.data.materials["M_Vol_CO"].node_tree
+def Kco(f, dens, zmin, zmax):
+    K(CO, 'nodes["DENSITY_SCALE"].outputs[0].default_value', f, dens)
+    K(CO, 'nodes["RAMP_2"].inputs[1].default_value', f, zmin); K(CO, 'nodes["RAMP_2"].inputs[2].default_value', f, zmax)
+Kco(1, 0.0, 2.85, 3.0); Kco(931, 0.0, 2.85, 3.0); Kco(944, 0.6, 2.6, 2.95); Kco(1010, 0.85, 1.95, 2.6)
+Kco(1090, 1.0, 1.45, 2.0); Kco(1101, 1.0, 1.45, 2.0); Kco(1180, 0.9, 1.6, 2.2); Kco(1240, 0.75, 1.9, 2.5); Kco(1290, 0.35, 2.5, 2.9); Kco(1320, 0.0, 2.85, 3.0)
+pvc = next(n for n in CO.nodes if n.type == "PRINCIPLED_VOLUME")          # ominous grey-amber, not pink
+pvc.inputs["Color"].default_value = (0.22, 0.24, 0.15, 1); pvc.inputs["Absorption Color"].default_value = (0.30, 0.33, 0.18, 1)
+pvc.inputs["Emission Strength"].default_value = 0.02
+if CO.nodes.get("VOL_NOISE"):
+    K(CO, 'nodes["VOL_NOISE"].inputs["W"].default_value', 1, 0.0, interp="LINEAR"); K(CO, 'nodes["VOL_NOISE"].inputs["W"].default_value', N, 40.0, interp="LINEAR")
+# bore progress dust (variant swaps 1136/1146/1156/1166) + breakthrough eruption into the blizzard (1175)
+for f, h in zip((1136, 1146, 1156, 1166), S.FLUE_STAGES):
+    puff(f, (S.HX, 0.6, h - 0.25), 0.3, 1.0, 16)
+    shake(f, 4, 0.08, seed=f)
+puff(1175, (S.HX, 1.2, S.ZTOP0 + 0.55), 0.5, 2.4, 34, peak=1.4, col=(0.32, 0.21, 0.12))   # earthy rock dust
+shake(1175, 8, 0.3, seed=11)
+cap = O("CHIMNEY_Cap"); place(cap, 1186, off=(0, 0, 0.6), dur=6)
+# draft (white-grey) up the bore and out of the cap, fresh-air intake (blue) up through the vent grate
+grey = glow_mat("M_Arrow_Draft", (0.78, 0.80, 0.82), 2.2)
+cap_top = max((cap.matrix_world @ Vector(c)).z for c in cap.bound_box)
+dpts = [(S.HX, 1.55, 0.75), (S.HX, 1.72, 1.55), (S.HX, 1.35, 2.45), (S.HX, 1.0, 3.4), (S.HX, 1.0, 5.2), (S.HX, 1.3, cap_top + 0.15), (S.HX + 0.35, 1.6, cap_top + 0.75)]
+arrows_along("DraftBore", [(S.HX, 1.55, 0.75), (S.HX, 1.72, 1.55), (S.HX, 1.35, 2.45), (S.HX, 1.0, 3.4), (S.HX, 1.0, S.FLUE_STAGES[3] - 0.1)],
+             grey, [1146, 1152, 1158, 1164, 1170], 18, size=0.85)
+arrows_along("DraftOut", dpts, grey, [1178, 1186], 26)
+arrows_along("Draft", dpts, grey, [1256, 1264, 1272, 1280, 1288], 34)
+ipts = [(S.HX - 0.05, S.HY - 0.57, 0.02), (S.HX, S.HY - 0.55, 0.30), (S.HX, S.HY - 0.05, 0.42), (S.HX, S.HY + 0.30, 0.55)]
+cyan = glow_mat("M_Arrow_Cyan", (0.107, 0.672, 1.0), 3.0)                      # #5CD6FF
+arrows_along("Intake", ipts, cyan, [1240, 1247, 1254, 1261, 1268, 1275, 1282, 1289, 1296], 20, size=1.1)
+# peach CHIMNEY FLUE: two edge rails on the cut face that grow with the bore head, then fade
+pk = TS["peach_terms"][2]; z_lo = 2.93; z_hi = cap_top + 0.05
+for side in (-1, 1):
+    x = S.HX + side * (S.FLUE_R + 0.045)
+    rail = tube_curve(f"FXA_Peach_Flue_{'LR'[side > 0]}", [(x, -0.04, z_lo), (x, -0.04, z_hi)], peach_mat(), radius=0.022)
+    rail.data.bevel_factor_mapping_end = "SPLINE"
+    for f, h in ((1158, S.FLUE_STAGES[2]), (1166, S.FLUE_STAGES[3]), (1175, S.ZTOP0 + 0.2), (1186, z_hi)):
+        K(rail.data, "bevel_factor_end", f, max(0.0, min(1.0, (h - z_lo) / (z_hi - z_lo))))
+    peach_fade(rail, pk["frame_start"], 1178, 1190)
+
+
+# =================================================================== 7. C6 thermal battery: 10 FEET pop, cold deflects, warm glow pulses back in
+for n in ("OVL_10FT_Text", "OVL_10FT_TextOutline", "OVL_10FT_Arrow", "OVL_10FT_ArrowOutline"):
+    o = O(n)
+    if o.type == "MESH":
+        ctr = sum((o.matrix_world @ Vector(c) for c in o.bound_box), Vector()) / 8; set_origin(o, ctr)
+    for f, s in ((1330, 0.01), (1334, 1.12), (1337, 0.96), (1340, 1.0), (1378, 1.0), (1390, 0.01)):
+        Kvec(o, "scale", f, (s, s, s))
+    vis(o, [(1330, 1390)])
+icy = glow_mat("M_Arrow_Cold", (0.138, 0.565, 1.0), 3.0)                         # #68C6FF
+amber = glow_mat("M_Arrow_Heat", (1.0, 0.392, 0.073), 3.0)                       # #FFA84C
+for j, hx in enumerate(CP.COLD_X):
+    arrows_along(f"Cold{j}", CP.cold_path(hx), icy, [1340 + j * 5, 1374 + j * 5, 1408 + j * 5, 1442 + j * 5], 30, size=1.4)
+for f, v in ((1, 0.0), (1344, 0.0), (1352, 0.7), (1368, 0.45), (1394, 1.0), (1412, 0.55), (1430, 1.0), (1448, 0.55), (1466, 1.0), (1482, 0.6), (1500, 0.0)):
+    Knode(LM, "THERMAL_FAC", f, v)
+for j, (a, b) in enumerate(CP.HEAT):
+    arrows_along(f"Heat{j}", [(a[0], -0.25, a[1]), (b[0], -0.25, b[1])], amber, [1348 + j * 2, 1396 + j * 2, 1430 + j * 2, 1464 + j * 2], 20, size=1.35)
+
+
+# =================================================================== 8. C7 finish: gravel, planks, plaster, rug; dressing; S10 blizzard; steam
+gr = O("FLOOR_Gravel"); sock = gr["reveal_socket"]; vis(gr, [(1496, 1566)])    # fully under the planks after f1562: off (Gate-6 budget)
+GP = f'modifiers["gravel"].properties.inputs.{sock}.value'         # Blender 5.2 GN-modifier input path
+K(gr, GP, 1, -9.0, interp="CONSTANT"); K(gr, GP, 1496, -3.6); K(gr, GP, 1522, 2.3)
+planks = sorted([o for o in bpy.data.objects if o.name.startswith("FLOOR_P")], key=lambda o: (-o["row"], o.location.x))
+n_p = len(planks)
+for i, p in enumerate(planks):
+    fl_ = 1521 + int(round(i * 40.0 / max(1, n_p - 1)))
+    place(p, fl_, off=(0, 0, 0.22), dur=4, settle=0.004)
+log("planks", n_p)
+for f, v in ((1, 0.0), (1600, 0.0), (1628, 1.0)): Knode(LM, "PLASTER_FAC", f, v)
+pp = []                                                     # peach LIME PLASTER: vault contour (raycast) at y = 2.6
+from mathutils.bvhtree import BVHTree
+rk = O("BAKE_Rock_M_flue"); ctr = Vector((-0.45, 2.6, 1.25))
+bvh = BVHTree.FromPolygons([v.co.copy() for v in rk.data.vertices], [tuple(p.vertices) for p in rk.data.polygons])
+for i in range(0, 43):
+    a = math.radians(-12 + i * (204 / 42)); d = Vector((math.cos(a), 0, math.sin(a)))
+    loc, nrm, idx, dist_ = bvh.ray_cast(ctr, d, 5.0)
+    if loc is not None and loc.z > 0.12: pp.append(tuple(loc - d * 0.05))
+pl = tube_curve("FXA_Peach_LimePlaster", pp, peach_mat(), radius=0.024)
+pk = TS["peach_terms"][3]; peach_fade(pl, pk["frame_start"], 1625, 1638)
+# rug unrolls toward the camera with a rolled log riding its front edge
+rug = O("RUG_Wool"); roll = O("RUG_Roll"); ry0, ry1 = 0.08, S.HY - 0.70; L_ = ry1 - ry0
+vis(rug, [(1673, N)]); vis(roll, [(1673, 1693)])
+for f in range(1673, 1695, 2):
+    p = smooth((f - 1673) / 20.0); rr = 0.075 * math.sqrt(max(0.0, 1 - p)) + 0.004
+    Kvec(rug, "scale", f, (1, max(0.002, p), 1), interp="LINEAR")
+    Kvec(roll, "location", f, (S.HX, ry1 - p * L_, 0.095 + rr), interp="LINEAR")
+    Kvec(roll, "scale", f, (1, rr, rr), interp="LINEAR")
+    Kvec(roll, "rotation_euler", f, (p * L_ / 0.05, 0, 0), interp="LINEAR")
+# shelves carved + dressed, kettle hung (S10, while the camera rises outside)
+puff(1697, (S.SHELF_X, S.back_wall_y(S.SHELF_X, 1.3) - 0.3, 1.3), 0.4, 1.4, 20)
+props = sorted([o for o in bpy.data.objects if o.name.startswith("SHELF_")], key=lambda o: o.name)
+for i, o in enumerate(props):
+    f = 1700 + i; s0 = tuple(o.scale)
+    Kvec(o, "scale", f, tuple(v * 0.01 for v in s0)); Kvec(o, "scale", f + 4, s0)
+    vis(o, [(f, N)])
+ket = O("PROP_Kettle"); kl = ket.location.copy(); vis(ket, [(1712, N)])
+Kvec(ket, "location", 1712, kl + Vector((0, 0, 0.5))); Kvec(ket, "location", 1719, kl + Vector((0, 0, -0.01))); Kvec(ket, "location", 1722, kl)
+# S10: blizzard thickens and drifts over the cliff, eases back for a seamless loop
+bz = O("FX_Blizzard"); ds = bz["density_socket"]
+for f, v in ((1, 0.45), (1702, 0.45), (1740, 1.0), (N, 1.0)): K(bz, f'modifiers["blizzard"].properties.inputs.{ds}.value', f, v)
+BV = bpy.data.materials["M_Vol_Blizzard"].node_tree
+for f, v in ((1, 0.45), (1702, 0.45), (1745, 1.8), (N, 1.8)): K(BV, 'nodes["DENSITY_SCALE"].outputs[0].default_value', f, v)
+if BV.nodes.get("VOL_NOISE"):
+    K(BV, 'nodes["VOL_NOISE"].inputs["W"].default_value', 1, 0.0, interp="LINEAR"); K(BV, 'nodes["VOL_NOISE"].inputs["W"].default_value', N, 30.0, interp="LINEAR")
+# kettle steam wisps (looping cards)
+sm = bpy.data.materials.get("M_Steam")
+if sm is None:
+    sm, nt, b = C.new_mat("M_Steam"); g = C.NB(nt); out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+    tc = g.n("ShaderNodeTexCoord"); sp_ = g.n("ShaderNodeSeparateXYZ"); g.l(tc.outputs["UV"], sp_.inputs[0])
+    nz = g.n("ShaderNodeTexNoise", noise_dimensions="4D", Scale=4.0); nz.name = "STEAM_NOISE"; nz.inputs["Detail"].default_value = 3
+    g.l(tc.outputs["Object"], nz.inputs["Vector"])
+    prof = g.math("MULTIPLY", g.math("SINE", g.math("MULTIPLY", sp_.outputs[0], math.pi)), g.math("SINE", g.math("MULTIPLY", sp_.outputs[1], math.pi)))
+    at = g.n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name="fade")
+    a_ = g.math("MULTIPLY", g.math("MULTIPLY", prof, g.maprange(nz.outputs[0], 0.3, 0.7, 0.45, 1.0)), at.outputs["Fac"])
+    em = g.n("ShaderNodeEmission"); em.inputs["Color"].default_value = (0.80, 0.78, 0.74, 1); em.inputs["Strength"].default_value = 2.6
+    tr = g.n("ShaderNodeBsdfTransparent"); mx = g.n("ShaderNodeMixShader")
+    g.l(g.math("MULTIPLY", a_, 0.9), mx.inputs[0]); g.l(tr.outputs[0], mx.inputs[1]); g.l(em.outputs[0], mx.inputs[2])
+    nt.nodes.remove(b); g.l(mx.outputs[0], out.inputs[0])
+    try: sm.surface_render_method = "BLENDED"
+    except (AttributeError, TypeError): pass
+SN = sm.node_tree
+K(SN, 'nodes["STEAM_NOISE"].inputs["W"].default_value', 1, 0.0, interp="LINEAR"); K(SN, 'nodes["STEAM_NOISE"].inputs["W"].default_value', N, 70.0, interp="LINEAR")
+spout = Vector((S.HX - 0.25, S.HY + 0.115, 0.70))
+for k in range(5):
+    bm = bmesh.new(); uvl = bm.loops.layers.uv.new("UVMap")
+    vs = [bm.verts.new(v) for v in ((-0.08, 0, 0), (0.08, 0, 0), (0.17, 0, 0.75), (-0.17, 0, 0.75))]
+    f_ = bm.faces.new(vs)
+    for lp, uv in zip(f_.loops, ((0, 0), (1, 0), (1, 1), (0, 1))): lp[uvl].uv = uv
+    st = mesh_obj(f"FXA_Steam_{k}", bm, sm); st.visible_shadow = False; st["fade"] = 0.0
+    ph = 1790 + k * 8
+    for f, z, s, a, rz in ((ph, 0.0, 0.7, 0.0, -10), (ph + 6, 0.06, 0.95, 1.0, 0), (ph + 26, 0.38, 1.3, 0.9, 12), (ph + 40, 0.62, 1.7, 0.0, 24)):
+        Kvec(st, "location", f, spout + Vector((-0.03 * k + 0.04 * math.sin(f * 0.2), 0, z)), interp="LINEAR"); Kvec(st, "scale", f, (s, s, s), interp="LINEAR")
+        Kvec(st, "rotation_euler", f, (0, math.radians(rz * 0.6), math.radians(-12 + 6 * k + rz)), interp="LINEAR")   # soft curl
+        K(st, '["fade"]', f, a, interp="LINEAR")
+    for fc in fcurves(st):
+        if fc.data_path in ("location", "scale", "rotation_euler", '["fade"]'): fc.modifiers.new("CYCLES")
+    vis(st, [(ph, N)])
+
+
+# =================================================================== 9. lights: beats, flicker, then auto-hide zero-energy spans
+def L(n): return O(n).data
+def Kl(n, f, e, interp=None): K(L(n), "energy", f, e, interp=interp)
+WN = sc.world.node_tree
+for f, v in ((1, 0.0), (836, 0.0), (900, 1.0)): K(WN, 'nodes["NIGHT_FAC"].outputs[0].default_value', f, v)
+for f, v in ((1, 0.20), (836, 0.20), (900, 0.06)): K(WN, 'nodes["ENV_LIGHT"].inputs[1].default_value', f, v)
+for f, e in ((1, 2.2), (836, 2.2), (900, 0.45)): Kl("SUN_Key", f, e)
+for f, e in ((1, 0.9), (836, 0.9), (900, 0.35)): Kl("SUN_Rim_Cool", f, e)
+for f, e in ((1, 55.0), (790, 55.0), (813, 0.0)): Kl("AREA_Mouth_Cool", f, e)
+for f, e in ((1, 0.0), (810, 0.0), (816, 10.0)): Kl("AREA_Window", f, e)
+for f, e in ((1, 85.0), (886, 85.0), (900, 6.0)): Kl("AREA_Interior_Cool", f, e)
+for n, e in (("POINT_Fire_A", 130.0), ("POINT_Fire_B", 110.0), ("POINT_Fire_Spill", 70.0)):
+    for f, v in ((1, 0.0), (887, 0.0), (893, e), (1628, e), (1646, e * 1.6)): Kl(n, f, v)
+for f, e in ((1, 0.0), (1614, 0.0), (1640, 70.0)): Kl("AREA_Plaster_Bounce", f, e)
+for f, e in ((1, 0.0), (1136, 0.0), (1150, 110.0)): Kl("SPOT_Flue_Warm", f, e)
+for f, e in ((1, 0.0), (1150, 0.0), (1160, 8.0)): Kl("POINT_Flue_Glow", f, e)
+for f, e in ((1, 0.0), (1176, 0.0), (1186, 220.0)): Kl("SPOT_Flue_Rim", f, e)
+for k in range(1, 4):
+    for f, e in ((1, 0.0), (1703, 0.0), (1712, 35.0)): Kl(f"POINT_Candle_{k}", f, e)
+def flicker(n, f0, strength, scale=2.5, phase=0.0):
+    for fc in fcurves(L(n)):
+        if fc.data_path == "energy":
+            m = fc.modifiers.new("NOISE"); m.strength = strength; m.scale = scale; m.phase = phase
+            m.use_restricted_range = True; m.frame_start = f0; m.frame_end = N; m.blend_in = 4
+for n, s_, ph in (("POINT_Fire_A", 38, 0), ("POINT_Fire_B", 30, 3), ("POINT_Fire_Spill", 16, 7)): flicker(n, 893, s_, 2.2, ph)
+for k in range(1, 4): flicker(f"POINT_Candle_{k}", 1712, 7, 1.6, 10 + k)
+for o in bpy.data.objects:                                   # zero-energy lights leave the render (Gate-6 budget)
+    if o.type != "LIGHT": continue
+    fcs = [fc for fc in fcurves(o.data) if fc.data_path == "energy"]
+    if not fcs: continue
+    fc = fcs[0]; spans = []; on = None
+    for f in range(1, N + 1):
+        e = fc.evaluate(f)
+        if e > 0.01 and on is None: on = f
+        if e <= 0.01 and on is not None: spans.append((on, f - 1)); on = None
+    if on is not None: spans.append((on, N))
+    vis(o, spans)
+
+
+# =================================================================== 10. S01-S12 continuous camera (one rig, zero cuts, loop-locked)
+P = dict(CP.P); CAMKEYS = list(CP.CAMKEYS)
+if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cam_overrides.json")):
+    ov = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cam_overrides.json")))
+    for k_, v_ in ov.items(): P[k_] = (tuple(v_[0]), v_[1], v_[2], v_[3], v_[4])
+rig, cam = CM.rig()
+for f, pn in CAMKEYS:
+    t, yaw, pitch, dist, lens = P[pn]
+    Kvec(rig, "location", f, t); Kvec(rig, "rotation_euler", f, (math.radians(-pitch), 0.0, math.radians(-yaw)))
+    Kvec(cam, "location", f, (0.0, -dist, 0.0)); K(cam.data, "lens", f, lens)
+for fc in fcurves(rig) + fcurves(cam) + fcurves(cam.data):
+    for kp in fc.keyframe_points:
+        kp.interpolation = "BEZIER"; kp.handle_left_type = "AUTO_CLAMPED"; kp.handle_right_type = "AUTO_CLAMPED"
+    fc.update()
+# impact / wind / latch shake on the child camera only (rig stays loop-locked), zero at f1 and fN
+base = Vector((math.radians(90), 0.0, 0.0))
+Kvec(cam, "rotation_euler", 1, base, interp="LINEAR"); Kvec(cam, "rotation_euler", N, base, interp="LINEAR")
+for f in sorted(SHAKE):
+    if 1 < f < N:
+        dx, dz = SHAKE[f]
+        Kvec(cam, "rotation_euler", f, base + Vector((math.radians(dx), 0.0, math.radians(dz))), interp="LINEAR")
+for f in sorted(SHAKE):
+    for g_ in (f - 1, f + 1):
+        if g_ not in SHAKE and 1 < g_ < N: Kvec(cam, "rotation_euler", g_, base, interp="LINEAR")
+
+# loop-lock verification
+def cam_state(f):
+    sc.frame_set(f); return (tuple(round(v, 6) for v in rig.location), tuple(round(v, 6) for v in rig.rotation_euler),
+                            round(cam.data.lens, 6), tuple(round(v, 6) for v in cam.location), tuple(round(v, 6) for v in cam.rotation_euler))
+s1, sN, sN1 = cam_state(1), cam_state(N), cam_state(N - 1)
+log("LOOP_LOCK f1 == fN:", s1 == sN, "| moving into fN (fN-1 != fN):", sN1 != sN)
+sc.frame_set(1)
+sc.eevee.light_threshold = 0.05                       # Gate-4 budget (same as cv_light.render_settings)
+sc["anim_log"] = json.dumps(LOG[-40:])
+bpy.ops.wm.save_as_mainfile(filepath=os.path.join(C.CAVE, "cave.blend"), compress=True)
+r = sc.render
+log(f"saved | {r.resolution_x}x{r.resolution_y}@{r.resolution_percentage}% taa {sc.eevee.taa_render_samples} vol {sc.eevee.volumetric_samples} "
+    f"tile {sc.eevee.volumetric_tile_size} rt {sc.eevee.ray_tracing_options.resolution_scale} mb {r.use_motion_blur} {r.motion_blur_shutter} "
+    f"persist {r.use_persistent_data} overwrite {r.use_overwrite} placeholder {r.use_placeholder} out {r.filepath} "
+    f"{sc.view_settings.view_transform}/{sc.view_settings.look} frames {sc.frame_start}-{sc.frame_end}")

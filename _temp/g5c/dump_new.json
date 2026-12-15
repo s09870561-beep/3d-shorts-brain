@@ -1,0 +1,314 @@
+{
+"frames": {
+"1": {
+"exp": 0.0,
+"glare": 0.18,
+"night": 0.0,
+"vlit": 0.0,
+"lights": {
+"LT_Sun": [
+4.6,
+false
+],
+"LT_SkyRim": [
+0.55,
+false
+]
+}
+},
+"135": {
+"exp": 0.0,
+"glare": 0.18,
+"night": 0.0,
+"vlit": 0.0,
+"lights": {
+"LT_Sun": [
+4.6,
+false
+],
+"LT_SkyRim": [
+0.55,
+false
+]
+}
+},
+"444": {
+"exp": 0.0,
+"glare": 0.18,
+"night": 0.0,
+"vlit": 0.0,
+"lights": {
+"LT_Sun": [
+4.6,
+false
+],
+"LT_SkyRim": [
+0.55,
+false
+]
+}
+},
+"760": {
+"exp": 0.0,
+"glare": 0.18,
+"night": 0.0,
+"vlit": 0.0,
+"lights": {
+"LT_Sun": [
+4.6,
+false
+],
+"LT_SkyRim": [
+0.55,
+false
+]
+}
+},
+"1004": {
+"exp": 0.0,
+"glare": 0.18,
+"night": 0.0,
+"vlit": 0.0,
+"lights": {
+"LT_Sun": [
+4.6,
+false
+],
+"LT_SkyRim": [
+0.55,
+false
+]
+}
+},
+"1186": {
+"exp": 0.0,
+"glare": 0.18,
+"night": 0.0,
+"vlit": 0.0,
+"lights": {
+"LT_Sun": [
+4.6,
+false
+],
+"LT_SkyRim": [
+0.55,
+false
+]
+}
+},
+"1300": {
+"exp": 0.0,
+"glare": 0.18,
+"night": 0.0,
+"vlit": 0.0,
+"lights": {
+"LT_Sun": [
+4.6,
+false
+],
+"LT_SkyRim": [
+0.55,
+false
+]
+}
+},
+"1411": {
+"exp": 0.0,
+"glare": 0.18,
+"night": 0.0,
+"vlit": 0.0,
+"lights": {
+"LT_Sun": [
+4.6,
+false
+],
+"LT_SkyRim": [
+0.55,
+false
+]
+}
+},
+"1429": {
+"exp": 0.0,
+"glare": 0.18,
+"night": 0.0,
+"vlit": 0.0,
+"lights": {
+"LT_Sun": [
+4.6,
+false
+],
+"LT_SkyRim": [
+0.55,
+false
+]
+}
+},
+"1500": {
+"exp": 0.25088,
+"glare": 0.18,
+"night": 0.784,
+"vlit": 0.0,
+"lights": {
+"LT_Sun": [
+1.0742,
+false
+],
+"LT_SkyRim": [
+0.5892,
+false
+],
+"LT_Crest_0": [
+1.2,
+false
+],
+"LT_Crest_1": [
+1.2,
+false
+],
+"LT_Crest_2": [
+1.2,
+false
+],
+"LT_Crest_3": [
+1.2,
+false
+],
+"LT_Powerhouse": [
+18.0,
+false
+],
+"LT_GenGlow": [
+2.2,
+false
+],
+"LT_WheelRim": [
+90.0,
+false
+]
+}
+},
+"1548": {
+"exp": 0.32,
+"glare": 0.356,
+"night": 1.0,
+"vlit": 1.45,
+"lights": {
+"LT_SkyRim": [
+0.6,
+false
+],
+"LT_TwilightKey": [
+1.5,
+false
+],
+"LT_DuskKey": [
+1.6,
+false
+],
+"LT_Crest_0": [
+1.2,
+false
+],
+"LT_Crest_1": [
+1.2,
+false
+],
+"LT_Crest_2": [
+1.2,
+false
+],
+"LT_Crest_3": [
+1.2,
+false
+],
+"LT_Street_0": [
+2.2,
+false
+],
+"LT_Street_1": [
+2.2,
+false
+],
+"LT_Street_2": [
+2.2,
+false
+],
+"LT_Street_3": [
+2.2,
+false
+],
+"LT_Street_4": [
+2.2,
+false
+],
+"LT_House_0": [
+2.0,
+false
+],
+"LT_House_1": [
+2.0,
+false
+],
+"LT_House_2": [
+2.0,
+false
+],
+"LT_House_3": [
+2.0,
+false
+],
+"LT_House_4": [
+2.0,
+false
+],
+"LT_House_5": [
+2.0,
+false
+],
+"LT_House_6": [
+2.0,
+false
+],
+"LT_House_7": [
+2.0,
+false
+],
+"LT_Powerhouse": [
+18.0,
+false
+],
+"LT_GenGlow": [
+2.2,
+false
+],
+"LT_VillageBounce_0": [
+239.6338,
+false
+],
+"LT_VillageBounce_1": [
+209.6795,
+false
+],
+"LT_WheelRim": [
+90.0,
+false
+]
+}
+}
+},
+"prod": {
+"res": [
+1080,
+1920,
+100
+],
+"spp": 32,
+"rt": true,
+"mb": true,
+"shutter": 0.5,
+"shadows": true,
+"rt_scale": "2",
+"forest_L2_hidden": 0
+}
+}

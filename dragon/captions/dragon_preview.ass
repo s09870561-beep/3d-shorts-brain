@@ -1,0 +1,199 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,104,&H00FFFFFF,&H00FFFFFF,&H00101010,&H00000000,0,0,0,0,100,100,0,0,1,5,0,5,0,0,0,1
+Style: Sh,Montserrat ExtraBold,104,&H70000000,&H70000000,&H70000000,&H00000000,0,0,0,0,100,100,0,0,1,8,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 4,0:00:00.00,0:00:00.24,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}You're
+Dialogue: 5,0:00:00.00,0:00:00.24,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}You're
+Dialogue: 4,0:00:00.24,0:00:00.37,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}A
+Dialogue: 5,0:00:00.24,0:00:00.37,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}A
+Dialogue: 4,0:00:00.37,0:00:01.24,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Dragon
+Dialogue: 5,0:00:00.37,0:00:01.24,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Dragon
+Dialogue: 4,0:00:01.37,0:00:01.67,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Breathe
+Dialogue: 5,0:00:01.37,0:00:01.67,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Breathe
+Dialogue: 4,0:00:01.67,0:00:02.00,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Fire
+Dialogue: 5,0:00:01.67,0:00:02.00,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H3C9AFF&}Fire
+Dialogue: 4,0:00:02.00,0:00:02.54,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Once
+Dialogue: 5,0:00:02.00,0:00:02.54,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Once
+Dialogue: 4,0:00:02.54,0:00:02.70,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}And
+Dialogue: 5,0:00:02.54,0:00:02.70,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}And
+Dialogue: 4,0:00:02.70,0:00:02.87,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Your
+Dialogue: 5,0:00:02.70,0:00:02.87,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Your
+Dialogue: 4,0:00:02.87,0:00:03.14,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Head
+Dialogue: 5,0:00:02.87,0:00:03.14,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Head
+Dialogue: 4,0:00:03.14,0:00:03.94,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Explodes
+Dialogue: 5,0:00:03.14,0:00:03.94,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H3C9AFF&}Explodes
+Dialogue: 4,0:00:04.27,0:00:04.54,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Unless
+Dialogue: 5,0:00:04.27,0:00:04.54,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Unless
+Dialogue: 4,0:00:04.54,0:00:05.00,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}You Copy
+Dialogue: 5,0:00:04.54,0:00:05.00,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}You {\1c&HFFFFFF&}Copy
+Dialogue: 4,0:00:05.00,0:00:05.37,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}One
+Dialogue: 5,0:00:05.00,0:00:05.37,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}One
+Dialogue: 4,0:00:05.37,0:00:05.70,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Real
+Dialogue: 5,0:00:05.37,0:00:05.70,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Real
+Dialogue: 4,0:00:05.70,0:00:06.27,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Animal
+Dialogue: 5,0:00:05.70,0:00:06.27,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H2EC9FF&}Animal
+Dialogue: 4,0:00:06.44,0:00:06.84,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Never
+Dialogue: 5,0:00:06.44,0:00:06.84,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Never
+Dialogue: 4,0:00:06.84,0:00:07.17,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Store
+Dialogue: 5,0:00:06.84,0:00:07.17,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Store
+Dialogue: 4,0:00:07.17,0:00:07.84,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Fire
+Dialogue: 5,0:00:07.17,0:00:07.84,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Fire
+Dialogue: 4,0:00:07.84,0:00:08.20,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Store
+Dialogue: 5,0:00:07.84,0:00:08.20,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Store
+Dialogue: 4,0:00:08.20,0:00:08.40,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Two
+Dialogue: 5,0:00:08.20,0:00:08.40,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&HFFFFFF&}Two
+Dialogue: 4,0:00:08.40,0:00:08.84,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Liquids
+Dialogue: 5,0:00:08.40,0:00:08.84,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&HF0D85F&}Liquids
+Dialogue: 4,0:00:08.84,0:00:08.97,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}That
+Dialogue: 5,0:00:08.84,0:00:08.97,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}That
+Dialogue: 4,0:00:08.97,0:00:09.34,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Ignite
+Dialogue: 5,0:00:08.97,0:00:09.34,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Ignite
+Dialogue: 4,0:00:09.34,0:00:09.47,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}When
+Dialogue: 5,0:00:09.34,0:00:09.47,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}When
+Dialogue: 4,0:00:09.47,0:00:09.64,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}They
+Dialogue: 5,0:00:09.47,0:00:09.64,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}They
+Dialogue: 4,0:00:09.64,0:00:10.17,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Touch
+Dialogue: 5,0:00:09.64,0:00:10.17,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H3C9AFF&}Touch
+Dialogue: 4,0:00:10.27,0:00:10.67,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}But Mix
+Dialogue: 5,0:00:10.27,0:00:10.67,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}But {\1c&HFFFFFF&}Mix
+Dialogue: 4,0:00:10.67,0:00:10.84,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Them In
+Dialogue: 5,0:00:10.67,0:00:10.84,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Them {\1c&HFFFFFF&}In
+Dialogue: 4,0:00:10.84,0:00:11.54,Sh,,0,0,0,,{\an5\pos(544,1352)\fs127\blur10}Your Mouth?
+Dialogue: 5,0:00:10.84,0:00:11.54,Cap,,0,0,0,,{\an5\pos(540,1344)\fs127}{\1c&HFFFFFF&}Your {\1c&HFFFFFF&}Mouth?
+Dialogue: 4,0:00:11.64,0:00:12.07,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Goodbye
+Dialogue: 5,0:00:11.64,0:00:12.07,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Goodbye
+Dialogue: 4,0:00:12.07,0:00:12.70,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Face
+Dialogue: 5,0:00:12.07,0:00:12.70,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H3C9AFF&}Face
+Dialogue: 4,0:00:12.84,0:00:13.00,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}So
+Dialogue: 5,0:00:12.84,0:00:13.00,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}So
+Dialogue: 4,0:00:13.00,0:00:13.37,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}You Grow
+Dialogue: 5,0:00:13.00,0:00:13.37,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}You {\1c&HFFFFFF&}Grow
+Dialogue: 4,0:00:13.37,0:00:13.57,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}An
+Dialogue: 5,0:00:13.37,0:00:13.57,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}An
+Dialogue: 4,0:00:13.57,0:00:13.90,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Armored
+Dialogue: 5,0:00:13.57,0:00:13.90,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Armored
+Dialogue: 4,0:00:13.90,0:00:14.40,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Chamber
+Dialogue: 5,0:00:13.90,0:00:14.40,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H2EC9FF&}Chamber
+Dialogue: 4,0:00:14.40,0:00:14.64,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}In Your
+Dialogue: 5,0:00:14.40,0:00:14.64,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}In {\1c&HFFFFFF&}Your
+Dialogue: 4,0:00:14.64,0:00:15.27,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Chest
+Dialogue: 5,0:00:14.64,0:00:15.27,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Chest
+Dialogue: 4,0:00:15.27,0:00:15.44,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}But The
+Dialogue: 5,0:00:15.27,0:00:15.44,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}But {\1c&HFFFFFF&}The
+Dialogue: 4,0:00:15.44,0:00:15.80,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Blast
+Dialogue: 5,0:00:15.44,0:00:15.80,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Blast
+Dialogue: 4,0:00:15.80,0:00:16.17,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Shoots
+Dialogue: 5,0:00:15.80,0:00:16.17,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Shoots
+Dialogue: 4,0:00:16.17,0:00:16.80,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Backward
+Dialogue: 5,0:00:16.17,0:00:16.80,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Backward
+Dialogue: 4,0:00:16.80,0:00:17.00,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Into
+Dialogue: 5,0:00:16.80,0:00:17.00,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Into
+Dialogue: 4,0:00:17.00,0:00:17.14,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Your
+Dialogue: 5,0:00:17.00,0:00:17.14,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Your
+Dialogue: 4,0:00:17.14,0:00:17.77,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Fuel
+Dialogue: 5,0:00:17.14,0:00:17.77,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&HF0D85F&}Fuel
+Dialogue: 4,0:00:17.90,0:00:18.24,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}So
+Dialogue: 5,0:00:17.90,0:00:18.24,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}So
+Dialogue: 4,0:00:18.24,0:00:18.44,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Add
+Dialogue: 5,0:00:18.24,0:00:18.44,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Add
+Dialogue: 4,0:00:18.44,0:00:18.80,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}One
+Dialogue: 5,0:00:18.44,0:00:18.80,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}One
+Dialogue: 4,0:00:18.80,0:00:19.14,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Soft
+Dialogue: 5,0:00:18.80,0:00:19.14,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Soft
+Dialogue: 4,0:00:19.14,0:00:19.70,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Flap
+Dialogue: 5,0:00:19.14,0:00:19.70,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H2EC9FF&}Flap
+Dialogue: 4,0:00:19.80,0:00:20.44,Sh,,0,0,0,,{\an5\pos(544,1352)\fs108\blur10}The Explosion
+Dialogue: 5,0:00:19.80,0:00:20.44,Cap,,0,0,0,,{\an5\pos(540,1344)\fs108}{\1c&HFFFFFF&}The {\1c&HFFFFFF&}Explosion
+Dialogue: 4,0:00:20.44,0:00:20.97,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Slams
+Dialogue: 5,0:00:20.44,0:00:20.97,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Slams
+Dialogue: 4,0:00:20.97,0:00:21.20,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Its
+Dialogue: 5,0:00:20.97,0:00:21.20,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Its
+Dialogue: 4,0:00:21.20,0:00:21.47,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Own
+Dialogue: 5,0:00:21.20,0:00:21.47,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Own
+Dialogue: 4,0:00:21.47,0:00:21.64,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Door
+Dialogue: 5,0:00:21.47,0:00:21.64,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Door
+Dialogue: 4,0:00:21.64,0:00:22.20,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Shut
+Dialogue: 5,0:00:21.64,0:00:22.20,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H2EC9FF&}Shut
+Dialogue: 4,0:00:22.37,0:00:23.07,Sh,,0,0,0,,{\an5\pos(544,1352)\fs127\blur10}You're Safe
+Dialogue: 5,0:00:22.37,0:00:23.07,Cap,,0,0,0,,{\an5\pos(540,1344)\fs127}{\1c&HFFFFFF&}You're {\1c&HFFFFFF&}Safe
+Dialogue: 4,0:00:23.20,0:00:23.40,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}For
+Dialogue: 5,0:00:23.20,0:00:23.40,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}For
+Dialogue: 4,0:00:23.40,0:00:23.64,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}One
+Dialogue: 5,0:00:23.40,0:00:23.64,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}One
+Dialogue: 4,0:00:23.64,0:00:24.27,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Second
+Dialogue: 5,0:00:23.64,0:00:24.27,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Second
+Dialogue: 4,0:00:24.50,0:00:24.94,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Then
+Dialogue: 5,0:00:24.50,0:00:24.94,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Then
+Dialogue: 4,0:00:24.94,0:00:25.14,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}You
+Dialogue: 5,0:00:24.94,0:00:25.14,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}You
+Dialogue: 4,0:00:25.14,0:00:25.30,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Cook
+Dialogue: 5,0:00:25.14,0:00:25.30,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H3C9AFF&}Cook
+Dialogue: 4,0:00:25.30,0:00:25.54,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}From
+Dialogue: 5,0:00:25.30,0:00:25.54,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}From
+Dialogue: 4,0:00:25.54,0:00:25.70,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}The
+Dialogue: 5,0:00:25.54,0:00:25.70,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}The
+Dialogue: 4,0:00:25.70,0:00:26.40,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Inside
+Dialogue: 5,0:00:25.70,0:00:26.40,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Inside
+Dialogue: 4,0:00:26.50,0:00:26.64,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}So
+Dialogue: 5,0:00:26.50,0:00:26.64,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}So
+Dialogue: 4,0:00:26.64,0:00:26.84,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}You
+Dialogue: 5,0:00:26.64,0:00:26.84,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}You
+Dialogue: 4,0:00:26.84,0:00:27.50,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Pulse
+Dialogue: 5,0:00:26.84,0:00:27.50,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H2EC9FF&}Pulse
+Dialogue: 4,0:00:27.50,0:00:27.97,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Hundreds
+Dialogue: 5,0:00:27.50,0:00:27.97,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Hundreds
+Dialogue: 4,0:00:27.97,0:00:28.64,Sh,,0,0,0,,{\an5\pos(544,1352)\fs108\blur10}Of Explosions
+Dialogue: 5,0:00:27.97,0:00:28.64,Cap,,0,0,0,,{\an5\pos(540,1344)\fs108}{\1c&HFFFFFF&}Of {\1c&HFFFFFF&}Explosions
+Dialogue: 4,0:00:28.64,0:00:29.30,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}A Second
+Dialogue: 5,0:00:28.64,0:00:29.30,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}A {\1c&HFFFFFF&}Second
+Dialogue: 4,0:00:29.40,0:00:29.67,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Cold
+Dialogue: 5,0:00:29.40,0:00:29.67,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&HF0D85F&}Cold
+Dialogue: 4,0:00:29.67,0:00:30.17,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Fuel
+Dialogue: 5,0:00:29.67,0:00:30.17,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Fuel
+Dialogue: 4,0:00:30.17,0:00:30.47,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Rushing
+Dialogue: 5,0:00:30.17,0:00:30.47,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Rushing
+Dialogue: 4,0:00:30.47,0:00:30.60,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}In
+Dialogue: 5,0:00:30.47,0:00:30.60,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}In
+Dialogue: 4,0:00:30.60,0:00:31.24,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Between
+Dialogue: 5,0:00:30.60,0:00:31.24,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Between
+Dialogue: 4,0:00:31.44,0:00:31.64,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Now
+Dialogue: 5,0:00:31.44,0:00:31.64,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Now
+Dialogue: 4,0:00:31.64,0:00:32.34,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Breathe
+Dialogue: 5,0:00:31.64,0:00:32.34,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Breathe
+Dialogue: 4,0:00:32.54,0:00:33.07,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}One
+Dialogue: 5,0:00:32.54,0:00:33.07,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}One
+Dialogue: 4,0:00:33.07,0:00:33.47,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Perfect
+Dialogue: 5,0:00:33.07,0:00:33.47,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Perfect
+Dialogue: 4,0:00:33.47,0:00:34.07,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Flame
+Dialogue: 5,0:00:33.47,0:00:34.07,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H3C9AFF&}Flame
+Dialogue: 4,0:00:34.24,0:00:34.44,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}And That
+Dialogue: 5,0:00:34.24,0:00:34.44,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}And {\1c&HFFFFFF&}That
+Dialogue: 4,0:00:34.44,0:00:34.97,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Animal?
+Dialogue: 5,0:00:34.44,0:00:34.97,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Animal?
+Dialogue: 4,0:00:35.24,0:00:35.74,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}A Beetle
+Dialogue: 5,0:00:35.24,0:00:35.74,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&HFFFFFF&}A {\1c&H2EC9FF&}Beetle
+Dialogue: 4,0:00:35.74,0:00:36.24,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}The Size
+Dialogue: 5,0:00:35.74,0:00:36.24,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}The {\1c&HFFFFFF&}Size
+Dialogue: 4,0:00:36.24,0:00:36.40,Sh,,0,0,0,,{\an5\pos(544,1352)\fs134\blur10}Of Your
+Dialogue: 5,0:00:36.24,0:00:36.40,Cap,,0,0,0,,{\an5\pos(540,1344)\fs134}{\1c&HFFFFFF&}Of {\1c&HFFFFFF&}Your
+Dialogue: 4,0:00:36.40,0:00:37.30,Sh,,0,0,0,,{\an5\pos(544,1352)\fs152\blur10}Fingernail
+Dialogue: 5,0:00:36.40,0:00:37.30,Cap,,0,0,0,,{\an5\pos(540,1344)\fs152}{\1c&H2EC9FF&}Fingernail
+Dialogue: 4,0:00:37.30,0:00:37.77,Sh,,0,0,0,,{\an5\pos(544,948)\fs134\blur10}It Fires
+Dialogue: 5,0:00:37.30,0:00:37.77,Cap,,0,0,0,,{\an5\pos(540,940)\fs134}{\1c&HFFFFFF&}It {\1c&HFFFFFF&}Fires
+Dialogue: 4,0:00:37.77,0:00:38.27,Sh,,0,0,0,,{\an5\pos(544,948)\fs134\blur10}Boiling
+Dialogue: 5,0:00:37.77,0:00:38.27,Cap,,0,0,0,,{\an5\pos(540,940)\fs134}{\1c&HFFFFFF&}Boiling
+Dialogue: 4,0:00:38.27,0:00:38.74,Sh,,0,0,0,,{\an5\pos(544,948)\fs134\blur10}Chemicals
+Dialogue: 5,0:00:38.27,0:00:38.74,Cap,,0,0,0,,{\an5\pos(540,940)\fs134}{\1c&HFFFFFF&}Chemicals
+Dialogue: 4,0:00:38.74,0:00:38.87,Sh,,0,0,0,,{\an5\pos(544,948)\fs134\blur10}From
+Dialogue: 5,0:00:38.74,0:00:38.87,Cap,,0,0,0,,{\an5\pos(540,940)\fs134}{\1c&HFFFFFF&}From
+Dialogue: 4,0:00:38.87,0:00:39.00,Sh,,0,0,0,,{\an5\pos(544,948)\fs134\blur10}Its
+Dialogue: 5,0:00:38.87,0:00:39.00,Cap,,0,0,0,,{\an5\pos(540,940)\fs134}{\1c&HFFFFFF&}Its
+Dialogue: 4,0:00:39.00,0:00:39.50,Sh,,0,0,0,,{\an5\pos(544,948)\fs152\blur10}Butt
+Dialogue: 5,0:00:39.00,0:00:39.50,Cap,,0,0,0,,{\an5\pos(540,940)\fs152}{\1c&H2EC9FF&}Butt

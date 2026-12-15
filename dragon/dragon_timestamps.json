@@ -1,0 +1,1207 @@
+{
+ "audio": "D:\\3d shorts\\dragon\\dragon_vo_v2_LOCKED.wav",
+ "script": "dragon\\vo_clean.txt",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1191,
+ "duration_s": 39.7,
+ "speech_end_s": 39.44,
+ "speech_end_frame": 1184,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 2.0
+ },
+ "tempo": 1.0,
+ "word_count": 110,
+ "words": [
+  {
+   "i": 0,
+   "word": "You're",
+   "start": 0.02,
+   "end": 0.24,
+   "frame_start": 1,
+   "frame_end": 8
+  },
+  {
+   "i": 1,
+   "word": "a",
+   "start": 0.24,
+   "end": 0.37,
+   "frame_start": 8,
+   "frame_end": 12
+  },
+  {
+   "i": 2,
+   "word": "dragon.",
+   "start": 0.37,
+   "end": 1.115,
+   "frame_start": 12,
+   "frame_end": 34
+  },
+  {
+   "i": 3,
+   "word": "Breathe",
+   "start": 1.375,
+   "end": 1.67,
+   "frame_start": 42,
+   "frame_end": 51
+  },
+  {
+   "i": 4,
+   "word": "fire",
+   "start": 1.67,
+   "end": 2.03,
+   "frame_start": 51,
+   "frame_end": 61
+  },
+  {
+   "i": 5,
+   "word": "once,",
+   "start": 2.03,
+   "end": 2.54,
+   "frame_start": 61,
+   "frame_end": 77
+  },
+  {
+   "i": 6,
+   "word": "and",
+   "start": 2.54,
+   "end": 2.72,
+   "frame_start": 77,
+   "frame_end": 82
+  },
+  {
+   "i": 7,
+   "word": "your",
+   "start": 2.72,
+   "end": 2.88,
+   "frame_start": 82,
+   "frame_end": 87
+  },
+  {
+   "i": 8,
+   "word": "head",
+   "start": 2.88,
+   "end": 3.15,
+   "frame_start": 87,
+   "frame_end": 95
+  },
+  {
+   "i": 9,
+   "word": "explodes.",
+   "start": 3.15,
+   "end": 3.82,
+   "frame_start": 95,
+   "frame_end": 115
+  },
+  {
+   "i": 10,
+   "word": "Unless",
+   "start": 4.28,
+   "end": 4.54,
+   "frame_start": 129,
+   "frame_end": 137
+  },
+  {
+   "i": 11,
+   "word": "you",
+   "start": 4.54,
+   "end": 4.64,
+   "frame_start": 137,
+   "frame_end": 140
+  },
+  {
+   "i": 12,
+   "word": "copy",
+   "start": 4.64,
+   "end": 5.02,
+   "frame_start": 140,
+   "frame_end": 151
+  },
+  {
+   "i": 13,
+   "word": "one",
+   "start": 5.02,
+   "end": 5.38,
+   "frame_start": 151,
+   "frame_end": 162
+  },
+  {
+   "i": 14,
+   "word": "real",
+   "start": 5.38,
+   "end": 5.71,
+   "frame_start": 162,
+   "frame_end": 172
+  },
+  {
+   "i": 15,
+   "word": "animal.",
+   "start": 5.71,
+   "end": 6.135,
+   "frame_start": 172,
+   "frame_end": 185
+  },
+  {
+   "i": 16,
+   "word": "Never",
+   "start": 6.44,
+   "end": 6.86,
+   "frame_start": 194,
+   "frame_end": 206
+  },
+  {
+   "i": 17,
+   "word": "store",
+   "start": 6.86,
+   "end": 7.18,
+   "frame_start": 206,
+   "frame_end": 216
+  },
+  {
+   "i": 18,
+   "word": "fire.",
+   "start": 7.18,
+   "end": 7.64,
+   "frame_start": 216,
+   "frame_end": 230
+  },
+  {
+   "i": 19,
+   "word": "Store",
+   "start": 7.845,
+   "end": 8.205,
+   "frame_start": 236,
+   "frame_end": 247
+  },
+  {
+   "i": 20,
+   "word": "two",
+   "start": 8.205,
+   "end": 8.41,
+   "frame_start": 247,
+   "frame_end": 253
+  },
+  {
+   "i": 21,
+   "word": "liquids",
+   "start": 8.41,
+   "end": 8.86,
+   "frame_start": 253,
+   "frame_end": 266
+  },
+  {
+   "i": 22,
+   "word": "that",
+   "start": 8.86,
+   "end": 8.97,
+   "frame_start": 266,
+   "frame_end": 270
+  },
+  {
+   "i": 23,
+   "word": "ignite",
+   "start": 8.97,
+   "end": 9.36,
+   "frame_start": 270,
+   "frame_end": 281
+  },
+  {
+   "i": 24,
+   "word": "when",
+   "start": 9.36,
+   "end": 9.49,
+   "frame_start": 281,
+   "frame_end": 285
+  },
+  {
+   "i": 25,
+   "word": "they",
+   "start": 9.49,
+   "end": 9.655,
+   "frame_start": 285,
+   "frame_end": 290
+  },
+  {
+   "i": 26,
+   "word": "touch.",
+   "start": 9.655,
+   "end": 10.045,
+   "frame_start": 290,
+   "frame_end": 302
+  },
+  {
+   "i": 27,
+   "word": "But",
+   "start": 10.27,
+   "end": 10.38,
+   "frame_start": 309,
+   "frame_end": 312
+  },
+  {
+   "i": 28,
+   "word": "mix",
+   "start": 10.38,
+   "end": 10.67,
+   "frame_start": 312,
+   "frame_end": 321
+  },
+  {
+   "i": 29,
+   "word": "them",
+   "start": 10.67,
+   "end": 10.77,
+   "frame_start": 321,
+   "frame_end": 324
+  },
+  {
+   "i": 30,
+   "word": "in",
+   "start": 10.77,
+   "end": 10.86,
+   "frame_start": 324,
+   "frame_end": 326
+  },
+  {
+   "i": 31,
+   "word": "your",
+   "start": 10.86,
+   "end": 10.965,
+   "frame_start": 326,
+   "frame_end": 329
+  },
+  {
+   "i": 32,
+   "word": "mouth?",
+   "start": 10.965,
+   "end": 11.4,
+   "frame_start": 329,
+   "frame_end": 343
+  },
+  {
+   "i": 33,
+   "word": "Goodbye,",
+   "start": 11.645,
+   "end": 12.07,
+   "frame_start": 350,
+   "frame_end": 363
+  },
+  {
+   "i": 34,
+   "word": "face.",
+   "start": 12.07,
+   "end": 12.58,
+   "frame_start": 363,
+   "frame_end": 378
+  },
+  {
+   "i": 35,
+   "word": "So",
+   "start": 12.845,
+   "end": 13.02,
+   "frame_start": 386,
+   "frame_end": 391
+  },
+  {
+   "i": 36,
+   "word": "you",
+   "start": 13.02,
+   "end": 13.13,
+   "frame_start": 391,
+   "frame_end": 394
+  },
+  {
+   "i": 37,
+   "word": "grow",
+   "start": 13.13,
+   "end": 13.37,
+   "frame_start": 394,
+   "frame_end": 402
+  },
+  {
+   "i": 38,
+   "word": "an",
+   "start": 13.37,
+   "end": 13.52,
+   "frame_start": 402,
+   "frame_end": 406
+  },
+  {
+   "i": 39,
+   "word": "armored",
+   "start": 13.575,
+   "end": 13.93,
+   "frame_start": 408,
+   "frame_end": 418
+  },
+  {
+   "i": 40,
+   "word": "chamber",
+   "start": 13.93,
+   "end": 14.43,
+   "frame_start": 418,
+   "frame_end": 433
+  },
+  {
+   "i": 41,
+   "word": "in",
+   "start": 14.43,
+   "end": 14.505,
+   "frame_start": 433,
+   "frame_end": 436
+  },
+  {
+   "i": 42,
+   "word": "your",
+   "start": 14.505,
+   "end": 14.64,
+   "frame_start": 436,
+   "frame_end": 440
+  },
+  {
+   "i": 43,
+   "word": "chest.",
+   "start": 14.64,
+   "end": 15.09,
+   "frame_start": 440,
+   "frame_end": 453
+  },
+  {
+   "i": 44,
+   "word": "But",
+   "start": 15.28,
+   "end": 15.37,
+   "frame_start": 459,
+   "frame_end": 462
+  },
+  {
+   "i": 45,
+   "word": "the",
+   "start": 15.37,
+   "end": 15.46,
+   "frame_start": 462,
+   "frame_end": 464
+  },
+  {
+   "i": 46,
+   "word": "blast",
+   "start": 15.46,
+   "end": 15.815,
+   "frame_start": 464,
+   "frame_end": 475
+  },
+  {
+   "i": 47,
+   "word": "shoots",
+   "start": 15.815,
+   "end": 16.17,
+   "frame_start": 475,
+   "frame_end": 486
+  },
+  {
+   "i": 48,
+   "word": "backward,",
+   "start": 16.17,
+   "end": 16.75,
+   "frame_start": 486,
+   "frame_end": 503
+  },
+  {
+   "i": 49,
+   "word": "into",
+   "start": 16.815,
+   "end": 17.03,
+   "frame_start": 505,
+   "frame_end": 511
+  },
+  {
+   "i": 50,
+   "word": "your",
+   "start": 17.03,
+   "end": 17.165,
+   "frame_start": 511,
+   "frame_end": 515
+  },
+  {
+   "i": 51,
+   "word": "fuel.",
+   "start": 17.165,
+   "end": 17.645,
+   "frame_start": 515,
+   "frame_end": 530
+  },
+  {
+   "i": 52,
+   "word": "So",
+   "start": 17.9,
+   "end": 18.225,
+   "frame_start": 538,
+   "frame_end": 547
+  },
+  {
+   "i": 53,
+   "word": "add",
+   "start": 18.255,
+   "end": 18.46,
+   "frame_start": 548,
+   "frame_end": 554
+  },
+  {
+   "i": 54,
+   "word": "one",
+   "start": 18.46,
+   "end": 18.805,
+   "frame_start": 554,
+   "frame_end": 565
+  },
+  {
+   "i": 55,
+   "word": "soft",
+   "start": 18.805,
+   "end": 19.15,
+   "frame_start": 565,
+   "frame_end": 575
+  },
+  {
+   "i": 56,
+   "word": "flap.",
+   "start": 19.15,
+   "end": 19.595,
+   "frame_start": 575,
+   "frame_end": 588
+  },
+  {
+   "i": 57,
+   "word": "The",
+   "start": 19.8,
+   "end": 19.87,
+   "frame_start": 595,
+   "frame_end": 597
+  },
+  {
+   "i": 58,
+   "word": "explosion",
+   "start": 19.87,
+   "end": 20.445,
+   "frame_start": 597,
+   "frame_end": 614
+  },
+  {
+   "i": 59,
+   "word": "slams",
+   "start": 20.445,
+   "end": 20.97,
+   "frame_start": 614,
+   "frame_end": 630
+  },
+  {
+   "i": 60,
+   "word": "its",
+   "start": 20.97,
+   "end": 21.12,
+   "frame_start": 630,
+   "frame_end": 634
+  },
+  {
+   "i": 61,
+   "word": "own",
+   "start": 21.205,
+   "end": 21.47,
+   "frame_start": 637,
+   "frame_end": 645
+  },
+  {
+   "i": 62,
+   "word": "door",
+   "start": 21.47,
+   "end": 21.655,
+   "frame_start": 645,
+   "frame_end": 650
+  },
+  {
+   "i": 63,
+   "word": "shut.",
+   "start": 21.655,
+   "end": 22.07,
+   "frame_start": 650,
+   "frame_end": 663
+  },
+  {
+   "i": 64,
+   "word": "You're",
+   "start": 22.38,
+   "end": 22.475,
+   "frame_start": 672,
+   "frame_end": 675
+  },
+  {
+   "i": 65,
+   "word": "safe.",
+   "start": 22.475,
+   "end": 22.935,
+   "frame_start": 675,
+   "frame_end": 689
+  },
+  {
+   "i": 66,
+   "word": "For",
+   "start": 23.22,
+   "end": 23.43,
+   "frame_start": 697,
+   "frame_end": 703
+  },
+  {
+   "i": 67,
+   "word": "one",
+   "start": 23.43,
+   "end": 23.665,
+   "frame_start": 703,
+   "frame_end": 710
+  },
+  {
+   "i": 68,
+   "word": "second.",
+   "start": 23.665,
+   "end": 24.14,
+   "frame_start": 710,
+   "frame_end": 725
+  },
+  {
+   "i": 69,
+   "word": "Then",
+   "start": 24.505,
+   "end": 24.905,
+   "frame_start": 736,
+   "frame_end": 748
+  },
+  {
+   "i": 70,
+   "word": "you",
+   "start": 24.955,
+   "end": 25.145,
+   "frame_start": 749,
+   "frame_end": 755
+  },
+  {
+   "i": 71,
+   "word": "cook",
+   "start": 25.145,
+   "end": 25.33,
+   "frame_start": 755,
+   "frame_end": 760
+  },
+  {
+   "i": 72,
+   "word": "from",
+   "start": 25.33,
+   "end": 25.545,
+   "frame_start": 760,
+   "frame_end": 767
+  },
+  {
+   "i": 73,
+   "word": "the",
+   "start": 25.545,
+   "end": 25.71,
+   "frame_start": 767,
+   "frame_end": 772
+  },
+  {
+   "i": 74,
+   "word": "inside.",
+   "start": 25.71,
+   "end": 26.27,
+   "frame_start": 772,
+   "frame_end": 789
+  },
+  {
+   "i": 75,
+   "word": "So",
+   "start": 26.52,
+   "end": 26.66,
+   "frame_start": 796,
+   "frame_end": 800
+  },
+  {
+   "i": 76,
+   "word": "you",
+   "start": 26.66,
+   "end": 26.86,
+   "frame_start": 800,
+   "frame_end": 806
+  },
+  {
+   "i": 77,
+   "word": "pulse.",
+   "start": 26.86,
+   "end": 27.305,
+   "frame_start": 806,
+   "frame_end": 820
+  },
+  {
+   "i": 78,
+   "word": "Hundreds",
+   "start": 27.51,
+   "end": 27.975,
+   "frame_start": 826,
+   "frame_end": 840
+  },
+  {
+   "i": 79,
+   "word": "of",
+   "start": 27.975,
+   "end": 28.03,
+   "frame_start": 840,
+   "frame_end": 841
+  },
+  {
+   "i": 80,
+   "word": "explosions",
+   "start": 28.03,
+   "end": 28.645,
+   "frame_start": 841,
+   "frame_end": 860
+  },
+  {
+   "i": 81,
+   "word": "a",
+   "start": 28.645,
+   "end": 28.69,
+   "frame_start": 860,
+   "frame_end": 861
+  },
+  {
+   "i": 82,
+   "word": "second,",
+   "start": 28.69,
+   "end": 29.17,
+   "frame_start": 861,
+   "frame_end": 876
+  },
+  {
+   "i": 83,
+   "word": "cold",
+   "start": 29.4,
+   "end": 29.675,
+   "frame_start": 883,
+   "frame_end": 891
+  },
+  {
+   "i": 84,
+   "word": "fuel",
+   "start": 29.675,
+   "end": 30.18,
+   "frame_start": 891,
+   "frame_end": 906
+  },
+  {
+   "i": 85,
+   "word": "rushing",
+   "start": 30.18,
+   "end": 30.49,
+   "frame_start": 906,
+   "frame_end": 915
+  },
+  {
+   "i": 86,
+   "word": "in",
+   "start": 30.49,
+   "end": 30.62,
+   "frame_start": 915,
+   "frame_end": 919
+  },
+  {
+   "i": 87,
+   "word": "between.",
+   "start": 30.62,
+   "end": 31.12,
+   "frame_start": 919,
+   "frame_end": 934
+  },
+  {
+   "i": 88,
+   "word": "Now",
+   "start": 31.45,
+   "end": 31.645,
+   "frame_start": 944,
+   "frame_end": 950
+  },
+  {
+   "i": 89,
+   "word": "breathe.",
+   "start": 31.645,
+   "end": 32.21,
+   "frame_start": 950,
+   "frame_end": 967
+  },
+  {
+   "i": 90,
+   "word": "One",
+   "start": 32.55,
+   "end": 32.985,
+   "frame_start": 977,
+   "frame_end": 990
+  },
+  {
+   "i": 91,
+   "word": "perfect",
+   "start": 33.075,
+   "end": 33.49,
+   "frame_start": 993,
+   "frame_end": 1005
+  },
+  {
+   "i": 92,
+   "word": "flame.",
+   "start": 33.49,
+   "end": 33.95,
+   "frame_start": 1005,
+   "frame_end": 1019
+  },
+  {
+   "i": 93,
+   "word": "And",
+   "start": 34.235,
+   "end": 34.33,
+   "frame_start": 1028,
+   "frame_end": 1030
+  },
+  {
+   "i": 94,
+   "word": "that",
+   "start": 34.33,
+   "end": 34.455,
+   "frame_start": 1030,
+   "frame_end": 1034
+  },
+  {
+   "i": 95,
+   "word": "animal?",
+   "start": 34.455,
+   "end": 34.845,
+   "frame_start": 1034,
+   "frame_end": 1046
+  },
+  {
+   "i": 96,
+   "word": "A",
+   "start": 35.235,
+   "end": 35.3,
+   "frame_start": 1058,
+   "frame_end": 1060
+  },
+  {
+   "i": 97,
+   "word": "beetle",
+   "start": 35.3,
+   "end": 35.765,
+   "frame_start": 1060,
+   "frame_end": 1073
+  },
+  {
+   "i": 98,
+   "word": "the",
+   "start": 35.765,
+   "end": 35.84,
+   "frame_start": 1073,
+   "frame_end": 1076
+  },
+  {
+   "i": 99,
+   "word": "size",
+   "start": 35.84,
+   "end": 36.235,
+   "frame_start": 1076,
+   "frame_end": 1088
+  },
+  {
+   "i": 100,
+   "word": "of",
+   "start": 36.235,
+   "end": 36.31,
+   "frame_start": 1088,
+   "frame_end": 1090
+  },
+  {
+   "i": 101,
+   "word": "your",
+   "start": 36.31,
+   "end": 36.41,
+   "frame_start": 1090,
+   "frame_end": 1093
+  },
+  {
+   "i": 102,
+   "word": "fingernail.",
+   "start": 36.41,
+   "end": 37.115,
+   "frame_start": 1093,
+   "frame_end": 1114
+  },
+  {
+   "i": 103,
+   "word": "It",
+   "start": 37.305,
+   "end": 37.365,
+   "frame_start": 1120,
+   "frame_end": 1121
+  },
+  {
+   "i": 104,
+   "word": "fires",
+   "start": 37.365,
+   "end": 37.77,
+   "frame_start": 1121,
+   "frame_end": 1134
+  },
+  {
+   "i": 105,
+   "word": "boiling",
+   "start": 37.77,
+   "end": 38.27,
+   "frame_start": 1134,
+   "frame_end": 1149
+  },
+  {
+   "i": 106,
+   "word": "chemicals,",
+   "start": 38.27,
+   "end": 38.735,
+   "frame_start": 1149,
+   "frame_end": 1163
+  },
+  {
+   "i": 107,
+   "word": "from",
+   "start": 38.735,
+   "end": 38.89,
+   "frame_start": 1163,
+   "frame_end": 1167
+  },
+  {
+   "i": 108,
+   "word": "its",
+   "start": 38.89,
+   "end": 39.01,
+   "frame_start": 1167,
+   "frame_end": 1171
+  },
+  {
+   "i": 109,
+   "word": "butt.",
+   "start": 39.01,
+   "end": 39.44,
+   "frame_start": 1171,
+   "frame_end": 1184
+  }
+ ],
+ "beats": [
+  {
+   "id": "B01",
+   "name": "Breathe fire once, head explodes",
+   "frame_start": 1,
+   "frame_end": 128,
+   "speech_end_frame": 115,
+   "text": "You're a dragon. Breathe fire once, and your head explodes."
+  },
+  {
+   "id": "B02",
+   "name": "One real animal (tease)",
+   "frame_start": 129,
+   "frame_end": 193,
+   "speech_end_frame": 185,
+   "text": "Unless you copy one real animal."
+  },
+  {
+   "id": "B03",
+   "name": "Two liquids, ignite on touch",
+   "frame_start": 194,
+   "frame_end": 308,
+   "speech_end_frame": 302,
+   "text": "Never store fire. Store two liquids that ignite when they touch."
+  },
+  {
+   "id": "B04",
+   "name": "Mix in mouth: goodbye, face",
+   "frame_start": 309,
+   "frame_end": 385,
+   "speech_end_frame": 378,
+   "text": "But mix them in your mouth? Goodbye, face."
+  },
+  {
+   "id": "B05",
+   "name": "Armored chamber grows",
+   "frame_start": 386,
+   "frame_end": 458,
+   "speech_end_frame": 453,
+   "text": "So you grow an armored chamber in your chest."
+  },
+  {
+   "id": "B06",
+   "name": "Blast shoots backward into fuel",
+   "frame_start": 459,
+   "frame_end": 537,
+   "speech_end_frame": 530,
+   "text": "But the blast shoots backward, into your fuel."
+  },
+  {
+   "id": "B07",
+   "name": "One soft flap, door slams shut",
+   "frame_start": 538,
+   "frame_end": 671,
+   "speech_end_frame": 663,
+   "text": "So add one soft flap. The explosion slams its own door shut."
+  },
+  {
+   "id": "B08",
+   "name": "Safe one second, then cook inside",
+   "frame_start": 672,
+   "frame_end": 795,
+   "speech_end_frame": 789,
+   "text": "You're safe. For one second. Then you cook from the inside."
+  },
+  {
+   "id": "B09",
+   "name": "Pulse: hundreds a second, cold fuel",
+   "frame_start": 796,
+   "frame_end": 943,
+   "speech_end_frame": 934,
+   "text": "So you pulse. Hundreds of explosions a second, cold fuel rushing in between."
+  },
+  {
+   "id": "B10",
+   "name": "Now breathe: one perfect flame",
+   "frame_start": 944,
+   "frame_end": 1027,
+   "speech_end_frame": 1019,
+   "text": "Now breathe. One perfect flame."
+  },
+  {
+   "id": "B11",
+   "name": "Beetle reveal",
+   "frame_start": 1028,
+   "frame_end": 1119,
+   "speech_end_frame": 1114,
+   "text": "And that animal? A beetle the size of your fingernail."
+  },
+  {
+   "id": "B12",
+   "name": "Boiling chemicals from its butt (loop)",
+   "frame_start": 1120,
+   "frame_end": 1191,
+   "speech_end_frame": 1184,
+   "text": "It fires boiling chemicals, from its butt."
+  }
+ ],
+ "impact_cues": [
+  {
+   "name": "explodes: '-plodes' burst",
+   "t": 3.43,
+   "frame": 103
+  },
+  {
+   "name": "touch: vowel",
+   "t": 9.74,
+   "frame": 293
+  },
+  {
+   "name": "face: vowel",
+   "t": 12.16,
+   "frame": 365
+  },
+  {
+   "name": "chest: vowel",
+   "t": 14.76,
+   "frame": 443
+  },
+  {
+   "name": "blast: vowel",
+   "t": 15.53,
+   "frame": 466
+  },
+  {
+   "name": "backward: 'back' burst",
+   "t": 16.255,
+   "frame": 488
+  },
+  {
+   "name": "flap: vowel",
+   "t": 19.3,
+   "frame": 580
+  },
+  {
+   "name": "slams: vowel",
+   "t": 20.7,
+   "frame": 622
+  },
+  {
+   "name": "shut: vowel",
+   "t": 21.84,
+   "frame": 656
+  },
+  {
+   "name": "shut: final t",
+   "t": 22.0,
+   "frame": 661
+  },
+  {
+   "name": "cook: vowel",
+   "t": 25.22,
+   "frame": 757
+  },
+  {
+   "name": "pulse: vowel",
+   "t": 26.92,
+   "frame": 808
+  },
+  {
+   "name": "One (flame leaves): vowel",
+   "t": 32.66,
+   "frame": 980
+  },
+  {
+   "name": "flame: vowel",
+   "t": 33.63,
+   "frame": 1009
+  },
+  {
+   "name": "beetle: 'bee' burst",
+   "t": 35.435,
+   "frame": 1064
+  },
+  {
+   "name": "butt: burst",
+   "t": 39.135,
+   "frame": 1175
+  }
+ ],
+ "silences": [
+  {
+   "start": 1.115,
+   "end": 1.375,
+   "frame_start": 34,
+   "frame_end": 42
+  },
+  {
+   "start": 3.82,
+   "end": 4.28,
+   "frame_start": 115,
+   "frame_end": 129
+  },
+  {
+   "start": 6.135,
+   "end": 6.44,
+   "frame_start": 185,
+   "frame_end": 194
+  },
+  {
+   "start": 7.64,
+   "end": 7.845,
+   "frame_start": 230,
+   "frame_end": 236
+  },
+  {
+   "start": 10.045,
+   "end": 10.27,
+   "frame_start": 302,
+   "frame_end": 309
+  },
+  {
+   "start": 11.4,
+   "end": 11.645,
+   "frame_start": 343,
+   "frame_end": 350
+  },
+  {
+   "start": 12.58,
+   "end": 12.845,
+   "frame_start": 378,
+   "frame_end": 386
+  },
+  {
+   "start": 15.09,
+   "end": 15.28,
+   "frame_start": 453,
+   "frame_end": 459
+  },
+  {
+   "start": 17.645,
+   "end": 17.9,
+   "frame_start": 530,
+   "frame_end": 538
+  },
+  {
+   "start": 19.595,
+   "end": 19.8,
+   "frame_start": 588,
+   "frame_end": 595
+  },
+  {
+   "start": 22.07,
+   "end": 22.38,
+   "frame_start": 663,
+   "frame_end": 672
+  },
+  {
+   "start": 22.935,
+   "end": 23.22,
+   "frame_start": 689,
+   "frame_end": 697
+  },
+  {
+   "start": 24.14,
+   "end": 24.505,
+   "frame_start": 725,
+   "frame_end": 736
+  },
+  {
+   "start": 26.27,
+   "end": 26.52,
+   "frame_start": 789,
+   "frame_end": 796
+  },
+  {
+   "start": 27.305,
+   "end": 27.51,
+   "frame_start": 820,
+   "frame_end": 826
+  },
+  {
+   "start": 31.12,
+   "end": 31.45,
+   "frame_start": 934,
+   "frame_end": 944
+  },
+  {
+   "start": 32.21,
+   "end": 32.55,
+   "frame_start": 967,
+   "frame_end": 977
+  },
+  {
+   "start": 33.95,
+   "end": 34.235,
+   "frame_start": 1019,
+   "frame_end": 1028
+  },
+  {
+   "start": 34.845,
+   "end": 35.235,
+   "frame_start": 1046,
+   "frame_end": 1058
+  },
+  {
+   "start": 37.115,
+   "end": 37.305,
+   "frame_start": 1114,
+   "frame_end": 1120
+  },
+  {
+   "start": 39.4,
+   "end": 39.7,
+   "frame_start": 1183,
+   "frame_end": 1192
+  }
+ ]
+}

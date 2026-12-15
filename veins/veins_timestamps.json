@@ -1,0 +1,1325 @@
+{
+ "audio": "D:\\3d shorts\\veins\\veins_vo_LOCKED.wav",
+ "audio_sha256": "485ef98aed3e9789e9b70f99a140e36bccf37054940d822fcf5796250ca59a4c",
+ "script": "veins\\vo_clean.txt",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1076,
+ "duration_s": 35.8667,
+ "speech_end_s": 35.621,
+ "speech_end_frame": 1069,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 1.8
+ },
+ "tempo": 1.0,
+ "method": "wav2vec2 CTC forced alignment, then acoustic onset rules (refine.py), then 6 hand fixes from spectrograms",
+ "word_count": 109,
+ "words": [
+  {
+   "i": 0,
+   "word": "This",
+   "start": 0.0,
+   "end": 0.26,
+   "frame_start": 1,
+   "frame_end": 8
+  },
+  {
+   "i": 1,
+   "word": "needle",
+   "start": 0.26,
+   "end": 0.64,
+   "frame_start": 8,
+   "frame_end": 20
+  },
+  {
+   "i": 2,
+   "word": "just",
+   "start": 0.68,
+   "end": 0.86,
+   "frame_start": 21,
+   "frame_end": 26
+  },
+  {
+   "i": 3,
+   "word": "went",
+   "start": 0.885,
+   "end": 1.04,
+   "frame_start": 27,
+   "frame_end": 32
+  },
+  {
+   "i": 4,
+   "word": "straight",
+   "start": 1.04,
+   "end": 1.6,
+   "frame_start": 32,
+   "frame_end": 49
+  },
+  {
+   "i": 5,
+   "word": "through",
+   "start": 1.6,
+   "end": 1.78,
+   "frame_start": 49,
+   "frame_end": 54
+  },
+  {
+   "i": 6,
+   "word": "your",
+   "start": 1.78,
+   "end": 1.92,
+   "frame_start": 54,
+   "frame_end": 58
+  },
+  {
+   "i": 7,
+   "word": "vein.",
+   "start": 1.92,
+   "end": 2.465,
+   "frame_start": 58,
+   "frame_end": 74
+  },
+  {
+   "i": 8,
+   "word": "The",
+   "start": 2.76,
+   "end": 2.82,
+   "frame_start": 83,
+   "frame_end": 85
+  },
+  {
+   "i": 9,
+   "word": "next",
+   "start": 2.82,
+   "end": 3.081,
+   "frame_start": 85,
+   "frame_end": 93
+  },
+  {
+   "i": 10,
+   "word": "two",
+   "start": 3.081,
+   "end": 3.18,
+   "frame_start": 93,
+   "frame_end": 96
+  },
+  {
+   "i": 11,
+   "word": "minutes",
+   "start": 3.18,
+   "end": 3.561,
+   "frame_start": 96,
+   "frame_end": 107
+  },
+  {
+   "i": 12,
+   "word": "decide",
+   "start": 3.621,
+   "end": 3.96,
+   "frame_start": 109,
+   "frame_end": 119
+  },
+  {
+   "i": 13,
+   "word": "how",
+   "start": 3.96,
+   "end": 4.161,
+   "frame_start": 119,
+   "frame_end": 125
+  },
+  {
+   "i": 14,
+   "word": "big",
+   "start": 4.321,
+   "end": 4.48,
+   "frame_start": 130,
+   "frame_end": 135
+  },
+  {
+   "i": 15,
+   "word": "this",
+   "start": 4.48,
+   "end": 4.721,
+   "frame_start": 135,
+   "frame_end": 142
+  },
+  {
+   "i": 16,
+   "word": "bruise",
+   "start": 4.761,
+   "end": 5.041,
+   "frame_start": 143,
+   "frame_end": 152
+  },
+  {
+   "i": 17,
+   "word": "gets.",
+   "start": 5.041,
+   "end": 5.415,
+   "frame_start": 152,
+   "frame_end": 163
+  },
+  {
+   "i": 18,
+   "word": "The",
+   "start": 5.7,
+   "end": 5.801,
+   "frame_start": 172,
+   "frame_end": 175
+  },
+  {
+   "i": 19,
+   "word": "tourniquet's",
+   "start": 5.821,
+   "end": 6.22,
+   "frame_start": 175,
+   "frame_end": 187
+  },
+  {
+   "i": 20,
+   "word": "still",
+   "start": 6.22,
+   "end": 6.48,
+   "frame_start": 187,
+   "frame_end": 195
+  },
+  {
+   "i": 21,
+   "word": "on,",
+   "start": 6.48,
+   "end": 6.761,
+   "frame_start": 195,
+   "frame_end": 203
+  },
+  {
+   "i": 22,
+   "word": "so",
+   "start": 6.89,
+   "end": 7.121,
+   "frame_start": 207,
+   "frame_end": 214
+  },
+  {
+   "i": 23,
+   "word": "blood",
+   "start": 7.261,
+   "end": 7.46,
+   "frame_start": 218,
+   "frame_end": 224
+  },
+  {
+   "i": 24,
+   "word": "forces",
+   "start": 7.46,
+   "end": 7.86,
+   "frame_start": 224,
+   "frame_end": 236
+  },
+  {
+   "i": 25,
+   "word": "out",
+   "start": 7.86,
+   "end": 8.02,
+   "frame_start": 236,
+   "frame_end": 241
+  },
+  {
+   "i": 26,
+   "word": "the",
+   "start": 8.02,
+   "end": 8.162,
+   "frame_start": 241,
+   "frame_end": 245
+  },
+  {
+   "i": 27,
+   "word": "back.",
+   "start": 8.182,
+   "end": 8.545,
+   "frame_start": 246,
+   "frame_end": 257
+  },
+  {
+   "i": 28,
+   "word": "Needle",
+   "start": 8.775,
+   "end": 9.02,
+   "frame_start": 264,
+   "frame_end": 271
+  },
+  {
+   "i": 29,
+   "word": "out,",
+   "start": 9.02,
+   "end": 9.282,
+   "frame_start": 271,
+   "frame_end": 279
+  },
+  {
+   "i": 30,
+   "word": "and",
+   "start": 9.5,
+   "end": 9.56,
+   "frame_start": 286,
+   "frame_end": 287
+  },
+  {
+   "i": 31,
+   "word": "the",
+   "start": 9.56,
+   "end": 9.66,
+   "frame_start": 287,
+   "frame_end": 290
+  },
+  {
+   "i": 32,
+   "word": "front",
+   "start": 9.66,
+   "end": 9.96,
+   "frame_start": 290,
+   "frame_end": 299
+  },
+  {
+   "i": 33,
+   "word": "hole",
+   "start": 9.96,
+   "end": 10.18,
+   "frame_start": 299,
+   "frame_end": 306
+  },
+  {
+   "i": 34,
+   "word": "leaks",
+   "start": 10.18,
+   "end": 10.462,
+   "frame_start": 306,
+   "frame_end": 314
+  },
+  {
+   "i": 35,
+   "word": "too.",
+   "start": 10.502,
+   "end": 10.865,
+   "frame_start": 316,
+   "frame_end": 326
+  },
+  {
+   "i": 36,
+   "word": "It",
+   "start": 11.115,
+   "end": 11.2,
+   "frame_start": 334,
+   "frame_end": 337
+  },
+  {
+   "i": 37,
+   "word": "spreads",
+   "start": 11.2,
+   "end": 11.662,
+   "frame_start": 337,
+   "frame_end": 350
+  },
+  {
+   "i": 38,
+   "word": "between",
+   "start": 11.662,
+   "end": 11.92,
+   "frame_start": 350,
+   "frame_end": 358
+  },
+  {
+   "i": 39,
+   "word": "your",
+   "start": 11.92,
+   "end": 12.06,
+   "frame_start": 358,
+   "frame_end": 362
+  },
+  {
+   "i": 40,
+   "word": "muscles.",
+   "start": 12.06,
+   "end": 12.58,
+   "frame_start": 362,
+   "frame_end": 378
+  },
+  {
+   "i": 41,
+   "word": "Now",
+   "start": 12.855,
+   "end": 13.06,
+   "frame_start": 386,
+   "frame_end": 392
+  },
+  {
+   "i": 42,
+   "word": "it's",
+   "start": 13.06,
+   "end": 13.22,
+   "frame_start": 392,
+   "frame_end": 397
+  },
+  {
+   "i": 43,
+   "word": "a",
+   "start": 13.22,
+   "end": 13.28,
+   "frame_start": 397,
+   "frame_end": 399
+  },
+  {
+   "i": 44,
+   "word": "race.",
+   "start": 13.28,
+   "end": 13.77,
+   "frame_start": 399,
+   "frame_end": 414
+  },
+  {
+   "i": 45,
+   "word": "Platelets",
+   "start": 14.04,
+   "end": 14.463,
+   "frame_start": 422,
+   "frame_end": 434
+  },
+  {
+   "i": 46,
+   "word": "pile",
+   "start": 14.523,
+   "end": 14.76,
+   "frame_start": 436,
+   "frame_end": 443
+  },
+  {
+   "i": 47,
+   "word": "on.",
+   "start": 14.76,
+   "end": 15.14,
+   "frame_start": 443,
+   "frame_end": 455
+  },
+  {
+   "i": 48,
+   "word": "A",
+   "start": 15.39,
+   "end": 15.425,
+   "frame_start": 462,
+   "frame_end": 463
+  },
+  {
+   "i": 49,
+   "word": "fibre",
+   "start": 15.425,
+   "end": 15.825,
+   "frame_start": 463,
+   "frame_end": 475
+  },
+  {
+   "i": 50,
+   "word": "net",
+   "start": 15.825,
+   "end": 16.005,
+   "frame_start": 475,
+   "frame_end": 481
+  },
+  {
+   "i": 51,
+   "word": "weaves",
+   "start": 16.005,
+   "end": 16.365,
+   "frame_start": 481,
+   "frame_end": 491
+  },
+  {
+   "i": 52,
+   "word": "them",
+   "start": 16.365,
+   "end": 16.505,
+   "frame_start": 491,
+   "frame_end": 496
+  },
+  {
+   "i": 53,
+   "word": "shut.",
+   "start": 16.505,
+   "end": 16.9,
+   "frame_start": 496,
+   "frame_end": 508
+  },
+  {
+   "i": 54,
+   "word": "Then",
+   "start": 17.285,
+   "end": 17.563,
+   "frame_start": 519,
+   "frame_end": 527
+  },
+  {
+   "i": 55,
+   "word": "you",
+   "start": 17.743,
+   "end": 17.883,
+   "frame_start": 533,
+   "frame_end": 537
+  },
+  {
+   "i": 56,
+   "word": "do",
+   "start": 17.883,
+   "end": 17.945,
+   "frame_start": 537,
+   "frame_end": 539
+  },
+  {
+   "i": 57,
+   "word": "the",
+   "start": 17.945,
+   "end": 18.103,
+   "frame_start": 539,
+   "frame_end": 544
+  },
+  {
+   "i": 58,
+   "word": "classic",
+   "start": 18.123,
+   "end": 18.505,
+   "frame_start": 544,
+   "frame_end": 556
+  },
+  {
+   "i": 59,
+   "word": "move.",
+   "start": 18.505,
+   "end": 18.855,
+   "frame_start": 556,
+   "frame_end": 566
+  },
+  {
+   "i": 60,
+   "word": "You",
+   "start": 19.065,
+   "end": 19.184,
+   "frame_start": 572,
+   "frame_end": 576
+  },
+  {
+   "i": 61,
+   "word": "bend",
+   "start": 19.244,
+   "end": 19.405,
+   "frame_start": 578,
+   "frame_end": 583
+  },
+  {
+   "i": 62,
+   "word": "your",
+   "start": 19.405,
+   "end": 19.545,
+   "frame_start": 583,
+   "frame_end": 587
+  },
+  {
+   "i": 63,
+   "word": "elbow",
+   "start": 19.545,
+   "end": 19.924,
+   "frame_start": 587,
+   "frame_end": 598
+  },
+  {
+   "i": 64,
+   "word": "over",
+   "start": 20.045,
+   "end": 20.265,
+   "frame_start": 602,
+   "frame_end": 608
+  },
+  {
+   "i": 65,
+   "word": "the",
+   "start": 20.265,
+   "end": 20.424,
+   "frame_start": 608,
+   "frame_end": 613
+  },
+  {
+   "i": 66,
+   "word": "cotton.",
+   "start": 20.424,
+   "end": 20.84,
+   "frame_start": 613,
+   "frame_end": 626
+  },
+  {
+   "i": 67,
+   "word": "Straighten",
+   "start": 21.095,
+   "end": 21.425,
+   "frame_start": 633,
+   "frame_end": 643
+  },
+  {
+   "i": 68,
+   "word": "it",
+   "start": 21.425,
+   "end": 21.525,
+   "frame_start": 643,
+   "frame_end": 646
+  },
+  {
+   "i": 69,
+   "word": "later,",
+   "start": 21.525,
+   "end": 21.955,
+   "frame_start": 646,
+   "frame_end": 659
+  },
+  {
+   "i": 70,
+   "word": "and",
+   "start": 22.135,
+   "end": 22.205,
+   "frame_start": 665,
+   "frame_end": 667
+  },
+  {
+   "i": 71,
+   "word": "the",
+   "start": 22.205,
+   "end": 22.305,
+   "frame_start": 667,
+   "frame_end": 670
+  },
+  {
+   "i": 72,
+   "word": "seal",
+   "start": 22.305,
+   "end": 22.644,
+   "frame_start": 670,
+   "frame_end": 680
+  },
+  {
+   "i": 73,
+   "word": "tears.",
+   "start": 22.684,
+   "end": 23.19,
+   "frame_start": 681,
+   "frame_end": 696
+  },
+  {
+   "i": 74,
+   "word": "It",
+   "start": 23.49,
+   "end": 23.604,
+   "frame_start": 705,
+   "frame_end": 709
+  },
+  {
+   "i": 75,
+   "word": "bleeds",
+   "start": 23.624,
+   "end": 23.905,
+   "frame_start": 709,
+   "frame_end": 718
+  },
+  {
+   "i": 76,
+   "word": "again.",
+   "start": 23.905,
+   "end": 24.37,
+   "frame_start": 718,
+   "frame_end": 732
+  },
+  {
+   "i": 77,
+   "word": "That's",
+   "start": 24.665,
+   "end": 24.845,
+   "frame_start": 740,
+   "frame_end": 746
+  },
+  {
+   "i": 78,
+   "word": "why",
+   "start": 24.845,
+   "end": 24.945,
+   "frame_start": 746,
+   "frame_end": 749
+  },
+  {
+   "i": 79,
+   "word": "the",
+   "start": 24.945,
+   "end": 25.085,
+   "frame_start": 749,
+   "frame_end": 753
+  },
+  {
+   "i": 80,
+   "word": "nurse",
+   "start": 25.085,
+   "end": 25.305,
+   "frame_start": 753,
+   "frame_end": 760
+  },
+  {
+   "i": 81,
+   "word": "says",
+   "start": 25.305,
+   "end": 25.585,
+   "frame_start": 760,
+   "frame_end": 768
+  },
+  {
+   "i": 82,
+   "word": "keep",
+   "start": 25.765,
+   "end": 25.975,
+   "frame_start": 773,
+   "frame_end": 780
+  },
+  {
+   "i": 83,
+   "word": "it",
+   "start": 25.975,
+   "end": 26.065,
+   "frame_start": 780,
+   "frame_end": 782
+  },
+  {
+   "i": 84,
+   "word": "straight,",
+   "start": 26.065,
+   "end": 26.605,
+   "frame_start": 782,
+   "frame_end": 799
+  },
+  {
+   "i": 85,
+   "word": "and",
+   "start": 26.805,
+   "end": 26.945,
+   "frame_start": 805,
+   "frame_end": 809
+  },
+  {
+   "i": 86,
+   "word": "press.",
+   "start": 26.965,
+   "end": 27.46,
+   "frame_start": 809,
+   "frame_end": 824
+  },
+  {
+   "i": 87,
+   "word": "Your",
+   "start": 27.745,
+   "end": 27.905,
+   "frame_start": 833,
+   "frame_end": 838
+  },
+  {
+   "i": 88,
+   "word": "body",
+   "start": 27.925,
+   "end": 28.225,
+   "frame_start": 838,
+   "frame_end": 847
+  },
+  {
+   "i": 89,
+   "word": "eats",
+   "start": 28.345,
+   "end": 28.605,
+   "frame_start": 851,
+   "frame_end": 859
+  },
+  {
+   "i": 90,
+   "word": "the",
+   "start": 28.63,
+   "end": 28.745,
+   "frame_start": 859,
+   "frame_end": 863
+  },
+  {
+   "i": 91,
+   "word": "trapped",
+   "start": 28.765,
+   "end": 29.085,
+   "frame_start": 863,
+   "frame_end": 873
+  },
+  {
+   "i": 92,
+   "word": "blood.",
+   "start": 29.105,
+   "end": 29.44,
+   "frame_start": 874,
+   "frame_end": 884
+  },
+  {
+   "i": 93,
+   "word": "Red,",
+   "start": 29.695,
+   "end": 30.115,
+   "frame_start": 891,
+   "frame_end": 904
+  },
+  {
+   "i": 94,
+   "word": "purple,",
+   "start": 30.325,
+   "end": 30.845,
+   "frame_start": 910,
+   "frame_end": 926
+  },
+  {
+   "i": 95,
+   "word": "green,",
+   "start": 31.005,
+   "end": 31.5,
+   "frame_start": 931,
+   "frame_end": 946
+  },
+  {
+   "i": 96,
+   "word": "yellow.",
+   "start": 31.655,
+   "end": 32.035,
+   "frame_start": 950,
+   "frame_end": 962
+  },
+  {
+   "i": 97,
+   "word": "And",
+   "start": 32.435,
+   "end": 32.525,
+   "frame_start": 974,
+   "frame_end": 976
+  },
+  {
+   "i": 98,
+   "word": "that",
+   "start": 32.525,
+   "end": 32.726,
+   "frame_start": 976,
+   "frame_end": 982
+  },
+  {
+   "i": 99,
+   "word": "green",
+   "start": 32.746,
+   "end": 33.086,
+   "frame_start": 983,
+   "frame_end": 993
+  },
+  {
+   "i": 100,
+   "word": "is",
+   "start": 33.165,
+   "end": 33.245,
+   "frame_start": 995,
+   "frame_end": 998
+  },
+  {
+   "i": 101,
+   "word": "the",
+   "start": 33.245,
+   "end": 33.365,
+   "frame_start": 998,
+   "frame_end": 1001
+  },
+  {
+   "i": 102,
+   "word": "same",
+   "start": 33.365,
+   "end": 33.746,
+   "frame_start": 1001,
+   "frame_end": 1013
+  },
+  {
+   "i": 103,
+   "word": "pigment",
+   "start": 33.786,
+   "end": 34.145,
+   "frame_start": 1014,
+   "frame_end": 1025
+  },
+  {
+   "i": 104,
+   "word": "that",
+   "start": 34.145,
+   "end": 34.285,
+   "frame_start": 1025,
+   "frame_end": 1029
+  },
+  {
+   "i": 105,
+   "word": "makes",
+   "start": 34.285,
+   "end": 34.525,
+   "frame_start": 1029,
+   "frame_end": 1036
+  },
+  {
+   "i": 106,
+   "word": "robin's",
+   "start": 34.525,
+   "end": 34.965,
+   "frame_start": 1036,
+   "frame_end": 1049
+  },
+  {
+   "i": 107,
+   "word": "eggs",
+   "start": 34.965,
+   "end": 35.227,
+   "frame_start": 1049,
+   "frame_end": 1057
+  },
+  {
+   "i": 108,
+   "word": "blue.",
+   "start": 35.247,
+   "end": 35.621,
+   "frame_start": 1058,
+   "frame_end": 1069
+  }
+ ],
+ "beats": [
+  {
+   "id": "B01",
+   "name": "Needle goes through the back wall",
+   "frame_start": 1,
+   "frame_end": 82,
+   "speech_end_frame": 74,
+   "text": "This needle just went straight through your vein."
+  },
+  {
+   "id": "B02",
+   "name": "Open question: two minutes decide the bruise",
+   "frame_start": 83,
+   "frame_end": 171,
+   "speech_end_frame": 163,
+   "text": "The next two minutes decide how big this bruise gets."
+  },
+  {
+   "id": "B03",
+   "name": "Tourniquet on, blood forced out the back",
+   "frame_start": 172,
+   "frame_end": 263,
+   "speech_end_frame": 257,
+   "text": "The tourniquet's still on, so blood forces out the back."
+  },
+  {
+   "id": "B04",
+   "name": "Needle out, front hole leaks",
+   "frame_start": 264,
+   "frame_end": 333,
+   "speech_end_frame": 326,
+   "text": "Needle out, and the front hole leaks too."
+  },
+  {
+   "id": "B05",
+   "name": "Spreads between muscles; the race",
+   "frame_start": 334,
+   "frame_end": 421,
+   "speech_end_frame": 414,
+   "text": "It spreads between your muscles. Now it's a race."
+  },
+  {
+   "id": "B06",
+   "name": "Platelets + fibrin net seal it (false win)",
+   "frame_start": 422,
+   "frame_end": 518,
+   "speech_end_frame": 508,
+   "text": "Platelets pile on. A fibre net weaves them shut."
+  },
+  {
+   "id": "B07",
+   "name": "The classic move: bend over the cotton",
+   "frame_start": 519,
+   "frame_end": 632,
+   "speech_end_frame": 626,
+   "text": "Then you do the classic move. You bend your elbow over the cotton."
+  },
+  {
+   "id": "B08",
+   "name": "Straighten later, seal tears, bleeds again",
+   "frame_start": 633,
+   "frame_end": 739,
+   "speech_end_frame": 732,
+   "text": "Straighten it later, and the seal tears. It bleeds again."
+  },
+  {
+   "id": "B09",
+   "name": "The fix: keep it straight, and press",
+   "frame_start": 740,
+   "frame_end": 832,
+   "speech_end_frame": 824,
+   "text": "That's why the nurse says keep it straight, and press."
+  },
+  {
+   "id": "B10",
+   "name": "Body eats the trapped blood",
+   "frame_start": 833,
+   "frame_end": 890,
+   "speech_end_frame": 884,
+   "text": "Your body eats the trapped blood."
+  },
+  {
+   "id": "B11",
+   "name": "Red, purple, green, yellow",
+   "frame_start": 891,
+   "frame_end": 973,
+   "speech_end_frame": 962,
+   "text": "Red, purple, green, yellow."
+  },
+  {
+   "id": "B12",
+   "name": "Robin's egg reveal + loop",
+   "frame_start": 974,
+   "frame_end": 1076,
+   "speech_end_frame": 1069,
+   "text": "And that green is the same pigment that makes robin's eggs blue."
+  }
+ ],
+ "impact_cues": [
+  {
+   "name": "needle pop: through",
+   "word": "through",
+   "t": 1.6,
+   "frame": 49
+  },
+  {
+   "name": "bruise flash-forward",
+   "word": "bruise",
+   "t": 4.761,
+   "frame": 143
+  },
+  {
+   "name": "rewind snap",
+   "word": "gets.",
+   "t": 5.041,
+   "frame": 152
+  },
+  {
+   "name": "tourniquet",
+   "word": "tourniquet's",
+   "t": 5.821,
+   "frame": 175
+  },
+  {
+   "name": "back-hole pulse",
+   "word": "back.",
+   "t": 8.182,
+   "frame": 246
+  },
+  {
+   "name": "needle out",
+   "word": "out,",
+   "t": 9.02,
+   "frame": 271
+  },
+  {
+   "name": "front hole leaks",
+   "word": "leaks",
+   "t": 10.18,
+   "frame": 306
+  },
+  {
+   "name": "spreads",
+   "word": "spreads",
+   "t": 11.2,
+   "frame": 337
+  },
+  {
+   "name": "race",
+   "word": "race.",
+   "t": 13.28,
+   "frame": 399
+  },
+  {
+   "name": "platelets",
+   "word": "Platelets",
+   "t": 14.04,
+   "frame": 422
+  },
+  {
+   "name": "pile",
+   "word": "pile",
+   "t": 14.523,
+   "frame": 436
+  },
+  {
+   "name": "fibre net",
+   "word": "net",
+   "t": 15.825,
+   "frame": 475
+  },
+  {
+   "name": "weaves",
+   "word": "weaves",
+   "t": 16.005,
+   "frame": 481
+  },
+  {
+   "name": "shut (false win)",
+   "word": "shut.",
+   "t": 16.505,
+   "frame": 496
+  },
+  {
+   "name": "classic move",
+   "word": "classic",
+   "t": 18.123,
+   "frame": 544
+  },
+  {
+   "name": "bend",
+   "word": "bend",
+   "t": 19.244,
+   "frame": 578
+  },
+  {
+   "name": "cotton",
+   "word": "cotton.",
+   "t": 20.424,
+   "frame": 613
+  },
+  {
+   "name": "straighten",
+   "word": "Straighten",
+   "t": 21.095,
+   "frame": 633
+  },
+  {
+   "name": "seal",
+   "word": "seal",
+   "t": 22.305,
+   "frame": 670
+  },
+  {
+   "name": "tears",
+   "word": "tears.",
+   "t": 22.684,
+   "frame": 681
+  },
+  {
+   "name": "bleeds",
+   "word": "bleeds",
+   "t": 23.624,
+   "frame": 709
+  },
+  {
+   "name": "keep",
+   "word": "keep",
+   "t": 25.765,
+   "frame": 773
+  },
+  {
+   "name": "straight",
+   "word": "straight,",
+   "t": 26.065,
+   "frame": 782
+  },
+  {
+   "name": "press",
+   "word": "press.",
+   "t": 26.965,
+   "frame": 809
+  },
+  {
+   "name": "eats",
+   "word": "eats",
+   "t": 28.345,
+   "frame": 851
+  },
+  {
+   "name": "red",
+   "word": "Red,",
+   "t": 29.695,
+   "frame": 891
+  },
+  {
+   "name": "purple",
+   "word": "purple,",
+   "t": 30.325,
+   "frame": 910
+  },
+  {
+   "name": "green",
+   "word": "green,",
+   "t": 31.005,
+   "frame": 931
+  },
+  {
+   "name": "yellow",
+   "word": "yellow.",
+   "t": 31.655,
+   "frame": 950
+  },
+  {
+   "name": "green (2)",
+   "word": "green",
+   "t": 32.746,
+   "frame": 983
+  },
+  {
+   "name": "pigment",
+   "word": "pigment",
+   "t": 33.786,
+   "frame": 1014
+  },
+  {
+   "name": "robin's",
+   "word": "robin's",
+   "t": 34.525,
+   "frame": 1036
+  },
+  {
+   "name": "eggs",
+   "word": "eggs",
+   "t": 34.965,
+   "frame": 1049
+  },
+  {
+   "name": "blue",
+   "word": "blue.",
+   "t": 35.247,
+   "frame": 1058
+  }
+ ],
+ "silences": [
+  {
+   "start": 2.465,
+   "end": 2.775,
+   "frame_start": 74,
+   "frame_end": 84
+  },
+  {
+   "start": 5.415,
+   "end": 5.715,
+   "frame_start": 163,
+   "frame_end": 172
+  },
+  {
+   "start": 8.545,
+   "end": 8.775,
+   "frame_start": 257,
+   "frame_end": 264
+  },
+  {
+   "start": 10.865,
+   "end": 11.115,
+   "frame_start": 326,
+   "frame_end": 334
+  },
+  {
+   "start": 12.58,
+   "end": 12.85,
+   "frame_start": 378,
+   "frame_end": 386
+  },
+  {
+   "start": 13.77,
+   "end": 14.035,
+   "frame_start": 414,
+   "frame_end": 422
+  },
+  {
+   "start": 15.14,
+   "end": 15.325,
+   "frame_start": 455,
+   "frame_end": 460
+  },
+  {
+   "start": 16.9,
+   "end": 17.28,
+   "frame_start": 508,
+   "frame_end": 519
+  },
+  {
+   "start": 18.855,
+   "end": 19.07,
+   "frame_start": 566,
+   "frame_end": 573
+  },
+  {
+   "start": 20.84,
+   "end": 21.09,
+   "frame_start": 626,
+   "frame_end": 633
+  },
+  {
+   "start": 21.955,
+   "end": 22.13,
+   "frame_start": 659,
+   "frame_end": 664
+  },
+  {
+   "start": 23.19,
+   "end": 23.475,
+   "frame_start": 696,
+   "frame_end": 705
+  },
+  {
+   "start": 24.37,
+   "end": 24.675,
+   "frame_start": 732,
+   "frame_end": 741
+  },
+  {
+   "start": 26.605,
+   "end": 26.8,
+   "frame_start": 799,
+   "frame_end": 805
+  },
+  {
+   "start": 27.46,
+   "end": 27.755,
+   "frame_start": 824,
+   "frame_end": 833
+  },
+  {
+   "start": 29.44,
+   "end": 29.69,
+   "frame_start": 884,
+   "frame_end": 891
+  },
+  {
+   "start": 30.115,
+   "end": 30.325,
+   "frame_start": 904,
+   "frame_end": 910
+  },
+  {
+   "start": 30.845,
+   "end": 31.015,
+   "frame_start": 926,
+   "frame_end": 931
+  },
+  {
+   "start": 31.5,
+   "end": 31.65,
+   "frame_start": 946,
+   "frame_end": 950
+  },
+  {
+   "start": 32.035,
+   "end": 32.43,
+   "frame_start": 962,
+   "frame_end": 973
+  },
+  {
+   "start": 35.61,
+   "end": 35.87,
+   "frame_start": 1069,
+   "frame_end": 1077
+  }
+ ]
+}

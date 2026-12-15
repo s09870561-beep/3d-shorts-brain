@@ -1,0 +1,516 @@
+[
+{
+"f0": 1,
+"f1": 37,
+"text": "DROP BOULDERS ACROSS",
+"w": 908,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 37,
+"f1": 77,
+"text": "A RUSHING RIVER",
+"w": 622,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 77,
+"f1": 89,
+"text": "AND THE WATER",
+"w": 599,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 89,
+"f1": 119,
+"text": "SHOULD STOP",
+"w": 498,
+"n": 2,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 119,
+"f1": 145,
+"text": "IT DOESN'T",
+"w": 388,
+"n": 2,
+"colored": [
+"DOESN'T"
+],
+"y": 1325
+},
+{
+"f0": 145,
+"f1": 178,
+"text": "IT BLASTS STRAIGHT",
+"w": 718,
+"n": 3,
+"colored": [
+"BLASTS"
+],
+"y": 1325
+},
+{
+"f0": 178,
+"f1": 207,
+"text": "THROUGH THE GAPS",
+"w": 719,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 215,
+"f1": 237,
+"text": "PACK THOSE GAPS",
+"w": 661,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 237,
+"f1": 269,
+"text": "WITH WET CLAY",
+"w": 582,
+"n": 3,
+"colored": [
+"WET",
+"CLAY"
+],
+"y": 1325
+},
+{
+"f0": 269,
+"f1": 286,
+"text": "AND A CALM",
+"w": 453,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 286,
+"f1": 307,
+"text": "LAKE RISES",
+"w": 400,
+"n": 2,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 307,
+"f1": 345,
+"text": "BEHIND YOUR WALL",
+"w": 721,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 345,
+"f1": 367,
+"text": "UNTIL IT HITS",
+"w": 474,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 367,
+"f1": 396,
+"text": "THE RIM",
+"w": 292,
+"n": 2,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 396,
+"f1": 417,
+"text": "WATER SPILLS",
+"w": 512,
+"n": 2,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 417,
+"f1": 436,
+"text": "OVER THE TOP",
+"w": 522,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 436,
+"f1": 453,
+"text": "AND WASHES",
+"w": 484,
+"n": 2,
+"colored": [
+"WASHES"
+],
+"y": 1325
+},
+{
+"f0": 453,
+"f1": 504,
+"text": "THE ENTIRE WALL AWAY",
+"w": 885,
+"n": 4,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 514,
+"f1": 533,
+"text": "REBUILD IT WITH",
+"w": 608,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 533,
+"f1": 565,
+"text": "A STONE SPILLWAY",
+"w": 690,
+"n": 3,
+"colored": [
+"SPILLWAY"
+],
+"y": 1325
+},
+{
+"f0": 565,
+"f1": 611,
+"text": "CARVED INTO THE SIDE",
+"w": 830,
+"n": 4,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 611,
+"f1": 646,
+"text": "NOW FLOODWATER ROUTES",
+"w": 960,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 646,
+"f1": 682,
+"text": "AROUND YOUR WALL",
+"w": 756,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 682,
+"f1": 722,
+"text": "NEVER OVER IT",
+"w": 541,
+"n": 3,
+"colored": [],
+"y": 1377
+},
+{
+"f0": 722,
+"f1": 742,
+"text": "BUILD TALLER",
+"w": 498,
+"n": 2,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 742,
+"f1": 781,
+"text": "FOR A DEEPER LAKE",
+"w": 725,
+"n": 4,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 781,
+"f1": 809,
+"text": "AND A HIDDEN KILLER",
+"w": 795,
+"n": 4,
+"colored": [
+"HIDDEN",
+"KILLER"
+],
+"y": 1325
+},
+{
+"f0": 809,
+"f1": 829,
+"text": "SHOWS UP",
+"w": 387,
+"n": 2,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 829,
+"f1": 857,
+"text": "WATER PRESSURE",
+"w": 642,
+"n": 2,
+"colored": [
+"PRESSURE"
+],
+"y": 1317
+},
+{
+"f0": 857,
+"f1": 907,
+"text": "EXPLODES WITH DEPTH",
+"w": 845,
+"n": 3,
+"colored": [
+"EXPLODES"
+],
+"y": 1307
+},
+{
+"f0": 907,
+"f1": 926,
+"text": "PUSHING HARDEST",
+"w": 666,
+"n": 2,
+"colored": [],
+"y": 1415
+},
+{
+"f0": 926,
+"f1": 970,
+"text": "AT THE VERY BOTTOM",
+"w": 787,
+"n": 4,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 970,
+"f1": 1004,
+"text": "UNTIL YOUR THIN WALL",
+"w": 847,
+"n": 4,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1004,
+"f1": 1033,
+"text": "CRACKS",
+"w": 280,
+"n": 1,
+"colored": [
+"CRACKS"
+],
+"y": 1325
+},
+{
+"f0": 1043,
+"f1": 1055,
+"text": "MATCH THAT",
+"w": 461,
+"n": 2,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1055,
+"f1": 1076,
+"text": "PRESSURE TRIANGLE",
+"w": 728,
+"n": 2,
+"colored": [
+"PRESSURE"
+],
+"y": 1325
+},
+{
+"f0": 1076,
+"f1": 1127,
+"text": "IN SOLID CONCRETE",
+"w": 708,
+"n": 3,
+"colored": [
+"SOLID",
+"CONCRETE"
+],
+"y": 1362
+},
+{
+"f0": 1127,
+"f1": 1158,
+"text": "NARROW AT THE TOP",
+"w": 772,
+"n": 4,
+"colored": [],
+"y": 1197
+},
+{
+"f0": 1167,
+"f1": 1186,
+"text": "MASSIVELY THICK",
+"w": 626,
+"n": 2,
+"colored": [],
+"y": 1197
+},
+{
+"f0": 1186,
+"f1": 1212,
+"text": "AT THE BASE",
+"w": 461,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1220,
+"f1": 1235,
+"text": "NOW RUN",
+"w": 357,
+"n": 2,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1235,
+"f1": 1255,
+"text": "A STEEL PIPE",
+"w": 467,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1255,
+"f1": 1273,
+"text": "THROUGH THE BOTTOM",
+"w": 832,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1273,
+"f1": 1301,
+"text": "WITH A GATE",
+"w": 475,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1301,
+"f1": 1324,
+"text": "OPEN IT",
+"w": 285,
+"n": 2,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1324,
+"f1": 1346,
+"text": "AND DEEP PRESSURE",
+"w": 751,
+"n": 3,
+"colored": [
+"PRESSURE"
+],
+"y": 1325
+},
+{
+"f0": 1346,
+"f1": 1370,
+"text": "BLASTS OUT",
+"w": 432,
+"n": 2,
+"colored": [
+"BLASTS"
+],
+"y": 1325
+},
+{
+"f0": 1370,
+"f1": 1405,
+"text": "A ROARING JET",
+"w": 542,
+"n": 3,
+"colored": [
+"ROARING",
+"JET"
+],
+"y": 1325
+},
+{
+"f0": 1412,
+"f1": 1421,
+"text": "AIM IT",
+"w": 222,
+"n": 2,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1421,
+"f1": 1448,
+"text": "AT A TURBINE",
+"w": 496,
+"n": 3,
+"colored": [
+"TURBINE"
+],
+"y": 1325
+},
+{
+"f0": 1448,
+"f1": 1484,
+"text": "SPIN A GENERATOR",
+"w": 689,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1484,
+"f1": 1505,
+"text": "AND THE ENTIRE",
+"w": 590,
+"n": 3,
+"colored": [],
+"y": 1325
+},
+{
+"f0": 1505,
+"f1": 1561,
+"text": "VILLAGE BELOW LIGHTS UP",
+"w": 960,
+"n": 4,
+"colored": [
+"LIGHTS",
+"UP"
+],
+"y": 1177
+}
+]

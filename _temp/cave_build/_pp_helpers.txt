@@ -1,0 +1,76 @@
+def arrow_sleek(name, mat, size=1.0):
+    """FINAL polish: crisp tapered 3D arrow (needle shaft widening into a sharp head), +X forward."""
+    bm = bmesh.new()
+    bmesh.ops.create_cone(bm, cap_ends=True, segments=16, radius1=0.006 * size, radius2=0.021 * size, depth=0.34 * size,
+                          matrix=Matrix.Translation((-0.09 * size, 0, 0)) @ Matrix.Rotation(math.pi / 2, 4, "Y"))
+    bmesh.ops.create_cone(bm, cap_ends=True, segments=20, radius1=0.056 * size, radius2=0.0, depth=0.16 * size,
+                          matrix=Matrix.Translation((0.16 * size, 0, 0)) @ Matrix.Rotation(math.pi / 2, 4, "Y"))
+    o = mesh_obj(name, bm, mat); o.visible_shadow = False
+    for p in o.data.polygons: p.use_smooth = True
+    return o
+
+
+def arrow_flat(name, mat, size=1.0):
+    """FINAL polish: sleek FLAT water-flow arrow lying on the water surface (+X forward, 1 cm thick)."""
+    s = size; outline = [(-0.17, -0.018), (0.04, -0.018), (0.035, -0.060), (0.16, 0.0), (0.035, 0.060), (0.04, 0.018), (-0.17, 0.018)]
+    bm = bmesh.new()
+    top = [bm.verts.new((x * s, y * s, 0.005)) for x, y in outline]; bot = [bm.verts.new((x * s, y * s, -0.005)) for x, y in outline]
+    bm.faces.new(top); bm.faces.new(bot[::-1])
+    n = len(outline)
+    for i in range(n): bm.faces.new((top[i], bot[i], bot[(i + 1) % n], top[(i + 1) % n]))
+    bmesh.ops.triangulate(bm, faces=[f for f in bm.faces if len(f.verts) > 4])
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    o = mesh_obj(name, bm, mat); o.visible_shadow = False
+    return o
+
+
+def strip_mesh(name, pts, half_w, mat, plane_n=(0, 0, 1), cname=None):
+    """ribbon along a polyline: lateral = tangent x plane normal; UV.x = arc-length fraction (reveal), UV.y across."""
+    pts = [Vector(p) for p in pts]; L = [0.0]
+    for a, b in zip(pts, pts[1:]): L.append(L[-1] + (b - a).length)
+    tot = max(L[-1], 1e-6); n_ = Vector(plane_n)
+    bm = bmesh.new(); uvl = bm.loops.layers.uv.new("UVMap"); rows = []
+    for i, p in enumerate(pts):
+        t = (pts[min(i + 1, len(pts) - 1)] - pts[max(i - 1, 0)]).normalized(); lat = t.cross(n_).normalized()
+        w = half_w[i] if isinstance(half_w, (list, tuple)) else half_w
+        rows.append((bm.verts.new(p - lat * w), bm.verts.new(p + lat * w), L[i] / tot))
+    for (a0, a1, u0), (b0, b1, u1) in zip(rows, rows[1:]):
+        f = bm.faces.new((a0, b0, b1, a1))
+        for lp, uv in zip(f.loops, ((u0, 0), (u1, 0), (u1, 1), (u0, 1))): lp[uvl].uv = uv
+    o = mesh_obj(name, bm, mat, cname or FXC); o.visible_shadow = False
+    o["head"] = 0.0; o["tail"] = 0.0; o["fade"] = 1.0
+    return o
+
+
+def reveal_nodes(g, soft=0.03):
+    """alpha mask from UV.x between object props tail..head, times object prop fade."""
+    uv = g.n("ShaderNodeUVMap"); sp = g.n("ShaderNodeSeparateXYZ"); g.l(uv.outputs[0], sp.inputs[0])
+    hd = g.n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name="head")
+    tl = g.n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name="tail")
+    fd = g.n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name="fade")
+    a = g.maprange(g.math("SUBTRACT", hd.outputs["Fac"], sp.outputs[0]), 0.0, soft, 0.0, 1.0)
+    b = g.maprange(g.math("SUBTRACT", sp.outputs[0], tl.outputs["Fac"]), -0.001, soft, 0.0, 1.0)
+    return g.math("MULTIPLY", g.math("MULTIPLY", a, b), fd.outputs["Fac"]), sp
+
+
+def reveal_mat(name, col, emit=0.0, alpha=1.0, blended=False, rough=0.8, noise_scale=0.0):
+    m = bpy.data.materials.get(name)
+    if m: return m
+    m, nt, b = C.new_mat(name); g = C.NB(nt); out = next(n for n in nt.nodes if n.type == "OUTPUT_MATERIAL")
+    b.inputs["Base Color"].default_value = (*col, 1); b.inputs["Roughness"].default_value = rough
+    if emit:
+        b.inputs["Emission Color"].default_value = (*col, 1); b.inputs["Emission Strength"].default_value = emit
+    mask, sp = reveal_nodes(g)
+    if noise_scale:
+        nz = g.n("ShaderNodeTexNoise", noise_dimensions="4D", Scale=noise_scale); nz.name = "REV_NOISE"; nz.inputs["Detail"].default_value = 4
+        tc = g.n("ShaderNodeTexCoord"); g.l(tc.outputs["Object"], nz.inputs["Vector"])
+        mask = g.math("MULTIPLY", mask, g.maprange(nz.outputs[0], 0.30, 0.68, 0.15, 1.0))
+    tr = g.n("ShaderNodeBsdfTransparent"); mx = g.n("ShaderNodeMixShader")
+    g.l(g.math("MULTIPLY", mask, alpha), mx.inputs[0]); g.l(tr.outputs[0], mx.inputs[1]); g.l(b.outputs[0], mx.inputs[2])
+    g.l(mx.outputs[0], out.inputs[0])
+    if blended:
+        try: m.surface_render_method = "BLENDED"
+        except (AttributeError, TypeError): pass
+    return m
+
+

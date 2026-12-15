@@ -1,0 +1,542 @@
+[
+{
+"w": "One",
+"s": 0.215,
+"ctc": 0.28,
+"rule": "pause:walkback"
+},
+{
+"w": "cactus",
+"s": 0.44,
+"ctc": 0.44,
+"rule": "stop:ctc"
+},
+{
+"w": "spine",
+"s": 0.84,
+"ctc": 0.901,
+"rule": "prev_end"
+},
+{
+"w": "can",
+"s": 1.281,
+"ctc": 1.281,
+"rule": "stop:ctc"
+},
+{
+"w": "lift",
+"s": 1.38,
+"ctc": 1.461,
+"rule": "prev_end"
+},
+{
+"w": "half",
+"s": 1.62,
+"ctc": 1.761,
+"rule": "prev_end"
+},
+{
+"w": "a",
+"s": 1.98,
+"ctc": 2.041,
+"rule": "prev_end"
+},
+{
+"w": "pound",
+"s": 2.161,
+"ctc": 2.161,
+"rule": "stop:ctc"
+},
+{
+"w": "of",
+"s": 2.48,
+"ctc": 2.542,
+"rule": "prev_end"
+},
+{
+"w": "meat.",
+"s": 2.58,
+"ctc": 2.722,
+"rule": "prev_end"
+},
+{
+"w": "It's",
+"s": 3.47,
+"ctc": 3.482,
+"rule": "pause:walkback"
+},
+{
+"w": "covered",
+"s": 3.662,
+"ctc": 3.662,
+"rule": "stop:ctc"
+},
+{
+"w": "in",
+"s": 3.925,
+"ctc": 3.963,
+"rule": "prev_end"
+},
+{
+"w": "tiny",
+"s": 4.103,
+"ctc": 4.103,
+"rule": "stop:ctc"
+},
+{
+"w": "backward",
+"s": 4.583,
+"ctc": 4.583,
+"rule": "stop:ctc"
+},
+{
+"w": "barbs,",
+"s": 5.043,
+"ctc": 5.043,
+"rule": "stop:ctc"
+},
+{
+"w": "like",
+"s": 5.63,
+"ctc": 5.644,
+"rule": "gap:onset"
+},
+{
+"w": "a",
+"s": 5.745,
+"ctc": 5.784,
+"rule": "prev_end"
+},
+{
+"w": "fish",
+"s": 5.805,
+"ctc": 5.884,
+"rule": "prev_end"
+},
+{
+"w": "hook.",
+"s": 6.085,
+"ctc": 6.124,
+"rule": "prev_end"
+},
+{
+"w": "Yank",
+"s": 6.655,
+"ctc": 6.684,
+"rule": "pause:walkback"
+},
+{
+"w": "it",
+"s": 6.865,
+"ctc": 6.945,
+"rule": "prev_end"
+},
+{
+"w": "out,",
+"s": 6.985,
+"ctc": 7.085,
+"rule": "prev_end"
+},
+{
+"w": "and",
+"s": 7.44,
+"ctc": 7.445,
+"rule": "pause:walkback"
+},
+{
+"w": "the",
+"s": 7.505,
+"ctc": 7.545,
+"rule": "prev_end"
+},
+{
+"w": "barbs",
+"s": 7.665,
+"ctc": 7.665,
+"rule": "stop:ctc"
+},
+{
+"w": "rip",
+"s": 7.945,
+"ctc": 8.125,
+"rule": "prev_end"
+},
+{
+"w": "your",
+"s": 8.31,
+"ctc": 8.346,
+"rule": "gap:onset"
+},
+{
+"w": "flesh,",
+"s": 8.465,
+"ctc": 8.586,
+"rule": "prev_end"
+},
+{
+"w": "or",
+"s": 9.34,
+"ctc": 9.406,
+"rule": "pause:walkback"
+},
+{
+"w": "the",
+"s": 9.445,
+"ctc": 9.566,
+"rule": "prev_end"
+},
+{
+"w": "tip",
+"s": 9.727,
+"ctc": 9.727,
+"rule": "stop:ctc"
+},
+{
+"w": "snaps",
+"s": 9.925,
+"ctc": 10.027,
+"rule": "prev_end"
+},
+{
+"w": "off",
+"s": 10.305,
+"ctc": 10.387,
+"rule": "prev_end"
+},
+{
+"w": "inside.",
+"s": 10.485,
+"ctc": 10.547,
+"rule": "prev_end"
+},
+{
+"w": "Prickly",
+"s": 11.35,
+"ctc": 11.348,
+"rule": "pause:walkback"
+},
+{
+"w": "pears",
+"s": 11.688,
+"ctc": 11.688,
+"rule": "stop:ctc"
+},
+{
+"w": "also",
+"s": 12.035,
+"ctc": 12.128,
+"rule": "gap:onset"
+},
+{
+"w": "hide",
+"s": 12.33,
+"ctc": 12.448,
+"rule": "prev_end"
+},
+{
+"w": "hundreds",
+"s": 12.63,
+"ctc": 12.769,
+"rule": "prev_end"
+},
+{
+"w": "of",
+"s": 13.17,
+"ctc": 13.209,
+"rule": "prev_end"
+},
+{
+"w": "hair-thin",
+"s": 13.27,
+"ctc": 13.349,
+"rule": "prev_end"
+},
+{
+"w": "spines.",
+"s": 13.75,
+"ctc": 13.849,
+"rule": "prev_end"
+},
+{
+"w": "And",
+"s": 14.72,
+"ctc": 14.77,
+"rule": "pause:walkback"
+},
+{
+"w": "tape?",
+"s": 14.89,
+"ctc": 14.89,
+"rule": "stop:ctc"
+},
+{
+"w": "Doctors",
+"s": 15.65,
+"ctc": 15.651,
+"rule": "pause:walkback"
+},
+{
+"w": "found",
+"s": 15.99,
+"ctc": 16.051,
+"rule": "prev_end"
+},
+{
+"w": "it",
+"s": 16.23,
+"ctc": 16.271,
+"rule": "prev_end"
+},
+{
+"w": "makes",
+"s": 16.31,
+"ctc": 16.371,
+"rule": "prev_end"
+},
+{
+"w": "it",
+"s": 16.51,
+"ctc": 16.571,
+"rule": "prev_end"
+},
+{
+"w": "worse.",
+"s": 16.61,
+"ctc": 16.711,
+"rule": "prev_end"
+},
+{
+"w": "So",
+"s": 17.395,
+"ctc": 17.432,
+"rule": "pause:walkback"
+},
+{
+"w": "grab",
+"s": 17.712,
+"ctc": 17.712,
+"rule": "stop:ctc"
+},
+{
+"w": "the",
+"s": 17.93,
+"ctc": 17.992,
+"rule": "prev_end"
+},
+{
+"w": "big",
+"s": 18.132,
+"ctc": 18.132,
+"rule": "stop:ctc"
+},
+{
+"w": "ones",
+"s": 18.27,
+"ctc": 18.392,
+"rule": "prev_end"
+},
+{
+"w": "with",
+"s": 18.49,
+"ctc": 18.532,
+"rule": "prev_end"
+},
+{
+"w": "tweezers",
+"s": 18.713,
+"ctc": 18.713,
+"rule": "stop:ctc"
+},
+{
+"w": "first.",
+"s": 19.095,
+"ctc": 19.213,
+"rule": "prev_end"
+},
+{
+"w": "Then",
+"s": 19.79,
+"ctc": 19.833,
+"rule": "pause:walkback"
+},
+{
+"w": "spread",
+"s": 20.015,
+"ctc": 20.194,
+"rule": "prev_end"
+},
+{
+"w": "glue",
+"s": 20.534,
+"ctc": 20.534,
+"rule": "stop:ctc"
+},
+{
+"w": "over",
+"s": 20.735,
+"ctc": 20.794,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 20.935,
+"ctc": 20.974,
+"rule": "prev_end"
+},
+{
+"w": "rest,",
+"s": 21.035,
+"ctc": 21.074,
+"rule": "prev_end"
+},
+{
+"w": "lay",
+"s": 21.635,
+"ctc": 21.675,
+"rule": "pause:walkback"
+},
+{
+"w": "gauze",
+"s": 21.875,
+"ctc": 21.875,
+"rule": "stop:ctc"
+},
+{
+"w": "on",
+"s": 22.135,
+"ctc": 22.195,
+"rule": "prev_end"
+},
+{
+"w": "top,",
+"s": 22.315,
+"ctc": 22.315,
+"rule": "stop:ctc"
+},
+{
+"w": "and",
+"s": 22.8,
+"ctc": 22.835,
+"rule": "pause:walkback"
+},
+{
+"w": "let",
+"s": 22.895,
+"ctc": 22.955,
+"rule": "prev_end"
+},
+{
+"w": "it",
+"s": 23.075,
+"ctc": 23.116,
+"rule": "prev_end"
+},
+{
+"w": "dry.",
+"s": 23.196,
+"ctc": 23.196,
+"rule": "stop:ctc"
+},
+{
+"w": "Peel",
+"s": 23.805,
+"ctc": 23.816,
+"rule": "pause:walkback"
+},
+{
+"w": "it",
+"s": 23.975,
+"ctc": 24.056,
+"rule": "prev_end"
+},
+{
+"w": "off",
+"s": 24.095,
+"ctc": 24.196,
+"rule": "prev_end"
+},
+{
+"w": "in",
+"s": 24.365,
+"ctc": 24.416,
+"rule": "gap:onset"
+},
+{
+"w": "one",
+"s": 24.69,
+"ctc": 24.757,
+"rule": "pause:walkback"
+},
+{
+"w": "smooth",
+"s": 24.835,
+"ctc": 24.937,
+"rule": "prev_end"
+},
+{
+"w": "pull,",
+"s": 25.297,
+"ctc": 25.297,
+"rule": "stop:ctc"
+},
+{
+"w": "and",
+"s": 25.79,
+"ctc": 25.817,
+"rule": "pause:walkback"
+},
+{
+"w": "the",
+"s": 25.875,
+"ctc": 25.917,
+"rule": "prev_end"
+},
+{
+"w": "tiny",
+"s": 26.037,
+"ctc": 26.037,
+"rule": "stop:ctc"
+},
+{
+"w": "spines",
+"s": 26.34,
+"ctc": 26.418,
+"rule": "prev_end"
+},
+{
+"w": "come",
+"s": 26.838,
+"ctc": 26.838,
+"rule": "stop:ctc"
+},
+{
+"w": "with",
+"s": 27.0,
+"ctc": 27.038,
+"rule": "prev_end"
+},
+{
+"w": "it.",
+"s": 27.2,
+"ctc": 27.258,
+"rule": "prev_end"
+},
+{
+"w": "Ninety-five",
+"s": 27.77,
+"ctc": 27.839,
+"rule": "pause:walkback"
+},
+{
+"w": "percent,",
+"s": 28.319,
+"ctc": 28.319,
+"rule": "stop:ctc"
+},
+{
+"w": "gone.",
+"s": 29.075,
+"ctc": 29.14,
+"rule": "pause:walkback"
+}
+]

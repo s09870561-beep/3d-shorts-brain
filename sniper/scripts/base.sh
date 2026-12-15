@@ -1,0 +1,1 @@
+cd "/d/3d shorts/sniper"; /d/blender/blender-5.2.4-windows-x64/blender.exe -b sniper_v1_backup.blend --python-exit-code 3 --python scripts/v2_base.py 2>&1 | grep -E "SUN|BASE|Error|line |flag|boot|FINE|pebble f|blink|RIM"

@@ -1,0 +1,7 @@
+frame,t,absdiff,ratio_to_local,hist_bhatt,luma_jump,tracked_inliers,kind
+23,0.733,18.42,5.1,0.21,-16.5,242,flash/exposure jump
+338,11.233,46.98,3.7,0.33,-42.4,157,flash/exposure jump
+1101,36.667,22.09,3.4,0.568,23.0,0,hard cut
+1144,38.1,24.49,4.3,0.934,-24.3,4,hard cut
+1165,38.8,27.14,3.4,0.599,24.2,2,hard cut
+1167,38.867,37.04,4.3,0.622,37.1,12,hard cut

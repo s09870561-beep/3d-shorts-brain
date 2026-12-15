@@ -1,0 +1,1332 @@
+[
+{
+"word": "If",
+"start": 0.0,
+"end": 0.155
+},
+{
+"word": "you",
+"start": 0.155,
+"end": 0.315
+},
+{
+"word": "dig",
+"start": 0.315,
+"end": 0.475
+},
+{
+"word": "into",
+"start": 0.475,
+"end": 0.695
+},
+{
+"word": "soft",
+"start": 0.695,
+"end": 0.975
+},
+{
+"word": "volcanic",
+"start": 0.975,
+"end": 1.375
+},
+{
+"word": "rock",
+"start": 1.375,
+"end": 1.635
+},
+{
+"word": "to",
+"start": 1.635,
+"end": 1.795
+},
+{
+"word": "hide",
+"start": 1.795,
+"end": 1.955
+},
+{
+"word": "from",
+"start": 1.955,
+"end": 2.195
+},
+{
+"word": "raiders,",
+"start": 2.195,
+"end": 2.455
+},
+{
+"word": "you",
+"start": 2.635,
+"end": 2.695
+},
+{
+"word": "have",
+"start": 2.695,
+"end": 2.855
+},
+{
+"word": "a",
+"start": 2.855,
+"end": 3.015
+},
+{
+"word": "hideout.",
+"start": 3.015,
+"end": 3.378
+},
+{
+"word": "But",
+"start": 3.438,
+"end": 3.618
+},
+{
+"word": "the",
+"start": 3.618,
+"end": 3.778
+},
+{
+"word": "raiders",
+"start": 3.778,
+"end": 3.998
+},
+{
+"word": "simply",
+"start": 3.998,
+"end": 4.338
+},
+{
+"word": "walk",
+"start": 4.338,
+"end": 4.598
+},
+{
+"word": "in",
+"start": 4.598,
+"end": 4.798
+},
+{
+"word": "after",
+"start": 4.798,
+"end": 5.038
+},
+{
+"word": "you.",
+"start": 5.038,
+"end": 5.218
+},
+{
+"word": "So",
+"start": 5.416,
+"end": 5.571
+},
+{
+"word": "you",
+"start": 5.571,
+"end": 5.811
+},
+{
+"word": "carve",
+"start": 5.811,
+"end": 6.011
+},
+{
+"word": "a",
+"start": 6.011,
+"end": 6.191
+},
+{
+"word": "giant",
+"start": 6.191,
+"end": 6.571
+},
+{
+"word": "stone",
+"start": 6.571,
+"end": 6.891
+},
+{
+"word": "wheel",
+"start": 6.891,
+"end": 7.131
+},
+{
+"word": "that",
+"start": 7.131,
+"end": 7.351
+},
+{
+"word": "rolls",
+"start": 7.351,
+"end": 7.591
+},
+{
+"word": "across",
+"start": 7.591,
+"end": 7.951
+},
+{
+"word": "the",
+"start": 7.951,
+"end": 8.171
+},
+{
+"word": "tunnel.",
+"start": 8.171,
+"end": 8.431
+},
+{
+"word": "It",
+"start": 8.574,
+"end": 8.714
+},
+{
+"word": "weighs",
+"start": 8.714,
+"end": 8.954
+},
+{
+"word": "as",
+"start": 8.954,
+"end": 9.194
+},
+{
+"word": "much",
+"start": 9.194,
+"end": 9.354
+},
+{
+"word": "as",
+"start": 9.354,
+"end": 9.474
+},
+{
+"word": "a",
+"start": 9.474,
+"end": 9.634
+},
+{
+"word": "horse,",
+"start": 9.634,
+"end": 9.894
+},
+{
+"word": "but",
+"start": 10.014,
+"end": 10.221
+},
+{
+"word": "one",
+"start": 10.221,
+"end": 10.621
+},
+{
+"word": "person",
+"start": 10.621,
+"end": 10.961
+},
+{
+"word": "inside",
+"start": 10.961,
+"end": 11.341
+},
+{
+"word": "can",
+"start": 11.341,
+"end": 11.561
+},
+{
+"word": "roll",
+"start": 11.561,
+"end": 11.721
+},
+{
+"word": "it",
+"start": 11.721,
+"end": 11.981
+},
+{
+"word": "shut.",
+"start": 11.981,
+"end": 12.181
+},
+{
+"word": "It",
+"start": 12.265,
+"end": 12.405
+},
+{
+"word": "can",
+"start": 12.405,
+"end": 12.605
+},
+{
+"word": "only",
+"start": 12.605,
+"end": 12.805
+},
+{
+"word": "be",
+"start": 12.805,
+"end": 13.025
+},
+{
+"word": "moved",
+"start": 13.025,
+"end": 13.205
+},
+{
+"word": "from",
+"start": 13.205,
+"end": 13.425
+},
+{
+"word": "the",
+"start": 13.425,
+"end": 13.585
+},
+{
+"word": "inside.",
+"start": 13.585,
+"end": 14.005
+},
+{
+"word": "This",
+"start": 14.153,
+"end": 14.293
+},
+{
+"word": "is",
+"start": 14.293,
+"end": 14.513
+},
+{
+"word": "a",
+"start": 14.513,
+"end": 14.613
+},
+{
+"word": "rolling",
+"start": 14.613,
+"end": 14.953
+},
+{
+"word": "stone",
+"start": 14.953,
+"end": 15.233
+},
+{
+"word": "door.",
+"start": 15.233,
+"end": 15.493
+},
+{
+"word": "Every",
+"start": 15.791,
+"end": 16.031
+},
+{
+"word": "level",
+"start": 16.031,
+"end": 16.251
+},
+{
+"word": "gets",
+"start": 16.251,
+"end": 16.511
+},
+{
+"word": "its",
+"start": 16.511,
+"end": 16.751
+},
+{
+"word": "own,",
+"start": 16.751,
+"end": 16.911
+},
+{
+"word": "so",
+"start": 16.951,
+"end": 17.151
+},
+{
+"word": "raiders",
+"start": 17.151,
+"end": 17.431
+},
+{
+"word": "must",
+"start": 17.431,
+"end": 17.711
+},
+{
+"word": "break",
+"start": 17.711,
+"end": 18.031
+},
+{
+"word": "through",
+"start": 18.031,
+"end": 18.211
+},
+{
+"word": "again",
+"start": 18.211,
+"end": 18.491
+},
+{
+"word": "and",
+"start": 18.491,
+"end": 18.691
+},
+{
+"word": "again.",
+"start": 18.691,
+"end": 18.951
+},
+{
+"word": "But",
+"start": 19.114,
+"end": 19.274
+},
+{
+"word": "deep",
+"start": 19.274,
+"end": 19.454
+},
+{
+"word": "in",
+"start": 19.454,
+"end": 19.574
+},
+{
+"word": "the",
+"start": 19.574,
+"end": 19.714
+},
+{
+"word": "rock",
+"start": 19.714,
+"end": 19.874
+},
+{
+"word": "the",
+"start": 20.014,
+"end": 20.094
+},
+{
+"word": "air",
+"start": 20.094,
+"end": 20.254
+},
+{
+"word": "runs",
+"start": 20.254,
+"end": 20.514
+},
+{
+"word": "out",
+"start": 20.514,
+"end": 20.774
+},
+{
+"word": "and",
+"start": 20.774,
+"end": 20.934
+},
+{
+"word": "your",
+"start": 20.934,
+"end": 21.114
+},
+{
+"word": "lamps",
+"start": 21.114,
+"end": 21.374
+},
+{
+"word": "die.",
+"start": 21.374,
+"end": 21.794
+},
+{
+"word": "So",
+"start": 21.918,
+"end": 22.078
+},
+{
+"word": "you",
+"start": 22.078,
+"end": 22.318
+},
+{
+"word": "carve",
+"start": 22.318,
+"end": 22.458
+},
+{
+"word": "a",
+"start": 22.458,
+"end": 22.678
+},
+{
+"word": "shaft",
+"start": 22.678,
+"end": 22.798
+},
+{
+"word": "straight",
+"start": 22.798,
+"end": 23.158
+},
+{
+"word": "up",
+"start": 23.158,
+"end": 23.358
+},
+{
+"word": "to",
+"start": 23.358,
+"end": 23.498
+},
+{
+"word": "the",
+"start": 23.498,
+"end": 23.638
+},
+{
+"word": "surface.",
+"start": 23.638,
+"end": 23.998
+},
+{
+"word": "This",
+"start": 24.136,
+"end": 24.296
+},
+{
+"word": "is",
+"start": 24.296,
+"end": 24.496
+},
+{
+"word": "an",
+"start": 24.496,
+"end": 24.616
+},
+{
+"word": "air",
+"start": 24.616,
+"end": 24.876
+},
+{
+"word": "shaft.",
+"start": 24.876,
+"end": 25.156
+},
+{
+"word": "You",
+"start": 25.498,
+"end": 25.698
+},
+{
+"word": "carve",
+"start": 25.698,
+"end": 25.938
+},
+{
+"word": "more",
+"start": 25.938,
+"end": 26.178
+},
+{
+"word": "than",
+"start": 26.178,
+"end": 26.378
+},
+{
+"word": "fifty",
+"start": 26.378,
+"end": 26.638
+},
+{
+"word": "of",
+"start": 26.638,
+"end": 26.798
+},
+{
+"word": "them,",
+"start": 26.798,
+"end": 27.023
+},
+{
+"word": "and",
+"start": 27.015,
+"end": 27.206
+},
+{
+"word": "the",
+"start": 27.206,
+"end": 27.386
+},
+{
+"word": "air",
+"start": 27.386,
+"end": 27.566
+},
+{
+"word": "stays",
+"start": 27.566,
+"end": 27.806
+},
+{
+"word": "cool",
+"start": 27.806,
+"end": 28.166
+},
+{
+"word": "all",
+"start": 28.166,
+"end": 28.426
+},
+{
+"word": "year.",
+"start": 28.426,
+"end": 28.666
+},
+{
+"word": "But",
+"start": 28.789,
+"end": 28.969
+},
+{
+"word": "raiders",
+"start": 28.969,
+"end": 29.269
+},
+{
+"word": "could",
+"start": 29.269,
+"end": 29.529
+},
+{
+"word": "poison",
+"start": 29.529,
+"end": 29.789
+},
+{
+"word": "your",
+"start": 29.789,
+"end": 30.029
+},
+{
+"word": "well",
+"start": 30.029,
+"end": 30.149
+},
+{
+"word": "from",
+"start": 30.149,
+"end": 30.409
+},
+{
+"word": "above.",
+"start": 30.409,
+"end": 30.709
+},
+{
+"word": "So",
+"start": 30.709,
+"end": 30.794
+},
+{
+"word": "you",
+"start": 30.786,
+"end": 31.228
+},
+{
+"word": "dig",
+"start": 31.228,
+"end": 31.408
+},
+{
+"word": "the",
+"start": 31.408,
+"end": 31.588
+},
+{
+"word": "well",
+"start": 31.588,
+"end": 31.688
+},
+{
+"word": "from",
+"start": 31.688,
+"end": 31.948
+},
+{
+"word": "inside,",
+"start": 31.948,
+"end": 32.308
+},
+{
+"word": "deep",
+"start": 32.568,
+"end": 32.688
+},
+{
+"word": "down,",
+"start": 32.688,
+"end": 32.928
+},
+{
+"word": "and",
+"start": 32.928,
+"end": 33.262
+},
+{
+"word": "never",
+"start": 33.262,
+"end": 33.702
+},
+{
+"word": "let",
+"start": 33.702,
+"end": 33.902
+},
+{
+"word": "it",
+"start": 33.902,
+"end": 34.002
+},
+{
+"word": "reach",
+"start": 34.002,
+"end": 34.222
+},
+{
+"word": "the",
+"start": 34.222,
+"end": 34.402
+},
+{
+"word": "surface.",
+"start": 34.402,
+"end": 34.802
+},
+{
+"word": "Now",
+"start": 35.031,
+"end": 35.191
+},
+{
+"word": "they",
+"start": 35.191,
+"end": 35.351
+},
+{
+"word": "cannot",
+"start": 35.351,
+"end": 35.731
+},
+{
+"word": "touch",
+"start": 35.731,
+"end": 36.011
+},
+{
+"word": "your",
+"start": 36.011,
+"end": 36.271
+},
+{
+"word": "water.",
+"start": 36.271,
+"end": 36.531
+},
+{
+"word": "But",
+"start": 36.619,
+"end": 36.819
+},
+{
+"word": "your",
+"start": 36.819,
+"end": 37.059
+},
+{
+"word": "animals",
+"start": 37.059,
+"end": 37.339
+},
+{
+"word": "are",
+"start": 37.339,
+"end": 37.619
+},
+{
+"word": "still",
+"start": 37.619,
+"end": 37.859
+},
+{
+"word": "outside.",
+"start": 37.859,
+"end": 38.319
+},
+{
+"word": "So",
+"start": 38.518,
+"end": 38.678
+},
+{
+"word": "you",
+"start": 38.678,
+"end": 38.918
+},
+{
+"word": "carve",
+"start": 38.918,
+"end": 39.098
+},
+{
+"word": "stables",
+"start": 39.098,
+"end": 39.418
+},
+{
+"word": "on",
+"start": 39.418,
+"end": 39.578
+},
+{
+"word": "the",
+"start": 39.578,
+"end": 39.758
+},
+{
+"word": "top",
+"start": 39.758,
+"end": 39.938
+},
+{
+"word": "level",
+"start": 39.938,
+"end": 40.158
+},
+{
+"word": "and",
+"start": 40.158,
+"end": 40.338
+},
+{
+"word": "bring",
+"start": 40.338,
+"end": 40.478
+},
+{
+"word": "them",
+"start": 40.478,
+"end": 40.638
+},
+{
+"word": "down",
+"start": 40.638,
+"end": 40.858
+},
+{
+"word": "with",
+"start": 40.858,
+"end": 41.078
+},
+{
+"word": "you.",
+"start": 41.078,
+"end": 41.294
+},
+{
+"word": "Then",
+"start": 41.515,
+"end": 41.675
+},
+{
+"word": "you",
+"start": 41.675,
+"end": 41.855
+},
+{
+"word": "dig",
+"start": 41.855,
+"end": 42.015
+},
+{
+"word": "deeper,",
+"start": 42.015,
+"end": 42.415
+},
+{
+"word": "level",
+"start": 42.675,
+"end": 42.815
+},
+{
+"word": "after",
+"start": 42.815,
+"end": 43.115
+},
+{
+"word": "level,",
+"start": 43.115,
+"end": 43.355
+},
+{
+"word": "with",
+"start": 43.535,
+"end": 43.615
+},
+{
+"word": "kitchens,",
+"start": 43.615,
+"end": 44.055
+},
+{
+"word": "wine",
+"start": 44.295,
+"end": 44.495
+},
+{
+"word": "presses",
+"start": 44.495,
+"end": 44.755
+},
+{
+"word": "and",
+"start": 44.935,
+"end": 45.055
+},
+{
+"word": "a",
+"start": 45.055,
+"end": 45.195
+},
+{
+"word": "chapel,",
+"start": 45.195,
+"end": 45.495
+},
+{
+"word": "until",
+"start": 45.725,
+"end": 45.905
+},
+{
+"word": "the",
+"start": 45.905,
+"end": 46.105
+},
+{
+"word": "city",
+"start": 46.105,
+"end": 46.245
+},
+{
+"word": "is",
+"start": 46.245,
+"end": 46.465
+},
+{
+"word": "eighty-five",
+"start": 46.465,
+"end": 46.865
+},
+{
+"word": "meters",
+"start": 46.865,
+"end": 47.245
+},
+{
+"word": "deep",
+"start": 47.245,
+"end": 47.485
+},
+{
+"word": "and",
+"start": 47.485,
+"end": 47.745
+},
+{
+"word": "twenty",
+"start": 47.745,
+"end": 48.015
+},
+{
+"word": "thousand",
+"start": 48.015,
+"end": 48.285
+},
+{
+"word": "people",
+"start": 48.285,
+"end": 48.565
+},
+{
+"word": "can",
+"start": 48.565,
+"end": 48.785
+},
+{
+"word": "hide",
+"start": 48.785,
+"end": 48.965
+},
+{
+"word": "inside.",
+"start": 48.965,
+"end": 49.365
+},
+{
+"word": "And",
+"start": 49.702,
+"end": 49.877
+},
+{
+"word": "those",
+"start": 49.877,
+"end": 50.157
+},
+{
+"word": "tunnels",
+"start": 50.157,
+"end": 50.437
+},
+{
+"word": "are",
+"start": 50.437,
+"end": 50.737
+},
+{
+"word": "not",
+"start": 50.737,
+"end": 50.957
+},
+{
+"word": "narrow",
+"start": 50.957,
+"end": 51.217
+},
+{
+"word": "and",
+"start": 51.217,
+"end": 51.477
+},
+{
+"word": "low",
+"start": 51.477,
+"end": 51.597
+},
+{
+"word": "by",
+"start": 51.597,
+"end": 51.797
+},
+{
+"word": "mistake.",
+"start": 51.797,
+"end": 52.286
+},
+{
+"word": "Raiders",
+"start": 52.44,
+"end": 52.62
+},
+{
+"word": "have",
+"start": 52.62,
+"end": 52.8
+},
+{
+"word": "to",
+"start": 52.8,
+"end": 53.0
+},
+{
+"word": "crawl",
+"start": 53.0,
+"end": 53.12
+},
+{
+"word": "in",
+"start": 53.12,
+"end": 53.38
+},
+{
+"word": "one",
+"start": 53.38,
+"end": 53.5
+},
+{
+"word": "at",
+"start": 53.5,
+"end": 53.66
+},
+{
+"word": "a",
+"start": 53.66,
+"end": 53.82
+},
+{
+"word": "time,",
+"start": 53.82,
+"end": 54.134
+},
+{
+"word": "bent",
+"start": 54.368,
+"end": 54.488
+},
+{
+"word": "over,",
+"start": 54.488,
+"end": 54.885
+},
+{
+"word": "straight",
+"start": 55.135,
+"end": 55.295
+},
+{
+"word": "toward",
+"start": 55.295,
+"end": 55.535
+},
+{
+"word": "you.",
+"start": 55.535,
+"end": 55.855
+},
+{
+"word": "Add",
+"start": 56.009,
+"end": 56.129
+},
+{
+"word": "a",
+"start": 56.129,
+"end": 56.289
+},
+{
+"word": "tunnel",
+"start": 56.289,
+"end": 56.429
+},
+{
+"word": "to",
+"start": 56.429,
+"end": 56.629
+},
+{
+"word": "the",
+"start": 56.629,
+"end": 56.709
+},
+{
+"word": "next",
+"start": 56.709,
+"end": 56.909
+},
+{
+"word": "city,",
+"start": 56.909,
+"end": 57.149
+},
+{
+"word": "eight",
+"start": 57.326,
+"end": 57.526
+},
+{
+"word": "kilometers",
+"start": 57.526,
+"end": 57.946
+},
+{
+"word": "away,",
+"start": 57.946,
+"end": 58.306
+},
+{
+"word": "and",
+"start": 58.364,
+"end": 58.636
+},
+{
+"word": "a",
+"start": 58.636,
+"end": 58.756
+},
+{
+"word": "goat",
+"start": 58.756,
+"end": 58.896
+},
+{
+"word": "who",
+"start": 58.896,
+"end": 59.136
+},
+{
+"word": "refuses",
+"start": 59.136,
+"end": 59.396
+},
+{
+"word": "to",
+"start": 59.396,
+"end": 59.616
+},
+{
+"word": "go",
+"start": 59.616,
+"end": 59.756
+},
+{
+"word": "down",
+"start": 59.756,
+"end": 59.936
+},
+{
+"word": "the",
+"start": 59.936,
+"end": 60.096
+},
+{
+"word": "stairs.",
+"start": 60.096,
+"end": 60.376
+},
+{
+"word": "Then",
+"start": 60.655,
+"end": 60.835
+},
+{
+"word": "everyone",
+"start": 60.835,
+"end": 61.135
+},
+{
+"word": "leaves,",
+"start": 61.135,
+"end": 61.515
+},
+{
+"word": "and",
+"start": 61.618,
+"end": 61.738
+},
+{
+"word": "the",
+"start": 61.738,
+"end": 61.898
+},
+{
+"word": "city",
+"start": 61.898,
+"end": 62.038
+},
+{
+"word": "is",
+"start": 62.038,
+"end": 62.278
+},
+{
+"word": "forgotten",
+"start": 62.278,
+"end": 62.538
+},
+{
+"word": "for",
+"start": 62.538,
+"end": 62.838
+},
+{
+"word": "centuries,",
+"start": 62.838,
+"end": 63.218
+},
+{
+"word": "until",
+"start": 63.501,
+"end": 63.701
+},
+{
+"word": "a",
+"start": 63.701,
+"end": 63.901
+},
+{
+"word": "man",
+"start": 63.901,
+"end": 64.041
+},
+{
+"word": "knocks",
+"start": 64.041,
+"end": 64.341
+},
+{
+"word": "down",
+"start": 64.341,
+"end": 64.561
+},
+{
+"word": "a",
+"start": 64.561,
+"end": 64.741
+},
+{
+"word": "wall",
+"start": 64.741,
+"end": 64.841
+},
+{
+"word": "in",
+"start": 64.841,
+"end": 64.981
+},
+{
+"word": "his",
+"start": 64.981,
+"end": 65.121
+},
+{
+"word": "house.",
+"start": 65.121,
+"end": 65.441
+},
+{
+"word": "Congratulations,",
+"start": 65.98,
+"end": 66.46
+},
+{
+"word": "you",
+"start": 66.808,
+"end": 66.948
+},
+{
+"word": "have",
+"start": 66.948,
+"end": 67.108
+},
+{
+"word": "built",
+"start": 67.108,
+"end": 67.248
+},
+{
+"word": "Derinkuyu.",
+"start": 67.248,
+"end": 67.948
+}
+]

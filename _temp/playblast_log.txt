@@ -1,0 +1,11 @@
+chunk 1-220 rc=0 462s frames=220
+chunk 221-440 rc=0 401s frames=440
+chunk 441-660 rc=0 389s frames=660
+chunk 661-880 rc=0 350s frames=880
+chunk 881-1100 rc=0 320s frames=1100
+chunk 1101-1320 rc=0 403s frames=1320
+chunk 1321-1540 rc=0 462s frames=1540
+chunk 1541-1760 rc=0 559s frames=1760
+chunk 1761-1980 rc=0 600s frames=1980
+chunk 1981-2200 rc=0 576s frames=2200
+DONE

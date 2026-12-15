@@ -1,0 +1,5 @@
+exec(open("D:/3d shorts/stitches/scripts/leg/a_base.py").read())
+src = open(WS + "look_s.py").read(); i = src.index("def tissue_material"); j = src.index("def fibre_material"); t = src[i:j]
+for a, b in (('mat_replace("TissueS")', 'mat_replace(TNAME)'), ('lin("#E9BDAE"), lin("#CF6A60"))', 'lin("#DFA898"), lin("#BF4E46"))'), ('lin("#F0CDBE"))\n', 'lin("#E8BBAA")); derm = s.mix(s.f("MULTIPLY", s.mr(s.noise(P, .9, 5, .7), .42, .60, 0, 1, True), .72), derm, lin("#8E1F1E"))\n'), ("sssr=.0025", 'sssr=s.f("MULTIPLY", s.prop("s_k"), .0025)'), ("coatr=wet)", 'coatr=wet, alpha=s.f("LESS_THAN", du, s.f("SUBTRACT", s.prop("s_clip"), 13.)) if CLIP else None)'), ("coat=.55", "coat=.85"), ('"#E39A3A"', '"#A8402B"'), ('"#F0BE5E"', '"#C8683F"')): assert a in t, a; t = t.replace(a, b)
+exec(t); CLIP = False; TNAME = "TissueL"; m0 = tissue_material(); CLIP = True; TNAME = "TissueL_clip"; m1 = tissue_material(); m1.use_fake_user = True; wi = D.objects["WOUND_IN"].data; wi.materials.clear(); wi.materials.append(m0); D.materials["SkinB_leg_clip"].use_fake_user = True
+bpy.ops.wm.save_as_mainfile(filepath=ANIM_BLEND)

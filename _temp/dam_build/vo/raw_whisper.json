@@ -1,0 +1,1280 @@
+{
+"text": " Drop boulders across a rushing river, and the water should stop. It doesn't. It blasts straight through the gaps. Pack those gaps with wet clay, and a calm lake rises behind your wall. Until it hits the rim. Water spills over the top and washes the entire wall away. Rebuild it with a stone spillway carved into the side. Now floodwater roots around your wall, never over it. Build taller for a deeper lake, and a hidden killer shows up. Water pressure explodes with depth, pushing hardest at the very bottom, until your thin wall cracks. Match that pressure triangle in solid concrete, narrow at the top, massively thick at the base. Now run a steel pipe through the bottom with a gate. Open it, and deep pressure blasts out a roaring jet. Aim it at a turbine, spin a generator, and the entire village below lights up.",
+"segments": [
+{
+"id": 0,
+"seek": 0,
+"start": 0.0,
+"end": 3.62,
+"text": " Drop boulders across a rushing river, and the water should stop.",
+"tokens": [
+50364,
+17675,
+272,
+429,
+433,
+2108,
+257,
+25876,
+6810,
+11,
+293,
+264,
+1281,
+820,
+1590,
+13,
+50556
+],
+"temperature": 0,
+"avg_logprob": -0.09018750476022051,
+"compression_ratio": 1.6428571428571428,
+"no_speech_prob": 0.0012999512255191803,
+"words": [
+{
+"word": " Drop",
+"start": 0.0,
+"end": 0.44,
+"probability": 0.9313564896583557
+},
+{
+"word": " boulders",
+"start": 0.44,
+"end": 0.88,
+"probability": 0.9979068040847778
+},
+{
+"word": " across",
+"start": 0.88,
+"end": 1.22,
+"probability": 0.9980652928352356
+},
+{
+"word": " a",
+"start": 1.22,
+"end": 1.44,
+"probability": 0.9973263740539551
+},
+{
+"word": " rushing",
+"start": 1.44,
+"end": 1.74,
+"probability": 0.995854377746582
+},
+{
+"word": " river,",
+"start": 1.74,
+"end": 2.26,
+"probability": 0.9957006573677063
+},
+{
+"word": " and",
+"start": 2.56,
+"end": 2.6,
+"probability": 0.9954891800880432
+},
+{
+"word": " the",
+"start": 2.6,
+"end": 2.8,
+"probability": 0.9964332580566406
+},
+{
+"word": " water",
+"start": 2.8,
+"end": 2.98,
+"probability": 0.9993185997009277
+},
+{
+"word": " should",
+"start": 2.98,
+"end": 3.24,
+"probability": 0.9987927675247192
+},
+{
+"word": " stop.",
+"start": 3.24,
+"end": 3.62,
+"probability": 0.9990072846412659
+}
+]
+},
+{
+"id": 1,
+"seek": 0,
+"start": 3.98,
+"end": 6.6,
+"text": " It doesn't. It blasts straight through the gaps.",
+"tokens": [
+50556,
+467,
+1177,
+380,
+13,
+467,
+12035,
+82,
+2997,
+807,
+264,
+15031,
+13,
+50712
+],
+"temperature": 0,
+"avg_logprob": -0.09018750476022051,
+"compression_ratio": 1.6428571428571428,
+"no_speech_prob": 0.0012999512255191803,
+"words": [
+{
+"word": " It",
+"start": 3.98,
+"end": 4.18,
+"probability": 0.9957530498504639
+},
+{
+"word": " doesn't.",
+"start": 4.18,
+"end": 4.68,
+"probability": 0.9979362487792969
+},
+{
+"word": " It",
+"start": 4.82,
+"end": 5.08,
+"probability": 0.9971098303794861
+},
+{
+"word": " blasts",
+"start": 5.08,
+"end": 5.58,
+"probability": 0.9937421381473541
+},
+{
+"word": " straight",
+"start": 5.58,
+"end": 5.92,
+"probability": 0.9899749159812927
+},
+{
+"word": " through",
+"start": 5.92,
+"end": 6.12,
+"probability": 0.9959312081336975
+},
+{
+"word": " the",
+"start": 6.12,
+"end": 6.28,
+"probability": 0.9981525540351868
+},
+{
+"word": " gaps.",
+"start": 6.28,
+"end": 6.6,
+"probability": 0.9987332224845886
+}
+]
+},
+{
+"id": 2,
+"seek": 0,
+"start": 7.12,
+"end": 11.14,
+"text": " Pack those gaps with wet clay, and a calm lake rises behind your wall.",
+"tokens": [
+50712,
+18466,
+729,
+15031,
+365,
+6630,
+13517,
+11,
+293,
+257,
+7151,
+11001,
+21373,
+2261,
+428,
+2929,
+13,
+50932
+],
+"temperature": 0,
+"avg_logprob": -0.09018750476022051,
+"compression_ratio": 1.6428571428571428,
+"no_speech_prob": 0.0012999512255191803,
+"words": [
+{
+"word": " Pack",
+"start": 7.12,
+"end": 7.36,
+"probability": 0.992169201374054
+},
+{
+"word": " those",
+"start": 7.36,
+"end": 7.64,
+"probability": 0.9964929223060608
+},
+{
+"word": " gaps",
+"start": 7.64,
+"end": 7.88,
+"probability": 0.999292254447937
+},
+{
+"word": " with",
+"start": 7.88,
+"end": 8.14,
+"probability": 0.999347984790802
+},
+{
+"word": " wet",
+"start": 8.14,
+"end": 8.38,
+"probability": 0.9975672960281372
+},
+{
+"word": " clay,",
+"start": 8.38,
+"end": 8.66,
+"probability": 0.9935281872749329
+},
+{
+"word": " and",
+"start": 8.98,
+"end": 9.06,
+"probability": 0.9970449805259705
+},
+{
+"word": " a",
+"start": 9.06,
+"end": 9.32,
+"probability": 0.9983229041099548
+},
+{
+"word": " calm",
+"start": 9.32,
+"end": 9.54,
+"probability": 0.9984291195869446
+},
+{
+"word": " lake",
+"start": 9.54,
+"end": 9.82,
+"probability": 0.9970389604568481
+},
+{
+"word": " rises",
+"start": 9.82,
+"end": 10.24,
+"probability": 0.9974660873413086
+},
+{
+"word": " behind",
+"start": 10.24,
+"end": 10.6,
+"probability": 0.9983799457550049
+},
+{
+"word": " your",
+"start": 10.6,
+"end": 10.86,
+"probability": 0.9986640214920044
+},
+{
+"word": " wall.",
+"start": 10.86,
+"end": 11.14,
+"probability": 0.9989308714866638
+}
+]
+},
+{
+"id": 3,
+"seek": 0,
+"start": 11.52,
+"end": 16.48,
+"text": " Until it hits the rim. Water spills over the top and washes the entire wall away.",
+"tokens": [
+50932,
+9088,
+309,
+8664,
+264,
+15982,
+13,
+8772,
+637,
+2565,
+670,
+264,
+1192,
+293,
+48616,
+264,
+2302,
+2929,
+1314,
+13,
+51180
+],
+"temperature": 0,
+"avg_logprob": -0.09018750476022051,
+"compression_ratio": 1.6428571428571428,
+"no_speech_prob": 0.0012999512255191803,
+"words": [
+{
+"word": " Until",
+"start": 11.52,
+"end": 11.88,
+"probability": 0.9435911178588867
+},
+{
+"word": " it",
+"start": 11.88,
+"end": 12.0,
+"probability": 0.9956315755844116
+},
+{
+"word": " hits",
+"start": 12.0,
+"end": 12.22,
+"probability": 0.9977222084999084
+},
+{
+"word": " the",
+"start": 12.22,
+"end": 12.46,
+"probability": 0.9990882873535156
+},
+{
+"word": " rim.",
+"start": 12.46,
+"end": 12.7,
+"probability": 0.996650755405426
+},
+{
+"word": " Water",
+"start": 13.2,
+"end": 13.58,
+"probability": 0.9936060905456543
+},
+{
+"word": " spills",
+"start": 13.58,
+"end": 13.9,
+"probability": 0.9982516169548035
+},
+{
+"word": " over",
+"start": 13.9,
+"end": 14.14,
+"probability": 0.9990084767341614
+},
+{
+"word": " the",
+"start": 14.14,
+"end": 14.36,
+"probability": 0.9979193806648254
+},
+{
+"word": " top",
+"start": 14.36,
+"end": 14.52,
+"probability": 0.9992234706878662
+},
+{
+"word": " and",
+"start": 14.52,
+"end": 14.8,
+"probability": 0.8860576152801514
+},
+{
+"word": " washes",
+"start": 14.8,
+"end": 15.1,
+"probability": 0.9989691972732544
+},
+{
+"word": " the",
+"start": 15.1,
+"end": 15.36,
+"probability": 0.9983540773391724
+},
+{
+"word": " entire",
+"start": 15.36,
+"end": 15.92,
+"probability": 0.9969498515129089
+},
+{
+"word": " wall",
+"start": 15.92,
+"end": 16.18,
+"probability": 0.999224066734314
+},
+{
+"word": " away.",
+"start": 16.18,
+"end": 16.48,
+"probability": 0.998772919178009
+}
+]
+},
+{
+"id": 4,
+"seek": 0,
+"start": 17.14,
+"end": 19.88,
+"text": " Rebuild it with a stone spillway carved into the side.",
+"tokens": [
+51208,
+1300,
+11516,
+309,
+365,
+257,
+7581,
+22044,
+676,
+28613,
+666,
+264,
+1252,
+13,
+51376
+],
+"temperature": 0,
+"avg_logprob": -0.09018750476022051,
+"compression_ratio": 1.6428571428571428,
+"no_speech_prob": 0.0012999512255191803,
+"words": [
+{
+"word": " Rebuild",
+"start": 17.14,
+"end": 17.46,
+"probability": 0.9748570322990417
+},
+{
+"word": " it",
+"start": 17.46,
+"end": 17.62,
+"probability": 0.998507559299469
+},
+{
+"word": " with",
+"start": 17.62,
+"end": 17.78,
+"probability": 0.9945147037506104
+},
+{
+"word": " a",
+"start": 17.78,
+"end": 18.06,
+"probability": 0.9951516389846802
+},
+{
+"word": " stone",
+"start": 18.06,
+"end": 18.34,
+"probability": 0.9982624650001526
+},
+{
+"word": " spillway",
+"start": 18.34,
+"end": 18.84,
+"probability": 0.9935608804225922
+},
+{
+"word": " carved",
+"start": 18.84,
+"end": 19.18,
+"probability": 0.9881618618965149
+},
+{
+"word": " into",
+"start": 19.18,
+"end": 19.42,
+"probability": 0.9915550351142883
+},
+{
+"word": " the",
+"start": 19.42,
+"end": 19.66,
+"probability": 0.9990304708480835
+},
+{
+"word": " side.",
+"start": 19.66,
+"end": 19.88,
+"probability": 0.9970476031303406
+}
+]
+},
+{
+"id": 5,
+"seek": 0,
+"start": 20.36,
+"end": 23.56,
+"text": " Now floodwater roots around your wall, never over it.",
+"tokens": [
+51376,
+823,
+10481,
+8002,
+10669,
+926,
+428,
+2929,
+11,
+1128,
+670,
+309,
+13,
+51560
+],
+"temperature": 0,
+"avg_logprob": -0.09018750476022051,
+"compression_ratio": 1.6428571428571428,
+"no_speech_prob": 0.0012999512255191803,
+"words": [
+{
+"word": " Now",
+"start": 20.36,
+"end": 20.8,
+"probability": 0.9978712797164917
+},
+{
+"word": " floodwater",
+"start": 20.8,
+"end": 21.3,
+"probability": 0.6236768364906311
+},
+{
+"word": " roots",
+"start": 21.3,
+"end": 21.54,
+"probability": 0.8580619692802429
+},
+{
+"word": " around",
+"start": 21.54,
+"end": 22.02,
+"probability": 0.9957942962646484
+},
+{
+"word": " your",
+"start": 22.02,
+"end": 22.3,
+"probability": 0.9980208873748779
+},
+{
+"word": " wall,",
+"start": 22.3,
+"end": 22.52,
+"probability": 0.9989092350006104
+},
+{
+"word": " never",
+"start": 22.74,
+"end": 23.08,
+"probability": 0.9970746040344238
+},
+{
+"word": " over",
+"start": 23.08,
+"end": 23.38,
+"probability": 0.9987736344337463
+},
+{
+"word": " it.",
+"start": 23.38,
+"end": 23.56,
+"probability": 0.9992938041687012
+}
+]
+},
+{
+"id": 6,
+"seek": 0,
+"start": 24.06,
+"end": 27.6,
+"text": " Build taller for a deeper lake, and a hidden killer shows up.",
+"tokens": [
+51560,
+11875,
+22406,
+337,
+257,
+7731,
+11001,
+11,
+293,
+257,
+7633,
+13364,
+3110,
+493,
+13,
+51752
+],
+"temperature": 0,
+"avg_logprob": -0.09018750476022051,
+"compression_ratio": 1.6428571428571428,
+"no_speech_prob": 0.0012999512255191803,
+"words": [
+{
+"word": " Build",
+"start": 24.06,
+"end": 24.36,
+"probability": 0.9949151277542114
+},
+{
+"word": " taller",
+"start": 24.36,
+"end": 24.74,
+"probability": 0.9990553259849548
+},
+{
+"word": " for",
+"start": 24.74,
+"end": 24.98,
+"probability": 0.993053138256073
+},
+{
+"word": " a",
+"start": 24.98,
+"end": 25.22,
+"probability": 0.998445451259613
+},
+{
+"word": " deeper",
+"start": 25.22,
+"end": 25.44,
+"probability": 0.9990633130073547
+},
+{
+"word": " lake,",
+"start": 25.44,
+"end": 25.82,
+"probability": 0.9958679676055908
+},
+{
+"word": " and",
+"start": 26.02,
+"end": 26.18,
+"probability": 0.9982336759567261
+},
+{
+"word": " a",
+"start": 26.18,
+"end": 26.34,
+"probability": 0.9973579049110413
+},
+{
+"word": " hidden",
+"start": 26.34,
+"end": 26.64,
+"probability": 0.993000864982605
+},
+{
+"word": " killer",
+"start": 26.64,
+"end": 26.96,
+"probability": 0.9950923919677734
+},
+{
+"word": " shows",
+"start": 26.96,
+"end": 27.24,
+"probability": 0.9975700974464417
+},
+{
+"word": " up.",
+"start": 27.24,
+"end": 27.6,
+"probability": 0.9996722936630249
+}
+]
+},
+{
+"id": 7,
+"seek": 2760,
+"start": 27.6,
+"end": 34.12,
+"text": " Water pressure explodes with depth, pushing hardest at the very bottom, until your thin wall cracks.",
+"tokens": [
+50364,
+8772,
+3321,
+42610,
+365,
+7161,
+11,
+7380,
+13158,
+412,
+264,
+588,
+2767,
+11,
+1826,
+428,
+5862,
+2929,
+21770,
+13,
+50691
+],
+"temperature": 0,
+"avg_logprob": -0.22296074162358823,
+"compression_ratio": 1.6144067796610169,
+"no_speech_prob": 0.008696982637047768,
+"words": [
+{
+"word": " Water",
+"start": 27.6,
+"end": 28.24,
+"probability": 0.8278113603591919
+},
+{
+"word": " pressure",
+"start": 28.24,
+"end": 28.58,
+"probability": 0.9771058559417725
+},
+{
+"word": " explodes",
+"start": 28.58,
+"end": 29.32,
+"probability": 0.9770553112030029
+},
+{
+"word": " with",
+"start": 29.32,
+"end": 29.62,
+"probability": 0.9981558918952942
+},
+{
+"word": " depth,",
+"start": 29.62,
+"end": 29.98,
+"probability": 0.9965541362762451
+},
+{
+"word": " pushing",
+"start": 30.22,
+"end": 30.48,
+"probability": 0.9949631690979004
+},
+{
+"word": " hardest",
+"start": 30.48,
+"end": 30.88,
+"probability": 0.9855377078056335
+},
+{
+"word": " at",
+"start": 30.88,
+"end": 31.12,
+"probability": 0.9970309734344482
+},
+{
+"word": " the",
+"start": 31.12,
+"end": 31.32,
+"probability": 0.9982748031616211
+},
+{
+"word": " very",
+"start": 31.32,
+"end": 31.56,
+"probability": 0.9991270899772644
+},
+{
+"word": " bottom,",
+"start": 31.56,
+"end": 31.98,
+"probability": 0.9994056224822998
+},
+{
+"word": " until",
+"start": 32.32,
+"end": 32.6,
+"probability": 0.9878883957862854
+},
+{
+"word": " your",
+"start": 32.6,
+"end": 32.92,
+"probability": 0.9941838383674622
+},
+{
+"word": " thin",
+"start": 32.92,
+"end": 33.18,
+"probability": 0.9958153367042542
+},
+{
+"word": " wall",
+"start": 33.18,
+"end": 33.48,
+"probability": 0.9969883561134338
+},
+{
+"word": " cracks.",
+"start": 33.48,
+"end": 34.12,
+"probability": 0.9883163571357727
+}
+]
+},
+{
+"id": 8,
+"seek": 2760,
+"start": 34.76,
+"end": 40.1,
+"text": " Match that pressure triangle in solid concrete, narrow at the top, massively thick at the base.",
+"tokens": [
+50691,
+26178,
+300,
+3321,
+13369,
+294,
+5100,
+9859,
+11,
+9432,
+412,
+264,
+1192,
+11,
+29379,
+5060,
+412,
+264,
+3096,
+13,
+50996
+],
+"temperature": 0,
+"avg_logprob": -0.22296074162358823,
+"compression_ratio": 1.6144067796610169,
+"no_speech_prob": 0.008696982637047768,
+"words": [
+{
+"word": " Match",
+"start": 34.76,
+"end": 34.9,
+"probability": 0.994261622428894
+},
+{
+"word": " that",
+"start": 34.9,
+"end": 35.16,
+"probability": 0.9934844374656677
+},
+{
+"word": " pressure",
+"start": 35.16,
+"end": 35.48,
+"probability": 0.9987456798553467
+},
+{
+"word": " triangle",
+"start": 35.48,
+"end": 35.88,
+"probability": 0.996514618396759
+},
+{
+"word": " in",
+"start": 35.88,
+"end": 36.26,
+"probability": 0.9970242381095886
+},
+{
+"word": " solid",
+"start": 36.26,
+"end": 36.56,
+"probability": 0.9992341995239258
+},
+{
+"word": " concrete,",
+"start": 36.56,
+"end": 37.08,
+"probability": 0.9992641806602478
+},
+{
+"word": " narrow",
+"start": 37.56,
+"end": 37.72,
+"probability": 0.9932839870452881
+},
+{
+"word": " at",
+"start": 37.72,
+"end": 37.92,
+"probability": 0.9985901713371277
+},
+{
+"word": " the",
+"start": 37.92,
+"end": 38.08,
+"probability": 0.9981054067611694
+},
+{
+"word": " top,",
+"start": 38.08,
+"end": 38.28,
+"probability": 0.999657154083252
+},
+{
+"word": " massively",
+"start": 38.9,
+"end": 39.12,
+"probability": 0.9919396042823792
+},
+{
+"word": " thick",
+"start": 39.12,
+"end": 39.52,
+"probability": 0.9940747618675232
+},
+{
+"word": " at",
+"start": 39.52,
+"end": 39.7,
+"probability": 0.9980695843696594
+},
+{
+"word": " the",
+"start": 39.7,
+"end": 39.84,
+"probability": 0.9995085000991821
+},
+{
+"word": " base.",
+"start": 39.84,
+"end": 40.1,
+"probability": 0.9991299510002136
+}
+]
+},
+{
+"id": 9,
+"seek": 2760,
+"start": 40.68,
+"end": 43.0,
+"text": " Now run a steel pipe through the bottom with a gate.",
+"tokens": [
+50996,
+823,
+1190,
+257,
+8269,
+11240,
+807,
+264,
+2767,
+365,
+257,
+8539,
+13,
+51136
+],
+"temperature": 0,
+"avg_logprob": -0.22296074162358823,
+"compression_ratio": 1.6144067796610169,
+"no_speech_prob": 0.008696982637047768,
+"words": [
+{
+"word": " Now",
+"start": 40.68,
+"end": 40.96,
+"probability": 0.9965242743492126
+},
+{
+"word": " run",
+"start": 40.96,
+"end": 41.16,
+"probability": 0.686007022857666
+},
+{
+"word": " a",
+"start": 41.16,
+"end": 41.38,
+"probability": 0.9978444576263428
+},
+{
+"word": " steel",
+"start": 41.38,
+"end": 41.58,
+"probability": 0.9955695271492004
+},
+{
+"word": " pipe",
+"start": 41.58,
+"end": 41.84,
+"probability": 0.9982953667640686
+},
+{
+"word": " through",
+"start": 41.84,
+"end": 42.06,
+"probability": 0.9951282739639282
+},
+{
+"word": " the",
+"start": 42.06,
+"end": 42.28,
+"probability": 0.9964175224304199
+},
+{
+"word": " bottom",
+"start": 42.28,
+"end": 42.42,
+"probability": 0.9994710087776184
+},
+{
+"word": " with",
+"start": 42.42,
+"end": 42.62,
+"probability": 0.9917870163917542
+},
+{
+"word": " a",
+"start": 42.62,
+"end": 42.78,
+"probability": 0.976556658744812
+},
+{
+"word": " gate.",
+"start": 42.78,
+"end": 43.0,
+"probability": 0.9931693077087402
+}
+]
+},
+{
+"id": 10,
+"seek": 2760,
+"start": 43.36,
+"end": 46.54,
+"text": " Open it, and deep pressure blasts out a roaring jet.",
+"tokens": [
+51136,
+7238,
+309,
+11,
+293,
+2452,
+3321,
+12035,
+82,
+484,
+257,
+36231,
+14452,
+13,
+51316
+],
+"temperature": 0,
+"avg_logprob": -0.22296074162358823,
+"compression_ratio": 1.6144067796610169,
+"no_speech_prob": 0.008696982637047768,
+"words": [
+{
+"word": " Open",
+"start": 43.36,
+"end": 43.58,
+"probability": 0.995414137840271
+},
+{
+"word": " it,",
+"start": 43.58,
+"end": 43.86,
+"probability": 0.9990498423576355
+},
+{
+"word": " and",
+"start": 44.14,
+"end": 44.28,
+"probability": 0.9974391460418701
+},
+{
+"word": " deep",
+"start": 44.28,
+"end": 44.5,
+"probability": 0.9937734007835388
+},
+{
+"word": " pressure",
+"start": 44.5,
+"end": 44.88,
+"probability": 0.9960230588912964
+},
+{
+"word": " blasts",
+"start": 44.88,
+"end": 45.54,
+"probability": 0.9965732097625732
+},
+{
+"word": " out",
+"start": 45.54,
+"end": 45.66,
+"probability": 0.9982941746711731
+},
+{
+"word": " a",
+"start": 45.66,
+"end": 45.92,
+"probability": 0.9976892471313477
+},
+{
+"word": " roaring",
+"start": 45.92,
+"end": 46.2,
+"probability": 0.9973516464233398
+},
+{
+"word": " jet.",
+"start": 46.2,
+"end": 46.54,
+"probability": 0.9985693693161011
+}
+]
+},
+{
+"id": 11,
+"seek": 2760,
+"start": 47.06,
+"end": 51.62,
+"text": " Aim it at a turbine, spin a generator, and the entire village below lights up.",
+"tokens": [
+51316,
+47796,
+309,
+412,
+257,
+27536,
+11,
+6060,
+257,
+19265,
+11,
+293,
+264,
+2302,
+7288,
+2507,
+5811,
+493,
+13,
+51571
+],
+"temperature": 0,
+"avg_logprob": -0.22296074162358823,
+"compression_ratio": 1.6144067796610169,
+"no_speech_prob": 0.008696982637047768,
+"words": [
+{
+"word": " Aim",
+"start": 47.06,
+"end": 47.2,
+"probability": 0.9975823163986206
+},
+{
+"word": " it",
+"start": 47.2,
+"end": 47.34,
+"probability": 0.9551244974136353
+},
+{
+"word": " at",
+"start": 47.34,
+"end": 47.46,
+"probability": 0.9973747730255127
+},
+{
+"word": " a",
+"start": 47.46,
+"end": 47.62,
+"probability": 0.9960513710975647
+},
+{
+"word": " turbine,",
+"start": 47.62,
+"end": 47.96,
+"probability": 0.9957340359687805
+},
+{
+"word": " spin",
+"start": 48.28,
+"end": 48.46,
+"probability": 0.9965060949325562
+},
+{
+"word": " a",
+"start": 48.46,
+"end": 48.68,
+"probability": 0.9963621497154236
+},
+{
+"word": " generator,",
+"start": 48.68,
+"end": 49.02,
+"probability": 0.9994704127311707
+},
+{
+"word": " and",
+"start": 49.48,
+"end": 49.58,
+"probability": 0.9976792931556702
+},
+{
+"word": " the",
+"start": 49.58,
+"end": 49.82,
+"probability": 0.9985634684562683
+},
+{
+"word": " entire",
+"start": 49.82,
+"end": 50.18,
+"probability": 0.9988434314727783
+},
+{
+"word": " village",
+"start": 50.18,
+"end": 50.54,
+"probability": 0.9892336130142212
+},
+{
+"word": " below",
+"start": 50.54,
+"end": 50.92,
+"probability": 0.999193012714386
+},
+{
+"word": " lights",
+"start": 50.92,
+"end": 51.32,
+"probability": 0.9967949986457825
+},
+{
+"word": " up.",
+"start": 51.32,
+"end": 51.62,
+"probability": 0.9988802075386047
+}
+]
+}
+],
+"language": "en"
+}

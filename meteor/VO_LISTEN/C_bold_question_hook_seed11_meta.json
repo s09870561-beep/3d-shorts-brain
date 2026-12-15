@@ -1,0 +1,106 @@
+{
+ "source": "natural/sp_hF_s05_11_b37.wav",
+ "source_sha256": "5949b516c0e9e937aa6a3cd6c6c6a575096722b1b02db8e4ffb46f08dba70116",
+ "N": 1306,
+ "duration_s": 43.53333333333333,
+ "speech_end_s": 43.267,
+ "lead_trim_s": 0,
+ "removed_silence_s": 2.566,
+ "pauses": [
+  [
+   "sniper bullet.",
+   0.44,
+   0.3
+  ],
+  [
+   "than the sun.",
+   0.45,
+   0.3
+  ],
+  [
+   "nothing.",
+   0.47,
+   0.36
+  ],
+  [
+   "instantly.",
+   0.42,
+   0.22
+  ],
+  [
+   "still coming.",
+   0.43,
+   0.32
+  ],
+  [
+   "Two minutes.",
+   0.41,
+   0.2
+  ],
+  [
+   "to look.",
+   0.42,
+   0.3
+  ],
+  [
+   "One minute.",
+   0.43,
+   0.22
+  ],
+  [
+   "one order.",
+   0.33,
+   0.26
+  ],
+  [
+   "your desks.",
+   0.39,
+   0.34
+  ],
+  [
+   "blast hits.",
+   0.37,
+   0.22
+  ],
+  [
+   "the city.",
+   0.39,
+   0.3
+  ],
+  [
+   "people hurt.",
+   0.4,
+   0.21
+  ],
+  [
+   "children.",
+   0.36,
+   0.23
+  ],
+  [
+   "by glass.",
+   0.47,
+   0.32
+  ],
+  [
+   "badly cut.",
+   0.44,
+   0.24
+  ],
+  [
+   "a scratch.",
+   0.47,
+   0.31
+  ],
+  [
+   "twenty thirteen.",
+   0.44,
+   0.3
+  ]
+ ],
+ "worst_join_db": -96.3,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.9,
+ "limiter_max_db": -6.54
+}
