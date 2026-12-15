@@ -39,3 +39,5 @@ renders/
 **/site-packages/
 node_modules/
 _temp/whisper_models/
+**/render_full/
+**/render_*/log.txt
