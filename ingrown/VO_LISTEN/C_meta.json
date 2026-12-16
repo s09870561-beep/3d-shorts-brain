@@ -1,0 +1,71 @@
+{
+ "source": "natural/spl_C.wav",
+ "source_sha256": "1f7ea284628a251544368d37071ce94284ee3bf0a871448b771a2a04f5fda611",
+ "N": 944,
+ "duration_s": 31.466666666666665,
+ "speech_end_s": 31.212,
+ "lead_trim_s": 0,
+ "removed_silence_s": 1.282,
+ "pauses": [
+  [
+   "spear.",
+   0.4,
+   0.3
+  ],
+  [
+   "straight out.",
+   0.39,
+   0.26
+  ],
+  [
+   "your skin.",
+   0.42,
+   0.32
+  ],
+  [
+   "a splinter.",
+   0.42,
+   0.2
+  ],
+  [
+   "it inside.",
+   0.45,
+   0.24
+  ],
+  [
+   "ingrown hair.",
+   0.41,
+   0.34
+  ],
+  [
+   "tweezers.",
+   0.34,
+   0.19
+  ],
+  [
+   "Feels good.",
+   0.4,
+   "kept"
+  ],
+  [
+   "comes back.",
+   0.42,
+   0.31
+  ],
+  [
+   "tip free.",
+   0.41,
+   0.22
+  ],
+  [
+   "its own.",
+   0.41,
+   "kept"
+  ]
+ ],
+ "worst_join_db": -96.8,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.3,
+ "limiter_max_db": -5.34
+}

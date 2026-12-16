@@ -1,0 +1,602 @@
+[
+{
+"w": "Shave",
+"s": 0.095,
+"ctc": 0.16,
+"rule": "pause:walkback"
+},
+{
+"w": "a",
+"s": 0.4,
+"ctc": 0.46,
+"rule": "prev_end"
+},
+{
+"w": "hair,",
+"s": 0.48,
+"ctc": 0.56,
+"rule": "prev_end"
+},
+{
+"w": "and",
+"s": 1.165,
+"ctc": 1.181,
+"rule": "pause:walkback"
+},
+{
+"w": "you",
+"s": 1.26,
+"ctc": 1.301,
+"rule": "prev_end"
+},
+{
+"w": "can",
+"s": 1.421,
+"ctc": 1.421,
+"rule": "stop:ctc"
+},
+{
+"w": "turn",
+"s": 1.601,
+"ctc": 1.601,
+"rule": "stop:ctc"
+},
+{
+"w": "it",
+"s": 1.8,
+"ctc": 1.861,
+"rule": "prev_end"
+},
+{
+"w": "into",
+"s": 1.955,
+"ctc": 2.001,
+"rule": "gap:onset"
+},
+{
+"w": "a",
+"s": 2.14,
+"ctc": 2.221,
+"rule": "prev_end"
+},
+{
+"w": "tiny",
+"s": 2.361,
+"ctc": 2.361,
+"rule": "stop:ctc"
+},
+{
+"w": "spear.",
+"s": 2.74,
+"ctc": 2.841,
+"rule": "prev_end"
+},
+{
+"w": "Normally,",
+"s": 3.66,
+"ctc": 3.722,
+"rule": "pause:walkback"
+},
+{
+"w": "it",
+"s": 4.1,
+"ctc": 4.302,
+"rule": "prev_end"
+},
+{
+"w": "grows",
+"s": 4.402,
+"ctc": 4.402,
+"rule": "stop:ctc"
+},
+{
+"w": "straight",
+"s": 4.6,
+"ctc": 4.662,
+"rule": "prev_end"
+},
+{
+"w": "out.",
+"s": 4.9,
+"ctc": 5.002,
+"rule": "prev_end"
+},
+{
+"w": "But",
+"s": 5.42,
+"ctc": 5.422,
+"rule": "pause:walkback"
+},
+{
+"w": "a",
+"s": 5.5,
+"ctc": 5.542,
+"rule": "prev_end"
+},
+{
+"w": "curly",
+"s": 5.642,
+"ctc": 5.642,
+"rule": "stop:ctc"
+},
+{
+"w": "hair",
+"s": 5.985,
+"ctc": 6.063,
+"rule": "prev_end"
+},
+{
+"w": "can",
+"s": 6.283,
+"ctc": 6.283,
+"rule": "stop:ctc"
+},
+{
+"w": "bend",
+"s": 6.523,
+"ctc": 6.523,
+"rule": "stop:ctc"
+},
+{
+"w": "over,",
+"s": 6.725,
+"ctc": 6.863,
+"rule": "prev_end"
+},
+{
+"w": "and",
+"s": 7.23,
+"ctc": 7.243,
+"rule": "gap:onset"
+},
+{
+"w": "stab",
+"s": 7.325,
+"ctc": 7.383,
+"rule": "prev_end"
+},
+{
+"w": "right",
+"s": 7.645,
+"ctc": 7.843,
+"rule": "prev_end"
+},
+{
+"w": "back",
+"s": 8.084,
+"ctc": 8.084,
+"rule": "stop:ctc"
+},
+{
+"w": "into",
+"s": 8.265,
+"ctc": 8.324,
+"rule": "prev_end"
+},
+{
+"w": "your",
+"s": 8.445,
+"ctc": 8.504,
+"rule": "prev_end"
+},
+{
+"w": "skin.",
+"s": 8.605,
+"ctc": 8.664,
+"rule": "prev_end"
+},
+{
+"w": "Your",
+"s": 9.365,
+"ctc": 9.364,
+"rule": "pause:walkback"
+},
+{
+"w": "body",
+"s": 9.524,
+"ctc": 9.524,
+"rule": "stop:ctc"
+},
+{
+"w": "attacks",
+"s": 9.765,
+"ctc": 9.804,
+"rule": "prev_end"
+},
+{
+"w": "it",
+"s": 10.165,
+"ctc": 10.224,
+"rule": "prev_end"
+},
+{
+"w": "like",
+"s": 10.285,
+"ctc": 10.304,
+"rule": "gap:onset"
+},
+{
+"w": "a",
+"s": 10.405,
+"ctc": 10.465,
+"rule": "prev_end"
+},
+{
+"w": "splinter.",
+"s": 10.485,
+"ctc": 10.545,
+"rule": "prev_end"
+},
+{
+"w": "The",
+"s": 11.285,
+"ctc": 11.285,
+"rule": "pause:walkback"
+},
+{
+"w": "skin",
+"s": 11.345,
+"ctc": 11.405,
+"rule": "prev_end"
+},
+{
+"w": "swells,",
+"s": 11.585,
+"ctc": 11.685,
+"rule": "prev_end"
+},
+{
+"w": "turns",
+"s": 12.42,
+"ctc": 12.425,
+"rule": "pause:walkback"
+},
+{
+"w": "red,",
+"s": 12.645,
+"ctc": 12.766,
+"rule": "prev_end"
+},
+{
+"w": "and",
+"s": 13.22,
+"ctc": 13.246,
+"rule": "pause:walkback"
+},
+{
+"w": "traps",
+"s": 13.366,
+"ctc": 13.366,
+"rule": "stop:ctc"
+},
+{
+"w": "it",
+"s": 13.725,
+"ctc": 13.786,
+"rule": "prev_end"
+},
+{
+"w": "inside.",
+"s": 13.825,
+"ctc": 13.886,
+"rule": "prev_end"
+},
+{
+"w": "That's",
+"s": 14.61,
+"ctc": 14.646,
+"rule": "pause:walkback"
+},
+{
+"w": "an",
+"s": 15.045,
+"ctc": 15.087,
+"rule": "gap:onset"
+},
+{
+"w": "ingrown",
+"s": 15.27,
+"ctc": 15.327,
+"rule": "gap:onset"
+},
+{
+"w": "hair.",
+"s": 15.685,
+"ctc": 15.767,
+"rule": "prev_end"
+},
+{
+"w": "So",
+"s": 16.42,
+"ctc": 16.447,
+"rule": "pause:walkback"
+},
+{
+"w": "you",
+"s": 16.525,
+"ctc": 16.587,
+"rule": "prev_end"
+},
+{
+"w": "rip",
+"s": 16.665,
+"ctc": 16.727,
+"rule": "prev_end"
+},
+{
+"w": "it",
+"s": 16.84,
+"ctc": 16.887,
+"rule": "gap:onset"
+},
+{
+"w": "out",
+"s": 16.925,
+"ctc": 16.967,
+"rule": "prev_end"
+},
+{
+"w": "with",
+"s": 17.045,
+"ctc": 17.087,
+"rule": "prev_end"
+},
+{
+"w": "tweezers.",
+"s": 17.227,
+"ctc": 17.227,
+"rule": "stop:ctc"
+},
+{
+"w": "Feels",
+"s": 17.955,
+"ctc": 17.968,
+"rule": "pause:walkback"
+},
+{
+"w": "good.",
+"s": 18.228,
+"ctc": 18.228,
+"rule": "stop:ctc"
+},
+{
+"w": "But",
+"s": 18.95,
+"ctc": 18.948,
+"rule": "pause:walkback"
+},
+{
+"w": "if",
+"s": 19.03,
+"ctc": 19.068,
+"rule": "prev_end"
+},
+{
+"w": "it",
+"s": 19.11,
+"ctc": 19.168,
+"rule": "prev_end"
+},
+{
+"w": "snaps,",
+"s": 19.21,
+"ctc": 19.288,
+"rule": "prev_end"
+},
+{
+"w": "a",
+"s": 20.02,
+"ctc": 20.049,
+"rule": "pause:walkback"
+},
+{
+"w": "piece",
+"s": 20.149,
+"ctc": 20.149,
+"rule": "stop:ctc"
+},
+{
+"w": "stays",
+"s": 20.41,
+"ctc": 20.469,
+"rule": "prev_end"
+},
+{
+"w": "buried,",
+"s": 20.829,
+"ctc": 20.829,
+"rule": "stop:ctc"
+},
+{
+"w": "and",
+"s": 21.38,
+"ctc": 21.389,
+"rule": "gap:onset"
+},
+{
+"w": "the",
+"s": 21.45,
+"ctc": 21.469,
+"rule": "prev_end"
+},
+{
+"w": "swelling",
+"s": 21.55,
+"ctc": 21.609,
+"rule": "prev_end"
+},
+{
+"w": "comes",
+"s": 22.03,
+"ctc": 22.03,
+"rule": "stop:ctc"
+},
+{
+"w": "back.",
+"s": 22.27,
+"ctc": 22.27,
+"rule": "stop:ctc"
+},
+{
+"w": "Instead,",
+"s": 22.91,
+"ctc": 22.95,
+"rule": "pause:walkback"
+},
+{
+"w": "a",
+"s": 23.68,
+"ctc": 23.71,
+"rule": "pause:walkback"
+},
+{
+"w": "sterile",
+"s": 23.73,
+"ctc": 23.81,
+"rule": "prev_end"
+},
+{
+"w": "needle",
+"s": 24.17,
+"ctc": 24.231,
+"rule": "prev_end"
+},
+{
+"w": "can",
+"s": 24.511,
+"ctc": 24.511,
+"rule": "stop:ctc"
+},
+{
+"w": "lift",
+"s": 24.61,
+"ctc": 24.691,
+"rule": "prev_end"
+},
+{
+"w": "just",
+"s": 24.991,
+"ctc": 24.991,
+"rule": "stop:ctc"
+},
+{
+"w": "the",
+"s": 25.275,
+"ctc": 25.291,
+"rule": "gap:onset"
+},
+{
+"w": "tip",
+"s": 25.411,
+"ctc": 25.411,
+"rule": "stop:ctc"
+},
+{
+"w": "free.",
+"s": 25.6,
+"ctc": 25.671,
+"rule": "gap:onset"
+},
+{
+"w": "Then",
+"s": 26.22,
+"ctc": 26.251,
+"rule": "pause:walkback"
+},
+{
+"w": "leave",
+"s": 26.605,
+"ctc": 26.652,
+"rule": "gap:onset"
+},
+{
+"w": "the",
+"s": 26.81,
+"ctc": 26.852,
+"rule": "prev_end"
+},
+{
+"w": "razor",
+"s": 26.91,
+"ctc": 26.972,
+"rule": "prev_end"
+},
+{
+"w": "alone,",
+"s": 27.21,
+"ctc": 27.292,
+"rule": "prev_end"
+},
+{
+"w": "and",
+"s": 27.815,
+"ctc": 27.832,
+"rule": "gap:onset"
+},
+{
+"w": "the",
+"s": 27.91,
+"ctc": 27.932,
+"rule": "prev_end"
+},
+{
+"w": "hair",
+"s": 27.99,
+"ctc": 28.052,
+"rule": "prev_end"
+},
+{
+"w": "grows",
+"s": 28.272,
+"ctc": 28.272,
+"rule": "stop:ctc"
+},
+{
+"w": "out",
+"s": 28.49,
+"ctc": 28.572,
+"rule": "prev_end"
+},
+{
+"w": "on",
+"s": 28.67,
+"ctc": 28.732,
+"rule": "prev_end"
+},
+{
+"w": "its",
+"s": 28.77,
+"ctc": 28.833,
+"rule": "prev_end"
+},
+{
+"w": "own.",
+"s": 28.915,
+"ctc": 29.013,
+"rule": "prev_end"
+},
+{
+"w": "Until",
+"s": 29.61,
+"ctc": 29.673,
+"rule": "pause:walkback"
+},
+{
+"w": "you",
+"s": 29.875,
+"ctc": 29.913,
+"rule": "prev_end"
+},
+{
+"w": "shave",
+"s": 29.995,
+"ctc": 30.053,
+"rule": "prev_end"
+},
+{
+"w": "again.",
+"s": 30.235,
+"ctc": 30.273,
+"rule": "prev_end"
+}
+]
