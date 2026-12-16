@@ -23,3 +23,5 @@
 - [VO speed limit](feedback-vo-speed-limit.md) — >~1.10x tempo sounds unnatural; cut pauses/words instead; user hears final file before lock
 - [Library assets first](feedback-library-assets-first.md) — stopped me building the world by hand; search Sketchfab/BlenderKit/Poly Haven/HumGen first
 - [Rip current reel](project-ripcurrent-reel.md) — fixes done + FULL-RES render started 2026-12-15 09:15 (render_full, GUI timer, ~8 h); code-driven motion blur via frame handler; VO locked (N=1117)
+- [DNA reel](project-dna-reel.md) — scale-ladder reel (Zack blood-vessel study); VO C LOCKED N=1129; user delegated all choices 2026-12-16; Eric rig; v1 preview reviewed + all fixes in; FINAL rendered 2026-12-17 + sound v1 awaiting ear; GN-flow cells ghost under EEVEE motion blur (render those frames with blur off); NASA NH STL is a print layout
+- [Channel analytics](reference-channel-analytics.md) — our Studio export 2026-12-17: 'stayed to watch' >= 80 % = breakout gate; sniper 84.6/6.3 M, splinter 81.4/2.2 M; long/hypothetical reels stall
