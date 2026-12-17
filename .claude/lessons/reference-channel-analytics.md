@@ -25,4 +25,11 @@ Findings:
 - Winners: a real, familiar thing; a hidden mechanism or paradox; 28-40 s; no hashtags in the title. Hypotheticals ("What if you had to breathe fire?") and long build/engineering videos (49-74 s) lose.
 - Sub conversion is very low: the channel lives on the Shorts feed, not on subscribers.
 
+**Update from the second export (2026-12-17b, `studio_export_2026-12-17b.csv`, 14 Shorts):** the channel gained +824 k between the two exports, 74 % from the sniper alone; reels under 77 % stayed gained ~nothing. New: skin tag (teammate, Zack 104 M remake) 79.2 % / 50 k on day 1; rip current "Pick a Spot to Swim" **63.3 %**, the worst short-format result.
+- A proven topic is not enough: cactus (source 97 M) and veins (source 139 M) were Zack remakes and still stalled at 76 %. Our own new topics (free-fall, rip current, fire) all stalled at 63-73 %.
+- The frame-1 rule that separates them: **one small, familiar object, very close, on or aimed at your body** (bullet tip, splinter, stitches) + a first line naming real danger to "you". The losers opened on a wide scene (sky, beach), a quiz ("Pick a spot"), a fact ("one spine can lift..."), a fantasy, or low stakes (a bruise).
+- Views per viewer is 1.00-1.04 on every reel, so loop endings bring almost no rewatches; put that effort into the first 2 s.
+- Teammate reels watched 2026-12-17 (plan section 6): skin tag (79.2 %) had action on frame 1 but a conditional "If you..." line, mild danger and an empty frame centre at 1.5-3 s. Bee sting ("You have twenty seconds to get this stinger out" + on-screen countdown) is the sniper formula on a body topic: its 48 h stayed % is the test. Ingrown hair opens on a stylised hair forest with no recognisable body part and the danger only at 8 s, so fix the first line before posting.
+- The 7-day plan built from all this: `reference\channel_analytics\CONTENT_PLAN_2026-12-18.md` (body kit vs bullet + sky kit, 48 h decision rule).
+
 How to apply: when picking a topic, ask "will a stranger stop on frame 1?" before anything else. Compare each new reel's stayed % against 80 % after 48 h. Related: [[reference-zack-channel-sample]], [[project-sniper-pipeline]], [[feedback-hook-needs-action]].

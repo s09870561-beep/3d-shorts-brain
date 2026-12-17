@@ -1,0 +1,71 @@
+{
+ "source": "natural/x_h11_b23.wav",
+ "source_sha256": "fc473d9fb59fcc020469552978c050d0f4d36f8db16d68ded5c0a44c943e8e58",
+ "N": 1052,
+ "duration_s": 35.06666666666667,
+ "speech_end_s": 34.8,
+ "lead_trim_s": 0,
+ "removed_silence_s": 1.529,
+ "pauses": [
+  [
+   "into your chest.",
+   0.63,
+   0.3
+  ],
+  [
+   "kilometres an hour.",
+   0.44,
+   0.32
+  ],
+  [
+   "like a net.",
+   0.47,
+   0.3
+  ],
+  [
+   "spread the hit.",
+   0.47,
+   0.32
+  ],
+  [
+   "vanish.",
+   0.32,
+   0.22
+  ],
+  [
+   "bulges into you.",
+   0.47,
+   0.34
+  ],
+  [
+   "broken ribs...",
+   0.38,
+   0.3
+  ],
+  [
+   "they walk away.",
+   0.56,
+   0.4
+  ],
+  [
+   "it himself.",
+   0.41,
+   0.3
+  ],
+  [
+   "put one on...",
+   0.34,
+   0.3
+  ],
+  [
+   "shot himself.",
+   0.45,
+   0.32
+  ]
+ ],
+ "worst_join_db": -95.0,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.8,
+ "limiter_max_db": -5.04
+}
