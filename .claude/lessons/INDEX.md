@@ -2,7 +2,7 @@
 - [Original direction, not copies](feedback-original-direction.md) — own camera/cuts/storytelling; reference numbers are not targets
 - [Voice-over recipe](feedback-vo-natural-delivery.md) — calm Lawrence v4, one tag, stability 0.75; read VOICEOVER_RECIPE.md first
 - [Hook needs energy](feedback-hook-needs-energy.md) — calm hook rejected; separate punchy hook take (stab 0.5, energetic tag) spliced onto calm body
-- [Hook needs action](feedback-hook-needs-action.md) — static POV hook rejected; picture must act out each phrase from frame 1, change ~every second, end on an open loop
+- [Hook needs action](feedback-hook-needs-action.md) — static POV hook rejected; picture must act out each phrase from frame 1, change ~every second, end on an open loop; object must read in silhouette, no blends through geometry, key verb = picture event (vest v2)
 - [Pick VO by ear](feedback-vo-pick-by-ear.md) — user's ear overrides my audio metrics; locked VO files are never overwritten
 - [Full resolution only](feedback-full-resolution-only.md) — never lower final res; per-frame Blender process + RT scale 2 on 4 GB GPU
 - [Render stability on this PC](project-render-stability.md) — 4 GB GPU, pagefile on D:, TDR 60 s; render with background blender -b
@@ -26,5 +26,6 @@
 - [Ingrown hair reel](project-ingrown-reel.md) — FINAL rendered 2026-12-17 (INGROWN_FINAL_1080x1920.mp4 + _nocaps, N=925); user happy with it; render files deleted; chrome-under-colourful-sky, camera-seam, full-size-test and absolute-output-path lessons
 - [DNA reel](project-dna-reel.md) — scale-ladder reel (Zack blood-vessel study); VO C LOCKED N=1129; user delegated all choices 2026-12-16; Eric rig; v1 preview reviewed + all fixes in; FINAL rendered 2026-12-17 + sound v1 awaiting ear; GN-flow cells ghost under EEVEE motion blur (render those frames with blur off); NASA NH STL is a print layout
 - [Channel analytics](reference-channel-analytics.md) — Studio exports 2026-12-17: 'stayed to watch' >= 80 % = breakout gate; frame 1 = small familiar object close on YOUR body (wide scenes/quizzes/hypotheticals stall: rip current 63 %); 7-day plan in reference/channel_analytics/CONTENT_PLAN_2026-12-18.md
+- [Sky-bullet reel](project-skybullet-reel.md) — Sniper follow-up (Hatcher 1919 Miami tests); VO A LOCKED (N=1201); FINAL masters rendered 2026-12-17 (skybullet/SKYBULLET_FINAL_1080x1920.mp4 + no-captions, sound v1, -14.6 LUFS); not pushed, awaiting user verdict/upload
 - [User delegates](feedback-user-delegates.md) — user hands me all creative choices and gates (DNA, sky-bullet); decide, self-check gates, report; still ask before git push/publishing/spending
-- [Vest reel](project-vest-reel.md) — plan slot Sat 12-19 (bullet kit PC); SCRIPT v1 + VO LOCKED 2026-12-17 (N=1066, 35.5 s) + SHOT_TABLE_v1; next Blender build; use openai-whisper (faster-whisper cache is broken)
+- [Vest reel](project-vest-reel.md) — v2 HOOK pass 2026-12-18 (bullet in profile, visible hit, no static macro, spherical pull-back, punch on "punch", glasses + pouch fix via b10_hookfix.py, sound v2); FINAL masters rendered 2026-12-18 (VEST_FINAL_1080x1920.mp4 + _nocaptions), awaiting verdict; count frames after DONE.txt (segfaults can leave gaps); pose rest() must reset scale, reset all per-shot props in set_sets, move rigify chars by parent empty
