@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,100,&H00FFFFFF,&H00FFFFFF,&H00141414,&H00000000,0,0,0,0,100,100,0,0,1,5.0,0,5,20,20,0,1
+Style: Sh,Montserrat ExtraBold,100,&H70000000,&H70000000,&H70000000,&H00000000,0,0,0,0,100,100,0,0,1,9.0,0,5,20,20,0,1
+Style: T,Montserrat ExtraBold,190,&H0020D4FF,&H00FFFFFF,&H00181818,&H70000000,0,0,0,0,100,100,0,0,1,10.0,3.0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:22.73,0:00:22.77,T,,0,0,0,,{\pos(540,365)}1
+Dialogue: 1,0:00:22.77,0:00:22.80,T,,0,0,0,,{\pos(540,365)}3
+Dialogue: 1,0:00:22.80,0:00:22.83,T,,0,0,0,,{\pos(540,365)}7
+Dialogue: 1,0:00:22.83,0:00:22.87,T,,0,0,0,,{\pos(540,365)}12
+Dialogue: 1,0:00:22.87,0:00:22.90,T,,0,0,0,,{\pos(540,365)}18
+Dialogue: 1,0:00:22.90,0:00:22.93,T,,0,0,0,,{\pos(540,365)}25
+Dialogue: 1,0:00:22.93,0:00:22.97,T,,0,0,0,,{\pos(540,365)}33
+Dialogue: 1,0:00:22.97,0:00:23.00,T,,0,0,0,,{\pos(540,365)}41
+Dialogue: 1,0:00:23.00,0:00:23.03,T,,0,0,0,,{\pos(540,365)}49
+Dialogue: 1,0:00:23.03,0:00:23.07,T,,0,0,0,,{\pos(540,365)}57
+Dialogue: 1,0:00:23.07,0:00:23.10,T,,0,0,0,,{\pos(540,365)}64
+Dialogue: 1,0:00:23.10,0:00:23.13,T,,0,0,0,,{\pos(540,365)}70
+Dialogue: 1,0:00:23.13,0:00:23.17,T,,0,0,0,,{\pos(540,365)}75
+Dialogue: 1,0:00:23.17,0:00:23.20,T,,0,0,0,,{\pos(540,365)}79
+Dialogue: 1,0:00:23.20,0:00:23.23,T,,0,0,0,,{\pos(540,365)}81
+Dialogue: 1,0:00:23.23,0:00:23.27,T,,0,0,0,,{\pos(540,365)}82
+Dialogue: 1,0:00:23.27,0:00:25.37,T,,0,0,0,,{\pos(540,365)\fscx160\fscy160\t(0,170,\fscx118\fscy118)}83

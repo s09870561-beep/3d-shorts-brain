@@ -1,0 +1,26 @@
+{
+ "source": "natural/hookB_s37.mp3",
+ "source_sha256": "1f0c22cbafc1eff540d4f0c6b65d199c720c0a52f4dafb45115f6cf910699243",
+ "N": 249,
+ "duration_s": 8.3,
+ "speech_end_s": 8.065,
+ "lead_trim_s": 0,
+ "removed_silence_s": 0.175,
+ "pauses": [
+  [
+   "right in.",
+   0.33,
+   0.3
+  ],
+  [
+   "shoe rubbing.",
+   0.34,
+   0.2
+  ]
+ ],
+ "worst_join_db": -96.9,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.2,
+ "limiter_max_db": -3.82
+}

@@ -1,0 +1,398 @@
+ℹ️  blendkit: Verbose is enabled [01:20:01.233, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [01:20:01.242, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [01:20:01.246, client_lib.py:164]
+BlenderMCP addon registered
+Created history step 92623289-d054-4489-af3a-98740ae94791
+ℹ️  blendkit: Created new search history step [01:20:01.812, search.py:2861]
+ℹ️  blendkit: No temporarily enabled addons to clean up [01:20:01.812, download.py:465]
+ℹ️  blendkit: blenderkit updater: Running background check for update [01:20:01.969, addon_updater.py:1268]
+ℹ️  blendkit: Starting background checking thread [01:20:01.969, addon_updater.py:158]
+ℹ️  blendkit: Checking for update now in background [01:20:01.970, addon_updater.py:158]
+ℹ️  blendkit: Checking for update function [01:20:01.970, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [01:20:02.013, addon_updater.py:158]
+ℹ️  blendkit: Global dir permissions are OK: C:\Users\COMPUTER\blenderkit_data [01:20:02.015, utils.py:2099]
+ℹ️  blendkit: Blendkit_client directory permissions are OK: C:\Users\COMPUTER\AppData\Local\blendkit_client [01:20:02.016, client_lib.py:1046]
+ℹ️  blendkit: Determined it's not yet time to check for updates [01:20:02.034, addon_updater.py:158]
+ℹ️  blendkit: Aborting check for updated, check interval not reached [01:20:02.034, addon_updater.py:158]
+ℹ️  blendkit: Finished check update, queueing callback on main thread [01:20:02.034, addon_updater.py:158]
+ℹ️  blendkit: BG thread: Finished check update, no callback [01:20:02.034, addon_updater.py:158]
+Server thread started
+BlenderMCP server started on localhost:9876
+ℹ️  blendkit: Running background update callback [01:20:02.188, addon_updater.py:158]
+ℹ️  blendkit: Expectedly, first request for BKClient reports failed: HTTPConnectionPool(host='127.0.0.1', port=62485): Max retries exceeded with url: /v1.13/report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000026E83D44AD0>, 'Connection to 127.0.0.1 timed out. (connect timeout=0.05)')) <class 'requests.exceptions.ConnectTimeout'> [01:20:03.469, timer.py:130]
+ℹ️  blendkit: Blendkit-Client v1.13.18 starting on http://127.0.0.1:62485 [01:20:03.489, client_lib.py:955]
+ℹ️  blendkit: Blendkit-Client is running on port 62485! [01:20:04.339, timer.py:285]
+MCP server start requested
+ℹ️  blendkit: Press ESC while dragging a model or material to cancel the action and avoid any download. [01:20:05.660, disclaimer_op.py:103]
+ℹ️  blendkit: Press ESC while dragging a model or material to cancel the action and avoid any download. [01:20:05.660, disclaimer_op.py:103]
+03:29.906  reports          | WARNING Path 'C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Dots Stroke'
+03:29.906  reports          | WARNING Path 'C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Material'
+04:45.953  render           | Saved: 'D:\3d shorts\skintag\stills\macro_v01.png'
+06:23.953  render           | Saved: 'D:\3d shorts\skintag\stills\macro_v02.png'
+07:48.656  render           | Saved: 'D:\3d shorts\skintag\stills\macro_v03.png'
+08:29.750  render           | Saved: 'D:\3d shorts\skintag\stills\macro_v04.png'
+10:34.250  render           | Saved: 'D:\3d shorts\skintag\stills\arm_v01.png'
+11:06.813  render           | Saved: 'D:\3d shorts\skintag\stills\arm_v02.png'
+13:05.781  render           | Saved: 'D:\3d shorts\_temp\tw.png'
+Traceback (most recent call last):
+  File "C:\Users\COMPUTER\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\blender_mcp.py", line 2619, in execute_code
+    exec(code, namespace)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in <module>
+  File "<string>", line 4, in run
+  File "arm_set.py", line 89, in build
+NameError: name 'jaw' is not defined
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\COMPUTER\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\blender_mcp.py", line 1924, in _execute_command_internal
+    result = handler(**params)
+  File "C:\Users\COMPUTER\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\blender_mcp.py", line 2635, in execute_code
+    raise Exception(
+    ...<5 lines>...
+    )
+Exception: {"exception_type": "NameError", "message": "name 'jaw' is not defined", "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\COMPUTER\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\blender_mcp.py\", line 2619, in execute_code\n    exec(code, namespace)\n    ~~~~^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 2, in <module>\n  File \"<string>\", line 4, in run\n  File \"arm_set.py\", line 89, in build\nNameError: name 'jaw' is not defined\n"}
+15:22.438  render           | Saved: 'D:\3d shorts\skintag\stills\arm_v03.png'
+15:51.344  render           | Saved: 'D:\3d shorts\skintag\stills\arm_v04.png'
+16:08.672  render           | Saved: 'D:\3d shorts\skintag\stills\arm_v04.png'
+16:30.141  render           | Saved: 'D:\3d shorts\skintag\stills\arm_v05.png'
+16:53.406  render           | Saved: 'D:\3d shorts\skintag\stills\arm_v06.png'
+17:01.766  blend            | Read blend: "D:\3d shorts\skintag\skintag_macro.blend"
+Connected to client: ('127.0.0.1', 50220)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: get_polyhaven_status
+Queued command: get_sketchfab_status
+Executing handler for get_sketchfab_status
+Handler execution complete
+Queued command: get_polypizza_status
+Executing handler for get_polypizza_status
+Handler execution complete
+Queued command: get_hunyuan3d_status
+Executing handler for get_hunyuan3d_status
+Handler execution complete
+Queued command: get_hyper3d_status
+Executing handler for get_hyper3d_status
+Handler execution complete
+Queued command: get_meshy_status
+Executing handler for get_meshy_status
+Handler execution complete
+Queued command: get_tripo_status
+Executing handler for get_tripo_status
+Handler execution complete
+Queued command: get_worldlabs_status
+Executing handler for get_worldlabs_status
+Handler execution complete
+Queued command: get_media_status
+Executing handler for get_media_status
+Handler execution complete
+Queued command: get_renderboy_status
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 50224)
+Client handler started
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: search_sketchfab_models
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 50225)
+Client handler started
+Queued command: search_sketchfab_models
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 50227)
+Client handler started
+Queued command: search_sketchfab_models
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 50873)
+Client handler started
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Error in handler: {"exception_type": "NameError", "message": "name 'jaw' is not defined", "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\COMPUTER\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\blender_mcp.py\", line 2619, in execute_code\n    exec(code, namespace)\n    ~~~~^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 2, in <module>\n  File \"<string>\", line 4, in run\n  File \"arm_set.py\", line 89, in build\nNameError: name 'jaw' is not defined\n"}
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 59030)
+Client handler started
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ℹ️  blendkit: No temporarily enabled addons to clean up [01:36:53.493, download.py:465]
+17:13.547  render           | Saved: 'D:\3d shorts\skintag\stills\macro_v05.png'
+Traceback (most recent call last):
+  File "C:\Users\COMPUTER\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\blender_mcp.py", line 2619, in execute_code
+    exec(code, namespace)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "<string>", line 5, in <module>
+AttributeError: 'Camera' object has no attribute 'vertices'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\COMPUTER\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\blender_mcp.py", line 1924, in _execute_command_internal
+    result = handler(**params)
+  File "C:\Users\COMPUTER\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\blender_mcp.py", line 2635, in execute_code
+    raise Exception(
+    ...<5 lines>...
+    )
+Exception: {"exception_type": "AttributeError", "message": "'Camera' object has no attribute 'vertices'", "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\COMPUTER\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\blender_mcp.py\", line 2619, in execute_code\n    exec(code, namespace)\n    ~~~~^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 5, in <module>\nAttributeError: 'Camera' object has no attribute 'vertices'\n"}
+26:20.578  blend            | Read blend: "D:\3d shorts\skintag\skintag_arm.blend"
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Error in handler: {"exception_type": "AttributeError", "message": "'Camera' object has no attribute 'vertices'", "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\COMPUTER\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\blender_mcp.py\", line 2619, in execute_code\n    exec(code, namespace)\n    ~~~~^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 5, in <module>\nAttributeError: 'Camera' object has no attribute 'vertices'\n"}
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 56085)
+Client handler started
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ℹ️  blendkit: No temporarily enabled addons to clean up [01:46:12.362, download.py:465]
+27:36.469  render           | Saved: 'D:\3d shorts\_temp\t\a0001.png'
+27:37.500  render           | Saved: 'D:\3d shorts\_temp\t\a0008.png'
+27:38.219  render           | Saved: 'D:\3d shorts\_temp\t\a0020.png'
+27:38.938  render           | Saved: 'D:\3d shorts\_temp\t\a0033.png'
+27:39.610  render           | Saved: 'D:\3d shorts\_temp\t\a0035.png'
+27:40.250  render           | Saved: 'D:\3d shorts\_temp\t\a0040.png'
+27:42.610  render           | Saved: 'D:\3d shorts\_temp\t\a0060.png'
+27:43.125  render           | Saved: 'D:\3d shorts\_temp\t\a0076.png'
+27:43.656  render           | Saved: 'D:\3d shorts\_temp\t\a0092.png'
+27:44.188  render           | Saved: 'D:\3d shorts\_temp\t\a0102.png'
+27:44.828  render           | Saved: 'D:\3d shorts\_temp\t\a0112.png'
+27:56.219  render           | Saved: 'D:\3d shorts\_temp\t\a0682.png'
+27:56.781  render           | Saved: 'D:\3d shorts\_temp\t\a0692.png'
+28:07.750  render           | Saved: 'D:\3d shorts\_temp\t\a0702.png'
+28:08.360  render           | Saved: 'D:\3d shorts\_temp\t\a0712.png'
+28:10.844  render           | Saved: 'D:\3d shorts\_temp\t\a0726.png'
+28:11.516  render           | Saved: 'D:\3d shorts\_temp\t\a0740.png'
+28:12.188  render           | Saved: 'D:\3d shorts\_temp\t\a0751.png'
+28:12.922  render           | Saved: 'D:\3d shorts\_temp\t\a0764.png'
+28:13.656  render           | Saved: 'D:\3d shorts\_temp\t\a0774.png'
+28:14.391  render           | Saved: 'D:\3d shorts\_temp\t\a0780.png'
+28:14.969  render           | Saved: 'D:\3d shorts\_temp\t\a0826.png'
+28:15.531  render           | Saved: 'D:\3d shorts\_temp\t\a0836.png'
+28:16.094  render           | Saved: 'D:\3d shorts\_temp\t\a0850.png'
+28:16.641  render           | Saved: 'D:\3d shorts\_temp\t\a0885.png'
+28:17.188  render           | Saved: 'D:\3d shorts\_temp\t\a0892.png'
+28:17.735  render           | Saved: 'D:\3d shorts\_temp\t\a0903.png'
+28:18.391  render           | Saved: 'D:\3d shorts\_temp\t\a0908.png'
+28:19.031  render           | Saved: 'D:\3d shorts\_temp\t\a0913.png'
+28:19.563  render           | Saved: 'D:\3d shorts\_temp\t\a0920.png'
+28:20.141  render           | Saved: 'D:\3d shorts\_temp\t\a0926.png'
+28:20.703  render           | Saved: 'D:\3d shorts\_temp\t\a0931.png'
+29:13.235  render           | Saved: 'D:\3d shorts\_temp\t\h0000.png'
+29:13.891  render           | Saved: 'D:\3d shorts\_temp\t\h0060.png'
+29:14.531  render           | Saved: 'D:\3d shorts\_temp\t\h0120.png'
+29:15.188  render           | Saved: 'D:\3d shorts\_temp\t\h0180.png'
+29:15.875  render           | Saved: 'D:\3d shorts\_temp\t\h0240.png'
+29:16.485  render           | Saved: 'D:\3d shorts\_temp\t\h0300.png'
+29:36.891  render           | Saved: 'D:\3d shorts\_temp\t\h0090.png'
+29:37.531  render           | Saved: 'D:\3d shorts\_temp\t\h0120.png'
+29:38.172  render           | Saved: 'D:\3d shorts\_temp\t\h0150.png'
+29:38.828  render           | Saved: 'D:\3d shorts\_temp\t\h0180.png'
+29:39.485  render           | Saved: 'D:\3d shorts\_temp\t\h0210.png'
+29:40.172  render           | Saved: 'D:\3d shorts\_temp\t\h0240.png'
+31:54.031  blend            | Read blend: "D:\3d shorts\skintag\skintag_macro.blend"
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ℹ️  blendkit: No temporarily enabled addons to clean up [01:51:45.758, download.py:465]
+33:20.735  render           | Saved: 'D:\3d shorts\_temp\t\m0112.png'
+33:26.281  render           | Saved: 'D:\3d shorts\_temp\t\m0120.png'
+33:27.656  render           | Saved: 'D:\3d shorts\_temp\t\m0128.png'
+33:29.125  render           | Saved: 'D:\3d shorts\_temp\t\m0140.png'
+33:30.594  render           | Saved: 'D:\3d shorts\_temp\t\m0160.png'
+33:32.125  render           | Saved: 'D:\3d shorts\_temp\t\m0178.png'
+33:33.516  render           | Saved: 'D:\3d shorts\_temp\t\m0200.png'
+33:34.844  render           | Saved: 'D:\3d shorts\_temp\t\m0215.png'
+33:36.391  render           | Saved: 'D:\3d shorts\_temp\t\m0231.png'
+33:37.625  render           | Saved: 'D:\3d shorts\_temp\t\m0245.png'
+33:38.797  render           | Saved: 'D:\3d shorts\_temp\t\m0262.png'
+33:40.047  render           | Saved: 'D:\3d shorts\_temp\t\m0272.png'
+33:41.125  render           | Saved: 'D:\3d shorts\_temp\t\m0280.png'
+33:41.797  render           | Saved: 'D:\3d shorts\_temp\t\m0290.png'
+33:42.500  render           | Saved: 'D:\3d shorts\_temp\t\m0310.png'
+33:43.188  render           | Saved: 'D:\3d shorts\_temp\t\m0330.png'
+33:43.891  render           | Saved: 'D:\3d shorts\_temp\t\m0348.png'
+33:44.594  render           | Saved: 'D:\3d shorts\_temp\t\m0372.png'
+34:10.750  render           | Saved: 'D:\3d shorts\_temp\t\m0140.png'
+34:12.016  render           | Saved: 'D:\3d shorts\_temp\t\m0264.png'
+34:13.297  render           | Saved: 'D:\3d shorts\_temp\t\m0269.png'
+34:14.485  render           | Saved: 'D:\3d shorts\_temp\t\m0274.png'
+34:15.219  render           | Saved: 'D:\3d shorts\_temp\t\m0388.png'
+35:09.750  render           | Saved: 'D:\3d shorts\_temp\t\m0402.png'
+35:10.516  render           | Saved: 'D:\3d shorts\_temp\t\m0411.png'
+35:11.281  render           | Saved: 'D:\3d shorts\_temp\t\m0424.png'
+35:12.063  render           | Saved: 'D:\3d shorts\_temp\t\m0438.png'
+35:12.813  render           | Saved: 'D:\3d shorts\_temp\t\m0465.png'
+35:13.594  render           | Saved: 'D:\3d shorts\_temp\t\m0480.png'
+35:14.344  render           | Saved: 'D:\3d shorts\_temp\t\m0483.png'
+35:15.063  render           | Saved: 'D:\3d shorts\_temp\t\m0486.png'
+35:15.750  render           | Saved: 'D:\3d shorts\_temp\t\m0490.png'
+35:16.453  render           | Saved: 'D:\3d shorts\_temp\t\m0500.png'
+35:17.156  render           | Saved: 'D:\3d shorts\_temp\t\m0515.png'
+35:17.828  render           | Saved: 'D:\3d shorts\_temp\t\m0526.png'
+35:18.516  render           | Saved: 'D:\3d shorts\_temp\t\m0545.png'
+35:19.172  render           | Saved: 'D:\3d shorts\_temp\t\m0560.png'
+35:30.250  render           | Saved: 'D:\3d shorts\_temp\t\m0586.png'
+35:31.031  render           | Saved: 'D:\3d shorts\_temp\t\m0612.png'
+35:31.797  render           | Saved: 'D:\3d shorts\_temp\t\m0628.png'
+35:32.563  render           | Saved: 'D:\3d shorts\_temp\t\m0645.png'
+35:33.297  render           | Saved: 'D:\3d shorts\_temp\t\m0668.png'
+35:34.063  render           | Saved: 'D:\3d shorts\_temp\t\m0680.png'
+35:34.703  render           | Saved: 'D:\3d shorts\_temp\t\m0690.png'
+35:37.344  render           | Saved: 'D:\3d shorts\_temp\t\m0782.png'
+35:38.110  render           | Saved: 'D:\3d shorts\_temp\t\m0790.png'
+35:38.875  render           | Saved: 'D:\3d shorts\_temp\t\m0812.png'
+35:39.563  render           | Saved: 'D:\3d shorts\_temp\t\m0832.png'
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+ℹ️  blendkit: Expectedly, first request for BKClient reports failed: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)) <class 'requests.exceptions.ConnectionError'> [13:02:42.289, timer.py:130]
+ℹ️  blendkit: Blendkit-Client v1.13.18 starting on http://127.0.0.1:62485 [13:02:42.687, client_lib.py:955]
+ℹ️  blendkit: Blendkit-Client is running on port 62485! [13:02:43.610, timer.py:285]
+ℹ️  blendkit: Use the 'P' key over the asset bar to open the Author's profile on BlenderKit. [13:02:45.124, disclaimer_op.py:103]
+ℹ️  blendkit: Use the 'P' key over the asset bar to open the Author's profile on BlenderKit. [13:02:45.132, disclaimer_op.py:103]

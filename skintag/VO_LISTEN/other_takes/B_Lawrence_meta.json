@@ -1,0 +1,46 @@
+{
+ "source": "natural/full_lawrence_s23.mp3",
+ "source_sha256": "31bf54d633afff907d89477da177ac6eb3236f1688187331f1b335880a89813d",
+ "N": 947,
+ "duration_s": 31.566666666666666,
+ "speech_end_s": 31.31,
+ "lead_trim_s": 0.083,
+ "removed_silence_s": 0,
+ "pauses": [
+  [
+   "tearing.",
+   0.5,
+   "kept"
+  ],
+  [
+   "thin stalk.",
+   0.45,
+   "kept"
+  ],
+  [
+   "of nerves.",
+   0.46,
+   "kept"
+  ],
+  [
+   "you'd expect.",
+   0.52,
+   "kept"
+  ],
+  [
+   "right in.",
+   0.55,
+   "kept"
+  ],
+  [
+   "nitrogen.",
+   0.48,
+   "kept"
+  ]
+ ],
+ "worst_join_db": -200.0,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.6,
+ "limiter_max_db": -5.67
+}

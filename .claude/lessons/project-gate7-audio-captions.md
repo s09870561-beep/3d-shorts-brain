@@ -16,7 +16,7 @@ Never use freesound 399548, 409824, 96176 (not cleared for monetised video).
 - Retention moves the user liked (cave v2, "perfect"): phone-speaker harmonic layer (110–480 Hz) on big hits, cold-open hit in the first frames, 0.25 s suck-outs before big hits, "fix complete" chime in the gap AFTER the noun, 0.5 s risers into payoffs.
 - Own BS.1770 meter + 4x-oversampled lookahead limiter, cross-check with `ffmpeg ebur128=peak=true`. Mono VO counts +3 dB when duplicated to stereo. AAC can add ~1.3 dB to transients: leave headroom.
 
-**Captions:** ASS + libass (`subtitles=...:fontsdir=<fonts>`, fonts copied locally). Check caption vs 3D overlay overlap at stroke level, not bbox; use a per-caption placement solver (`g7c_place.py`, `g7c_overlap.py` as templates).
+**Captions:** ASS + libass (`subtitles=...:fontsdir=<fonts>`, fonts copied locally). Sniper caption spec (user asked for it again on blister v3, 2026-12-18): `sniper/captions/sniper_FINAL.ass` styles, reusable code in `blister/scripts/assemble.py`; font file `assets/fonts/montserrat/Montserrat-ExtraBold.ttf` (OFL). Check caption vs 3D overlay overlap at stroke level, not bbox; use a per-caption placement solver (`g7c_place.py`, `g7c_overlap.py` as templates).
 
 **Encode:** CRF16 slow High@4.2, `scale=out_color_matrix=bt709` + bt709 tags.
 
@@ -50,3 +50,10 @@ Related: [[feedback-vo-pick-by-ear]], [[project-blender52-gotchas]]
   - A phone-band (300-5000 Hz) cue meter misses bright cues. Raising a 1 s EL ting to match pushed momentary loudness to -5 LUFS and LRA to 5.6. Always check the ebur128 momentary/short-term curve after any level move; S at time t covers t-3..t.
   - Real impacts keep long 90-150 Hz tails: decay-envelope them (tau 0.4 s).
   - Whisper on the full file is context-fragile: one word flipped when unrelated windows changed. Judge intelligibility with per-shot excerpt transcription (`_temp/cactus_sd6/local_wer.py`).
+
+- Whooshes were inaudible AGAIN on blister v2 (2026-12-19): 24 of 25 sat 15-29 dB under the rest of the mix, because hand-set cue levels lose against music, VO and hero SFX. Now automated, so reuse it (`blister/audio/`):
+  - `cam_keys.py` gets the camera speed per frame from the scene's own key tables (exact; no Blender needed). Measuring from the video fails on the flat Zack background, which has no texture, so it reads as "not moving".
+  - Every speed peak (find_peaks height .75, prominence .35) gets a whoosh.
+  - Mix: each move's whoosh is gained to a target vs the rest of the mix in a -0.3..+0.2 s window: -8 dB for slow drifts up to -2.5 dB for whips. The gain is capped so the whoosh stays at or below voice -2 dB (phone band) while someone talks, with an extra 3 dB carve at 0.9-4.5 kHz.
+  - `wh_audit.py STEMS keys.json` lists every move and its level, so you can prove each whoosh is heard.
+- openai-whisper is NOT installed on the blister PC (the WER check exists only on the other PC). Here, use the phone-band levels instead.

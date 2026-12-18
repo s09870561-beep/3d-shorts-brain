@@ -1,0 +1,46 @@
+{
+ "source": "natural/spl_11.wav",
+ "source_sha256": "c1b1c9ee10106f205c2e8844dfda7b221bcc1099903dc081d2293d1133671011",
+ "N": 931,
+ "duration_s": 31.033333333333335,
+ "speech_end_s": 30.788,
+ "lead_trim_s": 0,
+ "removed_silence_s": 0,
+ "pauses": [
+  [
+   "tearing.",
+   0.46,
+   "kept"
+  ],
+  [
+   "thin stalk.",
+   0.44,
+   "kept"
+  ],
+  [
+   "of nerves.",
+   0.4,
+   "kept"
+  ],
+  [
+   "you'd expect.",
+   0.42,
+   "kept"
+  ],
+  [
+   "right in.",
+   0.45,
+   "kept"
+  ],
+  [
+   "nitrogen.",
+   0.37,
+   "kept"
+  ]
+ ],
+ "worst_join_db": -200.0,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.5,
+ "limiter_max_db": -5.08
+}

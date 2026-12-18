@@ -1,0 +1,980 @@
+{
+ "audio": "D:\\3d shorts\\blister\\blister_vo_v2_LOCKED.wav",
+ "audio_sha256": "d6042cdabc0b397a9fadb7d0a294b412c4bf3092321d85f44b507d0c14c9840e",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1098,
+ "duration_s": 36.6,
+ "words": [
+  {
+   "i": 0,
+   "word": "This",
+   "start": 0.03,
+   "end": 0.24,
+   "frame_start": 1,
+   "frame_end": 8
+  },
+  {
+   "i": 1,
+   "word": "needle",
+   "start": 0.24,
+   "end": 0.56,
+   "frame_start": 8,
+   "frame_end": 17
+  },
+  {
+   "i": 2,
+   "word": "just",
+   "start": 0.68,
+   "end": 0.9,
+   "frame_start": 21,
+   "frame_end": 28
+  },
+  {
+   "i": 3,
+   "word": "popped",
+   "start": 0.981,
+   "end": 1.22,
+   "frame_start": 30,
+   "frame_end": 37
+  },
+  {
+   "i": 4,
+   "word": "your",
+   "start": 1.22,
+   "end": 1.361,
+   "frame_start": 37,
+   "frame_end": 41
+  },
+  {
+   "i": 5,
+   "word": "blister,",
+   "start": 1.421,
+   "end": 1.761,
+   "frame_start": 43,
+   "frame_end": 53
+  },
+  {
+   "i": 6,
+   "word": "and",
+   "start": 2.035,
+   "end": 2.16,
+   "frame_start": 62,
+   "frame_end": 65
+  },
+  {
+   "i": 7,
+   "word": "now",
+   "start": 2.16,
+   "end": 2.4,
+   "frame_start": 65,
+   "frame_end": 73
+  },
+  {
+   "i": 8,
+   "word": "infection",
+   "start": 2.4,
+   "end": 3.002,
+   "frame_start": 73,
+   "frame_end": 91
+  },
+  {
+   "i": 9,
+   "word": "can",
+   "start": 3.082,
+   "end": 3.18,
+   "frame_start": 93,
+   "frame_end": 96
+  },
+  {
+   "i": 10,
+   "word": "walk",
+   "start": 3.18,
+   "end": 3.48,
+   "frame_start": 96,
+   "frame_end": 105
+  },
+  {
+   "i": 11,
+   "word": "right",
+   "start": 3.48,
+   "end": 3.82,
+   "frame_start": 105,
+   "frame_end": 115
+  },
+  {
+   "i": 12,
+   "word": "in.",
+   "start": 3.82,
+   "end": 3.982,
+   "frame_start": 115,
+   "frame_end": 120
+  },
+  {
+   "i": 13,
+   "word": "And",
+   "start": 4.365,
+   "end": 4.46,
+   "frame_start": 131,
+   "frame_end": 134
+  },
+  {
+   "i": 14,
+   "word": "it",
+   "start": 4.46,
+   "end": 4.54,
+   "frame_start": 134,
+   "frame_end": 137
+  },
+  {
+   "i": 15,
+   "word": "wasn't",
+   "start": 4.54,
+   "end": 4.843,
+   "frame_start": 137,
+   "frame_end": 146
+  },
+  {
+   "i": 16,
+   "word": "your",
+   "start": 4.845,
+   "end": 4.983,
+   "frame_start": 146,
+   "frame_end": 150
+  },
+  {
+   "i": 17,
+   "word": "shoe",
+   "start": 4.985,
+   "end": 5.223,
+   "frame_start": 150,
+   "frame_end": 157
+  },
+  {
+   "i": 18,
+   "word": "rubbing.",
+   "start": 5.225,
+   "end": 5.563,
+   "frame_start": 157,
+   "frame_end": 167
+  },
+  {
+   "i": 19,
+   "word": "It",
+   "start": 5.84,
+   "end": 5.903,
+   "frame_start": 176,
+   "frame_end": 178
+  },
+  {
+   "i": 20,
+   "word": "was",
+   "start": 5.905,
+   "end": 6.023,
+   "frame_start": 178,
+   "frame_end": 181
+  },
+  {
+   "i": 21,
+   "word": "your",
+   "start": 6.025,
+   "end": 6.183,
+   "frame_start": 181,
+   "frame_end": 186
+  },
+  {
+   "i": 22,
+   "word": "own",
+   "start": 6.215,
+   "end": 6.383,
+   "frame_start": 187,
+   "frame_end": 192
+  },
+  {
+   "i": 23,
+   "word": "bone.",
+   "start": 6.524,
+   "end": 6.864,
+   "frame_start": 196,
+   "frame_end": 206
+  },
+  {
+   "i": 24,
+   "word": "Every",
+   "start": 7.295,
+   "end": 7.564,
+   "frame_start": 219,
+   "frame_end": 227
+  },
+  {
+   "i": 25,
+   "word": "step,",
+   "start": 7.565,
+   "end": 7.904,
+   "frame_start": 227,
+   "frame_end": 238
+  },
+  {
+   "i": 26,
+   "word": "your",
+   "start": 8.205,
+   "end": 8.325,
+   "frame_start": 247,
+   "frame_end": 250
+  },
+  {
+   "i": 27,
+   "word": "sock",
+   "start": 8.325,
+   "end": 8.645,
+   "frame_start": 250,
+   "frame_end": 260
+  },
+  {
+   "i": 28,
+   "word": "grips",
+   "start": 8.785,
+   "end": 9.065,
+   "frame_start": 264,
+   "frame_end": 272
+  },
+  {
+   "i": 29,
+   "word": "the",
+   "start": 9.115,
+   "end": 9.205,
+   "frame_start": 274,
+   "frame_end": 277
+  },
+  {
+   "i": 30,
+   "word": "skin,",
+   "start": 9.205,
+   "end": 9.525,
+   "frame_start": 277,
+   "frame_end": 286
+  },
+  {
+   "i": 31,
+   "word": "while",
+   "start": 9.885,
+   "end": 10.025,
+   "frame_start": 297,
+   "frame_end": 301
+  },
+  {
+   "i": 32,
+   "word": "your",
+   "start": 10.025,
+   "end": 10.165,
+   "frame_start": 301,
+   "frame_end": 305
+  },
+  {
+   "i": 33,
+   "word": "heel",
+   "start": 10.165,
+   "end": 10.426,
+   "frame_start": 305,
+   "frame_end": 313
+  },
+  {
+   "i": 34,
+   "word": "bone",
+   "start": 10.506,
+   "end": 10.706,
+   "frame_start": 316,
+   "frame_end": 322
+  },
+  {
+   "i": 35,
+   "word": "keeps",
+   "start": 10.766,
+   "end": 10.985,
+   "frame_start": 323,
+   "frame_end": 330
+  },
+  {
+   "i": 36,
+   "word": "sliding.",
+   "start": 10.985,
+   "end": 11.446,
+   "frame_start": 330,
+   "frame_end": 344
+  },
+  {
+   "i": 37,
+   "word": "Until",
+   "start": 11.77,
+   "end": 11.985,
+   "frame_start": 354,
+   "frame_end": 360
+  },
+  {
+   "i": 38,
+   "word": "the",
+   "start": 11.985,
+   "end": 12.085,
+   "frame_start": 360,
+   "frame_end": 363
+  },
+  {
+   "i": 39,
+   "word": "skin",
+   "start": 12.085,
+   "end": 12.407,
+   "frame_start": 363,
+   "frame_end": 373
+  },
+  {
+   "i": 40,
+   "word": "tears",
+   "start": 12.527,
+   "end": 12.885,
+   "frame_start": 376,
+   "frame_end": 387
+  },
+  {
+   "i": 41,
+   "word": "from",
+   "start": 12.885,
+   "end": 13.045,
+   "frame_start": 387,
+   "frame_end": 392
+  },
+  {
+   "i": 42,
+   "word": "the",
+   "start": 13.045,
+   "end": 13.165,
+   "frame_start": 392,
+   "frame_end": 396
+  },
+  {
+   "i": 43,
+   "word": "inside.",
+   "start": 13.165,
+   "end": 13.748,
+   "frame_start": 395,
+   "frame_end": 413
+  },
+  {
+   "i": 44,
+   "word": "Then",
+   "start": 14.13,
+   "end": 14.288,
+   "frame_start": 424,
+   "frame_end": 429
+  },
+  {
+   "i": 45,
+   "word": "clear",
+   "start": 14.408,
+   "end": 14.648,
+   "frame_start": 433,
+   "frame_end": 440
+  },
+  {
+   "i": 46,
+   "word": "fluid",
+   "start": 14.65,
+   "end": 15.028,
+   "frame_start": 440,
+   "frame_end": 451
+  },
+  {
+   "i": 47,
+   "word": "from",
+   "start": 15.03,
+   "end": 15.188,
+   "frame_start": 451,
+   "frame_end": 456
+  },
+  {
+   "i": 48,
+   "word": "your",
+   "start": 15.19,
+   "end": 15.348,
+   "frame_start": 456,
+   "frame_end": 461
+  },
+  {
+   "i": 49,
+   "word": "blood",
+   "start": 15.388,
+   "end": 15.629,
+   "frame_start": 462,
+   "frame_end": 469
+  },
+  {
+   "i": 50,
+   "word": "fills",
+   "start": 15.63,
+   "end": 16.029,
+   "frame_start": 469,
+   "frame_end": 481
+  },
+  {
+   "i": 51,
+   "word": "the",
+   "start": 16.03,
+   "end": 16.149,
+   "frame_start": 481,
+   "frame_end": 485
+  },
+  {
+   "i": 52,
+   "word": "gap,",
+   "start": 16.189,
+   "end": 16.429,
+   "frame_start": 486,
+   "frame_end": 493
+  },
+  {
+   "i": 53,
+   "word": "like",
+   "start": 16.75,
+   "end": 16.869,
+   "frame_start": 503,
+   "frame_end": 507
+  },
+  {
+   "i": 54,
+   "word": "a",
+   "start": 16.87,
+   "end": 16.929,
+   "frame_start": 507,
+   "frame_end": 508
+  },
+  {
+   "i": 55,
+   "word": "cushion.",
+   "start": 16.989,
+   "end": 17.269,
+   "frame_start": 510,
+   "frame_end": 519
+  },
+  {
+   "i": 56,
+   "word": "And",
+   "start": 17.635,
+   "end": 17.71,
+   "frame_start": 530,
+   "frame_end": 532
+  },
+  {
+   "i": 57,
+   "word": "within",
+   "start": 17.71,
+   "end": 17.95,
+   "frame_start": 532,
+   "frame_end": 539
+  },
+  {
+   "i": 58,
+   "word": "a",
+   "start": 17.95,
+   "end": 18.03,
+   "frame_start": 539,
+   "frame_end": 541
+  },
+  {
+   "i": 59,
+   "word": "day,",
+   "start": 18.09,
+   "end": 18.31,
+   "frame_start": 543,
+   "frame_end": 550
+  },
+  {
+   "i": 60,
+   "word": "new",
+   "start": 18.725,
+   "end": 18.89,
+   "frame_start": 562,
+   "frame_end": 567
+  },
+  {
+   "i": 61,
+   "word": "skin",
+   "start": 18.89,
+   "end": 19.21,
+   "frame_start": 567,
+   "frame_end": 577
+  },
+  {
+   "i": 62,
+   "word": "is",
+   "start": 19.21,
+   "end": 19.371,
+   "frame_start": 577,
+   "frame_end": 582
+  },
+  {
+   "i": 63,
+   "word": "already",
+   "start": 19.515,
+   "end": 19.911,
+   "frame_start": 586,
+   "frame_end": 598
+  },
+  {
+   "i": 64,
+   "word": "growing",
+   "start": 19.971,
+   "end": 20.25,
+   "frame_start": 600,
+   "frame_end": 608
+  },
+  {
+   "i": 65,
+   "word": "underneath.",
+   "start": 20.25,
+   "end": 20.691,
+   "frame_start": 608,
+   "frame_end": 621
+  },
+  {
+   "i": 66,
+   "word": "In",
+   "start": 21.135,
+   "end": 21.21,
+   "frame_start": 635,
+   "frame_end": 637
+  },
+  {
+   "i": 67,
+   "word": "the",
+   "start": 21.21,
+   "end": 21.31,
+   "frame_start": 637,
+   "frame_end": 640
+  },
+  {
+   "i": 68,
+   "word": "sixties,",
+   "start": 21.31,
+   "end": 21.792,
+   "frame_start": 640,
+   "frame_end": 654
+  },
+  {
+   "i": 69,
+   "word": "scientists",
+   "start": 22.085,
+   "end": 22.652,
+   "frame_start": 663,
+   "frame_end": 680
+  },
+  {
+   "i": 70,
+   "word": "gave",
+   "start": 22.732,
+   "end": 22.913,
+   "frame_start": 682,
+   "frame_end": 688
+  },
+  {
+   "i": 71,
+   "word": "eighty-three",
+   "start": 23.025,
+   "end": 23.513,
+   "frame_start": 691,
+   "frame_end": 706
+  },
+  {
+   "i": 72,
+   "word": "people",
+   "start": 23.573,
+   "end": 23.833,
+   "frame_start": 708,
+   "frame_end": 715
+  },
+  {
+   "i": 73,
+   "word": "blisters",
+   "start": 23.933,
+   "end": 24.373,
+   "frame_start": 718,
+   "frame_end": 732
+  },
+  {
+   "i": 74,
+   "word": "on",
+   "start": 24.475,
+   "end": 24.593,
+   "frame_start": 735,
+   "frame_end": 738
+  },
+  {
+   "i": 75,
+   "word": "purpose.",
+   "start": 24.693,
+   "end": 25.094,
+   "frame_start": 741,
+   "frame_end": 753
+  },
+  {
+   "i": 76,
+   "word": "The",
+   "start": 25.45,
+   "end": 25.514,
+   "frame_start": 764,
+   "frame_end": 766
+  },
+  {
+   "i": 77,
+   "word": "ones",
+   "start": 25.515,
+   "end": 25.714,
+   "frame_start": 766,
+   "frame_end": 772
+  },
+  {
+   "i": 78,
+   "word": "who",
+   "start": 25.715,
+   "end": 25.834,
+   "frame_start": 772,
+   "frame_end": 776
+  },
+  {
+   "i": 79,
+   "word": "kept",
+   "start": 25.894,
+   "end": 26.054,
+   "frame_start": 777,
+   "frame_end": 782
+  },
+  {
+   "i": 80,
+   "word": "the",
+   "start": 26.07,
+   "end": 26.154,
+   "frame_start": 783,
+   "frame_end": 785
+  },
+  {
+   "i": 81,
+   "word": "skin",
+   "start": 26.155,
+   "end": 26.414,
+   "frame_start": 785,
+   "frame_end": 793
+  },
+  {
+   "i": 82,
+   "word": "on",
+   "start": 26.415,
+   "end": 26.615,
+   "frame_start": 793,
+   "frame_end": 799
+  },
+  {
+   "i": 83,
+   "word": "hurt",
+   "start": 26.615,
+   "end": 26.975,
+   "frame_start": 799,
+   "frame_end": 810
+  },
+  {
+   "i": 84,
+   "word": "less.",
+   "start": 26.99,
+   "end": 27.295,
+   "frame_start": 810,
+   "frame_end": 819
+  },
+  {
+   "i": 85,
+   "word": "So",
+   "start": 27.76,
+   "end": 27.935,
+   "frame_start": 833,
+   "frame_end": 839
+  },
+  {
+   "i": 86,
+   "word": "if",
+   "start": 28.07,
+   "end": 28.175,
+   "frame_start": 843,
+   "frame_end": 846
+  },
+  {
+   "i": 87,
+   "word": "it's",
+   "start": 28.175,
+   "end": 28.335,
+   "frame_start": 846,
+   "frame_end": 851
+  },
+  {
+   "i": 88,
+   "word": "huge",
+   "start": 28.335,
+   "end": 28.775,
+   "frame_start": 851,
+   "frame_end": 864
+  },
+  {
+   "i": 89,
+   "word": "and",
+   "start": 28.775,
+   "end": 28.916,
+   "frame_start": 864,
+   "frame_end": 868
+  },
+  {
+   "i": 90,
+   "word": "painful,",
+   "start": 28.976,
+   "end": 29.376,
+   "frame_start": 870,
+   "frame_end": 882
+  },
+  {
+   "i": 91,
+   "word": "make",
+   "start": 29.76,
+   "end": 29.955,
+   "frame_start": 893,
+   "frame_end": 899
+  },
+  {
+   "i": 92,
+   "word": "one",
+   "start": 29.955,
+   "end": 30.277,
+   "frame_start": 899,
+   "frame_end": 909
+  },
+  {
+   "i": 93,
+   "word": "tiny,",
+   "start": 30.397,
+   "end": 30.777,
+   "frame_start": 912,
+   "frame_end": 924
+  },
+  {
+   "i": 94,
+   "word": "clean",
+   "start": 30.897,
+   "end": 31.195,
+   "frame_start": 927,
+   "frame_end": 936
+  },
+  {
+   "i": 95,
+   "word": "hole",
+   "start": 31.195,
+   "end": 31.495,
+   "frame_start": 936,
+   "frame_end": 945
+  },
+  {
+   "i": 96,
+   "word": "at",
+   "start": 31.495,
+   "end": 31.597,
+   "frame_start": 945,
+   "frame_end": 948
+  },
+  {
+   "i": 97,
+   "word": "the",
+   "start": 31.605,
+   "end": 31.695,
+   "frame_start": 949,
+   "frame_end": 951
+  },
+  {
+   "i": 98,
+   "word": "edge.",
+   "start": 31.695,
+   "end": 31.977,
+   "frame_start": 951,
+   "frame_end": 960
+  },
+  {
+   "i": 99,
+   "word": "But",
+   "start": 32.26,
+   "end": 32.358,
+   "frame_start": 968,
+   "frame_end": 971
+  },
+  {
+   "i": 100,
+   "word": "never",
+   "start": 32.38,
+   "end": 32.798,
+   "frame_start": 972,
+   "frame_end": 984
+  },
+  {
+   "i": 101,
+   "word": "peel",
+   "start": 32.878,
+   "end": 33.078,
+   "frame_start": 987,
+   "frame_end": 993
+  },
+  {
+   "i": 102,
+   "word": "it.",
+   "start": 33.08,
+   "end": 33.218,
+   "frame_start": 993,
+   "frame_end": 997
+  },
+  {
+   "i": 103,
+   "word": "Because",
+   "start": 33.62,
+   "end": 33.838,
+   "frame_start": 1009,
+   "frame_end": 1016
+  },
+  {
+   "i": 104,
+   "word": "the",
+   "start": 33.84,
+   "end": 33.939,
+   "frame_start": 1016,
+   "frame_end": 1019
+  },
+  {
+   "i": 105,
+   "word": "blister",
+   "start": 33.999,
+   "end": 34.339,
+   "frame_start": 1020,
+   "frame_end": 1031
+  },
+  {
+   "i": 106,
+   "word": "isn't",
+   "start": 34.47,
+   "end": 34.719,
+   "frame_start": 1035,
+   "frame_end": 1042
+  },
+  {
+   "i": 107,
+   "word": "the",
+   "start": 34.72,
+   "end": 34.859,
+   "frame_start": 1042,
+   "frame_end": 1046
+  },
+  {
+   "i": 108,
+   "word": "injury.",
+   "start": 34.86,
+   "end": 35.219,
+   "frame_start": 1046,
+   "frame_end": 1057
+  },
+  {
+   "i": 109,
+   "word": "It's",
+   "start": 35.535,
+   "end": 35.679,
+   "frame_start": 1067,
+   "frame_end": 1071
+  },
+  {
+   "i": 110,
+   "word": "the",
+   "start": 35.695,
+   "end": 35.78,
+   "frame_start": 1071,
+   "frame_end": 1074
+  },
+  {
+   "i": 111,
+   "word": "bandage.",
+   "start": 35.84,
+   "end": 36.26,
+   "frame_start": 1076,
+   "frame_end": 1088
+  }
+ ],
+ "beats": [
+  {
+   "name": "S01 pop, rip, germs walk in",
+   "frame_start": 1,
+   "frame_end": 130,
+   "text": "This needle just popped your blister, and now infection can walk right in."
+  },
+  {
+   "name": "S02 not your shoe",
+   "frame_start": 131,
+   "frame_end": 175,
+   "text": "And it wasn't your shoe rubbing."
+  },
+  {
+   "name": "S03 your own bone",
+   "frame_start": 176,
+   "frame_end": 218,
+   "text": "It was your own bone."
+  },
+  {
+   "name": "S04 sock grips, bone slides",
+   "frame_start": 219,
+   "frame_end": 353,
+   "text": "Every step, your sock grips the skin, while your heel bone keeps sliding."
+  },
+  {
+   "name": "S05 the tear",
+   "frame_start": 354,
+   "frame_end": 423,
+   "text": "Until the skin tears from the inside."
+  },
+  {
+   "name": "S06 fluid cushion",
+   "frame_start": 424,
+   "frame_end": 529,
+   "text": "Then clear fluid from your blood fills the gap, like a cushion."
+  },
+  {
+   "name": "S07 new skin",
+   "frame_start": 530,
+   "frame_end": 634,
+   "text": "And within a day, new skin is already growing underneath."
+  },
+  {
+   "name": "S08 eighty-three people",
+   "frame_start": 635,
+   "frame_end": 763,
+   "text": "In the sixties, scientists gave eighty-three people blisters on purpose."
+  },
+  {
+   "name": "S09 skin on hurt less",
+   "frame_start": 764,
+   "frame_end": 832,
+   "text": "The ones who kept the skin on hurt less."
+  },
+  {
+   "name": "S10 one tiny hole",
+   "frame_start": 833,
+   "frame_end": 967,
+   "text": "So if it's huge and painful, make one tiny, clean hole at the edge."
+  },
+  {
+   "name": "S11 never peel it",
+   "frame_start": 968,
+   "frame_end": 1008,
+   "text": "But never peel it."
+  },
+  {
+   "name": "S12 it is the bandage",
+   "frame_start": 1009,
+   "frame_end": 1098,
+   "text": "Because the blister isn't the injury. It's the bandage."
+  }
+ ]
+}

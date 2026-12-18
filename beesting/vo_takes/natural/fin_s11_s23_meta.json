@@ -1,0 +1,81 @@
+{
+ "source": "natural/spl_s11_s23.wav",
+ "source_sha256": "a3715b7cb1646214f6015d18185cd7a203cf8c25aa2e91cd047860866f877a78",
+ "N": 1124,
+ "duration_s": 37.46666666666667,
+ "speech_end_s": 37.207,
+ "lead_trim_s": 0,
+ "removed_silence_s": 1.206,
+ "pauses": [
+  [
+   "stinger out.",
+   0.3,
+   "kept"
+  ],
+  [
+   "still working.",
+   0.41,
+   0.22
+  ],
+  [
+   "of nerves.",
+   0.42,
+   0.32
+  ],
+  [
+   "your skin.",
+   0.38,
+   0.22
+  ],
+  [
+   "more venom.",
+   0.42,
+   0.3
+  ],
+  [
+   "like bananas.",
+   0.36,
+   0.22
+  ],
+  [
+   "sting here.",
+   0.55,
+   0.34
+  ],
+  [
+   "pinch it.",
+   0.42,
+   0.28
+  ],
+  [
+   "find out.",
+   0.42,
+   "kept"
+  ],
+  [
+   "no difference.",
+   0.29,
+   0.24
+  ],
+  [
+   "speed did.",
+   0.34,
+   0.32
+  ],
+  [
+   "the card.",
+   0.25,
+   0.18
+  ],
+  [
+   "get it out.",
+   0.36,
+   "kept"
+  ]
+ ],
+ "worst_join_db": -96.3,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.4,
+ "limiter_max_db": -5.06
+}

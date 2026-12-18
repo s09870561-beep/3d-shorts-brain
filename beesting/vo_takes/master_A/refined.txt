@@ -1,0 +1,114 @@
+  0 You             0.045 ctc   0.060 pause:walkback
+  1 have            0.140 ctc   0.220 prev_end
+  2 twenty          0.400 ctc   0.400 stop:ctc
+  3 seconds         0.760 ctc   0.860 prev_end
+  4 to              1.240 ctc   1.240 stop:ctc
+  5 get             1.340 ctc   1.340 stop:ctc
+  6 this            1.480 ctc   1.480 gap:onset
+  7 stinger         1.600 ctc   1.660 prev_end
+  8 out.            1.940 ctc   2.040 prev_end
+  9 The             2.500 ctc   2.500 pause:walkback
+ 10 bee             2.640 ctc   2.640 stop:ctc
+ 11 is              2.780 ctc   2.841 prev_end
+ 12 gone,           2.981 ctc   2.981 stop:ctc
+ 13 but             3.580 ctc   3.581 pause:walkback
+ 14 her             3.660 ctc   3.701 prev_end
+ 15 stinger         3.800 ctc   3.881 prev_end
+ 16 is              4.240 ctc   4.341 prev_end
+ 17 still           4.380 ctc   4.461 prev_end
+ 18 working.        4.700 ctc   4.781 prev_end
+ 19 It              5.435 ctc   5.481 pause:walkback
+ 20 ripped          5.520 ctc   5.681 prev_end
+ 21 out             5.920 ctc   6.021 prev_end
+ 22 of              6.120 ctc   6.161 prev_end
+ 23 her             6.200 ctc   6.261 prev_end
+ 24 with            6.340 ctc   6.381 prev_end
+ 25 its             6.480 ctc   6.541 prev_end
+ 26 own             6.730 ctc   6.801 gap:onset
+ 27 muscles,        6.900 ctc   7.041 prev_end
+ 28 and             7.670 ctc   7.681 pause:walkback
+ 29 its             7.740 ctc   7.801 prev_end
+ 30 own             7.980 ctc   8.061 gap:onset
+ 31 bundle          8.302 ctc   8.302 stop:ctc
+ 32 of              8.580 ctc   8.642 prev_end
+ 33 nerves.         8.680 ctc   8.802 prev_end
+ 34 Two             9.580 ctc   9.582 pause:walkback
+ 35 barbed          9.902 ctc   9.902 stop:ctc
+ 36 blades         10.262 ctc  10.262 stop:ctc
+ 37 take           10.702 ctc  10.702 stop:ctc
+ 38 turns,         10.962 ctc  10.962 stop:ctc
+ 39 sawing         11.565 ctc  11.622 pause:walkback
+ 40 deeper         12.042 ctc  12.042 stop:ctc
+ 41 into           12.380 ctc  12.462 prev_end
+ 42 your           12.600 ctc  12.662 prev_end
+ 43 skin.          12.780 ctc  12.822 prev_end
+ 44 And            13.455 ctc  13.482 pause:walkback
+ 45 every          13.660 ctc  13.743 gap:onset
+ 46 stroke         13.965 ctc  14.063 prev_end
+ 47 pumps          14.523 ctc  14.523 stop:ctc
+ 48 in             14.765 ctc  14.843 prev_end
+ 49 more           14.905 ctc  15.063 prev_end
+ 50 venom.         15.265 ctc  15.363 prev_end
+ 51 It             16.045 ctc  16.063 pause:walkback
+ 52 even           16.105 ctc  16.143 prev_end
+ 53 gives          16.343 ctc  16.343 stop:ctc
+ 54 off            16.505 ctc  16.563 prev_end
+ 55 a              16.665 ctc  16.703 prev_end
+ 56 smell          16.725 ctc  16.823 prev_end
+ 57 like           17.085 ctc  17.123 prev_end
+ 58 bananas.       17.303 ctc  17.303 stop:ctc
+ 59 To             18.155 ctc  18.163 pause:walkback
+ 60 other          18.245 ctc  18.323 prev_end
+ 61 bees,          18.523 ctc  18.523 stop:ctc
+ 62 that           18.983 ctc  18.983 gap:onset
+ 63 means,         19.125 ctc  19.183 prev_end
+ 64 sting          19.670 ctc  19.724 pause:walkback
+ 65 here.          19.965 ctc  20.024 prev_end
+ 66 You've         20.665 ctc  20.664 pause:walkback
+ 67 probably       20.864 ctc  20.864 stop:ctc
+ 68 heard,         21.205 ctc  21.284 prev_end
+ 69 scrape         21.895 ctc  21.964 pause:walkback
+ 70 it             22.225 ctc  22.264 prev_end
+ 71 with           22.305 ctc  22.344 prev_end
+ 72 a              22.425 ctc  22.484 prev_end
+ 73 credit         22.544 ctc  22.544 stop:ctc
+ 74 card,          22.864 ctc  22.864 stop:ctc
+ 75 never          23.415 ctc  23.484 pause:walkback
+ 76 pinch          23.824 ctc  23.824 stop:ctc
+ 77 it.            24.045 ctc  24.144 prev_end
+ 78 So             24.505 ctc  24.544 pause:walkback
+ 79 one            24.645 ctc  24.825 prev_end
+ 80 scientist      24.905 ctc  24.965 prev_end
+ 81 took           25.525 ctc  25.525 stop:ctc
+ 82 seventy        25.665 ctc  25.845 prev_end
+ 83 stings         26.205 ctc  26.285 prev_end
+ 84 to             26.665 ctc  26.665 stop:ctc
+ 85 find           26.725 ctc  26.805 prev_end
+ 86 out.           27.005 ctc  27.145 prev_end
+ 87 It             27.725 ctc  27.765 pause:walkback
+ 88 made           27.805 ctc  27.865 prev_end
+ 89 no             28.005 ctc  28.125 prev_end
+ 90 difference.    28.305 ctc  28.305 stop:ctc
+ 91 Only           29.025 ctc  29.085 pause:walkback
+ 92 speed          29.245 ctc  29.365 prev_end
+ 93 did.           29.765 ctc  29.765 stop:ctc
+ 94 So             30.360 ctc  30.386 pause:walkback
+ 95 forget         30.465 ctc  30.546 prev_end
+ 96 the            30.825 ctc  30.826 gap:onset
+ 97 card.          30.946 ctc  30.946 stop:ctc
+ 98 Just           31.426 ctc  31.426 stop:ctc
+ 99 get            31.806 ctc  31.806 stop:ctc
+100 it             31.945 ctc  32.006 prev_end
+101 out.           32.065 ctc  32.186 prev_end
+102 Because        32.685 ctc  32.686 pause:walkback
+103 after          32.885 ctc  32.946 prev_end
+104 twenty         33.186 ctc  33.186 stop:ctc
+105 seconds,       33.445 ctc  33.506 prev_end
+106 nearly         34.185 ctc  34.206 pause:walkback
+107 all            34.595 ctc  34.646 gap:onset
+108 the            34.785 ctc  34.826 prev_end
+109 venom          34.885 ctc  34.966 prev_end
+110 is             35.300 ctc  35.346 gap:onset
+111 already        35.535 ctc  35.606 gap:onset
+112 in             36.000 ctc  36.067 gap:onset
+113 you.           36.125 ctc  36.207 prev_end

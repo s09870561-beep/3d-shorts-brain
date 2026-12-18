@@ -1,0 +1,145 @@
+ℹ️  blendkit: Verbose is enabled [23:01:32.784, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [23:01:32.794, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [23:01:32.798, client_lib.py:164]
+BlenderMCP addon registered
+Created history step 947c76f8-a28a-41c8-bb31-afd7e5643f13
+ℹ️  blendkit: Created new search history step [23:01:33.376, search.py:2861]
+ℹ️  blendkit: No temporarily enabled addons to clean up [23:01:33.377, download.py:465]
+ℹ️  blendkit: blenderkit updater: Running background check for update [23:01:33.551, addon_updater.py:1268]
+ℹ️  blendkit: Starting background checking thread [23:01:33.552, addon_updater.py:158]
+ℹ️  blendkit: Checking for update now in background [23:01:33.553, addon_updater.py:158]
+ℹ️  blendkit: Checking for update function [23:01:33.599, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [23:01:33.600, addon_updater.py:158]
+ℹ️  blendkit: Global dir permissions are OK: C:\Users\COMPUTER\blenderkit_data [23:01:33.601, utils.py:2099]
+ℹ️  blendkit: Blendkit_client directory permissions are OK: C:\Users\COMPUTER\AppData\Local\blendkit_client [23:01:33.602, client_lib.py:1046]
+ℹ️  blendkit: Determined it's not yet time to check for updates [23:01:33.626, addon_updater.py:158]
+ℹ️  blendkit: Aborting check for updated, check interval not reached [23:01:33.626, addon_updater.py:158]
+ℹ️  blendkit: Finished check update, queueing callback on main thread [23:01:33.626, addon_updater.py:158]
+ℹ️  blendkit: BG thread: Finished check update, no callback [23:01:33.626, addon_updater.py:158]
+Server thread started
+BlenderMCP server started on localhost:9876
+ℹ️  blendkit: Running background update callback [23:01:33.759, addon_updater.py:158]
+ℹ️  blendkit: Expectedly, first request for BKClient reports failed: HTTPConnectionPool(host='127.0.0.1', port=62485): Max retries exceeded with url: /v1.13/report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E0DA8B4AD0>, 'Connection to 127.0.0.1 timed out. (connect timeout=0.05)')) <class 'requests.exceptions.ConnectTimeout'> [23:01:35.319, timer.py:130]
+ℹ️  blendkit: Blendkit-Client v1.13.18 starting on http://127.0.0.1:62485 [23:01:35.344, client_lib.py:955]
+MCP server start requested
+ℹ️  blendkit: Blendkit-Client is running on port 62485! [23:01:36.431, timer.py:285]
+ℹ️  blendkit: Right click in the asset bar for a detailed asset card. [23:01:37.633, disclaimer_op.py:103]
+ℹ️  blendkit: Right click in the asset bar for a detailed asset card. [23:01:37.633, disclaimer_op.py:103]
+04:56.344  bpy.rna          | WARNING current value '6' matches no enum in 'EnumProperty', 'resolution', 'default'
+04:56.344  bpy.rna          | WARNING current value '6' matches no enum in 'EnumProperty', 'resolution', 'default'
+Connected to client: ('127.0.0.1', 52019)
+Client handler started
+Queued command: get_addon_info
+Executing handler for get_addon_info
+Handler execution complete
+Queued command: search_sketchfab_models
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 52020)
+Client handler started
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: search_sketchfab_models
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 54411)
+Client handler started
+Queued command: search_polyhaven_assets
+Executing handler for search_polyhaven_assets
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_polyhaven_asset_preview
+Executing handler for get_polyhaven_asset_preview
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+ℹ️  blendkit: Searching for: '' [23:06:25.091, search.py:2343]
+ℹ️  blendkit: Created new search history step [23:06:25.091, search.py:2861]
+ℹ️  blendkit: Starting search request: https://www.blendkit.com/api/v1/search/?query=+asset_type:model+sexualizedContent:False+order:-last_blend_upload,-last_zip_file_upload&dict_parameters=1&page_size=45&addon_version=3.21.11&blender_version=5.3.1&scene_uuid=06513e58-b846-48d3-befb-2c195b6da2fe [23:06:25.092, client_lib.py:235]
+Handler execution complete
+ℹ️  blendkit: Searching for: 'White Sneakers photoscan 8k' [23:06:25.906, search.py:2343]
+Created history step e9a6f3a2-e238-41b9-9a03-9e91f0025a4a
+ℹ️  blendkit: Created new search history step [23:06:25.906, search.py:2861]
+ℹ️  blendkit: Starting search request: https://www.blendkit.com/api/v1/search/?query=White+Sneakers+photoscan+8k+asset_type:model%2Cauthor+sexualizedContent:False+order:_score&dict_parameters=1&page_size=45&addon_version=3.21.11&blender_version=5.3.1&scene_uuid=06513e58-b846-48d3-befb-2c195b6da2fe [23:06:25.907, client_lib.py:235]
+ℹ️  blendkit: Found 10000 results. [23:06:27.367, tasks_queue.py:146]
+ℹ️  blendkit: Starting search request: https://www.blendkit.com/api/v1/search/?query=White+Sneakers+photoscan+8k+asset_type:model%2Cauthor+sexualizedContent:False+order:_score&dict_parameters=1&page_size=45&addon_version=3.21.11&blender_version=5.3.1&scene_uuid=06513e58-b846-48d3-befb-2c195b6da2fe [23:06:27.607, client_lib.py:235]
+ℹ️  blendkit: Starting search request: https://www.blendkit.com/api/v1/search/?query=White+Sneakers+photoscan+8k+asset_type:model%2Cauthor+sexualizedContent:False+order:_score&dict_parameters=1&page_size=45&addon_version=3.21.11&blender_version=5.3.1&scene_uuid=06513e58-b846-48d3-befb-2c195b6da2fe [23:06:27.960, client_lib.py:235]
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+ℹ️  blendkit: Found 4923 results. [23:06:28.393, tasks_queue.py:146]
+ℹ️  blendkit: Found 4923 results. [23:06:29.051, tasks_queue.py:146]
+ℹ️  blendkit: Found 4923 results. [23:06:29.051, tasks_queue.py:146]
+05:05.063  image.read       | ERROR IMB_load_image_from_file_descriptor: couldn't get mapping for "C:\Users\COMPUTER\AppData\Local\Temp\bktemp_COMPUTER\model_search\thumbnail_7ed1a521-7de0-48a8-a602-db254f50cbc8.jpg.256x256_q85_crop-%2C.jpg.webp"
+05:05.063  image.gpu        | ERROR Failed to load image "C:\Users\COMPUTER\AppData\Local\Temp\bktemp_COMPUTER\model_search\thumbnail_7ed1a521-7de0-48a8-a602-db254f50cbc8.jpg.256x256_q85_crop-%2C.jpg.webp"
+05:06.078  image.read       | ERROR IMB_load_image_from_file_descriptor: couldn't get mapping for "C:\Users\COMPUTER\AppData\Local\Temp\bktemp_COMPUTER\model_search\thumbnail_2f28ec4d-d117-4e79-8b71-4b5378ef937d.jpg.512x512_q85_crop-%2C.jpg.webp"
+05:06.078  image.gpu        | ERROR Failed to load image "C:\Users\COMPUTER\AppData\Local\Temp\bktemp_COMPUTER\model_search\thumbnail_2f28ec4d-d117-4e79-8b71-4b5378ef937d.jpg.512x512_q85_crop-%2C.jpg.webp"
+05:06.953  image.read       | ERROR IMB_load_image_from_memory: unknown file-format (C:\Users\COMPUTER\AppData\Local\Temp\bktemp_COMPUTER\model_search\thumbnail_bab33060-df9f-4b6a-8d90-d81670ba971a.png.512x512_q85_crop-%2C.png.webp)
+05:06.953  image.gpu        | ERROR Failed to load image "C:\Users\COMPUTER\AppData\Local\Temp\bktemp_COMPUTER\model_search\thumbnail_bab33060-df9f-4b6a-8d90-d81670ba971a.png.512x512_q85_crop-%2C.png.webp"
+05:07.485  image.read       | ERROR IMB_load_image_from_file_descriptor: couldn't get mapping for "C:\Users\COMPUTER\AppData\Local\Temp\bktemp_COMPUTER\model_search\thumbnail_04b384d1-be8d-4bb5-8bdf-fa2d080bd6fb.png.512x512_q85_crop-%2C.png.webp"
+05:07.485  image.gpu        | ERROR Failed to load image "C:\Users\COMPUTER\AppData\Local\Temp\bktemp_COMPUTER\model_search\thumbnail_04b384d1-be8d-4bb5-8bdf-fa2d080bd6fb.png.512x512_q85_crop-%2C.png.webp"
+Traceback (most recent call last):
+  File "C:\Users\COMPUTER\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\blender_mcp.py", line 2619, in execute_code
+    exec(code, namespace)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "<string>", line 6, in <module>
+TypeError: Converting py args to operator properties: enum "" not found in ('ORIGINAL')
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\COMPUTER\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\blender_mcp.py", line 1924, in _execute_command_internal
+    result = handler(**params)
+  File "C:\Users\COMPUTER\AppData\Roaming\Blender Foundation\Blender\5.3\scripts\addons\blender_mcp.py", line 2635, in execute_code
+    raise Exception(
+    ...<5 lines>...
+    )
+Exception: {"exception_type": "TypeError", "message": "Converting py args to operator properties: enum \"\" not found in ('ORIGINAL')", "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\COMPUTER\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\blender_mcp.py\", line 2619, in execute_code\n    exec(code, namespace)\n    ~~~~^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 6, in <module>\nTypeError: Converting py args to operator properties: enum \"\" not found in ('ORIGINAL')\n"}
+08:20.688  blend            | Saved session recovery to "C:\Users\COMPUTER\AppData\Local\Temp\quit.blend"
+08:20.703  blend            | Writing user preferences: "C:\Users\COMPUTER\AppData\Roaming\Blender Foundation\Blender\5.3\config\userpref.blend" 
+08:20.703  reports          | Preferences saved
+Queued command: execute_code
+Executing handler for execute_code
+Error in handler: {"exception_type": "TypeError", "message": "Converting py args to operator properties: enum \"\" not found in ('ORIGINAL')", "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\COMPUTER\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\scripts\\addons\\blender_mcp.py\", line 2619, in execute_code\n    exec(code, namespace)\n    ~~~~^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 6, in <module>\nTypeError: Converting py args to operator properties: enum \"\" not found in ('ORIGINAL')\n"}
+Client disconnected
+Client handler stopped
+Connected to client: ('127.0.0.1', 55245)
+Client handler started
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+Queued command: get_telemetry_consent
+Executing handler for get_telemetry_consent
+Handler execution complete
+Queued command: execute_code
+Executing handler for execute_code
+Handler execution complete
+ℹ️  blendkit: Unregistering Blendkit add-on [23:09:44.934, __init__.py:3123]
+ℹ️  blendkit: No temporarily enabled addons to clean up [23:09:44.935, download.py:465]
+ℹ️  blendkit: Reported Blender quit to Client. [23:09:44.938, __init__.py:3153]
+Error accepting connection: [WinError 10038] An operation was attempted on something that is not a socket
+Error receiving data: [WinError 10038] An operation was attempted on something that is not a socket
+Client handler stopped
+Server thread stopped
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+
+Blender quit

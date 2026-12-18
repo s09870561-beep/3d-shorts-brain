@@ -1,0 +1,46 @@
+{
+ "source": "natural/full_alex_s11.mp3",
+ "source_sha256": "88f5b0ba19a7876fd76acb5deb686dc11aa1eb247f0b30b072dd91a0cf8a5558",
+ "N": 903,
+ "duration_s": 30.1,
+ "speech_end_s": 29.84,
+ "lead_trim_s": 0,
+ "removed_silence_s": 0,
+ "pauses": [
+  [
+   "tearing.",
+   0.29,
+   "kept"
+  ],
+  [
+   "thin stalk.",
+   0.24,
+   "kept"
+  ],
+  [
+   "of nerves.",
+   0.24,
+   "kept"
+  ],
+  [
+   "you'd expect.",
+   0.26,
+   "kept"
+  ],
+  [
+   "right in.",
+   0.3,
+   "kept"
+  ],
+  [
+   "nitrogen.",
+   0.26,
+   "kept"
+  ]
+ ],
+ "worst_join_db": -200.0,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.2,
+ "limiter_max_db": -5.88
+}

@@ -1,0 +1,76 @@
+{
+ "source": "natural/spl_s37_s37.wav",
+ "source_sha256": "c50bda1757591001cc1997edbb8800485f0219ffd0278c0a14efd000511115c5",
+ "N": 1109,
+ "duration_s": 36.96666666666667,
+ "speech_end_s": 36.716,
+ "lead_trim_s": 0,
+ "removed_silence_s": 1.481,
+ "pauses": [
+  [
+   "ever have.",
+   0.31,
+   "kept"
+  ],
+  [
+   "shoe rubbing.",
+   0.35,
+   0.2
+  ],
+  [
+   "own bone.",
+   0.51,
+   0.32
+  ],
+  [
+   "keeps sliding.",
+   0.38,
+   0.24
+  ],
+  [
+   "the inside.",
+   0.4,
+   0.32
+  ],
+  [
+   "a cushion.",
+   0.39,
+   0.24
+  ],
+  [
+   "growing underneath.",
+   0.63,
+   0.34
+  ],
+  [
+   "on purpose.",
+   0.43,
+   0.26
+  ],
+  [
+   "hurt less.",
+   0.43,
+   0.34
+  ],
+  [
+   "the edge.",
+   0.36,
+   0.22
+  ],
+  [
+   "never peel it.",
+   0.38,
+   "kept"
+  ],
+  [
+   "the injury.",
+   0.32,
+   0.24
+  ]
+ ],
+ "worst_join_db": -96.4,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.4,
+ "limiter_max_db": -5.7
+}

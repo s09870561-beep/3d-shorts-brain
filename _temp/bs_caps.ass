@@ -1,0 +1,158 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV
+Style: C,Tahoma,116,&H00FFFFFF,&H00181818,&H70000000,-1,1,7.0,3.0,5,0,0,0
+Style: T,Tahoma,190,&H0020D4FF,&H00181818,&H70000000,-1,1,10.0,3.0,5,0,0,0
+Style: L,Tahoma,92,&H00FFFFFF,&H00181818,&H70000000,-1,1,7.0,3.0,5,0,0,0
+[Events]
+Format: Layer,Start,End,Style,Text
+Dialogue: 1,0:00:00.40,0:00:02.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx150\fscy150\t(0,130,\fscx100\fscy100)}20
+Dialogue: 1,0:00:02.53,0:00:03.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx150\fscy150\t(0,130,\fscx100\fscy100)}20
+Dialogue: 1,0:00:03.53,0:00:04.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}19
+Dialogue: 1,0:00:04.53,0:00:05.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}18
+Dialogue: 1,0:00:05.53,0:00:06.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}17
+Dialogue: 1,0:00:06.53,0:00:07.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}16
+Dialogue: 1,0:00:07.53,0:00:08.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}15
+Dialogue: 1,0:00:08.53,0:00:09.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}14
+Dialogue: 1,0:00:09.53,0:00:10.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}13
+Dialogue: 1,0:00:10.53,0:00:11.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}12
+Dialogue: 1,0:00:11.53,0:00:12.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}11
+Dialogue: 1,0:00:12.53,0:00:13.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}10
+Dialogue: 1,0:00:13.53,0:00:14.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}9
+Dialogue: 1,0:00:14.53,0:00:15.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}8
+Dialogue: 1,0:00:15.53,0:00:16.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}7
+Dialogue: 1,0:00:16.53,0:00:17.53,T,{\pos(184,336)\1c&H0020D4FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}6
+Dialogue: 1,0:00:17.53,0:00:18.53,T,{\pos(184,336)\1c&H003030FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}5
+Dialogue: 1,0:00:18.53,0:00:19.53,T,{\pos(184,336)\1c&H003030FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}4
+Dialogue: 1,0:00:19.53,0:00:20.53,T,{\pos(184,336)\1c&H003030FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}3
+Dialogue: 1,0:00:20.53,0:00:21.53,T,{\pos(184,336)\1c&H003030FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}2
+Dialogue: 1,0:00:21.53,0:00:22.53,T,{\pos(184,336)\1c&H003030FF&\fscx118\fscy118\t(0,120,\fscx100\fscy100)}1
+Dialogue: 1,0:00:22.53,0:00:23.40,T,{\pos(184,336)\1c&H003030FF&\fscx150\fscy150\t(0,130,\fscx100\fscy100)}0
+Dialogue: 1,0:00:32.67,0:00:32.73,T,{\pos(184,336)\1c&H0020D4FF&\fscx150\fscy150\t(0,130,\fscx100\fscy100)}20
+Dialogue: 1,0:00:32.73,0:00:32.80,T,{\pos(184,336)\1c&H0020D4FF&}19
+Dialogue: 1,0:00:32.80,0:00:32.87,T,{\pos(184,336)\1c&H0020D4FF&}18
+Dialogue: 1,0:00:32.87,0:00:32.93,T,{\pos(184,336)\1c&H0020D4FF&}17
+Dialogue: 1,0:00:32.93,0:00:33.00,T,{\pos(184,336)\1c&H0020D4FF&}16
+Dialogue: 1,0:00:33.00,0:00:33.07,T,{\pos(184,336)\1c&H0020D4FF&}15
+Dialogue: 1,0:00:33.07,0:00:33.13,T,{\pos(184,336)\1c&H0020D4FF&}14
+Dialogue: 1,0:00:33.13,0:00:33.20,T,{\pos(184,336)\1c&H0020D4FF&}13
+Dialogue: 1,0:00:33.20,0:00:33.27,T,{\pos(184,336)\1c&H0020D4FF&}12
+Dialogue: 1,0:00:33.27,0:00:33.33,T,{\pos(184,336)\1c&H0020D4FF&}11
+Dialogue: 1,0:00:33.33,0:00:33.40,T,{\pos(184,336)\1c&H0020D4FF&}10
+Dialogue: 1,0:00:33.40,0:00:33.47,T,{\pos(184,336)\1c&H0020D4FF&}9
+Dialogue: 1,0:00:33.47,0:00:33.53,T,{\pos(184,336)\1c&H0020D4FF&}8
+Dialogue: 1,0:00:33.53,0:00:33.60,T,{\pos(184,336)\1c&H0020D4FF&}7
+Dialogue: 1,0:00:33.60,0:00:33.67,T,{\pos(184,336)\1c&H0020D4FF&}6
+Dialogue: 1,0:00:33.67,0:00:33.73,T,{\pos(184,336)\1c&H003030FF&}5
+Dialogue: 1,0:00:33.73,0:00:33.80,T,{\pos(184,336)\1c&H003030FF&}4
+Dialogue: 1,0:00:33.80,0:00:33.87,T,{\pos(184,336)\1c&H003030FF&}3
+Dialogue: 1,0:00:33.87,0:00:33.93,T,{\pos(184,336)\1c&H003030FF&}2
+Dialogue: 1,0:00:33.93,0:00:34.00,T,{\pos(184,336)\1c&H003030FF&}1
+Dialogue: 1,0:00:34.00,0:00:35.37,T,{\pos(184,336)\1c&H003030FF&\fscx150\fscy150\t(0,130,\fscx100\fscy100)}0
+Dialogue: 1,0:00:24.93,0:00:25.47,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}1
+Dialogue: 1,0:00:25.47,0:00:25.50,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}2
+Dialogue: 1,0:00:25.50,0:00:25.53,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}3
+Dialogue: 1,0:00:25.53,0:00:25.57,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}4
+Dialogue: 1,0:00:25.57,0:00:25.60,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}6
+Dialogue: 1,0:00:25.60,0:00:25.63,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}7
+Dialogue: 1,0:00:25.63,0:00:25.67,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}8
+Dialogue: 1,0:00:25.67,0:00:25.70,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}9
+Dialogue: 1,0:00:25.70,0:00:25.73,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}11
+Dialogue: 1,0:00:25.73,0:00:25.77,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}12
+Dialogue: 1,0:00:25.77,0:00:25.80,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}13
+Dialogue: 1,0:00:25.80,0:00:25.83,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}15
+Dialogue: 1,0:00:25.83,0:00:25.87,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}16
+Dialogue: 1,0:00:25.87,0:00:25.90,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}18
+Dialogue: 1,0:00:25.90,0:00:25.93,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}19
+Dialogue: 1,0:00:25.93,0:00:25.97,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}20
+Dialogue: 1,0:00:25.97,0:00:26.00,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}22
+Dialogue: 1,0:00:26.00,0:00:26.03,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}23
+Dialogue: 1,0:00:26.03,0:00:26.07,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}25
+Dialogue: 1,0:00:26.07,0:00:26.10,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}26
+Dialogue: 1,0:00:26.10,0:00:26.13,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}28
+Dialogue: 1,0:00:26.13,0:00:26.17,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}29
+Dialogue: 1,0:00:26.17,0:00:26.20,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}31
+Dialogue: 1,0:00:26.20,0:00:26.23,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}33
+Dialogue: 1,0:00:26.23,0:00:26.27,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}34
+Dialogue: 1,0:00:26.27,0:00:26.30,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}36
+Dialogue: 1,0:00:26.30,0:00:26.33,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}37
+Dialogue: 1,0:00:26.33,0:00:26.37,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}39
+Dialogue: 1,0:00:26.37,0:00:26.40,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}41
+Dialogue: 1,0:00:26.40,0:00:26.43,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}42
+Dialogue: 1,0:00:26.43,0:00:26.47,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}44
+Dialogue: 1,0:00:26.47,0:00:26.50,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}46
+Dialogue: 1,0:00:26.50,0:00:26.53,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}47
+Dialogue: 1,0:00:26.53,0:00:26.57,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}49
+Dialogue: 1,0:00:26.57,0:00:26.60,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}51
+Dialogue: 1,0:00:26.60,0:00:26.63,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}52
+Dialogue: 1,0:00:26.63,0:00:26.67,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}54
+Dialogue: 1,0:00:26.67,0:00:26.70,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}56
+Dialogue: 1,0:00:26.70,0:00:26.73,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}57
+Dialogue: 1,0:00:26.73,0:00:26.77,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}59
+Dialogue: 1,0:00:26.77,0:00:26.80,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}61
+Dialogue: 1,0:00:26.80,0:00:26.83,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}62
+Dialogue: 1,0:00:26.83,0:00:26.87,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}64
+Dialogue: 1,0:00:26.87,0:00:26.90,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}66
+Dialogue: 1,0:00:26.90,0:00:26.93,T,{\pos(540,317)\fscx108\fscy108\t(0,60,\fscx100\fscy100)}68
+Dialogue: 1,0:00:26.93,0:00:27.70,T,{\pos(540,317)\fscx165\fscy165\t(0,170,\fscx115\fscy115)}70
+Dialogue: 1,0:00:27.83,0:00:28.73,L,{\pos(259,518)\fscx60\fscy60\t(0,120,\fscx100\fscy100)}scraped
+Dialogue: 1,0:00:27.83,0:00:28.73,L,{\pos(821,518)\fscx60\fscy60\t(0,120,\fscx100\fscy100)}pinched
+Dialogue: 1,0:00:28.93,0:00:30.10,L,{\pos(259,518)\fscx60\fscy60\t(0,120,\fscx100\fscy100)}fast
+Dialogue: 1,0:00:29.17,0:00:30.10,L,{\pos(821,518)\fscx60\fscy60\t(0,120,\fscx100\fscy100)}slow
+Dialogue: 0,0:00:00.03,0:00:00.40,C,{\pos(540,1382)}You have
+Dialogue: 0,0:00:00.40,0:00:01.23,C,{\pos(540,1382)}twenty seconds
+Dialogue: 0,0:00:01.23,0:00:01.60,C,{\pos(540,1382)}to get this
+Dialogue: 0,0:00:01.60,0:00:02.50,C,{\pos(540,1382)}stinger out
+Dialogue: 0,0:00:02.50,0:00:03.57,C,{\pos(540,1382)}The bee is gone
+Dialogue: 0,0:00:03.57,0:00:04.23,C,{\pos(540,1382)}but her stinger
+Dialogue: 0,0:00:04.23,0:00:05.43,C,{\pos(540,1382)}is still working
+Dialogue: 0,0:00:05.43,0:00:05.90,C,{\pos(540,1382)}It ripped
+Dialogue: 0,0:00:05.90,0:00:06.33,C,{\pos(540,1382)}out of her
+Dialogue: 0,0:00:06.33,0:00:06.90,C,{\pos(540,1382)}with its own
+Dialogue: 0,0:00:06.90,0:00:07.67,C,{\pos(540,1382)}muscles
+Dialogue: 0,0:00:07.67,0:00:08.30,C,{\pos(540,1382)}and its own
+Dialogue: 0,0:00:08.30,0:00:09.57,C,{\pos(540,1382)}bundle of nerves
+Dialogue: 0,0:00:09.57,0:00:10.23,C,{\pos(540,1382)}Two barbed
+Dialogue: 0,0:00:10.23,0:00:10.70,C,{\pos(540,1382)}blades
+Dialogue: 0,0:00:10.70,0:00:11.53,C,{\pos(540,1382)}take turns
+Dialogue: 0,0:00:11.53,0:00:12.37,C,{\pos(540,1382)}sawing deeper
+Dialogue: 0,0:00:12.37,0:00:13.43,C,{\pos(540,1382)}into your skin
+Dialogue: 0,0:00:13.43,0:00:14.50,C,{\pos(540,1382)}And every stroke
+Dialogue: 0,0:00:14.50,0:00:14.90,C,{\pos(540,1382)}pumps in
+Dialogue: 0,0:00:14.90,0:00:16.03,C,{\pos(540,1382)}more venom
+Dialogue: 0,0:00:16.03,0:00:16.33,C,{\pos(540,1382)}It even
+Dialogue: 0,0:00:16.33,0:00:16.63,C,{\pos(540,1382)}gives off
+Dialogue: 0,0:00:16.63,0:00:17.07,C,{\pos(540,1382)}a smell
+Dialogue: 0,0:00:17.07,0:00:18.13,C,{\pos(540,1382)}like bananas
+Dialogue: 0,0:00:18.13,0:00:18.97,C,{\pos(540,1382)}To other bees
+Dialogue: 0,0:00:18.97,0:00:19.67,C,{\pos(540,1382)}that means
+Dialogue: 0,0:00:19.67,0:00:20.63,C,{\pos(540,1382)}sting here
+Dialogue: 0,0:00:20.63,0:00:21.20,C,{\pos(540,1382)}You've probably
+Dialogue: 0,0:00:21.20,0:00:21.87,C,{\pos(540,1382)}heard
+Dialogue: 0,0:00:21.87,0:00:22.30,C,{\pos(540,1382)}scrape it
+Dialogue: 0,0:00:22.30,0:00:22.53,C,{\pos(540,1382)}with a
+Dialogue: 0,0:00:22.53,0:00:23.40,C,{\pos(540,1382)}credit card
+Dialogue: 0,0:00:23.40,0:00:23.80,C,{\pos(540,1382)}never
+Dialogue: 0,0:00:23.80,0:00:24.50,C,{\pos(540,1382)}pinch it
+Dialogue: 0,0:00:24.50,0:00:24.90,C,{\pos(540,1382)}So one
+Dialogue: 0,0:00:24.90,0:00:25.63,C,{\pos(540,1382)}scientist took
+Dialogue: 0,0:00:25.63,0:00:26.63,C,{\pos(540,1382)}seventy stings
+Dialogue: 0,0:00:26.63,0:00:27.70,C,{\pos(540,1382)}to find out
+Dialogue: 0,0:00:27.70,0:00:28.00,C,{\pos(540,1382)}It made
+Dialogue: 0,0:00:28.00,0:00:29.00,C,{\pos(540,1382)}no difference
+Dialogue: 0,0:00:29.00,0:00:29.23,C,{\pos(540,1382)}Only
+Dialogue: 0,0:00:29.23,0:00:30.33,C,{\pos(540,1382)}speed did
+Dialogue: 0,0:00:30.33,0:00:30.80,C,{\pos(540,1382)}So forget
+Dialogue: 0,0:00:30.80,0:00:31.40,C,{\pos(540,1382)}the card
+Dialogue: 0,0:00:31.40,0:00:31.80,C,{\pos(540,1382)}Just
+Dialogue: 0,0:00:31.80,0:00:32.67,C,{\pos(540,1382)}get it out
+Dialogue: 0,0:00:32.67,0:00:32.87,C,{\pos(540,1382)}Because
+Dialogue: 0,0:00:32.87,0:00:33.43,C,{\pos(540,1382)}after twenty
+Dialogue: 0,0:00:33.43,0:00:34.17,C,{\pos(540,1382)}seconds
+Dialogue: 0,0:00:34.17,0:00:34.77,C,{\pos(540,1382)}nearly all
+Dialogue: 0,0:00:34.77,0:00:35.30,C,{\pos(540,1382)}the venom
+Dialogue: 0,0:00:35.30,0:00:36.00,C,{\pos(540,1382)}is already
+Dialogue: 0,0:00:36.00,0:00:36.43,C,{\pos(540,1382)}in you

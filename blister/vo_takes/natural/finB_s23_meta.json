@@ -1,0 +1,26 @@
+{
+ "source": "natural/hookB_s23.mp3",
+ "source_sha256": "13dcfe9b3319fcece2ec4aac3e21227845fa8a0a948bfdcc822be1e8cee051e8",
+ "N": 245,
+ "duration_s": 8.166666666666666,
+ "speech_end_s": 7.909,
+ "lead_trim_s": 0,
+ "removed_silence_s": 0.194,
+ "pauses": [
+  [
+   "right in.",
+   0.35,
+   0.3
+  ],
+  [
+   "shoe rubbing.",
+   0.34,
+   0.2
+  ]
+ ],
+ "worst_join_db": -97.2,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 0.7,
+ "limiter_max_db": -3.09
+}

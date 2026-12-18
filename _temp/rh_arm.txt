@@ -1,0 +1,89 @@
+ℹ️  blendkit: Verbose is enabled [06:38:16.444, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [06:38:16.446, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [06:38:16.448, client_lib.py:164]
+BlenderMCP addon registered
+Created history step 2d87ea81-3f9a-411e-9601-be7c8f41827e
+ℹ️  blendkit: Created new search history step [06:38:16.575, search.py:2861]
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:38:16.575, download.py:465]
+00:02.860  blend            | Read blend: "D:\3d shorts\skintag\skintag_arm.blend"
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:38:16.803, download.py:465]
+00:12.891  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_0.png'
+00:16.110  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_1.png'
+00:18.485  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_2.png'
+00:21.672  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_3.png'
+00:24.344  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_4.png'
+00:27.125  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_5.png'
+00:29.657  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_6.png'
+00:32.485  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_7.png'
+00:34.703  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_8.png'
+00:37.469  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_9.png'
+00:39.750  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_10.png'
+00:42.891  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_11.png'
+00:45.172  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_12.png'
+00:48.422  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_13.png'
+00:50.703  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_14.png'
+00:54.391  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_15.png'
+00:57.719  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_16.png'
+01:01.469  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0034_17.png'
+PROG arm f34 1/4 n=18 v=14.7px avg=55.02s left=3min
+01:04.828  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_0.png'
+01:08.625  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_1.png'
+01:12.110  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_2.png'
+01:15.313  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_3.png'
+01:18.250  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_4.png'
+01:21.360  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_5.png'
+01:24.313  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_6.png'
+01:27.532  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_7.png'
+01:30.344  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_8.png'
+01:33.688  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_9.png'
+01:36.172  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_10.png'
+01:39.610  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_11.png'
+01:41.953  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_12.png'
+01:45.047  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_13.png'
+01:47.641  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_14.png'
+01:50.641  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_15.png'
+01:53.516  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_16.png'
+01:56.907  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0035_17.png'
+01:59.594  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_0.png'
+02:02.578  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_1.png'
+02:04.969  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_2.png'
+02:09.016  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_3.png'
+02:11.813  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_4.png'
+02:14.891  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_5.png'
+02:17.453  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_6.png'
+02:20.485  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_7.png'
+02:23.157  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_8.png'
+02:26.453  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_9.png'
+02:29.047  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_10.png'
+02:32.735  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_11.png'
+02:35.657  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_12.png'
+02:38.813  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_13.png'
+02:41.469  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_14.png'
+02:44.750  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_15.png'
+02:47.578  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_16.png'
+02:50.813  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0036_17.png'
+02:54.188  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_0.png'
+02:57.125  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_1.png'
+03:00.953  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_2.png'
+03:03.500  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_3.png'
+03:06.797  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_4.png'
+03:09.610  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_5.png'
+03:12.657  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_6.png'
+03:14.813  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_7.png'
+03:18.532  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_8.png'
+03:21.125  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_9.png'
+03:24.078  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_10.png'
+03:27.344  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_11.png'
+03:30.360  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_12.png'
+03:33.485  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_13.png'
+03:36.500  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_14.png'
+03:39.516  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_15.png'
+03:42.485  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_16.png'
+03:45.688  render           | Saved: 'D:\3d shorts\skintag\render_full\arm_0037_17.png'
+ALLDONE arm 3.7 min
+ℹ️  blendkit: Unregistering Blendkit add-on [06:41:59.502, __init__.py:3123]
+ℹ️  blendkit: No temporarily enabled addons to clean up [06:41:59.507, download.py:465]
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

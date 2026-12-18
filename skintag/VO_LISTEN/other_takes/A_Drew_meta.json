@@ -1,0 +1,46 @@
+{
+ "source": "natural/full_drew_s23.mp3",
+ "source_sha256": "c667bbfc8ab53f42d9264807690b115f8dd6686ddffb34e7ffce6b8492c4fcde",
+ "N": 951,
+ "duration_s": 31.7,
+ "speech_end_s": 31.44,
+ "lead_trim_s": 0,
+ "removed_silence_s": 0,
+ "pauses": [
+  [
+   "tearing.",
+   0.34,
+   "kept"
+  ],
+  [
+   "thin stalk.",
+   0.28,
+   "kept"
+  ],
+  [
+   "of nerves.",
+   0.21,
+   "kept"
+  ],
+  [
+   "you'd expect.",
+   0.3,
+   "kept"
+  ],
+  [
+   "right in.",
+   0.5,
+   "kept"
+  ],
+  [
+   "nitrogen.",
+   0.41,
+   "kept"
+  ]
+ ],
+ "worst_join_db": -200.0,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.5,
+ "limiter_max_db": -5.21
+}

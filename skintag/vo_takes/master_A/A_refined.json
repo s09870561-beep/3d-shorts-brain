@@ -1,0 +1,590 @@
+[
+{
+"w": "If",
+"s": 0.02,
+"ctc": 0.06,
+"rule": "pause:walkback"
+},
+{
+"w": "you",
+"s": 0.1,
+"ctc": 0.18,
+"rule": "prev_end"
+},
+{
+"w": "rip",
+"s": 0.26,
+"ctc": 0.36,
+"rule": "prev_end"
+},
+{
+"w": "off",
+"s": 0.52,
+"ctc": 0.58,
+"rule": "gap:onset"
+},
+{
+"w": "a",
+"s": 0.68,
+"ctc": 0.74,
+"rule": "prev_end"
+},
+{
+"w": "skin",
+"s": 0.76,
+"ctc": 0.82,
+"rule": "prev_end"
+},
+{
+"w": "tag,",
+"s": 1.12,
+"ctc": 1.12,
+"rule": "stop:ctc"
+},
+{
+"w": "this",
+"s": 1.775,
+"ctc": 1.841,
+"rule": "pause:walkback"
+},
+{
+"w": "is",
+"s": 2.23,
+"ctc": 2.261,
+"rule": "gap:onset"
+},
+{
+"w": "what",
+"s": 2.32,
+"ctc": 2.401,
+"rule": "prev_end"
+},
+{
+"w": "you're",
+"s": 2.515,
+"ctc": 2.541,
+"rule": "gap:onset"
+},
+{
+"w": "really",
+"s": 2.72,
+"ctc": 2.861,
+"rule": "prev_end"
+},
+{
+"w": "tearing.",
+"s": 3.201,
+"ctc": 3.201,
+"rule": "stop:ctc"
+},
+{
+"w": "It",
+"s": 4.1,
+"ctc": 4.122,
+"rule": "pause:walkback"
+},
+{
+"w": "looks",
+"s": 4.18,
+"ctc": 4.222,
+"rule": "prev_end"
+},
+{
+"w": "like",
+"s": 4.38,
+"ctc": 4.402,
+"rule": "prev_end"
+},
+{
+"w": "a",
+"s": 4.52,
+"ctc": 4.582,
+"rule": "prev_end"
+},
+{
+"w": "loose",
+"s": 4.6,
+"ctc": 4.722,
+"rule": "prev_end"
+},
+{
+"w": "bit",
+"s": 4.982,
+"ctc": 4.982,
+"rule": "stop:ctc"
+},
+{
+"w": "of",
+"s": 5.08,
+"ctc": 5.142,
+"rule": "prev_end"
+},
+{
+"w": "skin,",
+"s": 5.18,
+"ctc": 5.262,
+"rule": "prev_end"
+},
+{
+"w": "but",
+"s": 5.905,
+"ctc": 5.903,
+"rule": "pause:walkback"
+},
+{
+"w": "it",
+"s": 6.005,
+"ctc": 6.063,
+"rule": "prev_end"
+},
+{
+"w": "hangs",
+"s": 6.105,
+"ctc": 6.203,
+"rule": "prev_end"
+},
+{
+"w": "from",
+"s": 6.445,
+"ctc": 6.503,
+"rule": "prev_end"
+},
+{
+"w": "your",
+"s": 6.585,
+"ctc": 6.643,
+"rule": "prev_end"
+},
+{
+"w": "body",
+"s": 6.803,
+"ctc": 6.803,
+"rule": "stop:ctc"
+},
+{
+"w": "by",
+"s": 7.163,
+"ctc": 7.163,
+"rule": "stop:ctc"
+},
+{
+"w": "a",
+"s": 7.245,
+"ctc": 7.323,
+"rule": "prev_end"
+},
+{
+"w": "thin",
+"s": 7.345,
+"ctc": 7.463,
+"rule": "prev_end"
+},
+{
+"w": "stalk.",
+"s": 7.665,
+"ctc": 7.783,
+"rule": "prev_end"
+},
+{
+"w": "And",
+"s": 8.655,
+"ctc": 8.664,
+"rule": "pause:walkback"
+},
+{
+"w": "inside",
+"s": 8.745,
+"ctc": 8.864,
+"rule": "prev_end"
+},
+{
+"w": "runs",
+"s": 9.435,
+"ctc": 9.464,
+"rule": "gap:onset"
+},
+{
+"w": "a",
+"s": 9.645,
+"ctc": 9.704,
+"rule": "prev_end"
+},
+{
+"w": "living",
+"s": 9.725,
+"ctc": 9.844,
+"rule": "prev_end"
+},
+{
+"w": "blood",
+"s": 10.184,
+"ctc": 10.184,
+"rule": "stop:ctc"
+},
+{
+"w": "vessel,",
+"s": 10.405,
+"ctc": 10.465,
+"rule": "prev_end"
+},
+{
+"w": "rooted",
+"s": 11.02,
+"ctc": 11.065,
+"rule": "pause:walkback"
+},
+{
+"w": "in",
+"s": 11.345,
+"ctc": 11.425,
+"rule": "prev_end"
+},
+{
+"w": "skin",
+"s": 11.465,
+"ctc": 11.625,
+"rule": "prev_end"
+},
+{
+"w": "full",
+"s": 11.885,
+"ctc": 12.085,
+"rule": "prev_end"
+},
+{
+"w": "of",
+"s": 12.305,
+"ctc": 12.345,
+"rule": "prev_end"
+},
+{
+"w": "nerves.",
+"s": 12.385,
+"ctc": 12.485,
+"rule": "prev_end"
+},
+{
+"w": "So",
+"s": 13.275,
+"ctc": 13.306,
+"rule": "pause:walkback"
+},
+{
+"w": "when",
+"s": 13.365,
+"ctc": 13.426,
+"rule": "prev_end"
+},
+{
+"w": "you",
+"s": 13.505,
+"ctc": 13.546,
+"rule": "prev_end"
+},
+{
+"w": "pull,",
+"s": 13.686,
+"ctc": 13.686,
+"rule": "stop:ctc"
+},
+{
+"w": "the",
+"s": 14.345,
+"ctc": 14.346,
+"rule": "pause:walkback"
+},
+{
+"w": "skin",
+"s": 14.405,
+"ctc": 14.466,
+"rule": "prev_end"
+},
+{
+"w": "stretches,",
+"s": 14.665,
+"ctc": 14.766,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 15.505,
+"ctc": 15.507,
+"rule": "pause:walkback"
+},
+{
+"w": "vessel",
+"s": 15.585,
+"ctc": 15.647,
+"rule": "prev_end"
+},
+{
+"w": "snaps,",
+"s": 15.885,
+"ctc": 15.967,
+"rule": "prev_end"
+},
+{
+"w": "and",
+"s": 16.685,
+"ctc": 16.687,
+"rule": "pause:walkback"
+},
+{
+"w": "it",
+"s": 16.745,
+"ctc": 16.787,
+"rule": "prev_end"
+},
+{
+"w": "can",
+"s": 16.867,
+"ctc": 16.867,
+"rule": "stop:ctc"
+},
+{
+"w": "bleed",
+"s": 17.047,
+"ctc": 17.047,
+"rule": "stop:ctc"
+},
+{
+"w": "more",
+"s": 17.285,
+"ctc": 17.448,
+"rule": "prev_end"
+},
+{
+"w": "than",
+"s": 17.67,
+"ctc": 17.708,
+"rule": "prev_end"
+},
+{
+"w": "you'd",
+"s": 17.79,
+"ctc": 17.828,
+"rule": "prev_end"
+},
+{
+"w": "expect.",
+"s": 17.97,
+"ctc": 18.008,
+"rule": "prev_end"
+},
+{
+"w": "That",
+"s": 18.91,
+"ctc": 18.928,
+"rule": "pause:walkback"
+},
+{
+"w": "leaves",
+"s": 19.07,
+"ctc": 19.128,
+"rule": "prev_end"
+},
+{
+"w": "an",
+"s": 19.33,
+"ctc": 19.368,
+"rule": "prev_end"
+},
+{
+"w": "open",
+"s": 19.51,
+"ctc": 19.568,
+"rule": "gap:onset"
+},
+{
+"w": "hole,",
+"s": 19.75,
+"ctc": 19.869,
+"rule": "prev_end"
+},
+{
+"w": "where",
+"s": 20.39,
+"ctc": 20.389,
+"rule": "pause:walkback"
+},
+{
+"w": "bacteria",
+"s": 20.549,
+"ctc": 20.549,
+"rule": "stop:ctc"
+},
+{
+"w": "can",
+"s": 21.129,
+"ctc": 21.129,
+"rule": "stop:ctc"
+},
+{
+"w": "climb",
+"s": 21.289,
+"ctc": 21.289,
+"rule": "stop:ctc"
+},
+{
+"w": "right",
+"s": 21.57,
+"ctc": 21.709,
+"rule": "prev_end"
+},
+{
+"w": "in.",
+"s": 21.91,
+"ctc": 22.009,
+"rule": "prev_end"
+},
+{
+"w": "Instead,",
+"s": 22.66,
+"ctc": 22.71,
+"rule": "pause:walkback"
+},
+{
+"w": "a",
+"s": 23.46,
+"ctc": 23.49,
+"rule": "pause:walkback"
+},
+{
+"w": "doctor",
+"s": 23.59,
+"ctc": 23.59,
+"rule": "stop:ctc"
+},
+{
+"w": "can",
+"s": 23.93,
+"ctc": 23.93,
+"rule": "stop:ctc"
+},
+{
+"w": "freeze",
+"s": 24.01,
+"ctc": 24.15,
+"rule": "prev_end"
+},
+{
+"w": "it",
+"s": 24.45,
+"ctc": 24.491,
+"rule": "prev_end"
+},
+{
+"w": "with",
+"s": 24.55,
+"ctc": 24.591,
+"rule": "prev_end"
+},
+{
+"w": "liquid",
+"s": 24.69,
+"ctc": 24.771,
+"rule": "prev_end"
+},
+{
+"w": "nitrogen.",
+"s": 25.01,
+"ctc": 25.071,
+"rule": "prev_end"
+},
+{
+"w": "The",
+"s": 25.95,
+"ctc": 25.951,
+"rule": "pause:walkback"
+},
+{
+"w": "blood",
+"s": 26.071,
+"ctc": 26.071,
+"rule": "stop:ctc"
+},
+{
+"w": "supply",
+"s": 26.25,
+"ctc": 26.291,
+"rule": "prev_end"
+},
+{
+"w": "shuts",
+"s": 26.57,
+"ctc": 26.692,
+"rule": "prev_end"
+},
+{
+"w": "down,",
+"s": 26.972,
+"ctc": 26.972,
+"rule": "stop:ctc"
+},
+{
+"w": "the",
+"s": 27.51,
+"ctc": 27.512,
+"rule": "pause:walkback"
+},
+{
+"w": "tag",
+"s": 27.652,
+"ctc": 27.652,
+"rule": "stop:ctc"
+},
+{
+"w": "turns",
+"s": 27.932,
+"ctc": 27.932,
+"rule": "stop:ctc"
+},
+{
+"w": "dark,",
+"s": 28.252,
+"ctc": 28.252,
+"rule": "stop:ctc"
+},
+{
+"w": "and",
+"s": 28.91,
+"ctc": 28.912,
+"rule": "pause:walkback"
+},
+{
+"w": "within",
+"s": 28.99,
+"ctc": 29.033,
+"rule": "prev_end"
+},
+{
+"w": "weeks,",
+"s": 29.235,
+"ctc": 29.293,
+"rule": "prev_end"
+},
+{
+"w": "it",
+"s": 29.895,
+"ctc": 29.933,
+"rule": "pause:walkback"
+},
+{
+"w": "just",
+"s": 30.013,
+"ctc": 30.013,
+"rule": "stop:ctc"
+},
+{
+"w": "falls",
+"s": 30.155,
+"ctc": 30.213,
+"rule": "prev_end"
+},
+{
+"w": "off.",
+"s": 30.435,
+"ctc": 30.553,
+"rule": "prev_end"
+}
+]

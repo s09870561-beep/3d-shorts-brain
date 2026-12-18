@@ -1,0 +1,1000 @@
+{
+ "audio": "D:\\3d shorts\\beesting\\beesting_vo_LOCKED.wav",
+ "audio_sha256": "3b6bd5ac2477f787ca3ffcca6ebf55ebc1c9b90559c8f7aee25bb7264cfa12a4",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1100,
+ "duration_s": 36.666666666666664,
+ "words": [
+  {
+   "i": 0,
+   "word": "You",
+   "start": 0.045,
+   "end": 0.14,
+   "frame_start": 2,
+   "frame_end": 5
+  },
+  {
+   "i": 1,
+   "word": "have",
+   "start": 0.14,
+   "end": 0.32,
+   "frame_start": 5,
+   "frame_end": 10
+  },
+  {
+   "i": 2,
+   "word": "twenty",
+   "start": 0.4,
+   "end": 0.76,
+   "frame_start": 13,
+   "frame_end": 23
+  },
+  {
+   "i": 3,
+   "word": "seconds",
+   "start": 0.76,
+   "end": 1.18,
+   "frame_start": 23,
+   "frame_end": 36
+  },
+  {
+   "i": 4,
+   "word": "to",
+   "start": 1.24,
+   "end": 1.28,
+   "frame_start": 38,
+   "frame_end": 39
+  },
+  {
+   "i": 5,
+   "word": "get",
+   "start": 1.34,
+   "end": 1.46,
+   "frame_start": 41,
+   "frame_end": 44
+  },
+  {
+   "i": 6,
+   "word": "this",
+   "start": 1.48,
+   "end": 1.6,
+   "frame_start": 45,
+   "frame_end": 49
+  },
+  {
+   "i": 7,
+   "word": "stinger",
+   "start": 1.6,
+   "end": 1.94,
+   "frame_start": 49,
+   "frame_end": 59
+  },
+  {
+   "i": 8,
+   "word": "out.",
+   "start": 1.94,
+   "end": 2.14,
+   "frame_start": 59,
+   "frame_end": 65
+  },
+  {
+   "i": 9,
+   "word": "The",
+   "start": 2.5,
+   "end": 2.58,
+   "frame_start": 76,
+   "frame_end": 78
+  },
+  {
+   "i": 10,
+   "word": "bee",
+   "start": 2.64,
+   "end": 2.78,
+   "frame_start": 80,
+   "frame_end": 84
+  },
+  {
+   "i": 11,
+   "word": "is",
+   "start": 2.78,
+   "end": 2.901,
+   "frame_start": 84,
+   "frame_end": 88
+  },
+  {
+   "i": 12,
+   "word": "gone,",
+   "start": 2.981,
+   "end": 3.281,
+   "frame_start": 90,
+   "frame_end": 99
+  },
+  {
+   "i": 13,
+   "word": "but",
+   "start": 3.58,
+   "end": 3.66,
+   "frame_start": 108,
+   "frame_end": 110
+  },
+  {
+   "i": 14,
+   "word": "her",
+   "start": 3.66,
+   "end": 3.8,
+   "frame_start": 110,
+   "frame_end": 115
+  },
+  {
+   "i": 15,
+   "word": "stinger",
+   "start": 3.8,
+   "end": 4.24,
+   "frame_start": 115,
+   "frame_end": 128
+  },
+  {
+   "i": 16,
+   "word": "is",
+   "start": 4.24,
+   "end": 4.38,
+   "frame_start": 128,
+   "frame_end": 132
+  },
+  {
+   "i": 17,
+   "word": "still",
+   "start": 4.38,
+   "end": 4.7,
+   "frame_start": 132,
+   "frame_end": 142
+  },
+  {
+   "i": 18,
+   "word": "working.",
+   "start": 4.7,
+   "end": 5.121,
+   "frame_start": 142,
+   "frame_end": 154
+  },
+  {
+   "i": 19,
+   "word": "It",
+   "start": 5.435,
+   "end": 5.52,
+   "frame_start": 164,
+   "frame_end": 166
+  },
+  {
+   "i": 20,
+   "word": "ripped",
+   "start": 5.52,
+   "end": 5.92,
+   "frame_start": 166,
+   "frame_end": 178
+  },
+  {
+   "i": 21,
+   "word": "out",
+   "start": 5.92,
+   "end": 6.12,
+   "frame_start": 178,
+   "frame_end": 184
+  },
+  {
+   "i": 22,
+   "word": "of",
+   "start": 6.12,
+   "end": 6.2,
+   "frame_start": 184,
+   "frame_end": 187
+  },
+  {
+   "i": 23,
+   "word": "her",
+   "start": 6.2,
+   "end": 6.34,
+   "frame_start": 187,
+   "frame_end": 191
+  },
+  {
+   "i": 24,
+   "word": "with",
+   "start": 6.34,
+   "end": 6.48,
+   "frame_start": 191,
+   "frame_end": 195
+  },
+  {
+   "i": 25,
+   "word": "its",
+   "start": 6.48,
+   "end": 6.621,
+   "frame_start": 195,
+   "frame_end": 199
+  },
+  {
+   "i": 26,
+   "word": "own",
+   "start": 6.73,
+   "end": 6.9,
+   "frame_start": 202,
+   "frame_end": 208
+  },
+  {
+   "i": 27,
+   "word": "muscles,",
+   "start": 6.9,
+   "end": 7.421,
+   "frame_start": 208,
+   "frame_end": 223
+  },
+  {
+   "i": 28,
+   "word": "and",
+   "start": 7.67,
+   "end": 7.74,
+   "frame_start": 231,
+   "frame_end": 233
+  },
+  {
+   "i": 29,
+   "word": "its",
+   "start": 7.74,
+   "end": 7.881,
+   "frame_start": 233,
+   "frame_end": 237
+  },
+  {
+   "i": 30,
+   "word": "own",
+   "start": 7.98,
+   "end": 8.161,
+   "frame_start": 240,
+   "frame_end": 245
+  },
+  {
+   "i": 31,
+   "word": "bundle",
+   "start": 8.302,
+   "end": 8.58,
+   "frame_start": 250,
+   "frame_end": 258
+  },
+  {
+   "i": 32,
+   "word": "of",
+   "start": 8.58,
+   "end": 8.68,
+   "frame_start": 258,
+   "frame_end": 261
+  },
+  {
+   "i": 33,
+   "word": "nerves.",
+   "start": 8.68,
+   "end": 9.142,
+   "frame_start": 261,
+   "frame_end": 275
+  },
+  {
+   "i": 34,
+   "word": "Two",
+   "start": 9.58,
+   "end": 9.742,
+   "frame_start": 288,
+   "frame_end": 293
+  },
+  {
+   "i": 35,
+   "word": "barbed",
+   "start": 9.902,
+   "end": 10.182,
+   "frame_start": 298,
+   "frame_end": 306
+  },
+  {
+   "i": 36,
+   "word": "blades",
+   "start": 10.262,
+   "end": 10.622,
+   "frame_start": 308,
+   "frame_end": 319
+  },
+  {
+   "i": 37,
+   "word": "take",
+   "start": 10.702,
+   "end": 10.882,
+   "frame_start": 322,
+   "frame_end": 327
+  },
+  {
+   "i": 38,
+   "word": "turns,",
+   "start": 10.962,
+   "end": 11.362,
+   "frame_start": 329,
+   "frame_end": 341
+  },
+  {
+   "i": 39,
+   "word": "sawing",
+   "start": 11.565,
+   "end": 11.922,
+   "frame_start": 347,
+   "frame_end": 358
+  },
+  {
+   "i": 40,
+   "word": "deeper",
+   "start": 12.042,
+   "end": 12.38,
+   "frame_start": 362,
+   "frame_end": 372
+  },
+  {
+   "i": 41,
+   "word": "into",
+   "start": 12.38,
+   "end": 12.6,
+   "frame_start": 372,
+   "frame_end": 379
+  },
+  {
+   "i": 42,
+   "word": "your",
+   "start": 12.6,
+   "end": 12.78,
+   "frame_start": 379,
+   "frame_end": 384
+  },
+  {
+   "i": 43,
+   "word": "skin.",
+   "start": 12.78,
+   "end": 13.102,
+   "frame_start": 384,
+   "frame_end": 394
+  },
+  {
+   "i": 44,
+   "word": "And",
+   "start": 13.455,
+   "end": 13.542,
+   "frame_start": 404,
+   "frame_end": 407
+  },
+  {
+   "i": 45,
+   "word": "every",
+   "start": 13.66,
+   "end": 13.963,
+   "frame_start": 410,
+   "frame_end": 419
+  },
+  {
+   "i": 46,
+   "word": "stroke",
+   "start": 13.965,
+   "end": 14.383,
+   "frame_start": 419,
+   "frame_end": 432
+  },
+  {
+   "i": 47,
+   "word": "pumps",
+   "start": 14.523,
+   "end": 14.763,
+   "frame_start": 436,
+   "frame_end": 443
+  },
+  {
+   "i": 48,
+   "word": "in",
+   "start": 14.765,
+   "end": 14.903,
+   "frame_start": 443,
+   "frame_end": 448
+  },
+  {
+   "i": 49,
+   "word": "more",
+   "start": 14.905,
+   "end": 15.263,
+   "frame_start": 448,
+   "frame_end": 458
+  },
+  {
+   "i": 50,
+   "word": "venom.",
+   "start": 15.265,
+   "end": 15.643,
+   "frame_start": 458,
+   "frame_end": 470
+  },
+  {
+   "i": 51,
+   "word": "It",
+   "start": 16.045,
+   "end": 16.103,
+   "frame_start": 482,
+   "frame_end": 484
+  },
+  {
+   "i": 52,
+   "word": "even",
+   "start": 16.105,
+   "end": 16.283,
+   "frame_start": 484,
+   "frame_end": 489
+  },
+  {
+   "i": 53,
+   "word": "gives",
+   "start": 16.343,
+   "end": 16.503,
+   "frame_start": 491,
+   "frame_end": 496
+  },
+  {
+   "i": 54,
+   "word": "off",
+   "start": 16.505,
+   "end": 16.663,
+   "frame_start": 496,
+   "frame_end": 500
+  },
+  {
+   "i": 55,
+   "word": "a",
+   "start": 16.665,
+   "end": 16.723,
+   "frame_start": 500,
+   "frame_end": 502
+  },
+  {
+   "i": 56,
+   "word": "smell",
+   "start": 16.725,
+   "end": 17.083,
+   "frame_start": 502,
+   "frame_end": 513
+  },
+  {
+   "i": 57,
+   "word": "like",
+   "start": 17.085,
+   "end": 17.223,
+   "frame_start": 513,
+   "frame_end": 517
+  },
+  {
+   "i": 58,
+   "word": "bananas.",
+   "start": 17.303,
+   "end": 17.823,
+   "frame_start": 520,
+   "frame_end": 535
+  },
+  {
+   "i": 59,
+   "word": "To",
+   "start": 18.155,
+   "end": 18.243,
+   "frame_start": 545,
+   "frame_end": 548
+  },
+  {
+   "i": 60,
+   "word": "other",
+   "start": 18.245,
+   "end": 18.483,
+   "frame_start": 548,
+   "frame_end": 555
+  },
+  {
+   "i": 61,
+   "word": "bees,",
+   "start": 18.523,
+   "end": 18.763,
+   "frame_start": 556,
+   "frame_end": 563
+  },
+  {
+   "i": 62,
+   "word": "that",
+   "start": 18.983,
+   "end": 19.123,
+   "frame_start": 570,
+   "frame_end": 574
+  },
+  {
+   "i": 63,
+   "word": "means,",
+   "start": 19.125,
+   "end": 19.404,
+   "frame_start": 574,
+   "frame_end": 583
+  },
+  {
+   "i": 64,
+   "word": "sting",
+   "start": 19.67,
+   "end": 19.964,
+   "frame_start": 591,
+   "frame_end": 599
+  },
+  {
+   "i": 65,
+   "word": "here.",
+   "start": 19.965,
+   "end": 20.224,
+   "frame_start": 599,
+   "frame_end": 607
+  },
+  {
+   "i": 66,
+   "word": "You've",
+   "start": 20.665,
+   "end": 20.824,
+   "frame_start": 620,
+   "frame_end": 625
+  },
+  {
+   "i": 67,
+   "word": "probably",
+   "start": 20.864,
+   "end": 21.204,
+   "frame_start": 626,
+   "frame_end": 637
+  },
+  {
+   "i": 68,
+   "word": "heard,",
+   "start": 21.205,
+   "end": 21.524,
+   "frame_start": 637,
+   "frame_end": 646
+  },
+  {
+   "i": 69,
+   "word": "scrape",
+   "start": 21.895,
+   "end": 22.224,
+   "frame_start": 657,
+   "frame_end": 667
+  },
+  {
+   "i": 70,
+   "word": "it",
+   "start": 22.225,
+   "end": 22.304,
+   "frame_start": 667,
+   "frame_end": 670
+  },
+  {
+   "i": 71,
+   "word": "with",
+   "start": 22.305,
+   "end": 22.424,
+   "frame_start": 670,
+   "frame_end": 673
+  },
+  {
+   "i": 72,
+   "word": "a",
+   "start": 22.425,
+   "end": 22.504,
+   "frame_start": 673,
+   "frame_end": 676
+  },
+  {
+   "i": 73,
+   "word": "credit",
+   "start": 22.544,
+   "end": 22.824,
+   "frame_start": 677,
+   "frame_end": 685
+  },
+  {
+   "i": 74,
+   "word": "card,",
+   "start": 22.864,
+   "end": 23.064,
+   "frame_start": 686,
+   "frame_end": 692
+  },
+  {
+   "i": 75,
+   "word": "never",
+   "start": 23.415,
+   "end": 23.724,
+   "frame_start": 703,
+   "frame_end": 712
+  },
+  {
+   "i": 76,
+   "word": "pinch",
+   "start": 23.824,
+   "end": 24.044,
+   "frame_start": 715,
+   "frame_end": 722
+  },
+  {
+   "i": 77,
+   "word": "it.",
+   "start": 24.045,
+   "end": 24.184,
+   "frame_start": 722,
+   "frame_end": 726
+  },
+  {
+   "i": 78,
+   "word": "So",
+   "start": 24.505,
+   "end": 24.644,
+   "frame_start": 736,
+   "frame_end": 740
+  },
+  {
+   "i": 79,
+   "word": "one",
+   "start": 24.645,
+   "end": 24.905,
+   "frame_start": 740,
+   "frame_end": 748
+  },
+  {
+   "i": 80,
+   "word": "scientist",
+   "start": 24.905,
+   "end": 25.425,
+   "frame_start": 748,
+   "frame_end": 763
+  },
+  {
+   "i": 81,
+   "word": "took",
+   "start": 25.525,
+   "end": 25.665,
+   "frame_start": 766,
+   "frame_end": 770
+  },
+  {
+   "i": 82,
+   "word": "seventy",
+   "start": 25.665,
+   "end": 26.205,
+   "frame_start": 770,
+   "frame_end": 787
+  },
+  {
+   "i": 83,
+   "word": "stings",
+   "start": 26.205,
+   "end": 26.605,
+   "frame_start": 787,
+   "frame_end": 799
+  },
+  {
+   "i": 84,
+   "word": "to",
+   "start": 26.665,
+   "end": 26.725,
+   "frame_start": 800,
+   "frame_end": 802
+  },
+  {
+   "i": 85,
+   "word": "find",
+   "start": 26.725,
+   "end": 27.005,
+   "frame_start": 802,
+   "frame_end": 811
+  },
+  {
+   "i": 86,
+   "word": "out.",
+   "start": 27.005,
+   "end": 27.245,
+   "frame_start": 811,
+   "frame_end": 818
+  },
+  {
+   "i": 87,
+   "word": "It",
+   "start": 27.725,
+   "end": 27.805,
+   "frame_start": 832,
+   "frame_end": 835
+  },
+  {
+   "i": 88,
+   "word": "made",
+   "start": 27.805,
+   "end": 28.005,
+   "frame_start": 835,
+   "frame_end": 841
+  },
+  {
+   "i": 89,
+   "word": "no",
+   "start": 28.005,
+   "end": 28.205,
+   "frame_start": 841,
+   "frame_end": 847
+  },
+  {
+   "i": 90,
+   "word": "difference.",
+   "start": 28.305,
+   "end": 28.665,
+   "frame_start": 850,
+   "frame_end": 860
+  },
+  {
+   "i": 91,
+   "word": "Only",
+   "start": 29.025,
+   "end": 29.245,
+   "frame_start": 871,
+   "frame_end": 878
+  },
+  {
+   "i": 92,
+   "word": "speed",
+   "start": 29.245,
+   "end": 29.685,
+   "frame_start": 878,
+   "frame_end": 891
+  },
+  {
+   "i": 93,
+   "word": "did.",
+   "start": 29.765,
+   "end": 29.965,
+   "frame_start": 893,
+   "frame_end": 899
+  },
+  {
+   "i": 94,
+   "word": "So",
+   "start": 30.36,
+   "end": 30.465,
+   "frame_start": 911,
+   "frame_end": 914
+  },
+  {
+   "i": 95,
+   "word": "forget",
+   "start": 30.465,
+   "end": 30.786,
+   "frame_start": 914,
+   "frame_end": 924
+  },
+  {
+   "i": 96,
+   "word": "the",
+   "start": 30.825,
+   "end": 30.886,
+   "frame_start": 925,
+   "frame_end": 927
+  },
+  {
+   "i": 97,
+   "word": "card.",
+   "start": 30.946,
+   "end": 31.186,
+   "frame_start": 929,
+   "frame_end": 936
+  },
+  {
+   "i": 98,
+   "word": "Just",
+   "start": 31.426,
+   "end": 31.586,
+   "frame_start": 943,
+   "frame_end": 948
+  },
+  {
+   "i": 99,
+   "word": "get",
+   "start": 31.806,
+   "end": 31.945,
+   "frame_start": 955,
+   "frame_end": 959
+  },
+  {
+   "i": 100,
+   "word": "it",
+   "start": 31.945,
+   "end": 32.065,
+   "frame_start": 959,
+   "frame_end": 962
+  },
+  {
+   "i": 101,
+   "word": "out.",
+   "start": 32.065,
+   "end": 32.286,
+   "frame_start": 962,
+   "frame_end": 969
+  },
+  {
+   "i": 102,
+   "word": "Because",
+   "start": 32.685,
+   "end": 32.885,
+   "frame_start": 981,
+   "frame_end": 987
+  },
+  {
+   "i": 103,
+   "word": "after",
+   "start": 32.885,
+   "end": 33.106,
+   "frame_start": 987,
+   "frame_end": 994
+  },
+  {
+   "i": 104,
+   "word": "twenty",
+   "start": 33.186,
+   "end": 33.445,
+   "frame_start": 996,
+   "frame_end": 1004
+  },
+  {
+   "i": 105,
+   "word": "seconds,",
+   "start": 33.445,
+   "end": 33.866,
+   "frame_start": 1004,
+   "frame_end": 1016
+  },
+  {
+   "i": 106,
+   "word": "nearly",
+   "start": 34.185,
+   "end": 34.446,
+   "frame_start": 1026,
+   "frame_end": 1034
+  },
+  {
+   "i": 107,
+   "word": "all",
+   "start": 34.595,
+   "end": 34.785,
+   "frame_start": 1038,
+   "frame_end": 1044
+  },
+  {
+   "i": 108,
+   "word": "the",
+   "start": 34.785,
+   "end": 34.885,
+   "frame_start": 1044,
+   "frame_end": 1047
+  },
+  {
+   "i": 109,
+   "word": "venom",
+   "start": 34.885,
+   "end": 35.206,
+   "frame_start": 1047,
+   "frame_end": 1057
+  },
+  {
+   "i": 110,
+   "word": "is",
+   "start": 35.3,
+   "end": 35.406,
+   "frame_start": 1060,
+   "frame_end": 1063
+  },
+  {
+   "i": 111,
+   "word": "already",
+   "start": 35.535,
+   "end": 35.907,
+   "frame_start": 1067,
+   "frame_end": 1078
+  },
+  {
+   "i": 112,
+   "word": "in",
+   "start": 36.0,
+   "end": 36.125,
+   "frame_start": 1081,
+   "frame_end": 1084
+  },
+  {
+   "i": 113,
+   "word": "you.",
+   "start": 36.125,
+   "end": 36.327,
+   "frame_start": 1084,
+   "frame_end": 1090
+  }
+ ],
+ "beats": [
+  {
+   "name": "S01 the sting",
+   "frame_start": 1,
+   "frame_end": 75,
+   "text": "You have twenty seconds to get this stinger out."
+  },
+  {
+   "name": "S02 still working",
+   "frame_start": 76,
+   "frame_end": 163,
+   "text": "The bee is gone, but her stinger is still working."
+  },
+  {
+   "name": "S03 own muscles, own nerves",
+   "frame_start": 164,
+   "frame_end": 287,
+   "text": "It ripped out of her with its own muscles, and its own bundle of nerves."
+  },
+  {
+   "name": "S04 two blades",
+   "frame_start": 288,
+   "frame_end": 403,
+   "text": "Two barbed blades take turns, sawing deeper into your skin."
+  },
+  {
+   "name": "S05 the pump",
+   "frame_start": 404,
+   "frame_end": 481,
+   "text": "And every stroke pumps in more venom."
+  },
+  {
+   "name": "S06 bananas",
+   "frame_start": 482,
+   "frame_end": 544,
+   "text": "It even gives off a smell like bananas."
+  },
+  {
+   "name": "S07 sting here",
+   "frame_start": 545,
+   "frame_end": 619,
+   "text": "To other bees, that means, sting here."
+  },
+  {
+   "name": "S08 scrape it",
+   "frame_start": 620,
+   "frame_end": 735,
+   "text": "You've probably heard, scrape it with a credit card, never pinch it."
+  },
+  {
+   "name": "S09 seventy stings",
+   "frame_start": 736,
+   "frame_end": 831,
+   "text": "So one scientist took seventy stings to find out."
+  },
+  {
+   "name": "S10 no difference",
+   "frame_start": 832,
+   "frame_end": 910,
+   "text": "It made no difference. Only speed did."
+  },
+  {
+   "name": "S11 get it out",
+   "frame_start": 911,
+   "frame_end": 980,
+   "text": "So forget the card. Just get it out."
+  },
+  {
+   "name": "S12 or wait",
+   "frame_start": 981,
+   "frame_end": 1100,
+   "text": "Because after twenty seconds, nearly all the venom is already in you."
+  }
+ ],
+ "clock": {
+  "start_frame": 77,
+  "zero_frame": 677
+ }
+}
