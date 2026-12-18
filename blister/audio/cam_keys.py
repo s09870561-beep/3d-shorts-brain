@@ -18,8 +18,12 @@ def speed(g,f):
     orb=math.radians(math.hypot(z1-z0,e1-e0))*1.0
     aim=np.linalg.norm(a1-a0)/dm*lm/36
     return 100*(zoom*.5+orb+aim*.5)   # ~ % of frame per frame
-NF=1098;out=[]
+def azrate(g,f): return g(f+.5)[2]-g(f-.5)[2]
+def zoom(g,f): a=g(f-.5);b=g(f+.5);return math.log((b[1]/b[4])/(a[1]/a[4]))   # + = pulling out, - = pushing in
+NF=1098;out=[];az=[];zm=[]
 for f in range(1,NF+1):
-    w='macro' if 262<=f<=634 else 'foot'
-    out.append(speed(macro if w=='macro' else foot,f))
-json.dump(out,open(sys.argv[1],'w'));print('ok')
+    g=macro if 262<=f<=634 else foot
+    out.append(speed(g,f));az.append(azrate(g,f));zm.append(zoom(g,f))
+json.dump(out,open(sys.argv[1],'w'))
+if len(sys.argv)>2: json.dump(dict(speed=out,az=az,zoom=zm),open(sys.argv[2],'w'))
+print('ok')

@@ -77,3 +77,14 @@ New files are in `assets/blister/sfx/`, the rest come from the bee sting, ingrow
 | 871122 | Foetal_Heartbeat_Through_Doppler_Machine | SignatureSoundsOrg |
 | 876909 | Rubber stretch | ottoojala |
 | 877977 | Whoosh Deep Heavy | Qvantor |
+| 237980 | Very Big Whoosh | Paul368 |
+| 683096 | Woosh | florianreichelt |
+| 449996 | whoosh_short_mid.wav | DJT4NN3R |
+| 27281 | Epic whoosh.wav | EcoDTR |
+| 423799 | Little Whoosh 2 | ch_ase |
+| 60013 | Whoosh | qubodup |
+| 352719 | Woosh (stick swung in the air) | Dalesome |
+| 877980 | Whoosh Fly-By Doppler | Qvantor |
+| 332003 | whoosh.wav | LloydEvans09 |
+
+Whoosh design v3 (2026-12-19): all CC0 from Freesound, checked with the AudioSet tagger. Rejected after tagging: 349698 "light slow swoosh" (= snort/breath), 146932 "Wind Gust" (= ocean), 80937 "gust of wind" (= vehicle), 389590 "Swing Woosh" (= chopping), 268226 "Woosh 2" (= rubbing).

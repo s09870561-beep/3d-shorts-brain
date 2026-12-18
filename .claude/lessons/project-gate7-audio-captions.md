@@ -51,6 +51,19 @@ Related: [[feedback-vo-pick-by-ear]], [[project-blender52-gotchas]]
   - Real impacts keep long 90-150 Hz tails: decay-envelope them (tau 0.4 s).
   - Whisper on the full file is context-fragile: one word flipped when unrelated windows changed. Judge intelligibility with per-shot excerpt transcription (`_temp/cactus_sd6/local_wer.py`).
 
+- **Whoosh design (blister v3b, 2026-12-19).** The user rejected a version where the whooshes were only made louder ("didn't feel perfect"), so they are now designed per move. Reuse `blister/audio/whoosh_engine.py`; mix_blister.py exec's it and calls `WH_FINISH()`:
+  - `cam_keys.py` exports camera speed, orbit and zoom per frame from the scene key tables, into `cam_motion.json`. Measuring motion from the video fails on a flat background.
+  - One whoosh per speed peak, built in layers:
+    - **AIR core:** a real whoosh re-timed so its swell matches the move's acceleration. Its peak lands half a frame before the fastest frame. It is re-shaped by the speed curve, through a lowpass that opens with speed (dark when slow, up to 15 kHz on whips).
+    - **GLIDE:** for moves longer than 0.8 s, a long whoosh flattened into steady air (divide by its own envelope), then shaped by speed^1.1. The air keeps moving until the camera settles, and fades within 10 frames after.
+    - **TOP:** a short swish on moves with speed > 3.
+    - **LOW:** a 240 Hz layer on moves with speed > 4.5.
+    - Pan follows the orbit direction. Music dips 2.5 dB under whips.
+  - Each move is levelled as one group against the rest of the mix: -8.5 dB for slow moves up to -2.5 dB for whips, and never louder than voice -2.5 dB (phone band) while someone talks.
+  - Smooth the speed only across world dissolves; elsewhere, smoothing merges nearby moves.
+  - Clamp every `uniform_filter1d` result before sqrt or power. Tiny negatives become NaN and silently drop layers (they made the whole mix NaN once).
+  - Check with `wh_audit.py`, the level per frame against speed, and `wh_spec.py`. The spectrogram hides dark glides, so trust the numbers.
+  - Freesound titles lie, so tag every whoosh. Rejected: 349698, 146932, 80937, 389590, 268226.
 - Whooshes were inaudible AGAIN on blister v2 (2026-12-19): 24 of 25 sat 15-29 dB under the rest of the mix, because hand-set cue levels lose against music, VO and hero SFX. Now automated, so reuse it (`blister/audio/`):
   - `cam_keys.py` gets the camera speed per frame from the scene's own key tables (exact; no Blender needed). Measuring from the video fails on the flat Zack background, which has no texture, so it reads as "not moving".
   - Every speed peak (find_peaks height .75, prominence .35) gets a whoosh.

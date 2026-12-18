@@ -11,7 +11,7 @@ def rd(p):
     return C[p]
 def P(i): USED.add(str(i));return next(d for d in DS if os.path.exists(f'{d}{i}.mp3'))+f'{i}.mp3'
 def flt(x,t,f,o=2): return sosfiltfilt(butter(o,f,t,fs=SR,output='sos'),x,axis=0)
-def ste(x,n=2400): return np.sqrt(uniform_filter1d(np.square(x).mean(1) if x.ndim>1 else np.square(x),n)+1e-15)
+def ste(x,n=2400): return np.sqrt(np.maximum(uniform_filter1d(np.square(x).mean(1) if x.ndim>1 else np.square(x),n),0)+1e-15)
 def safe(x): return x if np.corrcoef(x[:,0],x[:,1])[0,1]>=.6 else np.c_[x[:,0],x[:,0]]       # phones are mono
 vo=rd('blister/blister_vo_v2_LOCKED.wav')[:NS];vo=np.pad(vo,((0,NS-len(vo)),(0,0)));e_=ste(vo,4800);act=e_>e_.max()*.06;VR=rms(vo[act]);act=uniform_filter1d(maximum_filter1d(act.astype(float),int(.12*SR)),int(.08*SR))
 B={k:np.zeros((NS,2)) for k in('hero','fx','wh','amb')};LOG=[]
@@ -80,22 +80,22 @@ snap=lambda f,g,k=0,sp=1.,pan=0.,**q: cue((187354,180149)[k%2],f,g,(.55,9.5)[k%2
 tink=lambda f,g,sp=1.,pan=0.,**q: cue(568984,f,g,4.6,.5,sp=sp,lo=600,pan=pan,fo=.3,**q)
 # ------------------------------------------------ S01 pop, rip, germs walk in (v2 hook)
 import random;rg=random.Random(9)
-creak(3,-10,2,1.25);cue(392624,5,-1.5,bus='hero',sp=1.12);cue(253956,5,-4,bus='hero',sp=.85);cue(103354,6,-6,1.86,.5,bus='hero',fo=.25,pan=-.2);cue(563315,7,-9,lo=120);sub(5,-3,2,.9);whoosh('sword',12,-12,1.15,(0,-.5))
-whoosh('quick',17,-10,1.,(-.6,-.1));tink(21,-8,.9,-.1);wet(22,-11,1,1.1);creak(25,-9,0,1.1);creak(29,-8,3,1.25)
-cue(876909,30,-11,19.0,.4,at='end',fi=.1,fo=.02);cue(383856,36,-4,14.95,.62,at=15.25,bus='hero',lo=120,fi=.02,fo=.12);cue(30931,36,-5,bus='hero');cue(530919,33,-4.5,0,.6,at='in',bus='hero',fo=.3);snap(42,-5,0,.9,bus='hero');sub(42,-3.5,2,1.2);whoosh('h2',47,-9,1.2,(0,-.5))
+creak(3,-10,2,1.25);cue(392624,5,-1.5,bus='hero',sp=1.12);cue(253956,5,-4,bus='hero',sp=.85);cue(103354,6,-6,1.86,.5,bus='hero',fo=.25,pan=-.2);cue(563315,7,-9,lo=120);sub(5,-3,2,.9);
+tink(21,-8,.9,-.1);wet(22,-11,1,1.1);creak(25,-9,0,1.1);creak(29,-8,3,1.25)
+cue(876909,30,-11,19.0,.4,at='end',fi=.1,fo=.02);cue(383856,36,-4,14.95,.62,at=15.25,bus='hero',lo=120,fi=.02,fo=.12);cue(30931,36,-5,bus='hero');cue(530919,33,-4.5,0,.6,at='in',bus='hero',fo=.3);snap(42,-5,0,.9,bus='hero');sub(42,-3.5,2,1.2);
 for k,f in enumerate((64,86,104,121)): throb(f,(-9.5,-8,-7,-6)[k],k)
 SQ=(12.72,24.75,38.89,58.67,97.01,104.75,107.18,117.81,122.50,127.61,131.71)                 # real slime squishes, small and quick: many wet feet
 f_=57.
 for k in range(30): cue(680447,f_,-17+6.5*min(1,(f_-57)/50)+rg.uniform(-1.5,1.),SQ[k%11]-.07,.17,sp=rg.uniform(1.25,1.75),lo=220,fi=.01,fo=.07,pan=rg.uniform(-.7,.7));f_+=3.1*.975**k+rg.uniform(-.4,.4)
-wet(98,-11,0,.9);wet(109,-10,6,.85);wet(118,-9,2,.9);cue(110218,130,-11,2.2,1.6,at='end',lo=220,fi=.7,fo=.02,bus='wh');whoosh('h1',127,-11,1.2,(.1,-.4))
+wet(98,-11,0,.9);wet(109,-10,6,.85);wet(118,-9,2,.9);cue(110218,130,-11,2.2,1.6,at='end',lo=220,fi=.7,fo=.02,bus='wh');
 # ------------------------------------------------ S02 the shoe takes the blame
-whoosh('h3',139,-9,1.5);cue(320876,145,-9,13.1,.5,lo=120,bus='hero');cue(459964,147,-4.5,14.95,.4,bus='hero',lo=60,sp=.8);cue(531013,147,-7,5.7,.3,bus='hero',sp=.7);sub(147,-5,1,.9)
+cue(320876,145,-9,13.1,.5,lo=120,bus='hero');cue(459964,147,-4.5,14.95,.4,bus='hero',lo=60,sp=.8);cue(531013,147,-7,5.7,.3,bus='hero',sp=.7);sub(147,-5,1,.9)
 for k,f in enumerate((157,163,169)): cue(525267,f,-6.5,(7.80,8.66,9.47)[k],.26,sp=.95,lo=160,fi=.02,fo=.07,pan=.25);cue(187343,f,-15+k,sp=(.8,.9,.75)[k],pan=.25)
-whoosh('h2',177,-9.5,1.1,(0,-.2));cue(320876,174,-12,13.1,.4,lo=150)
+cue(320876,174,-12,13.1,.4,lo=150)
 # ------------------------------------------------ S03 it was the bone
-cue(632344,180,-13,0,1.5,at='in',fo=.8,sp=.9);whoosh('deep',186,-12,1.);cue(110218,195,-12,2.2,.9,at='end',lo=250,fi=.4,fo=.02,bus='wh');thud(196,-3,1.,sat=1.);sub(196,-4,3,1.5);cue(531013,196,-9,5.7,.3,sp=.62,bus='hero')
-creak(214,-12,4,.8);whoosh('body',222,-12,1.3);cue(459964,227,0.,0,.35,at='in',bus='hero',lo=55,sp=.75);cue(640204,227,-4.5,bus='hero',sp=.9);sub(227,-4,2,1.1);cue(531013,229,-13,9.6,.2,sp=.7)
-cue(554561,238,-9.5,6.3,.75,lo=180,fi=.1,fo=.2,sp=1.05);whoosh('h3',253,-7.5,1.2);whoosh('low',258,-11,.9,hi=1400)
+cue(632344,180,-13,0,1.5,at='in',fo=.8,sp=.9);cue(110218,195,-12,2.2,.9,at='end',lo=250,fi=.4,fo=.02,bus='wh');thud(196,-3,1.,sat=1.);sub(196,-4,3,1.5);cue(531013,196,-9,5.7,.3,sp=.62,bus='hero')
+creak(214,-12,4,.8);cue(459964,227,0.,0,.35,at='in',bus='hero',lo=55,sp=.75);cue(640204,227,-4.5,bus='hero',sp=.9);sub(227,-4,2,1.1);cue(531013,229,-13,9.6,.2,sp=.7)
+cue(554561,238,-9.5,6.3,.75,lo=180,fi=.1,fo=.2,sp=1.05);
 # ------------------------------------------------ S04 threads bite, bone slides: each stroke a heavy drag, panned with the arrow
 for k,f in enumerate((264,268,272,277)): cue((267713,119862)[k%2],f,-10.5-1.2*k,(1.50,.95)[k%2],.2,sp=(.9,1.,1.1,.95)[k],lo=200,fi=.01,fo=.06,pan=(-.4,.3,-.1,.4)[k])
 wet(265,-13,0,.8)
@@ -108,49 +108,44 @@ import random;rs=random.Random(4)
 for k in range(9): snap(367.5+.8*k,-15+.8*k,k,1.25-.03*k,pan=rs.uniform(-.5,.5))
 cue(530919,376,-2.5,0,.6,at='in',bus='hero',fo=.3);cue(30931,377,-4,bus='hero',sp=.85);cue(262583,376,-7,5.1,.5,bus='hero',sp=.85,lo=120,fo=.2);sub(376,-2.5,3,1.6);snap(375.5,-5,0,.8,bus='hero')
 for k in range(10): snap(377+1.1*k,-12-.8*k,k,.85+.06*(k%4),pan=rs.uniform(-.6,.6))
-cue(222363,387,-12,35.36,.3,sp=.7,lo=70);whoosh('deep',396,-13,.9,hi=1500)
+cue(222363,387,-12,35.36,.3,sp=.7,lo=70);
 for k,f in enumerate((393,407)): throb(f,-10-1.5*k,k)
-whoosh('h1',418,-9,1.2);cue(554561,416,-13,22.3,.5,lo=250,sp=1.1)
+cue(554561,416,-13,22.3,.5,lo=250,sp=1.1)
 # ------------------------------------------------ S06 fluid, cushion
 for k in range(9): drip(431+2.6*k+rs.uniform(-.6,.6),-13.5+rs.uniform(-1.5,1.5),k,.75+.05*(k%5),rs.uniform(-.5,.5))
 cue(434144,470,-9.5,1.55,2.1,at='end',lo=120,fi=.5,fo=.35,sp=.92,env=[(0,-8),(.6,0),(1,1)],bus='hero');cue(638628,456,-14,16.0,1.6,at='in',fi=.3,fo=.5);cue(876909,478,-13,17.1,.7,sp=.75,fi=.2,fo=.2);cue(355041,485,-13,23.0,.6,sp=.8,fo=.3)
-whoosh('body',500,-9.5,1.1);cue(554561,503,-12,6.5,.4,lo=200);cue(876909,511,-8,17.3,.55,sp=.68,fi=.12,fo=.12,bus='hero');wet(509,-10,0,.75,bus='hero');sub(510,-7,1,.8);cue(355041,518,-6.5,23.0,.6,bus='hero',fo=.3,sp=1.1);whoosh('h2',522,-11,1.3)
+cue(554561,503,-12,6.5,.4,lo=200);cue(876909,511,-8,17.3,.55,sp=.68,fi=.12,fo=.12,bus='hero');wet(509,-10,0,.75,bus='hero');sub(510,-7,1,.8);cue(355041,518,-6.5,23.0,.6,bus='hero',fo=.3,sp=1.1);
 # ------------------------------------------------ S07 new cells: tiny soft pops that climb
-whoosh('low',549,-11,1.,hi=1500);cue(865358,556,-14,.5,1.6,at='in',sp=.8,lo=120,fo=.3)
+cue(865358,556,-14,.5,1.6,at='in',sp=.8,lo=120,fo=.3)
 CB_=[557+4.2*k*.97**k for k in range(16)]
 for k,f in enumerate(CB_): drip(f,-14.5+rs.uniform(-1.5,1.),(2,3,0,2)[k%4],.62+.045*k,rs.uniform(-.5,.5))
-cue(632344,562,-18,0,1.5,at='in',fo=.9);whoosh('trail',608,-13,1.1)
+cue(632344,562,-18,0,1.5,at='in',fo=.9);
 # ------------------------------------------------ S08 eighty-three people
-whoosh('h3',634,-9.5,1.3);whoosh('long',668,-13,1.15);whoosh('h4',680,-10,1.)
+
 for k in range(16): cue(854140,683+k,-15+.3*k,(11.95,12.39,11.33)[k%3],.09,sp=.9+.025*k,lo=700,fo=.03,pan=.1*(-1)**k)
 thud(699,-2.5,1.,sat=1.);sub(699,-5,2,1.2);cue(439258,721,-9,12.75,1.2,at='in',lo=200,fi=.02,fo=.4,bus='hero')
 for k in range(26): drip(718+1.05*k+rs.uniform(-.4,.4),-12.5-.12*k+rs.uniform(-1.5,1.5),(2,3,1,2)[k%4],.8+.35*rs.random(),rs.uniform(-.7,.7))
 cue(253956,718.5,-7,sp=.9,bus='hero')
 for k,f in enumerate((746,751.5,757)): cue(187343,f,-13.5-k,sp=(1.3,1.45,1.25)[k])
-whoosh('h1',769,-7,1.2)
+
 # ------------------------------------------------ S09 covered is quiet, bare hurts
 cue(531013,778,-11,5.7,.3,sp=.75);wet(780,-14,1,1.,pan=-.4);cue(444791,786,-16,6.28,.2,sp=.9,pan=-.4)
 cue(398274,799,-11.5,0,.8,at='in',lo=300,fo=.4,pan=.45)
 for k,f in enumerate((799,812,825)): throb(f,(-6.5,-7,-8)[k],k)
-whoosh('h2',838,-8.5,1.1,(.3,-.1))
+
 # ------------------------------------------------ S10 swollen, then one tiny hole
 cue(876909,846,-9,17.1,.8,sp=.62,fi=.2,fo=.25);wet(851,-11,0,.7)
 for k,f in enumerate((870,884,898)): throb(f,(-7,-8,-9.5)[k],k)
-whoosh('sword',900,-12,.8,(.5,.1));tink(927,-9.5,1.45,.1,bus='hero');cue(632344,926,-16,0,1.,at='in',fo=.6)
-cue(401542,936,-4,bus='hero',sp=1.1);cue(103354,938,-12,3.14,.3,sp=1.1,fo=.2);cue(638628,942,-13,16.0,1.0,at='in',fi=.1,fo=.4);drip(950,-13,0,.8);drip(960,-15,1,.75);whoosh('sword',954,-14,1.,(0,.5))
+tink(927,-9.5,1.45,.1,bus='hero');cue(632344,926,-16,0,1.,at='in',fo=.6)
+cue(401542,936,-4,bus='hero',sp=1.1);cue(103354,938,-12,3.14,.3,sp=1.1,fo=.2);cue(638628,942,-13,16.0,1.0,at='in',fi=.1,fo=.4);drip(950,-13,0,.8);drip(960,-15,1,.75);
 # ------------------------------------------------ S11 don't
-whoosh('quick',972,-11,.85,(.6,.1));tink(981,-9,.9,.15);creak(987,-9,1,1.1,bus='hero');creak(991,-9,3,1.2);cue(770121,996,-6,4.0,.4,lo=120,bus='hero',fi=.01,fo=.12);sub(996,-7,1,.7);whoosh('h2',999,-7,1.35,(.1,.8));tink(1003,-13,1.1,.5);wet(1001,-13,2,.9)
+tink(981,-9,.9,.15);creak(987,-9,1,1.1,bus='hero');creak(991,-9,3,1.2);cue(770121,996,-6,4.0,.4,lo=120,bus='hero',fi=.01,fo=.12);sub(996,-7,1,.7);tink(1003,-13,1.1,.5);wet(1001,-13,2,.9)
 # ------------------------------------------------ S12 it's the bandage
-cue(434144,1034,-14,1.6,1.2,sp=.85,lo=120,fi=.3,fo=.4);cue(876909,1040,-14,17.1,.6,sp=.7,fi=.15,fo=.2);whoosh('long',1044,-15,1.3)
+cue(434144,1034,-14,1.6,1.2,sp=.85,lo=120,fi=.3,fo=.4);cue(876909,1040,-14,17.1,.6,sp=.7,fi=.15,fo=.2);
 cue(383856,1067,-8,2.0,.5,at='end',lo=250,fi=.04,fo=.03,bus='hero');thud(1067,-3,1.,sat=1.);sub(1067,-4,2,1.2);cue(320876,1073,-10,13.1,.4,lo=150);cue(770121,1080,-7,2.6,.4,lo=140,fi=.01,fo=.12,bus='hero')
-whoosh('sword',1090,-11,.85,(-.6,-.1));cue(383856,1096,-11,3.2,.45,at='end',lo=250,sp=1.1,fi=.05,fo=.05);cue(876909,1099,-13,19.0,.5,at='end',fi=.2,fo=.02)
+cue(383856,1096,-11,3.2,.45,at='end',lo=250,sp=1.1,fi=.05,fo=.05);cue(876909,1099,-13,19.0,.5,at='end',fi=.2,fo=.02)
 # ------------------------------------------------ space
-# ------------------------------------------------ v3: a whoosh on EVERY camera move (user 2026-12-19 "whoosh on each camera movement")
-# peaks measured from the camera key tables (cam_keys.py -> speed %/frame); these moves had none. Level by speed, slower = airier.
-CAMWH=((36,'h2',-10.5,1.3,(-.3,.2)),(62,'air',-12.5,.9,(.3,-.2)),(108,'trail',-13,1.,(-.2,.3)),(311,'air',-14,.8,(0,0)),(363,'body',-10.5,1.2,(.2,-.2)),
-       (572,'by',-13.5,1.,(-.3,.2)),(650,'h3',-7,1.15,(-.2,.3)),(852,'quick',-11,1.,(.3,-.2)),(1029,'trail',-12.5,.9,(.2,-.3)))
-for f,n,g,sp,pn in CAMWH: whoosh(n,f,g,sp,pn)
-whoosh('deep',652,-12,1.)                                                        # weight under the biggest move without one (pull-out to the 83 crowd)
+exec(open('blister/audio/whoosh_engine.py',encoding='utf8').read())   # v3: designed whoosh per camera move
 def wetsend(x,i,g,lo,hi):
     h=safe(rd(P(i)));k=int(np.argmax(abs(h).sum(1)));h=h[k+int(.004*SR):k+int(1.2*SR)].copy();h*=np.linspace(1,0,len(h))[:,None]**2;y=np.stack([fftconvolve(x[:,c],h[:,c])[:NS] for c in(0,1)],1);y=flt(flt(y,'high',lo),'low',hi);return y*rms(x)/(rms(y)+1e-12)*db(g)
 gate=lambda a,b:np.interp(FR,a,b)[:,None];dry=B['fx']+B['hero'];OUTS=gate([1,252,264,412,426,548,556,606,616,1098],[1,1,0,0,1,1,0,0,1,1]);INS=1-OUTS
@@ -159,21 +154,7 @@ def carve(x,d,lo=900,hi=5000): b=flt(x,'band',[lo,hi]);return x-b*(1-db(-d*act))
 EMO=np.interp(FR,[1,13,28,37,52,122,147,196,227,262,300,366,371,374,376,390,424,470,510,540,600,640,699,722,760,799,832,870,925,931,936,950,987,992,996,1010,1050,1067,1085,1098],[2,0,.5,2,-.5,1,.5,.5,.5,0,0,.5,-3,-3,1.5,-1,-1,0,.5,-1,-1,-1,1,.5,-1,.5,-1,0,-2,-6,1,-1.5,0,-1,1,-1.5,-1,1.5,-1,1])
 E=db(EMO)[:,None];K=dict(fx=float(os.environ.get('K_FX',-4.5)),wh=float(os.environ.get('K_WH',-3.5)),hero=float(os.environ.get('K_HERO',-3.5)),mu=float(os.environ.get('K_MU',0)),amb=float(os.environ.get('K_AMB',0)))
 st=dict(fx=carve(B['fx'],10)*db(-1.5*act)[:,None]*E*db(K['fx']),whoosh=carve(B['wh'],4)*E*db(K['wh']),hero=carve(B['hero'],3)*E*db(K['hero']),space=carve(sp_,9,400,5000)*E,amb=B['amb']*db(3-6*act)[:,None]*db(K['amb']),music=mu*db(K['mu']))
-# v3: every camera move's whoosh is set against the rest of the mix (they sat 15-29 dB under it in v2 = inaudible).
-# Target whoosh-vs-rest in a -0.3..+0.2 s window at each move's speed peak: -8 dB for slow drifts up to -2.5 dB for whips.
-import json as _j
-from scipy.signal import find_peaks as _fp
-_k=np.array(_j.load(open('_temp/bl_wh/keys.json')));_pk,_pr=_fp(_k,height=.75,prominence=.35,distance=8);WHG=[]
-_rest=sum(v for n,v in st.items() if n!='whoosh')+vo
-for _p,_h in zip(_pk,_pr['peak_heights']):
-    _c=int(_p/30*SR);_a,_b=max(0,_c-int(.3*SR)),_c+int(.2*SR);_r=lambda x:np.sqrt(np.mean(x[_a:_b]**2))+1e-9
-    _t=-8.+5.5*float(np.clip((_h-.8)/8.,0,1));_g=float(np.clip(_t-20*np.log10(_r(st['whoosh'])/_r(_rest)),0,22))
-    _c0,_c1=max(0,_c-int(.6*SR)),_c+int(.6*SR);_ph=flt(st['whoosh'][_c0:_c1].mean(1),'band',[300,7000]);_pk_=20*np.log10(ste(_ph,2400).max()/VR);_sp=act[_c0:_c1].max()>.5
-    _g=min(_g,(-2. if _sp else 1.)-_pk_);WHG.append((_p+1,_h,max(0.,_g)))      # never above voice-2 dB (phone band) while someone talks
-_fx=[1]+[f for f,_,_ in WHG]+[NF];_gx=[WHG[0][2]]+[g for _,_,g in WHG]+[WHG[-1][2]]
-_env=db(np.interp(FR,_fx,_gx,))[:,None];st['whoosh']=st['whoosh']*_env
-_w=carve(B['wh'],4)*E*db(K['wh'])*_env;st['whoosh']=carve(_w,3,900,4500)       # extra 3 dB carve under the voice keeps words clear
-print('WHOOSH gains',' '.join(f'f{f}:{g:+.0f}' for f,_,g in WHG))
+WH_FINISH()
 mix=vo+sum(st.values());side=(mix[:,0]-mix[:,1])/2;mid=mix.mean(1);side=flt(side,'high',150);mix=flt(np.c_[mid+side,mid-side],'high',32)
 def lufs(x):
     o=subprocess.run(['ffmpeg','-hide_banner','-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af','ebur128=peak=true','-f','null','-'],input=x.astype(np.float32).tobytes(),capture_output=True).stderr.decode().split('Summary')[-1];g=lambda k:float(o.split(k)[1].split()[0]);return g('I:'),g('LRA:'),g('Peak:')
