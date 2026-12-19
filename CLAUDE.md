@@ -38,6 +38,7 @@
   1. **Hero Frame Gate:** Polish and preview ONE key frame (e.g., main mechanism + widest reveal) before batch-polishing all shots.
   2. **Playblast Gate:** Export a Material Preview Viewport Playblast with synced audio to verify pacing, 9:16 safe zone, and zero floaty transitions.
   3. **Render Gate:** Render final animation as a **PNG image sequence** (never directly to MP4), then assemble final video, SFX, and captions.
+  4. **Review Panel Gate:** At Gate 2 (preview) and before upload, build the evidence pack and run the 15-agent review panel (`.claude/agents/*-reviewer.md`, how-to in `.claude/review/README.md`); fix every must-fix item in `reviews/00_DIRECTOR_SUMMARY.md` before the final render / upload.
 
 ## 8. Shared Team Lessons (two people work on this project)
 - Two people work here at the same time, each on their own PC and in their own reel folder. Rules and lessons are shared through git, so pull before starting and push after adding a lesson.
