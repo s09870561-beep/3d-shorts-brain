@@ -1,0 +1,680 @@
+[
+{
+"w": "You",
+"s": 0.045,
+"ctc": 0.06,
+"rule": "pause:walkback"
+},
+{
+"w": "fire",
+"s": 0.14,
+"ctc": 0.28,
+"rule": "prev_end"
+},
+{
+"w": "one",
+"s": 0.715,
+"ctc": 0.78,
+"rule": "pause:walkback"
+},
+{
+"w": "bullet",
+"s": 0.94,
+"ctc": 0.94,
+"rule": "stop:ctc"
+},
+{
+"w": "straight",
+"s": 1.2,
+"ctc": 1.32,
+"rule": "prev_end"
+},
+{
+"w": "up.",
+"s": 1.72,
+"ctc": 1.801,
+"rule": "prev_end"
+},
+{
+"w": "Forty-nine",
+"s": 2.255,
+"ctc": 2.321,
+"rule": "pause:walkback"
+},
+{
+"w": "seconds",
+"s": 2.74,
+"ctc": 2.781,
+"rule": "prev_end"
+},
+{
+"w": "later,",
+"s": 3.06,
+"ctc": 3.141,
+"rule": "prev_end"
+},
+{
+"w": "it",
+"s": 3.655,
+"ctc": 3.701,
+"rule": "pause:walkback"
+},
+{
+"w": "comes",
+"s": 3.801,
+"ctc": 3.801,
+"rule": "stop:ctc"
+},
+{
+"w": "back",
+"s": 4.141,
+"ctc": 4.141,
+"rule": "stop:ctc"
+},
+{
+"w": "for",
+"s": 4.345,
+"ctc": 4.401,
+"rule": "gap:onset"
+},
+{
+"w": "you.",
+"s": 4.5,
+"ctc": 4.562,
+"rule": "prev_end"
+},
+{
+"w": "It",
+"s": 5.0,
+"ctc": 5.022,
+"rule": "pause:walkback"
+},
+{
+"w": "climbs",
+"s": 5.122,
+"ctc": 5.122,
+"rule": "stop:ctc"
+},
+{
+"w": "almost",
+"s": 5.5,
+"ctc": 5.522,
+"rule": "gap:onset"
+},
+{
+"w": "three",
+"s": 5.9,
+"ctc": 5.902,
+"rule": "gap:onset"
+},
+{
+"w": "kilometres...",
+"s": 6.222,
+"ctc": 6.222,
+"rule": "stop:ctc"
+},
+{
+"w": "and",
+"s": 7.26,
+"ctc": 7.262,
+"rule": "pause:walkback"
+},
+{
+"w": "stops",
+"s": 7.34,
+"ctc": 7.442,
+"rule": "prev_end"
+},
+{
+"w": "dead.",
+"s": 7.923,
+"ctc": 7.923,
+"rule": "stop:ctc"
+},
+{
+"w": "Still",
+"s": 8.545,
+"ctc": 8.603,
+"rule": "pause:walkback"
+},
+{
+"w": "spinning,",
+"s": 8.825,
+"ctc": 8.883,
+"rule": "prev_end"
+},
+{
+"w": "it",
+"s": 9.56,
+"ctc": 9.583,
+"rule": "pause:walkback"
+},
+{
+"w": "can't",
+"s": 9.683,
+"ctc": 9.683,
+"rule": "stop:ctc"
+},
+{
+"w": "turn",
+"s": 9.903,
+"ctc": 9.903,
+"rule": "stop:ctc"
+},
+{
+"w": "around,",
+"s": 10.065,
+"ctc": 10.103,
+"rule": "prev_end"
+},
+{
+"w": "so",
+"s": 10.73,
+"ctc": 10.784,
+"rule": "pause:walkback"
+},
+{
+"w": "it",
+"s": 11.135,
+"ctc": 11.204,
+"rule": "pause:walkback"
+},
+{
+"w": "falls",
+"s": 11.245,
+"ctc": 11.284,
+"rule": "prev_end"
+},
+{
+"w": "backwards.",
+"s": 11.564,
+"ctc": 11.564,
+"rule": "stop:ctc"
+},
+{
+"w": "The",
+"s": 12.385,
+"ctc": 12.384,
+"rule": "pause:walkback"
+},
+{
+"w": "air",
+"s": 12.565,
+"ctc": 12.644,
+"rule": "gap:onset"
+},
+{
+"w": "brakes",
+"s": 12.804,
+"ctc": 12.804,
+"rule": "stop:ctc"
+},
+{
+"w": "it",
+"s": 13.045,
+"ctc": 13.104,
+"rule": "prev_end"
+},
+{
+"w": "to",
+"s": 13.204,
+"ctc": 13.204,
+"rule": "stop:ctc"
+},
+{
+"w": "just",
+"s": 13.404,
+"ctc": 13.404,
+"rule": "stop:ctc"
+},
+{
+"w": "over",
+"s": 13.675,
+"ctc": 13.785,
+"rule": "gap:onset"
+},
+{
+"w": "three",
+"s": 13.925,
+"ctc": 14.065,
+"rule": "prev_end"
+},
+{
+"w": "hundred",
+"s": 14.325,
+"ctc": 14.445,
+"rule": "prev_end"
+},
+{
+"w": "kilometres",
+"s": 14.705,
+"ctc": 14.705,
+"rule": "stop:ctc"
+},
+{
+"w": "an",
+"s": 15.185,
+"ctc": 15.225,
+"rule": "prev_end"
+},
+{
+"w": "hour.",
+"s": 15.265,
+"ctc": 15.365,
+"rule": "prev_end"
+},
+{
+"w": "That's",
+"s": 16.08,
+"ctc": 16.145,
+"rule": "pause:walkback"
+},
+{
+"w": "the",
+"s": 16.485,
+"ctc": 16.486,
+"rule": "gap:onset"
+},
+{
+"w": "lucky",
+"s": 16.565,
+"ctc": 16.626,
+"rule": "prev_end"
+},
+{
+"w": "shot.",
+"s": 16.825,
+"ctc": 16.906,
+"rule": "prev_end"
+},
+{
+"w": "Tilt",
+"s": 17.545,
+"ctc": 17.546,
+"rule": "pause:walkback"
+},
+{
+"w": "the",
+"s": 17.785,
+"ctc": 17.786,
+"rule": "gap:onset"
+},
+{
+"w": "barrel,",
+"s": 17.906,
+"ctc": 17.906,
+"rule": "stop:ctc"
+},
+{
+"w": "and",
+"s": 18.48,
+"ctc": 18.506,
+"rule": "pause:walkback"
+},
+{
+"w": "it",
+"s": 18.585,
+"ctc": 18.626,
+"rule": "prev_end"
+},
+{
+"w": "never",
+"s": 18.685,
+"ctc": 18.846,
+"rule": "prev_end"
+},
+{
+"w": "stops.",
+"s": 19.045,
+"ctc": 19.126,
+"rule": "prev_end"
+},
+{
+"w": "It",
+"s": 19.82,
+"ctc": 19.847,
+"rule": "pause:walkback"
+},
+{
+"w": "flies",
+"s": 19.885,
+"ctc": 19.967,
+"rule": "prev_end"
+},
+{
+"w": "point",
+"s": 20.347,
+"ctc": 20.347,
+"rule": "stop:ctc"
+},
+{
+"w": "first,",
+"s": 20.585,
+"ctc": 20.687,
+"rule": "prev_end"
+},
+{
+"w": "up",
+"s": 21.21,
+"ctc": 21.247,
+"rule": "pause:walkback"
+},
+{
+"w": "to",
+"s": 21.367,
+"ctc": 21.367,
+"rule": "stop:ctc"
+},
+{
+"w": "three",
+"s": 21.425,
+"ctc": 21.547,
+"rule": "prev_end"
+},
+{
+"w": "kilometres,",
+"s": 21.847,
+"ctc": 21.847,
+"rule": "stop:ctc"
+},
+{
+"w": "onto",
+"s": 22.685,
+"ctc": 22.748,
+"rule": "pause:walkback"
+},
+{
+"w": "someone",
+"s": 22.91,
+"ctc": 22.988,
+"rule": "prev_end"
+},
+{
+"w": "who",
+"s": 23.27,
+"ctc": 23.308,
+"rule": "prev_end"
+},
+{
+"w": "never",
+"s": 23.39,
+"ctc": 23.588,
+"rule": "prev_end"
+},
+{
+"w": "saw",
+"s": 23.81,
+"ctc": 23.888,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 24.01,
+"ctc": 24.068,
+"rule": "prev_end"
+},
+{
+"w": "gun.",
+"s": 24.188,
+"ctc": 24.188,
+"rule": "stop:ctc"
+},
+{
+"w": "One",
+"s": 24.86,
+"ctc": 24.928,
+"rule": "pause:walkback"
+},
+{
+"w": "New",
+"s": 25.01,
+"ctc": 25.088,
+"rule": "prev_end"
+},
+{
+"w": "Year's",
+"s": 25.17,
+"ctc": 25.228,
+"rule": "prev_end"
+},
+{
+"w": "in",
+"s": 25.41,
+"ctc": 25.449,
+"rule": "prev_end"
+},
+{
+"w": "Puerto",
+"s": 25.549,
+"ctc": 25.549,
+"rule": "stop:ctc"
+},
+{
+"w": "Rico,",
+"s": 25.77,
+"ctc": 25.809,
+"rule": "prev_end"
+},
+{
+"w": "they",
+"s": 26.39,
+"ctc": 26.389,
+"rule": "pause:walkback"
+},
+{
+"w": "hit",
+"s": 26.49,
+"ctc": 26.549,
+"rule": "prev_end"
+},
+{
+"w": "nineteen",
+"s": 26.685,
+"ctc": 26.849,
+"rule": "gap:onset"
+},
+{
+"w": "people.",
+"s": 27.369,
+"ctc": 27.369,
+"rule": "stop:ctc"
+},
+{
+"w": "One",
+"s": 28.06,
+"ctc": 28.129,
+"rule": "pause:walkback"
+},
+{
+"w": "died.",
+"s": 28.269,
+"ctc": 28.269,
+"rule": "stop:ctc"
+},
+{
+"w": "In",
+"s": 28.995,
+"ctc": 29.05,
+"rule": "pause:walkback"
+},
+{
+"w": "nineteen",
+"s": 29.09,
+"ctc": 29.17,
+"rule": "prev_end"
+},
+{
+"w": "nineteen,",
+"s": 29.47,
+"ctc": 29.53,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 30.23,
+"ctc": 30.23,
+"rule": "pause:walkback"
+},
+{
+"w": "U.S.",
+"s": 30.31,
+"ctc": 30.43,
+"rule": "prev_end"
+},
+{
+"w": "Army",
+"s": 30.61,
+"ctc": 30.75,
+"rule": "prev_end"
+},
+{
+"w": "tested",
+"s": 30.99,
+"ctc": 30.99,
+"rule": "stop:ctc"
+},
+{
+"w": "this",
+"s": 31.33,
+"ctc": 31.37,
+"rule": "prev_end"
+},
+{
+"w": "in",
+"s": 31.51,
+"ctc": 31.591,
+"rule": "prev_end"
+},
+{
+"w": "Miami.",
+"s": 31.63,
+"ctc": 31.671,
+"rule": "prev_end"
+},
+{
+"w": "Over",
+"s": 32.42,
+"ctc": 32.471,
+"rule": "pause:walkback"
+},
+{
+"w": "five",
+"s": 32.63,
+"ctc": 32.811,
+"rule": "prev_end"
+},
+{
+"w": "hundred",
+"s": 33.07,
+"ctc": 33.151,
+"rule": "prev_end"
+},
+{
+"w": "shots,",
+"s": 33.39,
+"ctc": 33.471,
+"rule": "prev_end"
+},
+{
+"w": "straight",
+"s": 34.025,
+"ctc": 34.091,
+"rule": "pause:walkback"
+},
+{
+"w": "up.",
+"s": 34.41,
+"ctc": 34.492,
+"rule": "prev_end"
+},
+{
+"w": "Two",
+"s": 34.865,
+"ctc": 34.872,
+"rule": "pause:walkback"
+},
+{
+"w": "splashed",
+"s": 35.05,
+"ctc": 35.192,
+"rule": "prev_end"
+},
+{
+"w": "into",
+"s": 35.57,
+"ctc": 35.612,
+"rule": "prev_end"
+},
+{
+"w": "a",
+"s": 35.77,
+"ctc": 35.832,
+"rule": "prev_end"
+},
+{
+"w": "bucket",
+"s": 35.952,
+"ctc": 35.952,
+"rule": "stop:ctc"
+},
+{
+"w": "beside",
+"s": 36.272,
+"ctc": 36.272,
+"rule": "stop:ctc"
+},
+{
+"w": "the",
+"s": 36.59,
+"ctc": 36.612,
+"rule": "prev_end"
+},
+{
+"w": "gun.",
+"s": 36.732,
+"ctc": 36.732,
+"rule": "stop:ctc"
+},
+{
+"w": "The",
+"s": 37.43,
+"ctc": 37.433,
+"rule": "pause:walkback"
+},
+{
+"w": "soldiers?",
+"s": 37.495,
+"ctc": 37.553,
+"rule": "prev_end"
+},
+{
+"w": "Sitting",
+"s": 38.29,
+"ctc": 38.353,
+"rule": "pause:walkback"
+},
+{
+"w": "under",
+"s": 38.615,
+"ctc": 38.673,
+"rule": "prev_end"
+},
+{
+"w": "a",
+"s": 38.835,
+"ctc": 38.893,
+"rule": "prev_end"
+},
+{
+"w": "steel",
+"s": 38.915,
+"ctc": 39.013,
+"rule": "prev_end"
+},
+{
+"w": "roof.",
+"s": 39.295,
+"ctc": 39.393,
+"rule": "prev_end"
+}
+]

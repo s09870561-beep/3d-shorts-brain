@@ -33,3 +33,35 @@ Related: [[project-sniper-pipeline]], [[reference-channel-analytics]].
 - Preview v1 = `previews/SKYBULLET_preview_v1.mp4` (half-res frames upscaled, overlays, sound v1). Whisper on the phone-band mix: every word right.
 
 **FINAL (2026-12-17 21:30):** full-res render finished in ~9 h (1201 PNG, 2 chunk retries, 0 missing). Masters: `skybullet/SKYBULLET_FINAL_1080x1920.mp4` (+ `_nocaptions`), sound v1. Measured on the MP4: -14.6 LUFS, LRA 1.7, true peak -1.8 dBTP (AAC adds ~0.9 dB over the wav's -2.7). Loop: camera at f1201 = f1; f1 differs only by the muzzle flash and recoil blur, so the loop lands on the shot. Not pushed to git (user's request); awaiting the user's ear and upload decision.
+
+**Typography redo (2026-12-18, user: "captions and typography exactly like sniper"):** the PIL text in mux_sky.py (no outline, captions jumping between 42 % and 73 % height, stats at different heights stacking: clock over km/h) was replaced by `scripts/overlay_sky.py` -> `captions/sky_FINAL.ass` (libass, sniper styles copied: Montserrat ExtraBold, 5 px dark outline + offset blurred shadow layer, one-word captions FIXED at y=1330, 104 px, key words 116 px yellow/coral; ONE top stat slot, 150 px at y=300 + 46 px label at y=398, POP/slam as sniper; the clock yields the slot to the km/h beats and slams back). `mux_sky.py --ass captions/sky_FINAL.ass` burns it in (paths must be absolute: ffmpeg runs in captions/). Only the captioned master is wanted now (user); the old `_nocaptions` file still has the old PIL stats. Baked 3D labels (2.7 km, 828 m TALLEST BUILDING, PUERTO RICO) unchanged.
+- libass digit cells: `\fs` sizes Montserrat by its WIN ascent+descent (1.562 em), so fs150 = 96 px/em; fixed digit cells must be ~64 px apart (digit-dot 44 as sniper). Cells sized from PIL at the same number (100 px) read as "2 5 4".
+
+**v2 "studio grade" pass (2026-12-18, user aim 10 M views).**
+- Measured: luma 115 overall (fine). The problems were flat looks:
+  - f276–351: bullet on a plain gradient;
+  - f376–476: grey fall;
+  - f751–851: near-black Puerto Rico night of white dots;
+  - f876–1026: flat cyan toy sea;
+  - f151–256: static aerial.
+- Fixes in `skybullet.blend` + `s_shots.py`:
+  - **Real Poly Haven `sunflowers_puresky` for camera rays in every "miami" (aerial) shot.** World nodes `PSKY_*`: factor = miami × Is Camera Ray × (1 − night) × smoothstep(z 0 → .12) so it fades into the horizon haze. Without that fade there is a hard seam at the horizon.
+  - Sky grade: HS sat 1.4, value 1.45, gamma 1.3 (the world strength .75 multiplies it).
+  - **Per-shot sky rotation:** scene prop `psky_rot` → Attribute → Combine XYZ → Mapping rotation. Set by `psky()` in `go()` from `PSKY_ROT` (s05 = 90°, so the bullet sits on clean blue with soft cloud; others 25°).
+  - Sea `M_MI_Water`: base (.015, .085, .13), rough .06, noise .25/2.2, bump .32.
+  - Night city `M_City`: window emission ×8 in orange (1, .55, .22). At ×14 the city reads as white noise. Night world strength .25 → .45.
+  - s04: slow orbit −60° → −50°.
+- Partial re-render: 959 changed frames (67–109, 150–482, 610–1192; `render_v2_frames.json`) via `SKY_OUT` / `SKY_ONLY` env vars in `render_final.py` and `scripts/run_v2.sh` (waits for `dna/render_v2/DONE.txt`).
+- `_temp/finish_sky.sh` then builds `SKYBULLET_FINAL_v2_1080x1920.mp4` (sound v1, `sky_FINAL.ass`). The old final is kept.
+
+**v3 edit + sound v2 (2026-12-19, user: "a lot of pauses" + "a whoosh on every camera moment").**
+- `scripts/edit_sky.py`: 20 pause tails cut with the picture (117 frames, 3.9 s; N 1201 → 1084, 36.1 s). Kept on purpose: the "kilometres..." dead hang (shortened only) and the comic pause before "Two". A cut planned at 365–371 would have removed the reel's fastest whip (f364–367); moved to 368–371. Check a move list before placing cuts.
+- `audio/mix_sky.py` (VER=v2, EDIT=edit_sky): new "cam" bus; moves measured from optical flow of the v2 video (`audio/flow_v2.json`); 11 new camera whooshes plus a reversed-swish + thump on 3 plain shot changes; the long-push whoosh moved 676 → 681 (off the trimmed pause, onto the flow peak). The shot change at 973 stays dry because "Over" starts on the cut. Speech margin unchanged vs v1 (median 10.7 vs 10.9 dB; the weak words were already weak in v1).
+- `mux_sky.py ... --edit edit_sky` with `captions/sky_FINAL_cut.ass` → `SKYBULLET_FINAL_v3_1080x1920.mp4`. v1 mixer kept as `audio/mix_sky_v1_backup.py`.
+- **Sound v3 (same day, user: "sound design cannot hook the viewers").** Measured the cause first: music median −29.9 dB vs −22.3 in the DNA fix the user liked. v3 = the sniper track (leberch "Suspense Mystery" 375354, beat-tracked: the rifle, the base-first drop and the second shot each land on a beat) at −18, full from frame 1, only the story drops kept; a motion-air layer (real skydive air rush, level = measured camera speed); risers + sub hits on 2.7 km, 330 km/h and "19"; the buried spin whirr raised 5 dB. Result: music −22.5, speech margin median 12.3 dB (up from 10.7), bed never more than 8 dB under its median except the 1 s comic beat before "Two". **Rule: when a mix "doesn't hook", measure the music level against a mix the user approved before adding more sounds.**
+
+**v4 edit (2026-12-19, user: "remove pauses and boring part").** Measured first: after v3 the VO had only 0.88 s of silence in 36.1 s, so the "pauses" the user felt were **picture holds** (camera still while the voice runs), not voice gaps. Per-frame motion of the v3 video (90x160 frame diff, `_check/v4/motion_v3.npy`) put the stillest stretches at the dead hang (intentional), the plank ("lucky shot"), the walking man ("who never saw the gun") and the far platform ("straight up"). Only one of those lines could go without losing a fact: **"straight up."** after "Over five hundred shots," (old 1018-1038; the stat label already says SHOTS STRAIGHT UP).
+- `scripts/edit_sky_v4.py` = v3 cuts + (1018, 1039), plus **picture retime**: `frames()` resamples the picture of old 1000-1043 into its kept audio length (about 1.9x), so the slow pull-back just speeds up instead of jumping; voice/SFX/captions use the plain cut (KEEP). The retime starts after the gun hammering (979-999), so those shots stay in sync. The music was already out there for the beat before "Two", so the music edit is clean.
+- Built with `VER=v4 EDIT=edit_sky_v4 python audio/mix_sky.py`, `EDIT=edit_sky_v4 python scripts/ass_cut.py captions/sky_FINAL.ass captions/sky_FINAL_cut_v4.ass`, `mux_sky.py render_v2 ... --edit edit_sky_v4` -> `SKYBULLET_FINAL_v4_1080x1920.mp4` (35.43 s, N=1063, -14.4 LUFS, LRA 1.5).
+- **Lesson:** when the user says "pauses" but the VO silence is already under ~1 s, measure picture motion: the fix is a cut of the words over a still shot, or a re-render with camera motion. A word cut inside a slow camera move hides best with a picture retime of that move, not a jump cut.
+- Still slow after v4 (need a re-render with camera motion to fix): walking man (old ~700-745), sepia platform push (870-972), plank (483-526).

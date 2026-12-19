@@ -1,0 +1,111 @@
+{
+ "source": "natural/spl_A.wav",
+ "source_sha256": "a6d91fcc530f663d5d4fcb57f875b9d156e2ac6577adcb7d67719d012b1d4c33",
+ "N": 1148,
+ "duration_s": 38.266666666666666,
+ "speech_end_s": 38.012,
+ "lead_trim_s": 0,
+ "removed_silence_s": 1.814,
+ "pauses": [
+  [
+   "taller than you.",
+   0.42,
+   0.3
+  ],
+  [
+   "your DNA.",
+   0.38,
+   0.18
+  ],
+  [
+   "into a speck.",
+   0.37,
+   0.3
+  ],
+  [
+   "end to end.",
+   0.43,
+   0.36
+  ],
+  [
+   "Except,",
+   0.2,
+   "kept"
+  ],
+  [
+   "have none.",
+   0.42,
+   0.22
+  ],
+  [
+   "for oxygen.",
+   0.43,
+   0.3
+  ],
+  [
+   "trillion threads.",
+   0.43,
+   0.32
+  ],
+  [
+   "Watch it go.",
+   0.43,
+   0.24
+  ],
+  [
+   "The Moon.",
+   0.3,
+   0.22
+  ],
+  [
+   "The Sun.",
+   0.31,
+   0.22
+  ],
+  [
+   "Jupiter.",
+   0.23,
+   0.2
+  ],
+  [
+   "Saturn.",
+   0.26,
+   0.2
+  ],
+  [
+   "Neptune.",
+   0.42,
+   0.34
+  ],
+  [
+   "runs out.",
+   0.37,
+   0.3
+  ],
+  [
+   "by Pluto.",
+   0.44,
+   0.34
+  ],
+  [
+   "before it,",
+   0.15,
+   "kept"
+  ],
+  [
+   "to get there.",
+   0.42,
+   0.32
+  ],
+  [
+   "inside you.",
+   0.37,
+   0.26
+  ]
+ ],
+ "worst_join_db": -82.7,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.8,
+ "limiter_max_db": -6.42
+}

@@ -1,0 +1,626 @@
+[
+{
+"w": "Two",
+"s": 0.02,
+"ctc": 0.04,
+"rule": "pause:walkback"
+},
+{
+"w": "grenades",
+"s": 0.28,
+"ctc": 0.28,
+"rule": "stop:ctc"
+},
+{
+"w": "just",
+"s": 0.8,
+"ctc": 0.8,
+"rule": "stop:ctc"
+},
+{
+"w": "landed",
+"s": 1.02,
+"ctc": 1.121,
+"rule": "prev_end"
+},
+{
+"w": "at",
+"s": 1.38,
+"ctc": 1.421,
+"rule": "prev_end"
+},
+{
+"w": "your",
+"s": 1.46,
+"ctc": 1.501,
+"rule": "prev_end"
+},
+{
+"w": "feet.",
+"s": 1.62,
+"ctc": 1.681,
+"rule": "prev_end"
+},
+{
+"w": "And",
+"s": 2.36,
+"ctc": 2.381,
+"rule": "pause:walkback"
+},
+{
+"w": "this",
+"s": 2.44,
+"ctc": 2.481,
+"rule": "prev_end"
+},
+{
+"w": "seventeen-year-old",
+"s": 2.6,
+"ctc": 2.722,
+"rule": "prev_end"
+},
+{
+"w": "dives",
+"s": 3.642,
+"ctc": 3.642,
+"rule": "stop:ctc"
+},
+{
+"w": "on",
+"s": 3.92,
+"ctc": 4.022,
+"rule": "prev_end"
+},
+{
+"w": "both.",
+"s": 4.242,
+"ctc": 4.242,
+"rule": "stop:ctc"
+},
+{
+"w": "He",
+"s": 4.845,
+"ctc": 4.863,
+"rule": "pause:walkback"
+},
+{
+"w": "rams",
+"s": 4.905,
+"ctc": 5.023,
+"rule": "prev_end"
+},
+{
+"w": "one",
+"s": 5.265,
+"ctc": 5.463,
+"rule": "prev_end"
+},
+{
+"w": "into",
+"s": 5.545,
+"ctc": 5.583,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 5.725,
+"ctc": 5.763,
+"rule": "prev_end"
+},
+{
+"w": "ash",
+"s": 5.91,
+"ctc": 6.023,
+"rule": "gap:onset"
+},
+{
+"w": "with",
+"s": 6.145,
+"ctc": 6.183,
+"rule": "prev_end"
+},
+{
+"w": "his",
+"s": 6.285,
+"ctc": 6.324,
+"rule": "prev_end"
+},
+{
+"w": "rifle,",
+"s": 6.405,
+"ctc": 6.484,
+"rule": "prev_end"
+},
+{
+"w": "and",
+"s": 7.135,
+"ctc": 7.144,
+"rule": "pause:walkback"
+},
+{
+"w": "pulls",
+"s": 7.284,
+"ctc": 7.284,
+"rule": "stop:ctc"
+},
+{
+"w": "the",
+"s": 7.505,
+"ctc": 7.544,
+"rule": "prev_end"
+},
+{
+"w": "other",
+"s": 7.685,
+"ctc": 7.764,
+"rule": "gap:onset"
+},
+{
+"w": "under",
+"s": 7.925,
+"ctc": 8.025,
+"rule": "prev_end"
+},
+{
+"w": "his",
+"s": 8.185,
+"ctc": 8.225,
+"rule": "prev_end"
+},
+{
+"w": "chest.",
+"s": 8.385,
+"ctc": 8.385,
+"rule": "stop:ctc"
+},
+{
+"w": "One",
+"s": 9.24,
+"ctc": 9.305,
+"rule": "pause:walkback"
+},
+{
+"w": "explodes.",
+"s": 9.535,
+"ctc": 9.585,
+"rule": "gap:onset"
+},
+{
+"w": "His",
+"s": 10.58,
+"ctc": 10.586,
+"rule": "pause:walkback"
+},
+{
+"w": "friends",
+"s": 10.685,
+"ctc": 10.786,
+"rule": "prev_end"
+},
+{
+"w": "leave",
+"s": 11.085,
+"ctc": 11.186,
+"rule": "prev_end"
+},
+{
+"w": "him",
+"s": 11.305,
+"ctc": 11.346,
+"rule": "prev_end"
+},
+{
+"w": "for",
+"s": 11.405,
+"ctc": 11.466,
+"rule": "prev_end"
+},
+{
+"w": "dead.",
+"s": 11.647,
+"ctc": 11.647,
+"rule": "stop:ctc"
+},
+{
+"w": "The",
+"s": 12.325,
+"ctc": 12.327,
+"rule": "pause:walkback"
+},
+{
+"w": "other",
+"s": 12.485,
+"ctc": 12.567,
+"rule": "gap:onset"
+},
+{
+"w": "never",
+"s": 12.96,
+"ctc": 13.027,
+"rule": "pause:walkback"
+},
+{
+"w": "goes",
+"s": 13.288,
+"ctc": 13.288,
+"rule": "stop:ctc"
+},
+{
+"w": "off.",
+"s": 13.49,
+"ctc": 13.648,
+"rule": "prev_end"
+},
+{
+"w": "He's",
+"s": 14.105,
+"ctc": 14.108,
+"rule": "pause:walkback"
+},
+{
+"w": "still",
+"s": 14.25,
+"ctc": 14.268,
+"rule": "prev_end"
+},
+{
+"w": "breathing.",
+"s": 14.508,
+"ctc": 14.508,
+"rule": "stop:ctc"
+},
+{
+"w": "He",
+"s": 15.26,
+"ctc": 15.289,
+"rule": "pause:walkback"
+},
+{
+"w": "lives,",
+"s": 15.37,
+"ctc": 15.509,
+"rule": "prev_end"
+},
+{
+"w": "with",
+"s": 16.18,
+"ctc": 16.189,
+"rule": "pause:walkback"
+},
+{
+"w": "two",
+"s": 16.429,
+"ctc": 16.429,
+"rule": "stop:ctc"
+},
+{
+"w": "hundred",
+"s": 16.61,
+"ctc": 16.789,
+"rule": "prev_end"
+},
+{
+"w": "pieces",
+"s": 17.13,
+"ctc": 17.13,
+"rule": "stop:ctc"
+},
+{
+"w": "of",
+"s": 17.43,
+"ctc": 17.49,
+"rule": "prev_end"
+},
+{
+"w": "metal",
+"s": 17.53,
+"ctc": 17.65,
+"rule": "prev_end"
+},
+{
+"w": "inside",
+"s": 17.87,
+"ctc": 17.95,
+"rule": "prev_end"
+},
+{
+"w": "him.",
+"s": 18.27,
+"ctc": 18.31,
+"rule": "prev_end"
+},
+{
+"w": "Years",
+"s": 18.885,
+"ctc": 18.931,
+"rule": "pause:walkback"
+},
+{
+"w": "later,",
+"s": 19.13,
+"ctc": 19.211,
+"rule": "prev_end"
+},
+{
+"w": "to",
+"s": 19.73,
+"ctc": 19.731,
+"rule": "pause:walkback"
+},
+{
+"w": "beat",
+"s": 19.891,
+"ctc": 19.891,
+"rule": "stop:ctc"
+},
+{
+"w": "his",
+"s": 20.03,
+"ctc": 20.091,
+"rule": "prev_end"
+},
+{
+"w": "fear",
+"s": 20.17,
+"ctc": 20.231,
+"rule": "prev_end"
+},
+{
+"w": "of",
+"s": 20.39,
+"ctc": 20.432,
+"rule": "prev_end"
+},
+{
+"w": "heights,",
+"s": 20.49,
+"ctc": 20.532,
+"rule": "prev_end"
+},
+{
+"w": "he",
+"s": 21.145,
+"ctc": 21.172,
+"rule": "pause:walkback"
+},
+{
+"w": "jumps",
+"s": 21.332,
+"ctc": 21.332,
+"rule": "stop:ctc"
+},
+{
+"w": "from",
+"s": 21.59,
+"ctc": 21.652,
+"rule": "prev_end"
+},
+{
+"w": "a",
+"s": 21.75,
+"ctc": 21.812,
+"rule": "prev_end"
+},
+{
+"w": "plane.",
+"s": 21.892,
+"ctc": 21.892,
+"rule": "stop:ctc"
+},
+{
+"w": "Both",
+"s": 22.625,
+"ctc": 22.693,
+"rule": "pause:walkback"
+},
+{
+"w": "parachutes",
+"s": 22.993,
+"ctc": 22.993,
+"rule": "stop:ctc"
+},
+{
+"w": "fail.",
+"s": 23.475,
+"ctc": 23.573,
+"rule": "prev_end"
+},
+{
+"w": "He",
+"s": 24.27,
+"ctc": 24.294,
+"rule": "pause:walkback"
+},
+{
+"w": "rolls",
+"s": 24.355,
+"ctc": 24.514,
+"rule": "prev_end"
+},
+{
+"w": "as",
+"s": 24.795,
+"ctc": 24.874,
+"rule": "prev_end"
+},
+{
+"w": "he",
+"s": 24.915,
+"ctc": 24.974,
+"rule": "prev_end"
+},
+{
+"w": "hits",
+"s": 25.015,
+"ctc": 25.074,
+"rule": "prev_end"
+},
+{
+"w": "the",
+"s": 25.26,
+"ctc": 25.274,
+"rule": "gap:onset"
+},
+{
+"w": "ground...",
+"s": 25.374,
+"ctc": 25.374,
+"rule": "stop:ctc"
+},
+{
+"w": "and",
+"s": 26.115,
+"ctc": 26.155,
+"rule": "pause:walkback"
+},
+{
+"w": "lives",
+"s": 26.235,
+"ctc": 26.335,
+"rule": "prev_end"
+},
+{
+"w": "again.",
+"s": 26.535,
+"ctc": 26.595,
+"rule": "prev_end"
+},
+{
+"w": "His",
+"s": 27.415,
+"ctc": 27.436,
+"rule": "pause:walkback"
+},
+{
+"w": "name",
+"s": 27.535,
+"ctc": 27.636,
+"rule": "prev_end"
+},
+{
+"w": "was",
+"s": 28.02,
+"ctc": 28.036,
+"rule": "gap:onset"
+},
+{
+"w": "Jack",
+"s": 28.276,
+"ctc": 28.276,
+"rule": "stop:ctc"
+},
+{
+"w": "Lucas.",
+"s": 28.525,
+"ctc": 28.596,
+"rule": "gap:onset"
+},
+{
+"w": "Truman",
+"s": 29.29,
+"ctc": 29.297,
+"rule": "pause:walkback"
+},
+{
+"w": "said",
+"s": 29.615,
+"ctc": 29.677,
+"rule": "prev_end"
+},
+{
+"w": "he'd",
+"s": 29.835,
+"ctc": 29.897,
+"rule": "prev_end"
+},
+{
+"w": "rather",
+"s": 30.035,
+"ctc": 30.097,
+"rule": "prev_end"
+},
+{
+"w": "have",
+"s": 30.335,
+"ctc": 30.397,
+"rule": "prev_end"
+},
+{
+"w": "Jack's",
+"s": 30.617,
+"ctc": 30.617,
+"rule": "stop:ctc"
+},
+{
+"w": "Medal",
+"s": 30.935,
+"ctc": 30.998,
+"rule": "prev_end"
+},
+{
+"w": "of",
+"s": 31.2,
+"ctc": 31.238,
+"rule": "prev_end"
+},
+{
+"w": "Honor",
+"s": 31.37,
+"ctc": 31.478,
+"rule": "gap:onset"
+},
+{
+"w": "than",
+"s": 31.68,
+"ctc": 31.738,
+"rule": "prev_end"
+},
+{
+"w": "be",
+"s": 31.898,
+"ctc": 31.898,
+"rule": "stop:ctc"
+},
+{
+"w": "president.",
+"s": 32.038,
+"ctc": 32.038,
+"rule": "stop:ctc"
+},
+{
+"w": "Jack",
+"s": 32.925,
+"ctc": 32.979,
+"rule": "pause:walkback"
+},
+{
+"w": "said,",
+"s": 33.16,
+"ctc": 33.239,
+"rule": "prev_end"
+},
+{
+"w": "Sir,",
+"s": 33.875,
+"ctc": 33.939,
+"rule": "pause:walkback"
+},
+{
+"w": "I'll",
+"s": 34.505,
+"ctc": 34.54,
+"rule": "pause:walkback"
+},
+{
+"w": "swap",
+"s": 34.68,
+"ctc": 34.7,
+"rule": "prev_end"
+},
+{
+"w": "you.",
+"s": 34.95,
+"ctc": 35.0,
+"rule": "gap:onset"
+}
+]

@@ -1,0 +1,1048 @@
+{
+ "audio": "D:\\3d shorts\\dna\\dna_vo_LOCKED.wav",
+ "audio_sha256": "7e6219d5d6fc3a6ea5c62989520755a583321564860f22a26a79173714c3a6ec",
+ "script": "dna\\vo_clean.txt (SCRIPT.md v1)",
+ "hook": {
+  "note": "hook spliced from separate energetic take",
+  "take": "hook_s37 (stab 0.5)",
+  "body": "body_s37 (stab 0.75)",
+  "splice": "dna\\vo_takes\\natural\\spl_C.json",
+  "why_C": "chosen by Claude (user delegated all decisions 2026-12-16): hook +3.6 st over calm read, best splice tone match (max 1.6 dB/oct), tightest pace"
+ },
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1129,
+ "duration_s": 37.63333333333333,
+ "speech_end_s": 37.393,
+ "speech_end_frame": 1122,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 1.7
+ },
+ "tempo": 1.0,
+ "process": "finish.py: pauses shortened only, no tempo change",
+ "method": "wav2vec2 CTC forced alignment, then acoustic onset rules (refine.py); no hand spectrogram pass yet",
+ "word_count": 113,
+ "words": [
+  {
+   "i": 0,
+   "word": "Every",
+   "start": 0.05,
+   "end": 0.36,
+   "frame_start": 2,
+   "frame_end": 11
+  },
+  {
+   "i": 1,
+   "word": "cell",
+   "start": 0.36,
+   "end": 0.66,
+   "frame_start": 11,
+   "frame_end": 20
+  },
+  {
+   "i": 2,
+   "word": "in",
+   "start": 0.66,
+   "end": 0.76,
+   "frame_start": 20,
+   "frame_end": 23
+  },
+  {
+   "i": 3,
+   "word": "your",
+   "start": 0.76,
+   "end": 0.9,
+   "frame_start": 23,
+   "frame_end": 28
+  },
+  {
+   "i": 4,
+   "word": "body",
+   "start": 0.98,
+   "end": 1.24,
+   "frame_start": 30,
+   "frame_end": 38
+  },
+  {
+   "i": 5,
+   "word": "hides",
+   "start": 1.24,
+   "end": 1.561,
+   "frame_start": 38,
+   "frame_end": 47
+  },
+  {
+   "i": 6,
+   "word": "a",
+   "start": 1.56,
+   "end": 1.621,
+   "frame_start": 47,
+   "frame_end": 49
+  },
+  {
+   "i": 7,
+   "word": "thread",
+   "start": 1.62,
+   "end": 1.961,
+   "frame_start": 49,
+   "frame_end": 59
+  },
+  {
+   "i": 8,
+   "word": "taller",
+   "start": 2.101,
+   "end": 2.481,
+   "frame_start": 64,
+   "frame_end": 75
+  },
+  {
+   "i": 9,
+   "word": "than",
+   "start": 2.48,
+   "end": 2.641,
+   "frame_start": 75,
+   "frame_end": 80
+  },
+  {
+   "i": 10,
+   "word": "you.",
+   "start": 2.64,
+   "end": 2.961,
+   "frame_start": 80,
+   "frame_end": 89
+  },
+  {
+   "i": 11,
+   "word": "It's",
+   "start": 3.445,
+   "end": 3.581,
+   "frame_start": 104,
+   "frame_end": 108
+  },
+  {
+   "i": 12,
+   "word": "your",
+   "start": 3.58,
+   "end": 3.721,
+   "frame_start": 108,
+   "frame_end": 112
+  },
+  {
+   "i": 13,
+   "word": "DNA.",
+   "start": 3.781,
+   "end": 4.181,
+   "frame_start": 114,
+   "frame_end": 126
+  },
+  {
+   "i": 14,
+   "word": "Two",
+   "start": 4.5,
+   "end": 4.662,
+   "frame_start": 136,
+   "frame_end": 140
+  },
+  {
+   "i": 15,
+   "word": "metres",
+   "start": 4.66,
+   "end": 5.042,
+   "frame_start": 140,
+   "frame_end": 152
+  },
+  {
+   "i": 16,
+   "word": "of",
+   "start": 5.04,
+   "end": 5.162,
+   "frame_start": 152,
+   "frame_end": 155
+  },
+  {
+   "i": 17,
+   "word": "it,",
+   "start": 5.16,
+   "end": 5.282,
+   "frame_start": 155,
+   "frame_end": 159
+  },
+  {
+   "i": 18,
+   "word": "crushed",
+   "start": 5.53,
+   "end": 5.902,
+   "frame_start": 166,
+   "frame_end": 178
+  },
+  {
+   "i": 19,
+   "word": "into",
+   "start": 5.9,
+   "end": 6.102,
+   "frame_start": 178,
+   "frame_end": 184
+  },
+  {
+   "i": 20,
+   "word": "a",
+   "start": 6.1,
+   "end": 6.202,
+   "frame_start": 184,
+   "frame_end": 187
+  },
+  {
+   "i": 21,
+   "word": "speck.",
+   "start": 6.2,
+   "end": 6.622,
+   "frame_start": 187,
+   "frame_end": 199
+  },
+  {
+   "i": 22,
+   "word": "Now",
+   "start": 7.03,
+   "end": 7.123,
+   "frame_start": 211,
+   "frame_end": 214
+  },
+  {
+   "i": 23,
+   "word": "pull",
+   "start": 7.223,
+   "end": 7.383,
+   "frame_start": 217,
+   "frame_end": 222
+  },
+  {
+   "i": 24,
+   "word": "it",
+   "start": 7.385,
+   "end": 7.463,
+   "frame_start": 222,
+   "frame_end": 224
+  },
+  {
+   "i": 25,
+   "word": "out",
+   "start": 7.465,
+   "end": 7.603,
+   "frame_start": 224,
+   "frame_end": 229
+  },
+  {
+   "i": 26,
+   "word": "of",
+   "start": 7.605,
+   "end": 7.683,
+   "frame_start": 229,
+   "frame_end": 231
+  },
+  {
+   "i": 27,
+   "word": "every",
+   "start": 7.79,
+   "end": 8.063,
+   "frame_start": 234,
+   "frame_end": 242
+  },
+  {
+   "i": 28,
+   "word": "cell",
+   "start": 8.065,
+   "end": 8.383,
+   "frame_start": 242,
+   "frame_end": 252
+  },
+  {
+   "i": 29,
+   "word": "and",
+   "start": 8.495,
+   "end": 8.603,
+   "frame_start": 255,
+   "frame_end": 259
+  },
+  {
+   "i": 30,
+   "word": "tie",
+   "start": 8.663,
+   "end": 8.903,
+   "frame_start": 260,
+   "frame_end": 268
+  },
+  {
+   "i": 31,
+   "word": "it",
+   "start": 8.905,
+   "end": 9.003,
+   "frame_start": 268,
+   "frame_end": 271
+  },
+  {
+   "i": 32,
+   "word": "end",
+   "start": 9.135,
+   "end": 9.323,
+   "frame_start": 275,
+   "frame_end": 280
+  },
+  {
+   "i": 33,
+   "word": "to",
+   "start": 9.383,
+   "end": 9.463,
+   "frame_start": 282,
+   "frame_end": 284
+  },
+  {
+   "i": 34,
+   "word": "end.",
+   "start": 9.525,
+   "end": 9.743,
+   "frame_start": 286,
+   "frame_end": 293
+  },
+  {
+   "i": 35,
+   "word": "Except,",
+   "start": 10.19,
+   "end": 10.544,
+   "frame_start": 306,
+   "frame_end": 317
+  },
+  {
+   "i": 36,
+   "word": "nine",
+   "start": 10.895,
+   "end": 11.164,
+   "frame_start": 327,
+   "frame_end": 335
+  },
+  {
+   "i": 37,
+   "word": "in",
+   "start": 11.165,
+   "end": 11.264,
+   "frame_start": 335,
+   "frame_end": 338
+  },
+  {
+   "i": 38,
+   "word": "ten",
+   "start": 11.344,
+   "end": 11.524,
+   "frame_start": 341,
+   "frame_end": 346
+  },
+  {
+   "i": 39,
+   "word": "of",
+   "start": 11.525,
+   "end": 11.624,
+   "frame_start": 346,
+   "frame_end": 349
+  },
+  {
+   "i": 40,
+   "word": "your",
+   "start": 11.625,
+   "end": 11.764,
+   "frame_start": 349,
+   "frame_end": 353
+  },
+  {
+   "i": 41,
+   "word": "cells",
+   "start": 11.765,
+   "end": 12.084,
+   "frame_start": 353,
+   "frame_end": 363
+  },
+  {
+   "i": 42,
+   "word": "have",
+   "start": 12.085,
+   "end": 12.304,
+   "frame_start": 363,
+   "frame_end": 370
+  },
+  {
+   "i": 43,
+   "word": "none.",
+   "start": 12.305,
+   "end": 12.624,
+   "frame_start": 370,
+   "frame_end": 379
+  },
+  {
+   "i": 44,
+   "word": "Red",
+   "start": 12.97,
+   "end": 13.145,
+   "frame_start": 390,
+   "frame_end": 395
+  },
+  {
+   "i": 45,
+   "word": "blood",
+   "start": 13.205,
+   "end": 13.385,
+   "frame_start": 397,
+   "frame_end": 402
+  },
+  {
+   "i": 46,
+   "word": "cells",
+   "start": 13.385,
+   "end": 13.685,
+   "frame_start": 402,
+   "frame_end": 411
+  },
+  {
+   "i": 47,
+   "word": "throw",
+   "start": 13.685,
+   "end": 13.965,
+   "frame_start": 411,
+   "frame_end": 419
+  },
+  {
+   "i": 48,
+   "word": "theirs",
+   "start": 13.965,
+   "end": 14.225,
+   "frame_start": 419,
+   "frame_end": 427
+  },
+  {
+   "i": 49,
+   "word": "out",
+   "start": 14.225,
+   "end": 14.445,
+   "frame_start": 427,
+   "frame_end": 434
+  },
+  {
+   "i": 50,
+   "word": "to",
+   "start": 14.505,
+   "end": 14.565,
+   "frame_start": 436,
+   "frame_end": 437
+  },
+  {
+   "i": 51,
+   "word": "make",
+   "start": 14.565,
+   "end": 14.745,
+   "frame_start": 437,
+   "frame_end": 443
+  },
+  {
+   "i": 52,
+   "word": "room",
+   "start": 14.745,
+   "end": 14.945,
+   "frame_start": 443,
+   "frame_end": 449
+  },
+  {
+   "i": 53,
+   "word": "for",
+   "start": 14.945,
+   "end": 15.085,
+   "frame_start": 449,
+   "frame_end": 453
+  },
+  {
+   "i": 54,
+   "word": "oxygen.",
+   "start": 15.085,
+   "end": 15.586,
+   "frame_start": 453,
+   "frame_end": 468
+  },
+  {
+   "i": 55,
+   "word": "That",
+   "start": 15.985,
+   "end": 16.106,
+   "frame_start": 480,
+   "frame_end": 484
+  },
+  {
+   "i": 56,
+   "word": "still",
+   "start": 16.115,
+   "end": 16.386,
+   "frame_start": 484,
+   "frame_end": 492
+  },
+  {
+   "i": 57,
+   "word": "leaves",
+   "start": 16.385,
+   "end": 16.626,
+   "frame_start": 492,
+   "frame_end": 499
+  },
+  {
+   "i": 58,
+   "word": "three",
+   "start": 16.745,
+   "end": 17.006,
+   "frame_start": 503,
+   "frame_end": 511
+  },
+  {
+   "i": 59,
+   "word": "trillion",
+   "start": 17.106,
+   "end": 17.606,
+   "frame_start": 514,
+   "frame_end": 529
+  },
+  {
+   "i": 60,
+   "word": "threads.",
+   "start": 17.605,
+   "end": 18.046,
+   "frame_start": 529,
+   "frame_end": 542
+  },
+  {
+   "i": 61,
+   "word": "Watch",
+   "start": 18.5,
+   "end": 18.667,
+   "frame_start": 556,
+   "frame_end": 561
+  },
+  {
+   "i": 62,
+   "word": "it",
+   "start": 18.665,
+   "end": 18.787,
+   "frame_start": 560,
+   "frame_end": 564
+  },
+  {
+   "i": 63,
+   "word": "go.",
+   "start": 18.827,
+   "end": 18.967,
+   "frame_start": 565,
+   "frame_end": 570
+  },
+  {
+   "i": 64,
+   "word": "The",
+   "start": 19.345,
+   "end": 19.407,
+   "frame_start": 581,
+   "frame_end": 583
+  },
+  {
+   "i": 65,
+   "word": "Moon.",
+   "start": 19.405,
+   "end": 19.787,
+   "frame_start": 583,
+   "frame_end": 594
+  },
+  {
+   "i": 66,
+   "word": "The",
+   "start": 20.185,
+   "end": 20.267,
+   "frame_start": 606,
+   "frame_end": 609
+  },
+  {
+   "i": 67,
+   "word": "Sun.",
+   "start": 20.265,
+   "end": 20.647,
+   "frame_start": 608,
+   "frame_end": 620
+  },
+  {
+   "i": 68,
+   "word": "Jupiter.",
+   "start": 21.02,
+   "end": 21.508,
+   "frame_start": 631,
+   "frame_end": 646
+  },
+  {
+   "i": 69,
+   "word": "Saturn.",
+   "start": 21.86,
+   "end": 22.328,
+   "frame_start": 656,
+   "frame_end": 670
+  },
+  {
+   "i": 70,
+   "word": "Neptune.",
+   "start": 22.68,
+   "end": 23.188,
+   "frame_start": 681,
+   "frame_end": 696
+  },
+  {
+   "i": 71,
+   "word": "Six",
+   "start": 23.64,
+   "end": 23.888,
+   "frame_start": 710,
+   "frame_end": 717
+  },
+  {
+   "i": 72,
+   "word": "billion",
+   "start": 24.109,
+   "end": 24.429,
+   "frame_start": 724,
+   "frame_end": 733
+  },
+  {
+   "i": 73,
+   "word": "kilometres",
+   "start": 24.489,
+   "end": 24.949,
+   "frame_start": 735,
+   "frame_end": 749
+  },
+  {
+   "i": 74,
+   "word": "later,",
+   "start": 24.95,
+   "end": 25.249,
+   "frame_start": 749,
+   "frame_end": 758
+  },
+  {
+   "i": 75,
+   "word": "it",
+   "start": 25.56,
+   "end": 25.629,
+   "frame_start": 767,
+   "frame_end": 769
+  },
+  {
+   "i": 76,
+   "word": "finally",
+   "start": 25.63,
+   "end": 26.169,
+   "frame_start": 769,
+   "frame_end": 786
+  },
+  {
+   "i": 77,
+   "word": "runs",
+   "start": 26.17,
+   "end": 26.449,
+   "frame_start": 786,
+   "frame_end": 794
+  },
+  {
+   "i": 78,
+   "word": "out.",
+   "start": 26.45,
+   "end": 26.669,
+   "frame_start": 794,
+   "frame_end": 801
+  },
+  {
+   "i": 79,
+   "word": "Out",
+   "start": 27.045,
+   "end": 27.21,
+   "frame_start": 812,
+   "frame_end": 817
+  },
+  {
+   "i": 80,
+   "word": "by",
+   "start": 27.25,
+   "end": 27.33,
+   "frame_start": 818,
+   "frame_end": 820
+  },
+  {
+   "i": 81,
+   "word": "Pluto.",
+   "start": 27.43,
+   "end": 27.73,
+   "frame_start": 823,
+   "frame_end": 832
+  },
+  {
+   "i": 82,
+   "word": "NASA's",
+   "start": 28.185,
+   "end": 28.59,
+   "frame_start": 846,
+   "frame_end": 858
+  },
+  {
+   "i": 83,
+   "word": "New",
+   "start": 28.59,
+   "end": 28.75,
+   "frame_start": 858,
+   "frame_end": 863
+  },
+  {
+   "i": 84,
+   "word": "Horizons",
+   "start": 28.75,
+   "end": 29.35,
+   "frame_start": 863,
+   "frame_end": 881
+  },
+  {
+   "i": 85,
+   "word": "launched",
+   "start": 29.35,
+   "end": 29.651,
+   "frame_start": 881,
+   "frame_end": 890
+  },
+  {
+   "i": 86,
+   "word": "faster",
+   "start": 29.65,
+   "end": 30.171,
+   "frame_start": 890,
+   "frame_end": 906
+  },
+  {
+   "i": 87,
+   "word": "than",
+   "start": 30.17,
+   "end": 30.331,
+   "frame_start": 906,
+   "frame_end": 910
+  },
+  {
+   "i": 88,
+   "word": "anything",
+   "start": 30.485,
+   "end": 30.871,
+   "frame_start": 915,
+   "frame_end": 927
+  },
+  {
+   "i": 89,
+   "word": "before",
+   "start": 30.911,
+   "end": 31.231,
+   "frame_start": 928,
+   "frame_end": 937
+  },
+  {
+   "i": 90,
+   "word": "it,",
+   "start": 31.23,
+   "end": 31.331,
+   "frame_start": 937,
+   "frame_end": 940
+  },
+  {
+   "i": 91,
+   "word": "and",
+   "start": 31.63,
+   "end": 31.711,
+   "frame_start": 949,
+   "frame_end": 952
+  },
+  {
+   "i": 92,
+   "word": "still",
+   "start": 31.71,
+   "end": 32.031,
+   "frame_start": 952,
+   "frame_end": 961
+  },
+  {
+   "i": 93,
+   "word": "took",
+   "start": 32.091,
+   "end": 32.231,
+   "frame_start": 963,
+   "frame_end": 967
+  },
+  {
+   "i": 94,
+   "word": "nine",
+   "start": 32.27,
+   "end": 32.612,
+   "frame_start": 969,
+   "frame_end": 979
+  },
+  {
+   "i": 95,
+   "word": "and",
+   "start": 32.61,
+   "end": 32.712,
+   "frame_start": 979,
+   "frame_end": 982
+  },
+  {
+   "i": 96,
+   "word": "a",
+   "start": 32.71,
+   "end": 32.772,
+   "frame_start": 982,
+   "frame_end": 984
+  },
+  {
+   "i": 97,
+   "word": "half",
+   "start": 32.77,
+   "end": 32.972,
+   "frame_start": 984,
+   "frame_end": 990
+  },
+  {
+   "i": 98,
+   "word": "years",
+   "start": 32.97,
+   "end": 33.392,
+   "frame_start": 990,
+   "frame_end": 1002
+  },
+  {
+   "i": 99,
+   "word": "to",
+   "start": 33.452,
+   "end": 33.512,
+   "frame_start": 1004,
+   "frame_end": 1006
+  },
+  {
+   "i": 100,
+   "word": "get",
+   "start": 33.572,
+   "end": 33.712,
+   "frame_start": 1008,
+   "frame_end": 1012
+  },
+  {
+   "i": 101,
+   "word": "there.",
+   "start": 33.75,
+   "end": 33.932,
+   "frame_start": 1013,
+   "frame_end": 1018
+  },
+  {
+   "i": 102,
+   "word": "And",
+   "start": 34.32,
+   "end": 34.432,
+   "frame_start": 1030,
+   "frame_end": 1033
+  },
+  {
+   "i": 103,
+   "word": "all",
+   "start": 34.545,
+   "end": 34.752,
+   "frame_start": 1037,
+   "frame_end": 1043
+  },
+  {
+   "i": 104,
+   "word": "of",
+   "start": 34.75,
+   "end": 34.832,
+   "frame_start": 1043,
+   "frame_end": 1045
+  },
+  {
+   "i": 105,
+   "word": "it",
+   "start": 34.83,
+   "end": 34.972,
+   "frame_start": 1045,
+   "frame_end": 1050
+  },
+  {
+   "i": 106,
+   "word": "is",
+   "start": 35.19,
+   "end": 35.293,
+   "frame_start": 1056,
+   "frame_end": 1059
+  },
+  {
+   "i": 107,
+   "word": "folded",
+   "start": 35.295,
+   "end": 35.733,
+   "frame_start": 1059,
+   "frame_end": 1072
+  },
+  {
+   "i": 108,
+   "word": "up",
+   "start": 35.735,
+   "end": 35.853,
+   "frame_start": 1073,
+   "frame_end": 1076
+  },
+  {
+   "i": 109,
+   "word": "inside",
+   "start": 35.87,
+   "end": 36.333,
+   "frame_start": 1077,
+   "frame_end": 1090
+  },
+  {
+   "i": 110,
+   "word": "you.",
+   "start": 36.335,
+   "end": 36.473,
+   "frame_start": 1091,
+   "frame_end": 1095
+  },
+  {
+   "i": 111,
+   "word": "Right",
+   "start": 36.825,
+   "end": 37.033,
+   "frame_start": 1105,
+   "frame_end": 1111
+  },
+  {
+   "i": 112,
+   "word": "now.",
+   "start": 37.035,
+   "end": 37.273,
+   "frame_start": 1112,
+   "frame_end": 1119
+  }
+ ],
+ "beats": [
+  {
+   "id": "S01",
+   "name": "Fingertip, thread whips out",
+   "frame_start": 1,
+   "frame_end": 37,
+   "text": "Every cell in your body"
+  },
+  {
+   "id": "S02",
+   "name": "Chase the tip up past your face",
+   "frame_start": 38,
+   "frame_end": 63,
+   "text": "hides a thread"
+  },
+  {
+   "id": "S03",
+   "name": "Thread coils taller than you",
+   "frame_start": 64,
+   "frame_end": 103,
+   "text": "taller than you."
+  },
+  {
+   "id": "S04",
+   "name": "Dive into the cell, thread winds into a speck",
+   "frame_start": 104,
+   "frame_end": 210,
+   "text": "It's your DNA. Two metres of it, crushed into a speck."
+  },
+  {
+   "id": "S05",
+   "name": "Threads burst from every cell, braid, knot",
+   "frame_start": 211,
+   "frame_end": 305,
+   "text": "Now pull it out of every cell and tie it end to end."
+  },
+  {
+   "id": "S06",
+   "name": "STOP: the twist, empty red cells",
+   "frame_start": 306,
+   "frame_end": 389,
+   "text": "Except, nine in ten of your cells have none."
+  },
+  {
+   "id": "S07",
+   "name": "Red cell spits out its nucleus",
+   "frame_start": 390,
+   "frame_end": 479,
+   "text": "Red blood cells throw theirs out to make room for oxygen."
+  },
+  {
+   "id": "S08",
+   "name": "Three trillion, rope launches",
+   "frame_start": 480,
+   "frame_end": 555,
+   "text": "That still leaves three trillion threads."
+  },
+  {
+   "id": "S09",
+   "name": "Ride the tip: Moon, Sun, Jupiter, Saturn, Neptune",
+   "frame_start": 556,
+   "frame_end": 709,
+   "text": "Watch it go. The Moon. The Sun. Jupiter. Saturn. Neptune."
+  },
+  {
+   "id": "S10",
+   "name": "Slow down, thread runs out by Pluto",
+   "frame_start": 710,
+   "frame_end": 845,
+   "text": "Six billion kilometres later, it finally runs out. Out by Pluto."
+  },
+  {
+   "id": "S11",
+   "name": "New Horizons glides past the thread end",
+   "frame_start": 846,
+   "frame_end": 1029,
+   "text": "NASA's New Horizons launched faster than anything before it, and still took nine and a half years to get there."
+  },
+  {
+   "id": "S12",
+   "name": "Rope reels back into the fingertip, loop",
+   "frame_start": 1030,
+   "frame_end": 1129,
+   "text": "And all of it is folded up inside you. Right now."
+  }
+ ],
+ "cues": {
+  "thread_whip": 11,
+  "look_up": 64,
+  "two_metres_pop": 136,
+  "speck": 187,
+  "burst_every_cell": 229,
+  "tie": 260,
+  "knot_end_to_end": 275,
+  "music_cut_except": 306,
+  "none": 363,
+  "nucleus_pop_throw": 411,
+  "oxygen": 453,
+  "three_trillion_pop": 503,
+  "launch_after_threads": 542,
+  "watch_it_go": 556,
+  "moon": 583,
+  "sun": 608,
+  "jupiter": 631,
+  "saturn": 656,
+  "neptune": 681,
+  "six_billion": 710,
+  "runs_out": 786,
+  "pluto": 823,
+  "new_horizons": 858,
+  "nine_and_a_half_years": 969,
+  "get_there": 1008,
+  "inside_you": 1077,
+  "right_now": 1105
+ }
+}

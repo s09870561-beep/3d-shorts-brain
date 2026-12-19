@@ -39,3 +39,16 @@ The first full render was stopped at f41, and its frames were deleted. The fixes
 - Hook preview: `previews/VEST_hook_v2.mp4` (f1-260, half res). Full render restarted 2026-12-18 ~01:00.
 
 FINAL masters rendered 2026-12-18 05:00: `vest/VEST_FINAL_1080x1920.mp4` + `_nocaptions.mp4` (1066 f, 35.5 s, sound v2, -14.6 LUFS, TP -2.9). Render gotcha: random EXCEPTION_ACCESS_VIOLATION crashes; chunk 571-600 used up its 3 tries and left f589-600 missing while run_full.sh still wrote DONE.txt. Always count frames after DONE (or loop retries until a chunk is complete); re-rendering the gap took 1 try. Sound v3 2026-12-18 (user: "add a sfx on camera moments and shifts"): 20 measured camera moves each get a whoosh on their own bus (see [[project-gate7-audio-captions]]); old wh-bus camera whooshes removed. `VER=v3 python audio/mix_vest.py` -> I -14.6, LRA 2.1, TP -2.9; phone Whisper transcript identical to v2. Finals remuxed with v3 (video stream copied); v2-sound finals kept as `*_soundv2.mp4`. Next: user's ear on v3, then upload. Related: [[reference-channel-analytics]], [[feedback-hook-needs-action]], [[project-skybullet-reel]].
+
+**Typography redo (2026-12-18, user: "captions and typography like sniper"):** same conversion as sky-bullet ([[project-skybullet-reel]]). `scripts/overlay_vest.py` -> `captions/vest_FINAL.ass` (+ `_nocap`): Montserrat ExtraBold libass, one-word captions FIXED at y=1330 (104 px, key words 116 px yellow/coral), ONE top stat slot (150 px at y=300, 46 px label at y=398). Stat beats keep the old PIL frames (4 cm slam f99 on the punch, 1,400 km/h, 5x, 44 mm, RICHARD DAVIS, VEST TEST), and the 1 -> 192 tally now lands on "two" (f1036) with a yellow slam. `mux_vest.py --ass <abs path>` skips the PIL text, keeps the 1970s grade, and burns the ASS. Old master kept as `VEST_FINAL_1080x1920_oldtype.mp4`. Quick placement check without a full mux: ffmpeg `ass=...,select=...,tile` over render_full PNGs.
+
+**Upload review 2026-12-18 23:30** (user asked "studio grade / ready / 20 M?"). Verdict: ready to upload, good indie, not studio grade. Light OK (mean 129, sniper 124), sound -14.6 LUFS / -2.8 dBTP / LRA 2.1. Weak spots for a future v2:
+- Hook frames are grey (saturation 24 vs sniper 35).
+- The body cutaway is a flat pastel 2D diagram, which doesn't match the photoreal vest.
+- "1,400 km/h" is 2.5 s of a bullet on an empty grey blur.
+- The Kevlar "5x" shot is a flat yellow weave with no context.
+- The WEAVE square shows as a sticker-like card with a pouch poking through (f486–516).
+- The X-ray ribs are half a cage of white sticks, and the rib crack is too small to see.
+- The 44 mm clay shot is dull grey.
+- Davis wears a bulky over-shirt carrier; the real 1970s vest was thin and worn under the shirt.
+Not fixed: the GPU queue (Lucas/DNA/sky-bullet) has the card until about 15:00 on 12-19.

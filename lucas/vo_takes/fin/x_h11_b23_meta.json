@@ -1,0 +1,81 @@
+{
+ "source": "natural/x_h11_b23.wav",
+ "source_sha256": "c1318dc478493c4acd3ca92e60519832e9767e874d2f5c43f2fabbd60add459f",
+ "N": 1070,
+ "duration_s": 35.666666666666664,
+ "speech_end_s": 35.428,
+ "lead_trim_s": 0,
+ "removed_silence_s": 1.645,
+ "pauses": [
+  [
+   "dives on both.",
+   0.34,
+   0.3
+  ],
+  [
+   "under his chest.",
+   0.47,
+   0.3
+  ],
+  [
+   "One explodes.",
+   0.43,
+   0.22
+  ],
+  [
+   "for dead.",
+   0.54,
+   0.36
+  ],
+  [
+   "goes off.",
+   0.45,
+   0.24
+  ],
+  [
+   "still breathing.",
+   0.44,
+   0.32
+  ],
+  [
+   "inside him.",
+   0.59,
+   0.4
+  ],
+  [
+   "from a plane.",
+   0.47,
+   0.26
+  ],
+  [
+   "parachutes fail.",
+   0.41,
+   "kept"
+  ],
+  [
+   "the ground...",
+   0.36,
+   "kept"
+  ],
+  [
+   "lives again.",
+   0.54,
+   0.42
+  ],
+  [
+   "Jack Lucas.",
+   0.41,
+   0.26
+  ],
+  [
+   "be president.",
+   0.44,
+   0.38
+  ]
+ ],
+ "worst_join_db": -96.2,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.9,
+ "limiter_max_db": -5.03
+}

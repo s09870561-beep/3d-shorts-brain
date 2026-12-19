@@ -41,3 +41,37 @@ Gotchas learned here:
 - Metallic gold foil in space reflects black and goes brown; use metallic ~0.45 so the sun lights it.
 
 **How to apply:** read this before continuing the DNA reel; keep the corrected number and the loop.
+
+**v2 pass (2026-12-18, user: "do the same changes" as the Lucas reel).**
+- Measured with `reference/lightstats.py`:
+  - hook f1–25 and loop f1081–1129: luma 77–86, with the face darker than the frame edges (Eric backlit);
+  - f673–800: near-black space (73–94 % crushed pixels), about 4 s with only a thin streak.
+- Fixes in `dna.blend`:
+  - **`FACE_FILL`**: disk area light parented to `CAM_MAIN`, energy driver `40*(1-space)*(1-lab)`. A simple expression, so it also works in `blender -b`. Lights the face on the lawn and is off in the cell, vessel and space sets.
+  - **Milky Way for camera rays only.** The NASA starmap goes through `STAR_GAMMA` .6 → `STAR_HS` 1.4 → `STAR_BC` bright −.024 → `BG_STAR_CAM` strength 3.4, mixed by Light Path *Is Camera Ray* (`STAR_CAMMIX`), map rotation 240°. Lighting still uses the raw map at strength 1, so the planets are lit exactly as before.
+  - Shader Bright/Contrast works on linear values: a starmap's median is ~0.0016, so subtract a few hundredths at most, or the sky goes black.
+- Captions in the sniper typography via libass: `scripts/captions_dna.py` → `captions/dna_FINAL.ass` / `dna_LABELS.ass`; `mux_preview.py --ass`.
+- Re-render only lawn + space (865 frames listed in `render_v2_frames.json`: 1–121, 211–318, 494–1129) with `scripts/run_v2.sh` → `render_v2/`. Unchanged cell and vessel frames are copied from `render_full`. It waits for the Lucas render because there is one GPU.
+- `_temp/finish_lucas_dna.sh` then builds `previews/DNA_FINAL_v2_1080x1920.mp4` + `_nocaptions` (sound = `dna_mix_v1.wav`). The old DNA_FINAL files are kept.
+
+**v3 retention pass (2026-12-19, user: "sound design and other components didn't catch me at all").**
+- Measured, not guessed. Picture motion per half second (mean abs frame difference at 135×240) showed the dead zones: 0–1 s (3.0), 2.5–3.5 s (0.6–1.2), and **29–34 s New Horizons, ~6 s at 1–6** (the ride is 20+). The audio profile (LUFS, sub/air balance, onset rate) matched sniper, so "doesn't grip" wasn't technical. Music sat 13–17 dB under the VO all the way, and every planet hit was a −18 drum.
+- **Edit `scripts/edit_v3.py`:** one cut removes old frames 846–1028 (the New Horizons sentence); "Out by Pluto." runs straight into the whip-back on "And all of it…". 37.6 s → 31.5 s (N=946). The locked VO is cut in the edit, never rewritten. `ass_cut.py` shifts the captions (it drops events the cut leaves under 0.06 s), `mux_v3.py` concatenates frames through KEEP.
+- **Sound v2 `audio/mix_dna_v2.py`** (MUSIC=suspense → v2a, darkness → v2b):
+  - a leberch pulse (sniper's recipe) full from frame 1, about 9 dB louder than v1; music ducking 3/11 → 2/6 dB;
+  - big() hit on frame 1, plus a riser that wraps from the loop end into it;
+  - planet pass-bys moved 3–4 frames BEFORE each name (on the name they masked "The Sun" at −1.9 dB);
+  - counter ticks at −27 and a lock-in hit at 786; a heartbeat that speeds up under the red cell; a snap on the cut.
+  - Result: −14.5 LUFS, TP −2.8, speech margin median 11.7 dB.
+- Master `previews/DNA_FINAL_v3_1080x1920.mp4` (sound A) + `_soundB`.
+- Hook: the thread was hidden until f11. `scripts/o1_hookv3.py` puts a glowing stub on f1, starts the whip on f2 and moves Eric's twist f11→f3, so only frames 1–38 change (`render_v3_frames.json`; `render_v2.py` now takes DNA_OUT/DNA_ONLY). Saving dna.blend failed with "Error: No error" because **drive D: was full**.
+- **v4 (2026-12-19, user: "first 18 s not hooking").** `edit_v4.py` trims 7 VO pauses at shot changes (47 frames) on top of the New Horizons cut: N=899, 29.97 s, launch at 16.5 s instead of 18.1 s. `mix_dna_v3.py` (v3a/v3b) runs on edit_v4, with landmarks given as old frames mapped by `ED.new` and a swish on each join. `o2_camv4.py` adds camera energy: S01 push 0.30 → 0.45 m (loop creep f1105 re-keyed), S03 big low expo arc landing at f91 on the old f103 framing, S04 a real push into the nucleus. Its aim math is checked against stored keys first. Re-render 218 frames → `render_v4` (`_temp/dna_v4.sh`, after sky). The vessel (S06/S07) was left alone: expensive and prone to GN ghosting.
+
+**v5 camera (2026-12-19, user said yes):** the v4 "taller than you" move looked still because it was keyed EXPO ease-out: ~90 % of the motion lands in the first 6 frames. `scripts/o3_arc.py` = a real 50° orbit around Eric (3.3 → 2.1 m, LINEAR out of f64, BEZIER into the unchanged f91 key), blur steps 64–80 raised to 8 in `render_full/blur_plan.json` (that file is needed by render_v2.py; rebuilt by `scripts/plan_blur.py` from previews/pv1). Frames 64–90 in `render_v5` (rest hard-linked from render_v4) → `previews/DNA_FINAL_v5_1080x1920.mp4` (music A) + `_soundB`. **Rule: never use EXPO ease-out on a move that must read for its whole length; check mid-move frames, not just the end keys.**
+
+**Final polish (2026-12-19, user: "pick the one ... remove boring part ... final polish video", output names DNA_FINAL_v4 + _soundB).** Base = v5 picture (`render_v5`, orbit camera). The earlier v4 masters were moved to `previews/_old_v4/`; the new masters reuse the v4 names the user asked for.
+- Measured on v5: VO silence was already 3.2 s in 30 s (every pause ≤ 0.37 s, on shot changes), so the slow part was the picture. **S07 "Red blood cells throw theirs out to make room for oxygen."** = 2.8 s of slow drift past big pale cells (motion 4.4–5 per half second vs 20+ in the ride), and it is a side note. Cut.
+- `scripts/edit_v6.py`: audio cut old 384–478 (replaces the v4 trims 382–388 and 471–478); the other cuts stay. **Join trick:** audio 383 → 479 would land the S06 whip on a still close-up, so `frames()` (via the PIC map) keeps the whip running for 5 picture frames (384–388, ends on a near-empty blue frame) and then joins S08 at 484. `mux_v3.py` now uses `frames()` when the edit module has it.
+- `audio/mix_dna_v4.py` (copy of v3; MUSIC=suspense → v4a, darkness → v4b): music back in on the new join (RED = new(479), not the deleted 390). Landmarks inside the cut (390/411/470) are filtered out, otherwise ED.new() returns None and the mixer crashes. The join swish moved 478 → 484 (the picture cut). −14.5 / −14.4 LUFS, TP −2.8. The speech-margin median fell 11.6 → 10.5 dB only because the quiet red-cell stretch is gone; every remaining word has the same margin as in v3.
+- Masters: `previews/DNA_FINAL_v4_1080x1920.mp4` (music A) + `DNA_FINAL_v4_soundB_1080x1920.mp4`: 27.2 s, N=817, captions `captions/dna_v6.ass`. Whisper (stt_venv, small.en, phone band) gets every word right on both.
+- **Rule:** when cutting a whole sentence, look at the frames on both sides of the join. If a fast move lands on a still frame, let the picture run on a few frames past the audio cut (a PIC map) and join where the next shot is moving.

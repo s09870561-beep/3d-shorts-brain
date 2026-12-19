@@ -1,0 +1,22 @@
+I -14.7 LRA 2.9 TP -2.9 maxGR 2.8
+I -14.6 LRA 2.9 TP -2.9 maxGR 3.0
+speech margin 600-5k: median 9.6 dB | worst [('the', 977, np.float64(-1.9)), ('the', 314, np.float64(-1.1)), ('the', 409, np.float64(1.0)), ('one', 56, np.float64(1.8)), ('to', 80, np.float64(2.9)), ('the', 1058, np.float64(3.2)), ('the', 182, np.float64(3.3)), ('swim', 632, np.float64(3.4)), ('sixty', 96, np.float64(3.5)), ('sea', 82, np.float64(3.6))]
+rings      2 full  -15.1 phoneMono  -18.6
+yank      62 full  -12.2 phoneMono  -19.9
+1:00      96 full  -14.6 phoneMono  -21.8
+trap     185 full  -16.2 phoneMono  -19.6
+wave     273 full  -13.4 phoneMono  -17.1
+cut      308 full  -17.9 phoneMono  -21.5
+exit     412 full  -14.7 phoneMono  -19.8
+0:30     434 full  -15.5 phoneMono  -20.3
+stop     538 full  -18.8 phoneMono  -22.6
+float    605 full  -16.6 phoneMono  -21.5
+80FT     692 full  -14.5 phoneMono  -19.1
+edge     706 full  -14.4 phoneMono  -18.1
+9        857 full  -14.2 phoneMono  -21.8
+80       909 full  -14.5 phoneMono  -18.6
+grip     934 full  -16.6 phoneMono  -20.7
+link     979 full  -16.4 phoneMono  -21.6
+lived   1014 full  -16.4 phoneMono  -22.5
+So      1100 full  -18.3 phoneMono  -19.7
+seam step 0.0674 typ 0.2186

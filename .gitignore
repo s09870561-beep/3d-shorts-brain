@@ -41,3 +41,4 @@ node_modules/
 _temp/whisper_models/
 **/render_full/
 **/render_*/log.txt
+_temp/hatcher_dl/

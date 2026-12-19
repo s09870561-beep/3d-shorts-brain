@@ -1,0 +1,1058 @@
+{
+ "audio": "D:\\3d shorts\\skybullet\\skybullet_vo_LOCKED.wav",
+ "audio_sha256": "af1a9353a5a8bbbb778346507b4874cec3c9c2409de2be230bcb3ea31ca22162",
+ "script": "skybullet\\vo_clean.txt (SCRIPT.md v1, approved 2026-12-17)",
+ "hook": {
+  "note": "hook spliced from separate energetic take",
+  "take": "hook_s23 (stab 0.5)",
+  "body": "body_s23 (stab 0.75)",
+  "splice": "skybullet\\vo_takes\\natural\\x_h23_b23.json",
+  "why_A": "chosen by Claude (user delegated the pick 2026-12-17): widest hook melody (20.5 st range, +3.5 st over the calm read), best splice tone match (max 1.7 dB/oct)"
+ },
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1201,
+ "duration_s": 40.03333333333333,
+ "speech_end_s": 39.77,
+ "speech_end_frame": 1194,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 1.8
+ },
+ "tempo": 1.0,
+ "process": "finish.py: pauses shortened only, no tempo change",
+ "method": "wav2vec2 CTC forced alignment, then acoustic onset rules (refine.py); no hand spectrogram pass yet",
+ "word_count": 113,
+ "words": [
+  {
+   "i": 0,
+   "word": "You",
+   "start": 0.045,
+   "end": 0.14,
+   "frame_start": 2,
+   "frame_end": 5
+  },
+  {
+   "i": 1,
+   "word": "fire",
+   "start": 0.14,
+   "end": 0.5,
+   "frame_start": 5,
+   "frame_end": 16
+  },
+  {
+   "i": 2,
+   "word": "one",
+   "start": 0.715,
+   "end": 0.86,
+   "frame_start": 22,
+   "frame_end": 26
+  },
+  {
+   "i": 3,
+   "word": "bullet",
+   "start": 0.94,
+   "end": 1.2,
+   "frame_start": 29,
+   "frame_end": 37
+  },
+  {
+   "i": 4,
+   "word": "straight",
+   "start": 1.2,
+   "end": 1.721,
+   "frame_start": 37,
+   "frame_end": 52
+  },
+  {
+   "i": 5,
+   "word": "up.",
+   "start": 1.72,
+   "end": 1.861,
+   "frame_start": 52,
+   "frame_end": 56
+  },
+  {
+   "i": 6,
+   "word": "Forty-nine",
+   "start": 2.255,
+   "end": 2.741,
+   "frame_start": 68,
+   "frame_end": 83
+  },
+  {
+   "i": 7,
+   "word": "seconds",
+   "start": 2.74,
+   "end": 3.061,
+   "frame_start": 83,
+   "frame_end": 92
+  },
+  {
+   "i": 8,
+   "word": "later,",
+   "start": 3.06,
+   "end": 3.361,
+   "frame_start": 92,
+   "frame_end": 101
+  },
+  {
+   "i": 9,
+   "word": "it",
+   "start": 3.655,
+   "end": 3.741,
+   "frame_start": 110,
+   "frame_end": 113
+  },
+  {
+   "i": 10,
+   "word": "comes",
+   "start": 3.801,
+   "end": 4.001,
+   "frame_start": 115,
+   "frame_end": 121
+  },
+  {
+   "i": 11,
+   "word": "back",
+   "start": 4.141,
+   "end": 4.321,
+   "frame_start": 125,
+   "frame_end": 130
+  },
+  {
+   "i": 12,
+   "word": "for",
+   "start": 4.345,
+   "end": 4.502,
+   "frame_start": 131,
+   "frame_end": 136
+  },
+  {
+   "i": 13,
+   "word": "you.",
+   "start": 4.5,
+   "end": 4.662,
+   "frame_start": 136,
+   "frame_end": 140
+  },
+  {
+   "i": 14,
+   "word": "It",
+   "start": 5.0,
+   "end": 5.062,
+   "frame_start": 151,
+   "frame_end": 152
+  },
+  {
+   "i": 15,
+   "word": "climbs",
+   "start": 5.122,
+   "end": 5.422,
+   "frame_start": 154,
+   "frame_end": 163
+  },
+  {
+   "i": 16,
+   "word": "almost",
+   "start": 5.5,
+   "end": 5.782,
+   "frame_start": 166,
+   "frame_end": 174
+  },
+  {
+   "i": 17,
+   "word": "three",
+   "start": 5.9,
+   "end": 6.162,
+   "frame_start": 178,
+   "frame_end": 185
+  },
+  {
+   "i": 18,
+   "word": "kilometres...",
+   "start": 6.222,
+   "end": 6.782,
+   "frame_start": 187,
+   "frame_end": 204
+  },
+  {
+   "i": 19,
+   "word": "and",
+   "start": 7.26,
+   "end": 7.342,
+   "frame_start": 218,
+   "frame_end": 221
+  },
+  {
+   "i": 20,
+   "word": "stops",
+   "start": 7.34,
+   "end": 7.783,
+   "frame_start": 221,
+   "frame_end": 234
+  },
+  {
+   "i": 21,
+   "word": "dead.",
+   "start": 7.923,
+   "end": 8.143,
+   "frame_start": 238,
+   "frame_end": 245
+  },
+  {
+   "i": 22,
+   "word": "Still",
+   "start": 8.545,
+   "end": 8.823,
+   "frame_start": 257,
+   "frame_end": 265
+  },
+  {
+   "i": 23,
+   "word": "spinning,",
+   "start": 8.825,
+   "end": 9.243,
+   "frame_start": 265,
+   "frame_end": 278
+  },
+  {
+   "i": 24,
+   "word": "it",
+   "start": 9.56,
+   "end": 9.643,
+   "frame_start": 287,
+   "frame_end": 290
+  },
+  {
+   "i": 25,
+   "word": "can't",
+   "start": 9.683,
+   "end": 9.863,
+   "frame_start": 291,
+   "frame_end": 296
+  },
+  {
+   "i": 26,
+   "word": "turn",
+   "start": 9.903,
+   "end": 10.063,
+   "frame_start": 298,
+   "frame_end": 302
+  },
+  {
+   "i": 27,
+   "word": "around,",
+   "start": 10.065,
+   "end": 10.443,
+   "frame_start": 302,
+   "frame_end": 314
+  },
+  {
+   "i": 28,
+   "word": "so",
+   "start": 10.73,
+   "end": 10.944,
+   "frame_start": 322,
+   "frame_end": 329
+  },
+  {
+   "i": 29,
+   "word": "it",
+   "start": 11.135,
+   "end": 11.244,
+   "frame_start": 335,
+   "frame_end": 338
+  },
+  {
+   "i": 30,
+   "word": "falls",
+   "start": 11.245,
+   "end": 11.504,
+   "frame_start": 338,
+   "frame_end": 346
+  },
+  {
+   "i": 31,
+   "word": "backwards.",
+   "start": 11.564,
+   "end": 12.004,
+   "frame_start": 347,
+   "frame_end": 361
+  },
+  {
+   "i": 32,
+   "word": "The",
+   "start": 12.385,
+   "end": 12.464,
+   "frame_start": 372,
+   "frame_end": 374
+  },
+  {
+   "i": 33,
+   "word": "air",
+   "start": 12.565,
+   "end": 12.744,
+   "frame_start": 377,
+   "frame_end": 383
+  },
+  {
+   "i": 34,
+   "word": "brakes",
+   "start": 12.804,
+   "end": 13.044,
+   "frame_start": 385,
+   "frame_end": 392
+  },
+  {
+   "i": 35,
+   "word": "it",
+   "start": 13.045,
+   "end": 13.164,
+   "frame_start": 392,
+   "frame_end": 395
+  },
+  {
+   "i": 36,
+   "word": "to",
+   "start": 13.204,
+   "end": 13.264,
+   "frame_start": 397,
+   "frame_end": 398
+  },
+  {
+   "i": 37,
+   "word": "just",
+   "start": 13.404,
+   "end": 13.665,
+   "frame_start": 403,
+   "frame_end": 410
+  },
+  {
+   "i": 38,
+   "word": "over",
+   "start": 13.675,
+   "end": 13.925,
+   "frame_start": 411,
+   "frame_end": 418
+  },
+  {
+   "i": 39,
+   "word": "three",
+   "start": 13.925,
+   "end": 14.325,
+   "frame_start": 418,
+   "frame_end": 430
+  },
+  {
+   "i": 40,
+   "word": "hundred",
+   "start": 14.325,
+   "end": 14.665,
+   "frame_start": 430,
+   "frame_end": 440
+  },
+  {
+   "i": 41,
+   "word": "kilometres",
+   "start": 14.705,
+   "end": 15.185,
+   "frame_start": 442,
+   "frame_end": 456
+  },
+  {
+   "i": 42,
+   "word": "an",
+   "start": 15.185,
+   "end": 15.265,
+   "frame_start": 456,
+   "frame_end": 458
+  },
+  {
+   "i": 43,
+   "word": "hour.",
+   "start": 15.265,
+   "end": 15.525,
+   "frame_start": 458,
+   "frame_end": 466
+  },
+  {
+   "i": 44,
+   "word": "That's",
+   "start": 16.08,
+   "end": 16.425,
+   "frame_start": 483,
+   "frame_end": 493
+  },
+  {
+   "i": 45,
+   "word": "the",
+   "start": 16.485,
+   "end": 16.566,
+   "frame_start": 495,
+   "frame_end": 497
+  },
+  {
+   "i": 46,
+   "word": "lucky",
+   "start": 16.565,
+   "end": 16.826,
+   "frame_start": 497,
+   "frame_end": 505
+  },
+  {
+   "i": 47,
+   "word": "shot.",
+   "start": 16.825,
+   "end": 17.166,
+   "frame_start": 505,
+   "frame_end": 515
+  },
+  {
+   "i": 48,
+   "word": "Tilt",
+   "start": 17.545,
+   "end": 17.746,
+   "frame_start": 527,
+   "frame_end": 533
+  },
+  {
+   "i": 49,
+   "word": "the",
+   "start": 17.785,
+   "end": 17.846,
+   "frame_start": 534,
+   "frame_end": 536
+  },
+  {
+   "i": 50,
+   "word": "barrel,",
+   "start": 17.906,
+   "end": 18.166,
+   "frame_start": 538,
+   "frame_end": 545
+  },
+  {
+   "i": 51,
+   "word": "and",
+   "start": 18.48,
+   "end": 18.586,
+   "frame_start": 555,
+   "frame_end": 558
+  },
+  {
+   "i": 52,
+   "word": "it",
+   "start": 18.585,
+   "end": 18.686,
+   "frame_start": 558,
+   "frame_end": 561
+  },
+  {
+   "i": 53,
+   "word": "never",
+   "start": 18.685,
+   "end": 19.046,
+   "frame_start": 561,
+   "frame_end": 572
+  },
+  {
+   "i": 54,
+   "word": "stops.",
+   "start": 19.045,
+   "end": 19.487,
+   "frame_start": 572,
+   "frame_end": 585
+  },
+  {
+   "i": 55,
+   "word": "It",
+   "start": 19.82,
+   "end": 19.887,
+   "frame_start": 595,
+   "frame_end": 597
+  },
+  {
+   "i": 56,
+   "word": "flies",
+   "start": 19.885,
+   "end": 20.227,
+   "frame_start": 597,
+   "frame_end": 607
+  },
+  {
+   "i": 57,
+   "word": "point",
+   "start": 20.347,
+   "end": 20.587,
+   "frame_start": 611,
+   "frame_end": 618
+  },
+  {
+   "i": 58,
+   "word": "first,",
+   "start": 20.585,
+   "end": 20.987,
+   "frame_start": 618,
+   "frame_end": 630
+  },
+  {
+   "i": 59,
+   "word": "up",
+   "start": 21.21,
+   "end": 21.307,
+   "frame_start": 637,
+   "frame_end": 640
+  },
+  {
+   "i": 60,
+   "word": "to",
+   "start": 21.367,
+   "end": 21.427,
+   "frame_start": 642,
+   "frame_end": 643
+  },
+  {
+   "i": 61,
+   "word": "three",
+   "start": 21.425,
+   "end": 21.787,
+   "frame_start": 643,
+   "frame_end": 654
+  },
+  {
+   "i": 62,
+   "word": "kilometres,",
+   "start": 21.847,
+   "end": 22.367,
+   "frame_start": 656,
+   "frame_end": 672
+  },
+  {
+   "i": 63,
+   "word": "onto",
+   "start": 22.685,
+   "end": 22.908,
+   "frame_start": 681,
+   "frame_end": 688
+  },
+  {
+   "i": 64,
+   "word": "someone",
+   "start": 22.91,
+   "end": 23.268,
+   "frame_start": 688,
+   "frame_end": 699
+  },
+  {
+   "i": 65,
+   "word": "who",
+   "start": 23.27,
+   "end": 23.388,
+   "frame_start": 699,
+   "frame_end": 702
+  },
+  {
+   "i": 66,
+   "word": "never",
+   "start": 23.39,
+   "end": 23.808,
+   "frame_start": 702,
+   "frame_end": 715
+  },
+  {
+   "i": 67,
+   "word": "saw",
+   "start": 23.81,
+   "end": 24.008,
+   "frame_start": 715,
+   "frame_end": 721
+  },
+  {
+   "i": 68,
+   "word": "the",
+   "start": 24.01,
+   "end": 24.148,
+   "frame_start": 721,
+   "frame_end": 725
+  },
+  {
+   "i": 69,
+   "word": "gun.",
+   "start": 24.188,
+   "end": 24.388,
+   "frame_start": 726,
+   "frame_end": 732
+  },
+  {
+   "i": 70,
+   "word": "One",
+   "start": 24.86,
+   "end": 25.008,
+   "frame_start": 746,
+   "frame_end": 751
+  },
+  {
+   "i": 71,
+   "word": "New",
+   "start": 25.01,
+   "end": 25.168,
+   "frame_start": 751,
+   "frame_end": 756
+  },
+  {
+   "i": 72,
+   "word": "Year's",
+   "start": 25.17,
+   "end": 25.408,
+   "frame_start": 756,
+   "frame_end": 763
+  },
+  {
+   "i": 73,
+   "word": "in",
+   "start": 25.41,
+   "end": 25.489,
+   "frame_start": 763,
+   "frame_end": 765
+  },
+  {
+   "i": 74,
+   "word": "Puerto",
+   "start": 25.549,
+   "end": 25.769,
+   "frame_start": 767,
+   "frame_end": 774
+  },
+  {
+   "i": 75,
+   "word": "Rico,",
+   "start": 25.77,
+   "end": 26.049,
+   "frame_start": 774,
+   "frame_end": 782
+  },
+  {
+   "i": 76,
+   "word": "they",
+   "start": 26.39,
+   "end": 26.489,
+   "frame_start": 792,
+   "frame_end": 795
+  },
+  {
+   "i": 77,
+   "word": "hit",
+   "start": 26.49,
+   "end": 26.669,
+   "frame_start": 795,
+   "frame_end": 801
+  },
+  {
+   "i": 78,
+   "word": "nineteen",
+   "start": 26.685,
+   "end": 27.269,
+   "frame_start": 801,
+   "frame_end": 819
+  },
+  {
+   "i": 79,
+   "word": "people.",
+   "start": 27.369,
+   "end": 27.669,
+   "frame_start": 822,
+   "frame_end": 831
+  },
+  {
+   "i": 80,
+   "word": "One",
+   "start": 28.06,
+   "end": 28.209,
+   "frame_start": 842,
+   "frame_end": 847
+  },
+  {
+   "i": 81,
+   "word": "died.",
+   "start": 28.269,
+   "end": 28.57,
+   "frame_start": 849,
+   "frame_end": 858
+  },
+  {
+   "i": 82,
+   "word": "In",
+   "start": 28.995,
+   "end": 29.09,
+   "frame_start": 870,
+   "frame_end": 873
+  },
+  {
+   "i": 83,
+   "word": "nineteen",
+   "start": 29.09,
+   "end": 29.47,
+   "frame_start": 873,
+   "frame_end": 885
+  },
+  {
+   "i": 84,
+   "word": "nineteen,",
+   "start": 29.47,
+   "end": 29.97,
+   "frame_start": 885,
+   "frame_end": 900
+  },
+  {
+   "i": 85,
+   "word": "the",
+   "start": 30.23,
+   "end": 30.31,
+   "frame_start": 907,
+   "frame_end": 910
+  },
+  {
+   "i": 86,
+   "word": "U.S.",
+   "start": 30.31,
+   "end": 30.61,
+   "frame_start": 910,
+   "frame_end": 919
+  },
+  {
+   "i": 87,
+   "word": "Army",
+   "start": 30.61,
+   "end": 30.91,
+   "frame_start": 919,
+   "frame_end": 928
+  },
+  {
+   "i": 88,
+   "word": "tested",
+   "start": 30.99,
+   "end": 31.33,
+   "frame_start": 930,
+   "frame_end": 940
+  },
+  {
+   "i": 89,
+   "word": "this",
+   "start": 31.33,
+   "end": 31.511,
+   "frame_start": 940,
+   "frame_end": 946
+  },
+  {
+   "i": 90,
+   "word": "in",
+   "start": 31.51,
+   "end": 31.631,
+   "frame_start": 946,
+   "frame_end": 949
+  },
+  {
+   "i": 91,
+   "word": "Miami.",
+   "start": 31.63,
+   "end": 32.071,
+   "frame_start": 949,
+   "frame_end": 963
+  },
+  {
+   "i": 92,
+   "word": "Over",
+   "start": 32.42,
+   "end": 32.631,
+   "frame_start": 973,
+   "frame_end": 979
+  },
+  {
+   "i": 93,
+   "word": "five",
+   "start": 32.63,
+   "end": 33.071,
+   "frame_start": 979,
+   "frame_end": 993
+  },
+  {
+   "i": 94,
+   "word": "hundred",
+   "start": 33.07,
+   "end": 33.391,
+   "frame_start": 993,
+   "frame_end": 1002
+  },
+  {
+   "i": 95,
+   "word": "shots,",
+   "start": 33.39,
+   "end": 33.791,
+   "frame_start": 1002,
+   "frame_end": 1014
+  },
+  {
+   "i": 96,
+   "word": "straight",
+   "start": 34.025,
+   "end": 34.411,
+   "frame_start": 1021,
+   "frame_end": 1033
+  },
+  {
+   "i": 97,
+   "word": "up.",
+   "start": 34.41,
+   "end": 34.552,
+   "frame_start": 1033,
+   "frame_end": 1037
+  },
+  {
+   "i": 98,
+   "word": "Two",
+   "start": 34.865,
+   "end": 35.052,
+   "frame_start": 1046,
+   "frame_end": 1052
+  },
+  {
+   "i": 99,
+   "word": "splashed",
+   "start": 35.05,
+   "end": 35.572,
+   "frame_start": 1052,
+   "frame_end": 1068
+  },
+  {
+   "i": 100,
+   "word": "into",
+   "start": 35.57,
+   "end": 35.772,
+   "frame_start": 1068,
+   "frame_end": 1074
+  },
+  {
+   "i": 101,
+   "word": "a",
+   "start": 35.77,
+   "end": 35.852,
+   "frame_start": 1074,
+   "frame_end": 1076
+  },
+  {
+   "i": 102,
+   "word": "bucket",
+   "start": 35.952,
+   "end": 36.232,
+   "frame_start": 1079,
+   "frame_end": 1087
+  },
+  {
+   "i": 103,
+   "word": "beside",
+   "start": 36.272,
+   "end": 36.592,
+   "frame_start": 1089,
+   "frame_end": 1098
+  },
+  {
+   "i": 104,
+   "word": "the",
+   "start": 36.59,
+   "end": 36.672,
+   "frame_start": 1098,
+   "frame_end": 1101
+  },
+  {
+   "i": 105,
+   "word": "gun.",
+   "start": 36.732,
+   "end": 36.932,
+   "frame_start": 1102,
+   "frame_end": 1108
+  },
+  {
+   "i": 106,
+   "word": "The",
+   "start": 37.43,
+   "end": 37.493,
+   "frame_start": 1123,
+   "frame_end": 1125
+  },
+  {
+   "i": 107,
+   "word": "soldiers?",
+   "start": 37.495,
+   "end": 37.933,
+   "frame_start": 1125,
+   "frame_end": 1138
+  },
+  {
+   "i": 108,
+   "word": "Sitting",
+   "start": 38.29,
+   "end": 38.613,
+   "frame_start": 1149,
+   "frame_end": 1159
+  },
+  {
+   "i": 109,
+   "word": "under",
+   "start": 38.615,
+   "end": 38.833,
+   "frame_start": 1159,
+   "frame_end": 1165
+  },
+  {
+   "i": 110,
+   "word": "a",
+   "start": 38.835,
+   "end": 38.913,
+   "frame_start": 1166,
+   "frame_end": 1168
+  },
+  {
+   "i": 111,
+   "word": "steel",
+   "start": 38.915,
+   "end": 39.293,
+   "frame_start": 1168,
+   "frame_end": 1179
+  },
+  {
+   "i": 112,
+   "word": "roof.",
+   "start": 39.295,
+   "end": 39.613,
+   "frame_start": 1179,
+   "frame_end": 1189
+  }
+ ],
+ "beats": [
+  {
+   "id": "S01",
+   "name": "Muzzle flash, tip fills lens, rips up past balloons",
+   "frame_start": 1,
+   "frame_end": 67,
+   "text": "You fire one bullet straight up."
+  },
+  {
+   "id": "S02",
+   "name": "Flight clock slams in, ride beside the bullet",
+   "frame_start": 68,
+   "frame_end": 109,
+   "text": "Forty-nine seconds later,"
+  },
+  {
+   "id": "S03",
+   "name": "Whip to shooter's face, dot in sky turns toward him (open loop)",
+   "frame_start": 110,
+   "frame_end": 150,
+   "text": "it comes back for you."
+  },
+  {
+   "id": "S04",
+   "name": "Altitude ladder 2.7 km, bullet slows to a dead hang",
+   "frame_start": 151,
+   "frame_end": 256,
+   "text": "It climbs almost three kilometres... and stops dead."
+  },
+  {
+   "id": "S05",
+   "name": "Spin rings, gyro ring, drops tail first",
+   "frame_start": 257,
+   "frame_end": 371,
+   "text": "Still spinning, it can't turn around, so it falls backwards."
+  },
+  {
+   "id": "S06",
+   "name": "Drag arrows vs gravity arrow balance, 330 km/h",
+   "frame_start": 372,
+   "frame_end": 482,
+   "text": "The air brakes it to just over three hundred kilometres an hour."
+  },
+  {
+   "id": "S07",
+   "name": "Sound drop, base-first thud into plank",
+   "frame_start": 483,
+   "frame_end": 526,
+   "text": "That's the lucky shot."
+  },
+  {
+   "id": "S08",
+   "name": "Barrel tilts, ghost arc over city, 3 km, unaware person",
+   "frame_start": 527,
+   "frame_end": 745,
+   "text": "Tilt the barrel, and it never stops. It flies point first, up to three kilometres, onto someone who never saw the gun."
+  },
+  {
+   "id": "S09",
+   "name": "San Juan map pin, yellow 19 pop",
+   "frame_start": 746,
+   "frame_end": 869,
+   "text": "One New Year's in Puerto Rico, they hit nineteen people. One died."
+  },
+  {
+   "id": "S10",
+   "name": "1919 Miami platform reveal",
+   "frame_start": 870,
+   "frame_end": 972,
+   "text": "In nineteen nineteen, the U.S. Army tested this in Miami."
+  },
+  {
+   "id": "S11",
+   "name": "500 splashes ring the platform, two plop into the pail",
+   "frame_start": 973,
+   "frame_end": 1122,
+   "text": "Over five hundred shots, straight up. Two splashed into a bucket beside the gun."
+  },
+  {
+   "id": "S12",
+   "name": "Pull back to the armour roof, clang flips bullet up, loop to f1",
+   "frame_start": 1123,
+   "frame_end": 1201,
+   "text": "The soldiers? Sitting under a steel roof."
+  }
+ ],
+ "cues": {
+  "fire": 5,
+  "bullet": 29,
+  "straight_up": 37,
+  "fortynine_pop": 68,
+  "comes_back": 125,
+  "you_open_loop": 136,
+  "climbs": 154,
+  "three_km_ladder": 178,
+  "hang_start": 204,
+  "stops_dead": 221,
+  "dead": 238,
+  "spinning": 265,
+  "cant_turn": 298,
+  "falls_backwards": 347,
+  "air_brakes": 385,
+  "three_hundred_pop": 418,
+  "hour_end": 466,
+  "lucky_shot": 497,
+  "thud_shot": 505,
+  "tilt": 527,
+  "never_stops": 572,
+  "point_first": 611,
+  "three_km_bracket": 643,
+  "someone": 688,
+  "gun_end": 732,
+  "puerto_rico": 767,
+  "nineteen_pop": 801,
+  "one_died": 849,
+  "year_1919": 873,
+  "us_army": 919,
+  "miami": 949,
+  "five_hundred_pop": 979,
+  "splashed": 1052,
+  "bucket": 1079,
+  "soldiers": 1125,
+  "steel_roof_clang": 1168,
+  "roof": 1179
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "source": "natural/x_h37_b23.wav",
+ "source_sha256": "8bd091671079a9da545faa00e1cd7a6b429c103bcd3d77a2a98a6d201ee9c6f7",
+ "N": 1201,
+ "duration_s": 40.03333333333333,
+ "speech_end_s": 39.77,
+ "lead_trim_s": 0.076,
+ "removed_silence_s": 1.722,
+ "pauses": [
+  [
+   "comes back for you.",
+   0.29,
+   "kept"
+  ],
+  [
+   "and stops dead.",
+   0.48,
+   0.3
+  ],
+  [
+   "falls backwards.",
+   0.46,
+   0.3
+  ],
+  [
+   "kilometres an hour.",
+   0.44,
+   "kept"
+  ],
+  [
+   "the lucky shot.",
+   0.49,
+   0.32
+  ],
+  [
+   "never stops.",
+   0.44,
+   0.22
+  ],
+  [
+   "saw the gun.",
+   0.53,
+   0.34
+  ],
+  [
+   "nineteen people.",
+   0.36,
+   0.24
+  ],
+  [
+   "One died.",
+   0.54,
+   0.36
+  ],
+  [
+   "in Miami.",
+   0.42,
+   0.26
+  ],
+  [
+   "shots, straight up.",
+   0.43,
+   0.22
+  ],
+  [
+   "beside the gun.",
+   0.42,
+   0.4
+  ],
+  [
+   "The soldiers?",
+   0.34,
+   0.24
+  ]
+ ],
+ "worst_join_db": -93.8,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.8,
+ "limiter_max_db": -6.04
+}

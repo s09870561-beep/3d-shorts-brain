@@ -1,0 +1,852 @@
+{
+ "audio": "D:\\3d shorts\\lucas\\lucas_vo_LOCKED.wav",
+ "audio_sha256": "cd5dcd1704fd61ac59966805ebf41f5f04e8f92891f018c0e7c7deb0eef28f8e",
+ "script": "lucas\\vo_clean.txt (SCRIPT.md v1)",
+ "fps": 30,
+ "frame_rule": "frame = floor(t*30)+1",
+ "N": 1062,
+ "duration_s": 35.4,
+ "speech_end_s": 35.16,
+ "speech_end_frame": 1055,
+ "loudness": {
+  "I_LUFS": -15.5,
+  "TP_dBTP": -1.5,
+  "LRA_LU": 1.9
+ },
+ "method": "wav2vec2 CTC forced alignment (vo_takes/master/fa.py), then acoustic onset rules (refine.py)",
+ "word_count": 104,
+ "words": [
+  {
+   "i": 0,
+   "word": "Two",
+   "start": 0.02,
+   "end": 0.18,
+   "frame_start": 1,
+   "frame_end": 6
+  },
+  {
+   "i": 1,
+   "word": "grenades",
+   "start": 0.28,
+   "end": 0.64,
+   "frame_start": 9,
+   "frame_end": 20
+  },
+  {
+   "i": 2,
+   "word": "just",
+   "start": 0.8,
+   "end": 1.02,
+   "frame_start": 25,
+   "frame_end": 31
+  },
+  {
+   "i": 3,
+   "word": "landed",
+   "start": 1.02,
+   "end": 1.38,
+   "frame_start": 31,
+   "frame_end": 42
+  },
+  {
+   "i": 4,
+   "word": "at",
+   "start": 1.38,
+   "end": 1.46,
+   "frame_start": 42,
+   "frame_end": 44
+  },
+  {
+   "i": 5,
+   "word": "your",
+   "start": 1.46,
+   "end": 1.62,
+   "frame_start": 44,
+   "frame_end": 49
+  },
+  {
+   "i": 6,
+   "word": "feet.",
+   "start": 1.62,
+   "end": 1.881,
+   "frame_start": 49,
+   "frame_end": 57
+  },
+  {
+   "i": 7,
+   "word": "And",
+   "start": 2.36,
+   "end": 2.44,
+   "frame_start": 71,
+   "frame_end": 74
+  },
+  {
+   "i": 8,
+   "word": "this",
+   "start": 2.44,
+   "end": 2.6,
+   "frame_start": 74,
+   "frame_end": 79
+  },
+  {
+   "i": 9,
+   "word": "seventeen-year-old",
+   "start": 2.6,
+   "end": 3.502,
+   "frame_start": 79,
+   "frame_end": 106
+  },
+  {
+   "i": 10,
+   "word": "dives",
+   "start": 3.642,
+   "end": 3.92,
+   "frame_start": 110,
+   "frame_end": 118
+  },
+  {
+   "i": 11,
+   "word": "on",
+   "start": 3.92,
+   "end": 4.062,
+   "frame_start": 118,
+   "frame_end": 122
+  },
+  {
+   "i": 12,
+   "word": "both.",
+   "start": 4.242,
+   "end": 4.503,
+   "frame_start": 128,
+   "frame_end": 136
+  },
+  {
+   "i": 13,
+   "word": "He",
+   "start": 4.845,
+   "end": 4.905,
+   "frame_start": 146,
+   "frame_end": 148
+  },
+  {
+   "i": 14,
+   "word": "rams",
+   "start": 4.905,
+   "end": 5.263,
+   "frame_start": 148,
+   "frame_end": 158
+  },
+  {
+   "i": 15,
+   "word": "one",
+   "start": 5.265,
+   "end": 5.543,
+   "frame_start": 158,
+   "frame_end": 167
+  },
+  {
+   "i": 16,
+   "word": "into",
+   "start": 5.545,
+   "end": 5.723,
+   "frame_start": 167,
+   "frame_end": 172
+  },
+  {
+   "i": 17,
+   "word": "the",
+   "start": 5.725,
+   "end": 5.843,
+   "frame_start": 172,
+   "frame_end": 176
+  },
+  {
+   "i": 18,
+   "word": "ash",
+   "start": 5.91,
+   "end": 6.143,
+   "frame_start": 178,
+   "frame_end": 185
+  },
+  {
+   "i": 19,
+   "word": "with",
+   "start": 6.145,
+   "end": 6.284,
+   "frame_start": 185,
+   "frame_end": 189
+  },
+  {
+   "i": 20,
+   "word": "his",
+   "start": 6.285,
+   "end": 6.404,
+   "frame_start": 189,
+   "frame_end": 193
+  },
+  {
+   "i": 21,
+   "word": "rifle,",
+   "start": 6.405,
+   "end": 6.804,
+   "frame_start": 193,
+   "frame_end": 205
+  },
+  {
+   "i": 22,
+   "word": "and",
+   "start": 7.135,
+   "end": 7.224,
+   "frame_start": 215,
+   "frame_end": 217
+  },
+  {
+   "i": 23,
+   "word": "pulls",
+   "start": 7.284,
+   "end": 7.504,
+   "frame_start": 219,
+   "frame_end": 226
+  },
+  {
+   "i": 24,
+   "word": "the",
+   "start": 7.505,
+   "end": 7.624,
+   "frame_start": 226,
+   "frame_end": 229
+  },
+  {
+   "i": 25,
+   "word": "other",
+   "start": 7.685,
+   "end": 7.924,
+   "frame_start": 231,
+   "frame_end": 238
+  },
+  {
+   "i": 26,
+   "word": "under",
+   "start": 7.925,
+   "end": 8.185,
+   "frame_start": 238,
+   "frame_end": 246
+  },
+  {
+   "i": 27,
+   "word": "his",
+   "start": 8.185,
+   "end": 8.305,
+   "frame_start": 246,
+   "frame_end": 250
+  },
+  {
+   "i": 28,
+   "word": "chest.",
+   "start": 8.385,
+   "end": 8.725,
+   "frame_start": 252,
+   "frame_end": 262
+  },
+  {
+   "i": 29,
+   "word": "One",
+   "start": 9.24,
+   "end": 9.405,
+   "frame_start": 278,
+   "frame_end": 283
+  },
+  {
+   "i": 30,
+   "word": "explodes.",
+   "start": 9.535,
+   "end": 10.246,
+   "frame_start": 287,
+   "frame_end": 308
+  },
+  {
+   "i": 31,
+   "word": "His",
+   "start": 10.58,
+   "end": 10.685,
+   "frame_start": 318,
+   "frame_end": 321
+  },
+  {
+   "i": 32,
+   "word": "friends",
+   "start": 10.685,
+   "end": 11.085,
+   "frame_start": 321,
+   "frame_end": 333
+  },
+  {
+   "i": 33,
+   "word": "leave",
+   "start": 11.085,
+   "end": 11.305,
+   "frame_start": 333,
+   "frame_end": 340
+  },
+  {
+   "i": 34,
+   "word": "him",
+   "start": 11.305,
+   "end": 11.405,
+   "frame_start": 340,
+   "frame_end": 343
+  },
+  {
+   "i": 35,
+   "word": "for",
+   "start": 11.405,
+   "end": 11.547,
+   "frame_start": 343,
+   "frame_end": 347
+  },
+  {
+   "i": 36,
+   "word": "dead.",
+   "start": 11.647,
+   "end": 11.887,
+   "frame_start": 350,
+   "frame_end": 357
+  },
+  {
+   "i": 37,
+   "word": "The",
+   "start": 12.325,
+   "end": 12.407,
+   "frame_start": 370,
+   "frame_end": 373
+  },
+  {
+   "i": 38,
+   "word": "other",
+   "start": 12.485,
+   "end": 12.747,
+   "frame_start": 375,
+   "frame_end": 383
+  },
+  {
+   "i": 39,
+   "word": "never",
+   "start": 12.96,
+   "end": 13.227,
+   "frame_start": 389,
+   "frame_end": 397
+  },
+  {
+   "i": 40,
+   "word": "goes",
+   "start": 13.288,
+   "end": 13.488,
+   "frame_start": 399,
+   "frame_end": 405
+  },
+  {
+   "i": 41,
+   "word": "off.",
+   "start": 13.49,
+   "end": 13.748,
+   "frame_start": 405,
+   "frame_end": 413
+  },
+  {
+   "i": 42,
+   "word": "He's",
+   "start": 14.105,
+   "end": 14.248,
+   "frame_start": 424,
+   "frame_end": 428
+  },
+  {
+   "i": 43,
+   "word": "still",
+   "start": 14.25,
+   "end": 14.468,
+   "frame_start": 428,
+   "frame_end": 435
+  },
+  {
+   "i": 44,
+   "word": "breathing.",
+   "start": 14.508,
+   "end": 14.868,
+   "frame_start": 436,
+   "frame_end": 447
+  },
+  {
+   "i": 45,
+   "word": "He",
+   "start": 15.26,
+   "end": 15.369,
+   "frame_start": 458,
+   "frame_end": 462
+  },
+  {
+   "i": 46,
+   "word": "lives,",
+   "start": 15.37,
+   "end": 15.789,
+   "frame_start": 462,
+   "frame_end": 474
+  },
+  {
+   "i": 47,
+   "word": "with",
+   "start": 16.18,
+   "end": 16.309,
+   "frame_start": 486,
+   "frame_end": 490
+  },
+  {
+   "i": 48,
+   "word": "two",
+   "start": 16.429,
+   "end": 16.609,
+   "frame_start": 493,
+   "frame_end": 499
+  },
+  {
+   "i": 49,
+   "word": "hundred",
+   "start": 16.61,
+   "end": 17.07,
+   "frame_start": 499,
+   "frame_end": 513
+  },
+  {
+   "i": 50,
+   "word": "pieces",
+   "start": 17.13,
+   "end": 17.43,
+   "frame_start": 514,
+   "frame_end": 523
+  },
+  {
+   "i": 51,
+   "word": "of",
+   "start": 17.43,
+   "end": 17.53,
+   "frame_start": 523,
+   "frame_end": 526
+  },
+  {
+   "i": 52,
+   "word": "metal",
+   "start": 17.53,
+   "end": 17.87,
+   "frame_start": 526,
+   "frame_end": 537
+  },
+  {
+   "i": 53,
+   "word": "inside",
+   "start": 17.87,
+   "end": 18.27,
+   "frame_start": 537,
+   "frame_end": 549
+  },
+  {
+   "i": 54,
+   "word": "him.",
+   "start": 18.27,
+   "end": 18.39,
+   "frame_start": 549,
+   "frame_end": 552
+  },
+  {
+   "i": 55,
+   "word": "Years",
+   "start": 18.885,
+   "end": 19.13,
+   "frame_start": 567,
+   "frame_end": 574
+  },
+  {
+   "i": 56,
+   "word": "later,",
+   "start": 19.13,
+   "end": 19.451,
+   "frame_start": 574,
+   "frame_end": 584
+  },
+  {
+   "i": 57,
+   "word": "to",
+   "start": 19.73,
+   "end": 19.811,
+   "frame_start": 592,
+   "frame_end": 595
+  },
+  {
+   "i": 58,
+   "word": "beat",
+   "start": 19.891,
+   "end": 20.03,
+   "frame_start": 597,
+   "frame_end": 601
+  },
+  {
+   "i": 59,
+   "word": "his",
+   "start": 20.03,
+   "end": 20.17,
+   "frame_start": 601,
+   "frame_end": 606
+  },
+  {
+   "i": 60,
+   "word": "fear",
+   "start": 20.17,
+   "end": 20.39,
+   "frame_start": 606,
+   "frame_end": 612
+  },
+  {
+   "i": 61,
+   "word": "of",
+   "start": 20.39,
+   "end": 20.49,
+   "frame_start": 612,
+   "frame_end": 615
+  },
+  {
+   "i": 62,
+   "word": "heights,",
+   "start": 20.49,
+   "end": 20.832,
+   "frame_start": 615,
+   "frame_end": 625
+  },
+  {
+   "i": 63,
+   "word": "he",
+   "start": 21.145,
+   "end": 21.232,
+   "frame_start": 635,
+   "frame_end": 637
+  },
+  {
+   "i": 64,
+   "word": "jumps",
+   "start": 21.332,
+   "end": 21.59,
+   "frame_start": 640,
+   "frame_end": 648
+  },
+  {
+   "i": 65,
+   "word": "from",
+   "start": 21.59,
+   "end": 21.75,
+   "frame_start": 648,
+   "frame_end": 653
+  },
+  {
+   "i": 66,
+   "word": "a",
+   "start": 21.75,
+   "end": 21.832,
+   "frame_start": 653,
+   "frame_end": 655
+  },
+  {
+   "i": 67,
+   "word": "plane.",
+   "start": 21.892,
+   "end": 22.253,
+   "frame_start": 657,
+   "frame_end": 668
+  },
+  {
+   "i": 68,
+   "word": "Both",
+   "start": 22.625,
+   "end": 22.913,
+   "frame_start": 679,
+   "frame_end": 688
+  },
+  {
+   "i": 69,
+   "word": "parachutes",
+   "start": 22.993,
+   "end": 23.473,
+   "frame_start": 690,
+   "frame_end": 705
+  },
+  {
+   "i": 70,
+   "word": "fail.",
+   "start": 23.475,
+   "end": 23.793,
+   "frame_start": 705,
+   "frame_end": 714
+  },
+  {
+   "i": 71,
+   "word": "He",
+   "start": 24.27,
+   "end": 24.354,
+   "frame_start": 729,
+   "frame_end": 731
+  },
+  {
+   "i": 72,
+   "word": "rolls",
+   "start": 24.355,
+   "end": 24.794,
+   "frame_start": 731,
+   "frame_end": 744
+  },
+  {
+   "i": 73,
+   "word": "as",
+   "start": 24.795,
+   "end": 24.914,
+   "frame_start": 744,
+   "frame_end": 748
+  },
+  {
+   "i": 74,
+   "word": "he",
+   "start": 24.915,
+   "end": 25.014,
+   "frame_start": 748,
+   "frame_end": 751
+  },
+  {
+   "i": 75,
+   "word": "hits",
+   "start": 25.015,
+   "end": 25.234,
+   "frame_start": 751,
+   "frame_end": 758
+  },
+  {
+   "i": 76,
+   "word": "the",
+   "start": 25.26,
+   "end": 25.334,
+   "frame_start": 758,
+   "frame_end": 761
+  },
+  {
+   "i": 77,
+   "word": "ground...",
+   "start": 25.374,
+   "end": 25.695,
+   "frame_start": 762,
+   "frame_end": 771
+  },
+  {
+   "i": 78,
+   "word": "and",
+   "start": 26.115,
+   "end": 26.235,
+   "frame_start": 784,
+   "frame_end": 788
+  },
+  {
+   "i": 79,
+   "word": "lives",
+   "start": 26.235,
+   "end": 26.535,
+   "frame_start": 788,
+   "frame_end": 797
+  },
+  {
+   "i": 80,
+   "word": "again.",
+   "start": 26.535,
+   "end": 26.875,
+   "frame_start": 797,
+   "frame_end": 807
+  },
+  {
+   "i": 81,
+   "word": "His",
+   "start": 27.415,
+   "end": 27.535,
+   "frame_start": 823,
+   "frame_end": 827
+  },
+  {
+   "i": 82,
+   "word": "name",
+   "start": 27.535,
+   "end": 27.836,
+   "frame_start": 827,
+   "frame_end": 836
+  },
+  {
+   "i": 83,
+   "word": "was",
+   "start": 28.02,
+   "end": 28.156,
+   "frame_start": 841,
+   "frame_end": 845
+  },
+  {
+   "i": 84,
+   "word": "Jack",
+   "start": 28.276,
+   "end": 28.496,
+   "frame_start": 849,
+   "frame_end": 855
+  },
+  {
+   "i": 85,
+   "word": "Lucas.",
+   "start": 28.525,
+   "end": 28.916,
+   "frame_start": 856,
+   "frame_end": 868
+  },
+  {
+   "i": 86,
+   "word": "Truman",
+   "start": 29.29,
+   "end": 29.615,
+   "frame_start": 879,
+   "frame_end": 889
+  },
+  {
+   "i": 87,
+   "word": "said",
+   "start": 29.615,
+   "end": 29.835,
+   "frame_start": 889,
+   "frame_end": 896
+  },
+  {
+   "i": 88,
+   "word": "he'd",
+   "start": 29.835,
+   "end": 30.035,
+   "frame_start": 896,
+   "frame_end": 902
+  },
+  {
+   "i": 89,
+   "word": "rather",
+   "start": 30.035,
+   "end": 30.335,
+   "frame_start": 902,
+   "frame_end": 911
+  },
+  {
+   "i": 90,
+   "word": "have",
+   "start": 30.335,
+   "end": 30.517,
+   "frame_start": 911,
+   "frame_end": 916
+  },
+  {
+   "i": 91,
+   "word": "Jack's",
+   "start": 30.617,
+   "end": 30.935,
+   "frame_start": 919,
+   "frame_end": 929
+  },
+  {
+   "i": 92,
+   "word": "Medal",
+   "start": 30.935,
+   "end": 31.198,
+   "frame_start": 929,
+   "frame_end": 936
+  },
+  {
+   "i": 93,
+   "word": "of",
+   "start": 31.2,
+   "end": 31.278,
+   "frame_start": 937,
+   "frame_end": 939
+  },
+  {
+   "i": 94,
+   "word": "Honor",
+   "start": 31.37,
+   "end": 31.678,
+   "frame_start": 942,
+   "frame_end": 951
+  },
+  {
+   "i": 95,
+   "word": "than",
+   "start": 31.68,
+   "end": 31.838,
+   "frame_start": 951,
+   "frame_end": 956
+  },
+  {
+   "i": 96,
+   "word": "be",
+   "start": 31.898,
+   "end": 31.958,
+   "frame_start": 957,
+   "frame_end": 959
+  },
+  {
+   "i": 97,
+   "word": "president.",
+   "start": 32.038,
+   "end": 32.478,
+   "frame_start": 962,
+   "frame_end": 975
+  },
+  {
+   "i": 98,
+   "word": "Jack",
+   "start": 32.925,
+   "end": 33.159,
+   "frame_start": 988,
+   "frame_end": 995
+  },
+  {
+   "i": 99,
+   "word": "said,",
+   "start": 33.16,
+   "end": 33.419,
+   "frame_start": 995,
+   "frame_end": 1003
+  },
+  {
+   "i": 100,
+   "word": "Sir,",
+   "start": 33.875,
+   "end": 34.099,
+   "frame_start": 1017,
+   "frame_end": 1023
+  },
+  {
+   "i": 101,
+   "word": "I'll",
+   "start": 34.505,
+   "end": 34.68,
+   "frame_start": 1036,
+   "frame_end": 1041
+  },
+  {
+   "i": 102,
+   "word": "swap",
+   "start": 34.68,
+   "end": 34.94,
+   "frame_start": 1041,
+   "frame_end": 1049
+  },
+  {
+   "i": 103,
+   "word": "you.",
+   "start": 34.95,
+   "end": 35.08,
+   "frame_start": 1049,
+   "frame_end": 1053
+  }
+ ]
+}

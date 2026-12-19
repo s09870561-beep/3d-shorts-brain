@@ -1,0 +1,22 @@
+20 cuts: 1.23, 2.10, 3.80, 3.83, 3.87, 7.00, 10.47, 10.50, 11.30, 11.33, 16.60, 16.63, 16.67, 18.37, 19.80, 22.70, 34.30, 34.33, 34.40, 34.97
+shot   0.00-  1.23s (1.23s) lum=0.30 std=0.20 crush=0.13 clip=0.021 sat=0.50 R-B=-0.014 vignette=+0.00 motion=0.022
+shot   1.23-  2.10s (0.87s) lum=0.36 std=0.16 crush=0.00 clip=0.018 sat=0.70 R-B=-0.284 vignette=+0.09 motion=0.038
+shot   2.10-  3.80s (1.70s) lum=0.33 std=0.15 crush=0.06 clip=0.004 sat=0.63 R-B=-0.190 vignette=-0.02 motion=0.013
+shot   3.80-  3.83s (0.03s) lum=0.41 std=0.12 crush=0.00 clip=0.006 sat=0.39 R-B=-0.074 vignette=-0.02 motion=0.107
+shot   3.83-  3.87s (0.03s) lum=0.54 std=0.08 crush=0.00 clip=0.005 sat=0.20 R-B=+0.041 vignette=-0.02 motion=0.142
+shot   3.87-  7.00s (3.13s) lum=0.61 std=0.11 crush=0.00 clip=0.004 sat=0.27 R-B=-0.118 vignette=-0.06 motion=0.020
+shot   7.00- 10.47s (3.47s) lum=0.38 std=0.16 crush=0.02 clip=0.008 sat=0.58 R-B=-0.153 vignette=+0.14 motion=0.035
+shot  10.47- 10.50s (0.03s) lum=0.36 std=0.10 crush=0.00 clip=0.005 sat=0.49 R-B=+0.094 vignette=+0.01 motion=0.101
+shot  10.50- 11.30s (0.80s) lum=0.41 std=0.14 crush=0.00 clip=0.004 sat=0.53 R-B=+0.256 vignette=-0.00 motion=0.051
+shot  11.30- 11.33s (0.03s) lum=0.38 std=0.20 crush=0.00 clip=0.002 sat=0.46 R-B=+0.113 vignette=+0.16 motion=0.199
+shot  11.33- 16.60s (5.27s) lum=0.52 std=0.11 crush=0.00 clip=0.004 sat=0.35 R-B=+0.026 vignette=+0.05 motion=0.049
+shot  16.60- 16.63s (0.03s) lum=0.62 std=0.07 crush=0.00 clip=0.013 sat=0.10 R-B=-0.062 vignette=+0.05 motion=0.090
+shot  16.63- 16.67s (0.03s) lum=0.47 std=0.12 crush=0.00 clip=0.018 sat=0.30 R-B=-0.152 vignette=+0.10 motion=0.156
+shot  16.67- 18.37s (1.70s) lum=0.36 std=0.17 crush=0.01 clip=0.020 sat=0.61 R-B=-0.254 vignette=+0.10 motion=0.019
+shot  18.37- 19.80s (1.43s) lum=0.30 std=0.15 crush=0.37 clip=0.011 sat=0.24 R-B=-0.066 vignette=+0.02 motion=0.072
+shot  19.80- 22.70s (2.90s) lum=0.31 std=0.27 crush=0.44 clip=0.028 sat=0.24 R-B=+0.030 vignette=+0.16 motion=0.088
+shot  22.70- 34.30s (11.60s) lum=0.21 std=0.26 crush=0.56 clip=0.007 sat=0.17 R-B=+0.033 vignette=+0.02 motion=0.026
+shot  34.30- 34.33s (0.03s) lum=0.23 std=0.31 crush=0.39 clip=0.005 sat=0.18 R-B=+0.028 vignette=+0.06 motion=0.250
+shot  34.33- 34.40s (0.07s) lum=0.10 std=0.27 crush=0.85 clip=0.004 sat=0.07 R-B=-0.006 vignette=-0.09 motion=0.244
+shot  34.40- 34.97s (0.57s) lum=0.06 std=0.17 crush=0.74 clip=0.004 sat=0.15 R-B=+0.010 vignette=-0.00 motion=0.041
+shot  34.97- 37.63s (2.67s) lum=0.33 std=0.16 crush=0.10 clip=0.004 sat=0.42 R-B=+0.052 vignette=+0.01 motion=0.053

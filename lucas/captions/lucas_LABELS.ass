@@ -1,0 +1,55 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,100,&H00FFFFFF,&H00FFFFFF,&H00141414,&H00000000,0,0,0,0,100,100,0,0,1,5,0,5,20,20,0,1
+Style: Sh,Montserrat ExtraBold,100,&H70000000,&H70000000,&H70000000,&H00000000,0,0,0,0,100,100,0,0,1,9,0,5,20,20,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 4,0:00:02.59,0:00:04.66,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150\fscx230\fscy230\alpha&HFF&\t(0,70,\fscx94\fscy94\alpha&H70&)\t(70,150,\fscx100\fscy100)}17
+Dialogue: 5,0:00:02.59,0:00:04.66,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&H2EC9FF&\fscx230\fscy230\alpha&H80&\t(0,70,\fscx94\fscy94\alpha&H00&)\t(70,150,\fscx100\fscy100)}17
+Dialogue: 4,0:00:02.69,0:00:04.66,Sh,,0,0,0,,{\an5\blur10\pos(544,406)\fs46}HE LIED ABOUT HIS AGE TO JOIN AT 14
+Dialogue: 5,0:00:02.69,0:00:04.66,Cap,,0,0,0,,{\an5\pos(540,398)\fs46\1c&HFFFFFF&}HE LIED ABOUT HIS AGE TO JOIN AT 14
+Dialogue: 4,0:00:15.89,0:00:15.96,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}0
+Dialogue: 5,0:00:15.89,0:00:15.96,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}0
+Dialogue: 4,0:00:15.96,0:00:16.03,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}0
+Dialogue: 5,0:00:15.96,0:00:16.03,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}0
+Dialogue: 4,0:00:16.03,0:00:16.09,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}2
+Dialogue: 5,0:00:16.03,0:00:16.09,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}2
+Dialogue: 4,0:00:16.09,0:00:16.16,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}10
+Dialogue: 5,0:00:16.09,0:00:16.16,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}10
+Dialogue: 4,0:00:16.16,0:00:16.23,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}35
+Dialogue: 5,0:00:16.16,0:00:16.23,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}35
+Dialogue: 4,0:00:16.23,0:00:16.29,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}85
+Dialogue: 5,0:00:16.23,0:00:16.29,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}85
+Dialogue: 4,0:00:16.29,0:00:16.36,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}143
+Dialogue: 5,0:00:16.29,0:00:16.36,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}143
+Dialogue: 4,0:00:16.36,0:00:16.43,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}180
+Dialogue: 5,0:00:16.36,0:00:16.43,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}180
+Dialogue: 4,0:00:16.43,0:00:16.49,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}195
+Dialogue: 5,0:00:16.43,0:00:16.49,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}195
+Dialogue: 4,0:00:16.49,0:00:16.56,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}199
+Dialogue: 5,0:00:16.49,0:00:16.56,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}199
+Dialogue: 4,0:00:16.56,0:00:16.59,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150}200
+Dialogue: 5,0:00:16.56,0:00:16.59,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&}200
+Dialogue: 4,0:00:16.59,0:00:18.86,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150\fscx230\fscy230\alpha&HFF&\t(0,70,\fscx94\fscy94\alpha&H70&)\t(70,150,\fscx100\fscy100)}200
+Dialogue: 5,0:00:16.59,0:00:18.86,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&H2EC9FF&\fscx230\fscy230\alpha&H80&\t(0,70,\fscx94\fscy94\alpha&H00&)\t(70,150,\fscx100\fscy100)}200
+Dialogue: 4,0:00:15.89,0:00:18.86,Sh,,0,0,0,,{\an5\blur10\pos(544,406)\fs46}PIECES OF METAL STAYED IN HIM
+Dialogue: 5,0:00:15.89,0:00:18.86,Cap,,0,0,0,,{\an5\pos(540,398)\fs46\1c&HFFFFFF&}PIECES OF METAL STAYED IN HIM
+Dialogue: 4,0:00:19.09,0:00:21.33,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs150\fscx230\fscy230\alpha&HFF&\t(0,70,\fscx94\fscy94\alpha&H70&)\t(70,150,\fscx100\fscy100)}1961
+Dialogue: 5,0:00:19.09,0:00:21.33,Cap,,0,0,0,,{\an5\pos(540,300)\fs150\1c&HFFFFFF&\fscx230\fscy230\alpha&H80&\t(0,70,\fscx94\fscy94\alpha&H00&)\t(70,150,\fscx100\fscy100)}1961
+Dialogue: 4,0:00:19.19,0:00:21.33,Sh,,0,0,0,,{\an5\blur10\pos(544,406)\fs46}16 YEARS LATER
+Dialogue: 5,0:00:19.19,0:00:21.33,Cap,,0,0,0,,{\an5\pos(540,398)\fs46\1c&HFFFFFF&}16 YEARS LATER
+Dialogue: 4,0:00:19.19,0:00:21.33,Sh,,0,0,0,,{\an5\blur10\pos(544,460)\fs46}ARMY PARACHUTE TRAINING
+Dialogue: 5,0:00:19.19,0:00:21.33,Cap,,0,0,0,,{\an5\pos(540,452)\fs46\1c&HFFFFFF&}ARMY PARACHUTE TRAINING
+Dialogue: 4,0:00:28.26,0:00:30.83,Sh,,0,0,0,,{\an5\blur10\pos(544,308)\fs130\fscx40\fscy40\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}JACK LUCAS
+Dialogue: 5,0:00:28.26,0:00:30.83,Cap,,0,0,0,,{\an5\pos(540,300)\fs130\1c&HFFFFFF&\fscx40\fscy40\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}JACK LUCAS
+Dialogue: 4,0:00:28.36,0:00:30.83,Sh,,0,0,0,,{\an5\blur10\pos(544,406)\fs46\fscx40\fscy40\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}MEDAL OF HONOR · IWO JIMA, 1945
+Dialogue: 5,0:00:28.36,0:00:30.83,Cap,,0,0,0,,{\an5\pos(540,398)\fs46\1c&H2EC9FF&\fscx40\fscy40\t(0,90,\fscx112\fscy112)\t(90,170,\fscx100\fscy100)}MEDAL OF HONOR · IWO JIMA, 1945

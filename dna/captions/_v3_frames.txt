@@ -1,0 +1,1635 @@
+file 'D:\3d shorts\dna\render_v5\f0001.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0002.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0003.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0004.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0005.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0006.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0007.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0008.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0009.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0010.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0011.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0012.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0013.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0014.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0015.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0016.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0017.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0018.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0019.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0020.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0021.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0022.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0023.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0024.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0025.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0026.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0027.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0028.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0029.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0030.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0031.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0032.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0033.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0034.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0035.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0036.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0037.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0038.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0039.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0040.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0041.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0042.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0043.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0044.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0045.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0046.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0047.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0048.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0049.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0050.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0051.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0052.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0053.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0054.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0055.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0056.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0057.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0058.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0059.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0060.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0061.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0062.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0063.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0064.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0065.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0066.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0067.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0068.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0069.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0070.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0071.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0072.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0073.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0074.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0075.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0076.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0077.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0078.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0079.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0080.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0081.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0082.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0083.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0084.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0085.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0086.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0087.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0088.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0089.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0090.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0091.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0102.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0103.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0104.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0105.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0106.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0107.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0108.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0109.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0110.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0111.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0112.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0113.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0114.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0115.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0116.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0117.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0118.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0119.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0120.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0121.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0122.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0123.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0124.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0125.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0126.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0127.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0128.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0129.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0130.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0131.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0132.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0133.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0134.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0135.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0136.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0137.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0138.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0139.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0140.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0141.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0142.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0143.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0144.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0145.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0146.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0147.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0148.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0149.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0150.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0151.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0152.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0153.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0154.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0155.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0156.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0157.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0158.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0159.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0160.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0161.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0162.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0163.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0164.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0165.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0166.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0167.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0168.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0169.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0170.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0171.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0172.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0173.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0174.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0175.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0176.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0177.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0178.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0179.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0180.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0181.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0182.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0183.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0184.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0185.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0186.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0187.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0188.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0189.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0190.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0191.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0192.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0193.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0194.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0195.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0196.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0197.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0198.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0199.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0200.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0201.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0209.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0210.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0211.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0212.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0213.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0214.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0215.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0216.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0217.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0218.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0219.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0220.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0221.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0222.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0223.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0224.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0225.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0226.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0227.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0228.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0229.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0230.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0231.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0232.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0233.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0234.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0235.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0236.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0237.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0238.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0239.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0240.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0241.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0242.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0243.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0244.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0245.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0246.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0247.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0248.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0249.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0250.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0251.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0252.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0253.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0254.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0255.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0256.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0257.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0258.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0259.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0260.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0261.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0262.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0263.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0264.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0265.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0266.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0267.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0268.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0269.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0270.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0271.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0272.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0273.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0274.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0275.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0276.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0277.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0278.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0279.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0280.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0281.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0282.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0283.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0284.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0285.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0286.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0287.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0288.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0289.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0290.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0291.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0292.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0293.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0294.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0295.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0304.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0305.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0306.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0307.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0308.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0309.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0310.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0311.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0312.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0313.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0314.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0315.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0316.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0317.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0318.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0319.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0325.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0326.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0327.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0328.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0329.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0330.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0331.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0332.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0333.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0334.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0335.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0336.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0337.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0338.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0339.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0340.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0341.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0342.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0343.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0344.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0345.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0346.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0347.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0348.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0349.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0350.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0351.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0352.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0353.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0354.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0355.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0356.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0357.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0358.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0359.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0360.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0361.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0362.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0363.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0364.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0365.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0366.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0367.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0368.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0369.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0370.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0371.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0372.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0373.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0374.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0375.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0376.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0377.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0378.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0379.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0380.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0381.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0382.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0383.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0384.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0385.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0386.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0387.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0388.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0484.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0485.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0486.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0487.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0488.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0489.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0490.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0491.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0492.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0493.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0494.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0495.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0496.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0497.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0498.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0499.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0500.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0501.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0502.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0503.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0504.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0505.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0506.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0507.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0508.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0509.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0510.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0511.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0512.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0513.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0514.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0515.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0516.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0517.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0518.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0519.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0520.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0521.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0522.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0523.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0524.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0525.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0526.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0527.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0528.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0529.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0530.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0531.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0532.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0533.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0534.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0535.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0536.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0537.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0538.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0539.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0540.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0541.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0542.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0543.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0544.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0545.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0546.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0551.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0552.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0553.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0554.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0555.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0556.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0557.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0558.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0559.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0560.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0561.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0562.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0563.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0564.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0565.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0566.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0567.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0568.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0569.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0570.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0571.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0572.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0573.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0574.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0575.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0576.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0577.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0578.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0579.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0580.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0581.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0582.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0583.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0584.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0585.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0586.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0587.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0588.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0589.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0590.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0591.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0592.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0593.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0594.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0595.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0596.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0597.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0598.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0599.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0600.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0601.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0602.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0603.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0604.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0605.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0606.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0607.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0608.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0609.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0610.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0611.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0612.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0613.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0614.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0615.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0616.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0617.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0618.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0619.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0620.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0621.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0622.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0623.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0624.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0625.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0626.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0627.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0628.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0629.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0630.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0631.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0632.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0633.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0634.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0635.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0636.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0637.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0638.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0639.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0640.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0641.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0642.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0643.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0644.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0645.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0646.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0647.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0648.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0649.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0650.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0651.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0652.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0653.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0654.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0655.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0656.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0657.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0658.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0659.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0660.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0661.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0662.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0663.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0664.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0665.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0666.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0667.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0668.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0669.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0670.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0671.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0672.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0673.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0674.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0675.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0676.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0677.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0678.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0679.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0680.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0681.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0682.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0683.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0684.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0685.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0686.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0687.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0688.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0689.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0690.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0691.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0692.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0693.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0694.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0695.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0696.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0697.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0698.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0699.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0700.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0701.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0702.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0703.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0704.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0705.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0706.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0707.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0708.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0709.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0710.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0711.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0712.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0713.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0714.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0715.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0716.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0717.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0718.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0719.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0720.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0721.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0722.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0723.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0724.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0725.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0726.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0727.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0728.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0729.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0730.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0731.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0732.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0733.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0734.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0735.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0736.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0737.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0738.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0739.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0740.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0741.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0742.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0743.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0744.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0745.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0746.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0747.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0748.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0749.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0750.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0751.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0752.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0753.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0754.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0755.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0756.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0757.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0758.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0759.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0760.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0761.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0762.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0763.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0764.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0765.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0766.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0767.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0768.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0769.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0770.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0771.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0772.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0773.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0774.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0775.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0776.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0777.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0778.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0779.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0780.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0781.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0782.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0783.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0784.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0785.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0786.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0787.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0788.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0789.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0790.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0791.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0792.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0793.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0794.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0795.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0796.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0797.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0798.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0799.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0800.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0801.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0802.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0803.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0804.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0805.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0806.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0807.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0808.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0809.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0810.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0811.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0812.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0813.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0814.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0815.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0816.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0817.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0818.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0819.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0820.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0821.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0822.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0823.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0824.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0825.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0826.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0827.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0828.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0829.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0830.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0831.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0832.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0833.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0834.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0835.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0836.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0837.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0838.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0839.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0840.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0841.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0842.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0843.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0844.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f0845.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1029.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1030.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1031.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1032.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1033.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1034.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1035.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1036.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1037.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1038.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1039.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1040.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1041.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1042.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1043.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1044.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1045.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1046.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1047.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1048.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1049.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1050.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1051.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1052.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1053.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1054.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1055.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1056.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1057.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1058.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1059.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1060.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1061.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1062.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1063.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1064.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1065.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1066.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1067.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1068.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1069.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1070.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1071.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1072.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1073.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1074.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1075.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1076.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1077.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1078.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1079.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1080.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1081.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1082.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1083.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1084.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1085.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1086.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1087.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1088.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1089.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1090.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1091.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1092.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1093.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1094.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1095.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1096.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1097.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1098.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1099.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1100.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1101.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1102.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1103.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1104.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1105.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1106.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1107.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1108.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1109.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1110.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1111.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1112.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1113.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1114.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1115.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1116.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1117.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1118.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1119.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1120.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1121.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1122.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1123.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1124.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1125.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1126.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1127.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1128.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1129.png'
+duration 0.0333333333
+file 'D:\3d shorts\dna\render_v5\f1129.png'
