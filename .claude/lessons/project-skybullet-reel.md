@@ -9,7 +9,7 @@ Topic chosen by the user on 2026-12-17 from `reference/channel_analytics/NEXT_ID
 
 - `skybullet/SCRIPT.md` (112 words) **APPROVED 2026-12-17**. Facts come from Hatcher's Notebook ch. "Bullets From the Sky" (pp. 512-518). Full text is in `_temp/hatcher_dl/hatcher.txt` lines 34080-34480 (local only; the archive.org fetch tool truncates it, so download it with curl). The OCR "40.2 s" is really 49.2 s.
 - VO (2026-12-17): DNA pipeline copied into `skybullet/vo_takes` (splice at "comes back for you.", new pause table, new wcheck numbers). 3 hook seeds (stab 0.5) × 3 body seeds (0.75), all 9 spliced and finished in `vo_takes/fin/`. Listening versions: A = h23+b23 (40.03 s), B = h37+b37 (39.97 s), C = h11+b11 (40.50 s). All pass Whisper ("brakes" heard as "breaks" = homophone). **LOCKED = take A** (`skybullet/skybullet_vo_LOCKED.wav`, read-only, N=1201). The user delegated the pick; I chose A for its hook energy. Word stamps, beats S01-S12 and cues are in `skybullet/skybullet_timestamps.json` (`vo_takes/master_A/` fa/refine/stamps). `SHOT_TABLE_v1.md` **APPROVED 2026-12-17**.
-- The user asked NOT to push this reel to git yet (2026-12-17).
+- The user asked NOT to push this reel to git yet (2026-12-17); on 2026-12-19 the user said to push everything, so its text files are now in git (media stays local, per .gitignore).
 - Whisper: `_temp/whisper_models` medium snapshot is incomplete (no model.bin). Pass the small.en snapshot folder path to wcheck.py instead.
 
 Related: [[project-sniper-pipeline]], [[reference-channel-analytics]].
