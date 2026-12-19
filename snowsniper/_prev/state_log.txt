@@ -1,0 +1,27 @@
+ℹ️  blendkit: Verbose is enabled [09:33:12.715, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [09:33:12.716, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [09:33:12.718, client_lib.py:164]
+BlenderMCP addon registered
+Created history step 2bd56fa8-0328-42ca-a29c-aa20f2f55299
+ℹ️  blendkit: Created new search history step [09:33:12.809, search.py:2861]
+ℹ️  blendkit: No temporarily enabled addons to clean up [09:33:12.809, download.py:465]
+00:02.218  blend            | Read blend: "D:\3d shorts\snowsniper\snowsniper.blend"
+ℹ️  blendkit: No temporarily enabled addons to clean up [09:33:14.666, download.py:465]
+snow loaded 22 shots
+state 100
+state 200
+state 300
+state 400
+state 500
+state 600
+state 700
+state 800
+state 900
+state 1000
+STATE DONE D:/3d shorts/snowsniper/overlay_state.json
+ℹ️  blendkit: Unregistering Blendkit add-on [09:42:44.272, __init__.py:3123]
+ℹ️  blendkit: No temporarily enabled addons to clean up [09:42:44.382, download.py:465]
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,146 @@
+08:24:41 chunk 77-135: 30/30 done in 191s, rc 0; 459 left
+08:29:38 chunk 137-195: 30/30 done in 297s, rc 0; 429 left
+08:33:47 chunk 197-255: 30/30 done in 249s, rc 0; 399 left
+08:36:36 chunk 257-315: 30/30 done in 170s, rc 0; 369 left
+08:39:46 chunk 317-375: 30/30 done in 189s, rc 0; 339 left
+08:43:31 chunk 377-435: 30/30 done in 226s, rc 0; 309 left
+08:49:29 chunk 437-495: 30/30 done in 358s, rc 0; 279 left
+08:57:03 chunk 497-555: 30/30 done in 454s, rc 0; 249 left
+09:00:25 chunk 557-615: 30/30 done in 202s, rc 0; 219 left
+09:03:47 chunk 617-675: 30/30 done in 203s, rc 0; 189 left
+09:09:28 chunk 677-735: 30/30 done in 341s, rc 0; 159 left
+09:12:43 chunk 737-795: 30/30 done in 195s, rc 0; 129 left
+09:15:46 chunk 797-855: 30/30 done in 183s, rc 0; 99 left
+09:19:42 chunk 857-915: 30/30 done in 236s, rc 0; 69 left
+09:25:57 chunk 917-975: 30/30 done in 374s, rc 0; 39 left
+09:31:35 chunk 977-1035: 30/30 done in 339s, rc 0; 9 left
+09:32:48 chunk 1037-1053: 9/9 done in 73s, rc 0; 0 left
+DRIVE DONE skipped []
+09:44:08 chunk 257-315: 30/30 done in 599s, rc 0; 0 left
+DRIVE DONE skipped []
+09:49:03 chunk 33-93: 1/8 done in 85s, rc 0; 206 left
+09:50:29 chunk 35-95: 2/8 done in 86s, rc 0; 204 left
+09:51:42 chunk 85-99: 0/8 done in 73s, rc 0; 204 left
+09:52:51 chunk 85-99: 0/8 done in 68s, rc 0; 204 left
+SKIP 85
+09:53:59 chunk 87-101: 0/8 done in 68s, rc 0; 203 left
+09:55:09 chunk 87-101: 0/8 done in 69s, rc 0; 203 left
+09:56:17 chunk 87-101: 0/8 done in 69s, rc 0; 203 left
+SKIP 87
+10:02:07 chunk 89-103: 8/8 done in 350s, rc 0; 194 left
+10:03:32 chunk 105-119: 8/8 done in 85s, rc 0; 186 left
+10:04:52 chunk 121-135: 8/8 done in 80s, rc 0; 178 left
+10:07:05 chunk 223-237: 1/8 done in 133s, rc 0; 177 left
+10:09:19 chunk 225-239: 1/8 done in 134s, rc 0; 176 left
+10:11:35 chunk 227-241: 1/8 done in 135s, rc 0; 175 left
+10:13:51 chunk 229-243: 1/8 done in 136s, rc 0; 174 left
+10:16:04 chunk 231-245: 8/8 done in 134s, rc 0; 166 left
+10:17:45 chunk 247-369: 7/8 done in 101s, rc 0; 159 left
+10:19:34 chunk 369-391: 1/8 done in 109s, rc 0; 158 left
+10:21:33 chunk 371-393: 4/8 done in 119s, rc 0; 154 left
+10:23:00 chunk 387-401: 1/8 done in 88s, rc 0; 153 left
+10:24:19 chunk 389-403: 1/8 done in 78s, rc 0; 152 left
+10:25:28 chunk 391-405: 1/8 done in 70s, rc 0; 151 left
+10:26:29 chunk 393-407: 8/8 done in 60s, rc 0; 143 left
+10:27:22 chunk 409-423: 8/8 done in 53s, rc 0; 135 left
+10:28:38 chunk 425-519: 7/8 done in 76s, rc 0; 128 left
+10:30:54 chunk 519-533: 1/8 done in 136s, rc 0; 127 left
+10:33:13 chunk 521-565: 1/8 done in 139s, rc 0; 126 left
+10:35:35 chunk 523-567: 1/8 done in 141s, rc 0; 125 left
+10:37:55 chunk 525-569: 1/8 done in 141s, rc 0; 124 left
+10:40:16 chunk 527-571: 1/8 done in 141s, rc 0; 123 left
+10:42:46 chunk 529-573: 1/8 done in 150s, rc 0; 122 left
+10:45:25 chunk 531-575: 1/8 done in 159s, rc 0; 121 left
+10:48:08 chunk 533-577: 8/8 done in 163s, rc 0; 113 left
+10:51:02 chunk 579-593: 8/8 done in 174s, rc 0; 105 left
+10:54:39 chunk 595-609: 8/8 done in 216s, rc 0; 97 left
+10:57:21 chunk 611-631: 8/8 done in 162s, rc 0; 89 left
+10:58:43 chunk 633-647: 6/8 done in 82s, rc 0; 83 left
+11:00:37 chunk 645-659: 1/8 done in 114s, rc 0; 82 left
+11:02:49 chunk 647-661: 1/8 done in 132s, rc 0; 81 left
+11:05:17 chunk 649-663: 1/8 done in 148s, rc 0; 80 left
+11:08:01 chunk 651-665: 8/8 done in 164s, rc 0; 72 left
+11:11:00 chunk 667-685: 6/8 done in 179s, rc 0; 66 left
+11:13:37 chunk 683-745: 1/8 done in 158s, rc 0; 65 left
+11:16:15 chunk 685-747: 1/8 done in 157s, rc 0; 64 left
+11:18:03 chunk 687-749: 1/8 done in 109s, rc 3221225477; 63 left
+11:19:09 chunk 689-751: 0/8 done in 66s, rc 0; 63 left
+11:20:48 chunk 689-751: 1/8 done in 100s, rc 0; 62 left
+11:22:56 chunk 739-753: 2/8 done in 127s, rc 0; 60 left
+11:24:12 chunk 743-757: 0/8 done in 76s, rc 0; 60 left
+11:25:07 chunk 743-757: 0/8 done in 55s, rc 0; 60 left
+SKIP 743
+11:26:01 chunk 745-759: 0/8 done in 54s, rc 0; 59 left
+11:26:54 chunk 745-759: 0/8 done in 53s, rc 0; 59 left
+11:27:48 chunk 745-759: 0/8 done in 54s, rc 0; 59 left
+SKIP 745
+11:28:41 chunk 747-761: 0/8 done in 53s, rc 0; 58 left
+11:29:35 chunk 747-761: 0/8 done in 54s, rc 0; 58 left
+11:30:28 chunk 747-761: 0/8 done in 53s, rc 0; 58 left
+SKIP 747
+11:31:21 chunk 749-763: 0/8 done in 53s, rc 0; 57 left
+11:32:15 chunk 749-763: 0/8 done in 53s, rc 0; 57 left
+11:33:10 chunk 749-763: 0/8 done in 55s, rc 0; 57 left
+SKIP 749
+11:34:03 chunk 751-765: 0/8 done in 53s, rc 0; 56 left
+11:34:57 chunk 751-765: 0/8 done in 54s, rc 0; 56 left
+11:35:53 chunk 751-765: 0/8 done in 56s, rc 0; 56 left
+SKIP 751
+11:36:47 chunk 753-767: 0/8 done in 53s, rc 0; 55 left
+11:37:39 chunk 753-767: 0/8 done in 53s, rc 0; 55 left
+11:38:33 chunk 753-767: 0/8 done in 54s, rc 0; 55 left
+SKIP 753
+11:39:27 chunk 755-769: 0/8 done in 53s, rc 0; 54 left
+11:40:22 chunk 755-769: 0/8 done in 55s, rc 0; 54 left
+11:41:19 chunk 755-769: 0/8 done in 57s, rc 0; 54 left
+SKIP 755
+11:42:12 chunk 757-771: 0/8 done in 53s, rc 0; 53 left
+11:43:08 chunk 757-771: 0/8 done in 56s, rc 0; 53 left
+11:44:28 chunk 757-771: 1/8 done in 80s, rc 0; 52 left
+11:45:29 chunk 759-773: 0/8 done in 62s, rc 0; 52 left
+11:46:23 chunk 759-773: 0/8 done in 54s, rc 0; 52 left
+SKIP 759
+11:47:18 chunk 761-775: 0/8 done in 55s, rc 0; 51 left
+11:48:12 chunk 761-775: 0/8 done in 54s, rc 0; 51 left
+11:49:07 chunk 761-775: 0/8 done in 55s, rc 0; 51 left
+SKIP 761
+11:50:02 chunk 763-777: 0/8 done in 55s, rc 0; 50 left
+11:50:55 chunk 763-777: 0/8 done in 53s, rc 0; 50 left
+11:51:48 chunk 763-777: 0/8 done in 53s, rc 0; 50 left
+SKIP 763
+11:52:40 chunk 765-779: 0/8 done in 52s, rc 0; 49 left
+11:53:33 chunk 765-779: 0/8 done in 53s, rc 0; 49 left
+11:54:28 chunk 765-779: 0/8 done in 55s, rc 0; 49 left
+SKIP 765
+11:55:29 chunk 767-781: 0/8 done in 61s, rc 0; 48 left
+11:56:20 chunk 767-781: 0/8 done in 51s, rc 0; 48 left
+11:59:41 chunk 767-781: 8/8 done in 201s, rc 0; 40 left
+12:02:30 chunk 783-807: 1/8 done in 169s, rc 0; 39 left
+12:05:09 chunk 785-809: 1/8 done in 159s, rc 0; 38 left
+12:07:28 chunk 787-811: 1/8 done in 139s, rc 0; 37 left
+12:09:42 chunk 789-813: 1/8 done in 135s, rc 0; 36 left
+12:12:00 chunk 791-815: 8/8 done in 138s, rc 0; 28 left
+12:14:20 chunk 817-831: 8/8 done in 139s, rc 0; 20 left
+12:16:40 chunk 833-847: 8/8 done in 140s, rc 0; 12 left
+12:18:34 chunk 849-871: 5/8 done in 114s, rc 0; 7 left
+12:20:07 chunk 867-879: 1/7 done in 93s, rc 0; 6 left
+12:21:07 chunk 869-879: 1/6 done in 60s, rc 0; 5 left
+12:22:14 chunk 871-879: 1/5 done in 68s, rc 0; 4 left
+12:23:06 chunk 873-879: 1/4 done in 52s, rc 0; 3 left
+12:23:47 chunk 875-879: 1/3 done in 41s, rc 0; 2 left
+12:24:22 chunk 877-879: 1/2 done in 35s, rc 0; 1 left
+12:24:56 chunk 879-879: 1/1 done in 33s, rc 0; 0 left
+DRIVE DONE skipped [85, 87, 743, 745, 747, 749, 751, 753, 755, 759, 761, 763, 765]
+12:33:17 chunk 87-87: 0/1 done in 61s, rc 0; 10 left
+all-black chunk: GPU cool-down 90 s
+12:35:48 chunk 87-87: 1/1 done in 60s, rc 0; 9 left
+12:36:20 chunk 743-743: 1/1 done in 33s, rc 0; 8 left
+12:37:00 chunk 747-747: 1/1 done in 40s, rc 0; 7 left
+12:37:50 chunk 749-749: 1/1 done in 50s, rc 0; 6 left
+12:38:32 chunk 753-753: 1/1 done in 42s, rc 0; 5 left
+12:39:17 chunk 755-755: 1/1 done in 45s, rc 0; 4 left
+12:40:10 chunk 759-759: 1/1 done in 53s, rc 0; 3 left
+12:40:55 chunk 761-761: 1/1 done in 45s, rc 0; 2 left
+12:41:39 chunk 763-763: 1/1 done in 44s, rc 0; 1 left
+12:42:35 chunk 765-765: 1/1 done in 56s, rc 0; 0 left
+DRIVE DONE skipped []

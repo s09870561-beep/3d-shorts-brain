@@ -1,0 +1,25 @@
+ℹ️  blendkit: Verbose is enabled [12:27:48.205, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [12:27:48.207, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [12:27:48.210, client_lib.py:164]
+BlenderMCP addon registered
+Created history step d166f924-a86b-46a6-800c-88b0564ba69f
+ℹ️  blendkit: Created new search history step [12:27:48.322, search.py:2861]
+ℹ️  blendkit: No temporarily enabled addons to clean up [12:27:48.322, download.py:465]
+00:02.984  blend            | Read blend: "D:\3d shorts\snowsniper\snowsniper.blend"
+ℹ️  blendkit: No temporarily enabled addons to clean up [12:27:50.887, download.py:465]
+01:44.031  render           | Saved: 'D:\3d shorts\_temp\ss_night\f0085.png'
+snow loaded 22 shots
+FRAME 85 98.4 s
+01:50.031  render           | Saved: 'D:\3d shorts\_temp\ss_night\f0745.png'
+FRAME 745 5.9 s
+01:55.547  render           | Saved: 'D:\3d shorts\_temp\ss_night\f0751.png'
+FRAME 751 5.5 s
+DONE 109.8 s
+ℹ️  blendkit: Unregistering Blendkit add-on [12:29:41.113, __init__.py:3123]
+ℹ️  blendkit: No temporarily enabled addons to clean up [12:29:41.115, download.py:465]
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (1208043520 / 4096)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (65536 / 4096)
+
+Blender quit

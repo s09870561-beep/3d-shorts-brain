@@ -1,0 +1,483 @@
+FROZEN from frame 35 - removed the rest of the chunk
+09:49:03 chunk 33-93: 1/8 done in 85s, rc 0; 206 left
+FROZEN from frame 85 - removed the rest of the chunk
+09:50:29 chunk 35-95: 2/8 done in 86s, rc 0; 204 left
+BLACK frame 85 removed
+BLACK frame 87 removed
+BLACK frame 89 removed
+BLACK frame 91 removed
+BLACK frame 93 removed
+BLACK frame 95 removed
+BLACK frame 97 removed
+BLACK frame 99 removed
+09:51:42 chunk 85-99: 0/8 done in 73s, rc 0; 204 left
+BLACK frame 85 removed
+BLACK frame 87 removed
+BLACK frame 89 removed
+BLACK frame 91 removed
+BLACK frame 93 removed
+BLACK frame 95 removed
+BLACK frame 97 removed
+BLACK frame 99 removed
+09:52:51 chunk 85-99: 0/8 done in 68s, rc 0; 204 left
+SKIP frame 85 after 3 crashes
+BLACK frame 87 removed
+BLACK frame 89 removed
+BLACK frame 91 removed
+BLACK frame 93 removed
+BLACK frame 95 removed
+BLACK frame 97 removed
+BLACK frame 99 removed
+BLACK frame 101 removed
+09:53:59 chunk 87-101: 0/8 done in 68s, rc 0; 203 left
+BLACK frame 87 removed
+BLACK frame 89 removed
+BLACK frame 91 removed
+BLACK frame 93 removed
+BLACK frame 95 removed
+BLACK frame 97 removed
+BLACK frame 99 removed
+BLACK frame 101 removed
+09:55:09 chunk 87-101: 0/8 done in 69s, rc 0; 203 left
+BLACK frame 87 removed
+BLACK frame 89 removed
+BLACK frame 91 removed
+BLACK frame 93 removed
+BLACK frame 95 removed
+BLACK frame 97 removed
+BLACK frame 99 removed
+BLACK frame 101 removed
+09:56:17 chunk 87-101: 0/8 done in 69s, rc 0; 203 left
+SKIP frame 87 after 3 crashes
+10:02:07 chunk 89-103: 8/8 done in 350s, rc 0; 194 left
+10:03:32 chunk 105-119: 8/8 done in 85s, rc 0; 186 left
+10:04:52 chunk 121-135: 8/8 done in 80s, rc 0; 178 left
+FROZEN from frame 225 - removed the rest of the chunk
+10:07:05 chunk 223-237: 1/8 done in 133s, rc 0; 177 left
+FROZEN from frame 227 - removed the rest of the chunk
+10:09:19 chunk 225-239: 1/8 done in 134s, rc 0; 176 left
+FROZEN from frame 229 - removed the rest of the chunk
+10:11:35 chunk 227-241: 1/8 done in 135s, rc 0; 175 left
+FROZEN from frame 231 - removed the rest of the chunk
+10:13:51 chunk 229-243: 1/8 done in 136s, rc 0; 174 left
+10:16:04 chunk 231-245: 8/8 done in 134s, rc 0; 166 left
+FROZEN from frame 369 - removed the rest of the chunk
+10:17:45 chunk 247-369: 7/8 done in 101s, rc 0; 159 left
+FROZEN from frame 371 - removed the rest of the chunk
+10:19:34 chunk 369-391: 1/8 done in 109s, rc 0; 158 left
+FROZEN from frame 387 - removed the rest of the chunk
+10:21:33 chunk 371-393: 4/8 done in 119s, rc 0; 154 left
+FROZEN from frame 389 - removed the rest of the chunk
+10:23:00 chunk 387-401: 1/8 done in 88s, rc 0; 153 left
+FROZEN from frame 391 - removed the rest of the chunk
+10:24:19 chunk 389-403: 1/8 done in 78s, rc 0; 152 left
+FROZEN from frame 393 - removed the rest of the chunk
+10:25:28 chunk 391-405: 1/8 done in 70s, rc 0; 151 left
+10:26:29 chunk 393-407: 8/8 done in 60s, rc 0; 143 left
+10:27:22 chunk 409-423: 8/8 done in 53s, rc 0; 135 left
+FROZEN from frame 519 - removed the rest of the chunk
+10:28:38 chunk 425-519: 7/8 done in 76s, rc 0; 128 left
+FROZEN from frame 521 - removed the rest of the chunk
+10:30:54 chunk 519-533: 1/8 done in 136s, rc 0; 127 left
+FROZEN from frame 523 - removed the rest of the chunk
+10:33:13 chunk 521-565: 1/8 done in 139s, rc 0; 126 left
+FROZEN from frame 525 - removed the rest of the chunk
+10:35:35 chunk 523-567: 1/8 done in 141s, rc 0; 125 left
+FROZEN from frame 527 - removed the rest of the chunk
+10:37:55 chunk 525-569: 1/8 done in 141s, rc 0; 124 left
+FROZEN from frame 529 - removed the rest of the chunk
+10:40:16 chunk 527-571: 1/8 done in 141s, rc 0; 123 left
+FROZEN from frame 531 - removed the rest of the chunk
+10:42:46 chunk 529-573: 1/8 done in 150s, rc 0; 122 left
+FROZEN from frame 533 - removed the rest of the chunk
+10:45:25 chunk 531-575: 1/8 done in 159s, rc 0; 121 left
+10:48:08 chunk 533-577: 8/8 done in 163s, rc 0; 113 left
+10:51:02 chunk 579-593: 8/8 done in 174s, rc 0; 105 left
+10:54:39 chunk 595-609: 8/8 done in 216s, rc 0; 97 left
+10:57:21 chunk 611-631: 8/8 done in 162s, rc 0; 89 left
+FROZEN from frame 645 - removed the rest of the chunk
+10:58:43 chunk 633-647: 6/8 done in 82s, rc 0; 83 left
+FROZEN from frame 647 - removed the rest of the chunk
+11:00:37 chunk 645-659: 1/8 done in 114s, rc 0; 82 left
+FROZEN from frame 649 - removed the rest of the chunk
+11:02:49 chunk 647-661: 1/8 done in 132s, rc 0; 81 left
+FROZEN from frame 651 - removed the rest of the chunk
+11:05:17 chunk 649-663: 1/8 done in 148s, rc 0; 80 left
+11:08:01 chunk 651-665: 8/8 done in 164s, rc 0; 72 left
+FROZEN from frame 683 - removed the rest of the chunk
+11:11:00 chunk 667-685: 6/8 done in 179s, rc 0; 66 left
+FROZEN from frame 685 - removed the rest of the chunk
+11:13:37 chunk 683-745: 1/8 done in 158s, rc 0; 65 left
+FROZEN from frame 687 - removed the rest of the chunk
+11:16:15 chunk 685-747: 1/8 done in 157s, rc 0; 64 left
+FROZEN from frame 689 - removed the rest of the chunk
+11:18:03 chunk 687-749: 1/8 done in 109s, rc 3221225477; 63 left
+BLACK frame 689 removed
+BLACK frame 739 removed
+BLACK frame 741 removed
+BLACK frame 743 removed
+BLACK frame 745 removed
+BLACK frame 747 removed
+BLACK frame 749 removed
+BLACK frame 751 removed
+11:19:09 chunk 689-751: 0/8 done in 66s, rc 0; 63 left
+FROZEN from frame 739 - removed the rest of the chunk
+11:20:48 chunk 689-751: 1/8 done in 100s, rc 0; 62 left
+FROZEN from frame 743 - removed the rest of the chunk
+11:22:56 chunk 739-753: 2/8 done in 127s, rc 0; 60 left
+BLACK frame 743 removed
+BLACK frame 745 removed
+BLACK frame 747 removed
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+11:24:12 chunk 743-757: 0/8 done in 76s, rc 0; 60 left
+BLACK frame 743 removed
+BLACK frame 745 removed
+BLACK frame 747 removed
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+11:25:07 chunk 743-757: 0/8 done in 55s, rc 0; 60 left
+SKIP frame 743 after 3 crashes
+BLACK frame 745 removed
+BLACK frame 747 removed
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+11:26:01 chunk 745-759: 0/8 done in 54s, rc 0; 59 left
+BLACK frame 745 removed
+BLACK frame 747 removed
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+11:26:54 chunk 745-759: 0/8 done in 53s, rc 0; 59 left
+BLACK frame 745 removed
+BLACK frame 747 removed
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+11:27:48 chunk 745-759: 0/8 done in 54s, rc 0; 59 left
+SKIP frame 745 after 3 crashes
+BLACK frame 747 removed
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+11:28:41 chunk 747-761: 0/8 done in 53s, rc 0; 58 left
+BLACK frame 747 removed
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+11:29:35 chunk 747-761: 0/8 done in 54s, rc 0; 58 left
+BLACK frame 747 removed
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+11:30:28 chunk 747-761: 0/8 done in 53s, rc 0; 58 left
+SKIP frame 747 after 3 crashes
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+11:31:21 chunk 749-763: 0/8 done in 53s, rc 0; 57 left
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+11:32:15 chunk 749-763: 0/8 done in 53s, rc 0; 57 left
+BLACK frame 749 removed
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+11:33:10 chunk 749-763: 0/8 done in 55s, rc 0; 57 left
+SKIP frame 749 after 3 crashes
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+11:34:03 chunk 751-765: 0/8 done in 53s, rc 0; 56 left
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+11:34:57 chunk 751-765: 0/8 done in 54s, rc 0; 56 left
+BLACK frame 751 removed
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+11:35:53 chunk 751-765: 0/8 done in 56s, rc 0; 56 left
+SKIP frame 751 after 3 crashes
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+11:36:47 chunk 753-767: 0/8 done in 53s, rc 0; 55 left
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+11:37:39 chunk 753-767: 0/8 done in 53s, rc 0; 55 left
+BLACK frame 753 removed
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+11:38:33 chunk 753-767: 0/8 done in 54s, rc 0; 55 left
+SKIP frame 753 after 3 crashes
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+11:39:27 chunk 755-769: 0/8 done in 53s, rc 0; 54 left
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+11:40:22 chunk 755-769: 0/8 done in 55s, rc 0; 54 left
+BLACK frame 755 removed
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+11:41:19 chunk 755-769: 0/8 done in 57s, rc 0; 54 left
+SKIP frame 755 after 3 crashes
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+11:42:12 chunk 757-771: 0/8 done in 53s, rc 0; 53 left
+BLACK frame 757 removed
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+11:43:08 chunk 757-771: 0/8 done in 56s, rc 0; 53 left
+FROZEN from frame 759 - removed the rest of the chunk
+11:44:28 chunk 757-771: 1/8 done in 80s, rc 0; 52 left
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+11:45:29 chunk 759-773: 0/8 done in 62s, rc 0; 52 left
+BLACK frame 759 removed
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+11:46:23 chunk 759-773: 0/8 done in 54s, rc 0; 52 left
+SKIP frame 759 after 3 crashes
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+11:47:18 chunk 761-775: 0/8 done in 55s, rc 0; 51 left
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+11:48:12 chunk 761-775: 0/8 done in 54s, rc 0; 51 left
+BLACK frame 761 removed
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+11:49:07 chunk 761-775: 0/8 done in 55s, rc 0; 51 left
+SKIP frame 761 after 3 crashes
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+BLACK frame 777 removed
+11:50:02 chunk 763-777: 0/8 done in 55s, rc 0; 50 left
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+BLACK frame 777 removed
+11:50:55 chunk 763-777: 0/8 done in 53s, rc 0; 50 left
+BLACK frame 763 removed
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+BLACK frame 777 removed
+11:51:48 chunk 763-777: 0/8 done in 53s, rc 0; 50 left
+SKIP frame 763 after 3 crashes
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+BLACK frame 777 removed
+BLACK frame 779 removed
+11:52:40 chunk 765-779: 0/8 done in 52s, rc 0; 49 left
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+BLACK frame 777 removed
+BLACK frame 779 removed
+11:53:33 chunk 765-779: 0/8 done in 53s, rc 0; 49 left
+BLACK frame 765 removed
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+BLACK frame 777 removed
+BLACK frame 779 removed
+11:54:28 chunk 765-779: 0/8 done in 55s, rc 0; 49 left
+SKIP frame 765 after 3 crashes
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+BLACK frame 777 removed
+BLACK frame 779 removed
+BLACK frame 781 removed
+11:55:29 chunk 767-781: 0/8 done in 61s, rc 0; 48 left
+BLACK frame 767 removed
+BLACK frame 769 removed
+BLACK frame 771 removed
+BLACK frame 773 removed
+BLACK frame 775 removed
+BLACK frame 777 removed
+BLACK frame 779 removed
+BLACK frame 781 removed
+11:56:20 chunk 767-781: 0/8 done in 51s, rc 0; 48 left
+11:59:41 chunk 767-781: 8/8 done in 201s, rc 0; 40 left
+FROZEN from frame 785 - removed the rest of the chunk
+12:02:30 chunk 783-807: 1/8 done in 169s, rc 0; 39 left
+FROZEN from frame 787 - removed the rest of the chunk
+12:05:09 chunk 785-809: 1/8 done in 159s, rc 0; 38 left
+FROZEN from frame 789 - removed the rest of the chunk
+12:07:28 chunk 787-811: 1/8 done in 139s, rc 0; 37 left
+FROZEN from frame 791 - removed the rest of the chunk
+12:09:42 chunk 789-813: 1/8 done in 135s, rc 0; 36 left
+12:12:00 chunk 791-815: 8/8 done in 138s, rc 0; 28 left
+12:14:20 chunk 817-831: 8/8 done in 139s, rc 0; 20 left
+12:16:40 chunk 833-847: 8/8 done in 140s, rc 0; 12 left
+FROZEN from frame 867 - removed the rest of the chunk
+12:18:34 chunk 849-871: 5/8 done in 114s, rc 0; 7 left
+FROZEN from frame 869 - removed the rest of the chunk
+12:20:07 chunk 867-879: 1/7 done in 93s, rc 0; 6 left
+FROZEN from frame 871 - removed the rest of the chunk
+12:21:07 chunk 869-879: 1/6 done in 60s, rc 0; 5 left
+FROZEN from frame 873 - removed the rest of the chunk
+12:22:14 chunk 871-879: 1/5 done in 68s, rc 0; 4 left
+FROZEN from frame 875 - removed the rest of the chunk
+12:23:06 chunk 873-879: 1/4 done in 52s, rc 0; 3 left
+FROZEN from frame 877 - removed the rest of the chunk
+12:23:47 chunk 875-879: 1/3 done in 41s, rc 0; 2 left
+FROZEN from frame 879 - removed the rest of the chunk
+12:24:22 chunk 877-879: 1/2 done in 35s, rc 0; 1 left
+12:24:56 chunk 879-879: 1/1 done in 33s, rc 0; 0 left
+DRIVE DONE in 157.3 min; skipped [85, 87, 743, 745, 747, 749, 751, 753, 755, 759, 761, 763, 765]

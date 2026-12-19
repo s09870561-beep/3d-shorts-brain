@@ -1,0 +1,8 @@
+{
+"source": "snowsniper/audio/ss_mix_v1.wav",
+"integrated_lufs": -14.8,
+"lra": 1.6,
+"true_peak_dbfs": -2.6,
+"short_term_per_100ms": [],
+"silences_below_-45dB_0.25s": []
+}

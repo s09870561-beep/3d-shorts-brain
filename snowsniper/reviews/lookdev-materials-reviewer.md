@@ -1,0 +1,135 @@
+# Lookdev & materials reviewer: snowsniper Gate 2 (preview v2)
+Score: 5/10 vs studio benchmark. The snow, face frost, forest interiors and fir close-ups are near studio grade. But the two costumes read as clay and sacks, and the S09 water/ice trick (the "clever fix" payoff) doesn't read as water or ice.
+
+Scope: judged on the 540x960 preview, the 270x480 `_prev/post` frames, and crops/strips in `snowsniper/reviews/lookdev/` (g_*.jpg, s_*.png, c_*.png). Fine texture (grain, pores, weave) is marked **verify at full res**. Measured values come from pixel sampling of the nocaps preview (sRGB 0-255). Everything else is taste.
+
+## Blockers
+- **[f320-371 | S09] The water and the ice don't read as water or ice, on the beat the whole "clever fix" rests on.** (taste + code)
+  - The pour is an opaque pale-blue tube of constant thickness with a kink. It reads as a plastic rod (g_ice.jpg, tile 1).
+  - The wet patch is a flat grey ellipse with a blurred edge. Inside it the snow grain vanishes, so it reads as a decal or shadow.
+  - At f361 the freeze leaves a "fried egg": a grey ring (the wet zone) around a paler disc.
+  - The frozen state (f367+) is matte pale grey with Voronoi cracks. The "sparkles" are fixed-size flat white blobs that read as confetti or pebbles, not sun glints.
+  - Fixes:
+    - **`MAT_WETICE` (b12_ice.py):**
+      - Feed the snow_02 Normal that MAT_SNOW uses into the patch's normal chain, under the crack bump, so the grain survives.
+      - Wet colour (0.44,0.49,0.54) → about (0.56,0.60,0.66). Keep roughness 0.22.
+      - Ice base (0.50,0.60,0.68) → (0.18,0.24,0.30), so the coat reflection, not the albedo, carries it. Coat 1.0, coat roughness 0.02.
+      - Add a low-frequency ripple to the ice normal (Noise scale ≈ 2 in patch-object units, bump strength 0.05). The gold sky and sun then streak across it.
+      - Break the ellipse: add a second jitter term (Noise scale 3, amplitude 0.15) beside the existing scale-9 term.
+      - Fade the wet ring to zero as `ice` reaches 1.
+      - Sparkles: Voronoi scale 140 → about 450, threshold 0.93 → 0.985. Multiply by a twinkle noise (4D noise, W driven by frame). Let the Fog Glow turn them into points. Better still, make them real specular: a per-cell random normal tilt at roughness 0.02.
+    - **WATER curve:**
+      - Taper the bevel from 6 mm at the spout to 3 mm (taper curve).
+      - Add twist/ripple noise displacement along the stream.
+      - Break the last 15 % into 6-10 droplets.
+      - Add a small splash crown and darkening at the contact point.
+    - Consider the S09 end camera. A grazing view (≤ 20° above the ice, toward the sun) is the only angle where ice reads as ice. If camera changes are off the table, the darker base + ripple above is the minimum.
+- **[f607-652 | S16, also f85-104 S03] The enemy's "fur hat" is a smooth, stretched dark-grey shell (a beanie/skullcap), and the greatcoat is a sack.**
+  - Measured: hat (26,31,36), coat (32,40,47). Almost no tonal variation and no fur break-up.
+  - They are recoloured copies of Simo's hood and suit (b8_enemy.py maps SIMO_HOOD→ENEMY_HAT, SIMO_SUIT→ENEMY_COAT). So he has Simo's silhouette in grey: no collar, buttons, belt, coat skirt or ear-flaps.
+  - S16 is the reveal close-up (the hat fills about 40 % of the frame at f631), so amateur costume reads right at the payoff.
+  - Fix, library first:
+    - The "Russian soldier" (Chernov-Egor) model is already imported and unused (lessons file). Take its greatcoat and hat if they fit, and add a CC BY credit.
+    - Otherwise use a Sketchfab "ushanka" (CC BY) parented to the head bone, and a WWII Soviet greatcoat/shinel model.
+    - Minimum fallback:
+      - Replace MAT_FURHAT with a hair-card/fur shell: a Solidify plus noise-alpha strands, or particle hair at 2-3 cm.
+      - Add ear-flap geometry.
+      - Add a stand-up collar and a 4 cm belt with a buckle to ENEMY_COAT.
+      - Put snow dusting on his shoulders and back (top-facing mask, as in add_snow).
+
+## Major
+- **[f1-60, f73, f145-193, f541-565, f697-720, f937-1053 | S01/S02/S05/S14/S18/S21/S22] Simo's snow suit and hood read as smooth white clay. From behind, the hood is a featureless egg (f73, f565, f697).**
+  - There are no seams, drawstring, gathers or elbow/knee folds. The mittens are sausages (f55, f949).
+  - The voxel remesh has smoothed every fold away, and the MAT_SNOWSUIT fold bump (Noise scale 0.16, strength 0.45) is too soft to read.
+  - Fix:
+    - Add real geometric folds with a Displace modifier on SIMO_SUIT/SIMO_HOOD, placed BEFORE the Armature so the folds don't swim. Use Local coordinates, a stretched noise with 8-15 cm features, and 1-2 cm strength (divide by the 0.0094 world scale).
+    - Add a crown seam on the hood: a 3 mm groove from a mid-sagittal gradient into the bump, or a small curve.
+    - Gather 3-5 folds at the neck and wrist.
+    - Library alternative: Sketchfab/BlenderKit "winter camouflage suit" / "snow camo smock" over the Eric rig.
+- **[f73, f703-712 and probably every mid shot of the suit | MAT_SNOWSUIT] Concentric "fingerprint" contour bands run across the hood and shoulders.**
+  - Cause: the ShaderNodeTexWave "weave" (Scale 3.0 in object coords ≈ 3 mm period, Distortion 2.0) aliases into moiré. At full res a 50 mm view at 2 m is still about 2.4 px per period, so this will NOT go away at 1080.
+  - Fix: delete the Wave weave bump. Alternatively, replace it with a Poly Haven fabric/canvas Normal map (Non-Color, ≥ 1.5 cm tile) and fade its strength by camera distance (as b9 does for snow). **Verify at full res.**
+- **[f703-720 | S18, likely also f949-1015 S21] The leather strap has sawtooth staircase edges (s_strap.png).**
+  - Cause: SIMO_STRAP/SIMO_BELT are cut from the suit by face centre (b10 `cut()`), so the edge follows the mesh faces. It reads as broken geometry on the top-down view.
+  - Fix:
+    - Rebuild both straps as a curve or ribbon: a Bezier along the shoulder-to-hip path, Solidify 4 mm, 3.5 cm wide.
+    - Shrinkwrap it to SIMO_SUIT (offset 4 mm), then Armature.
+    - Or, at minimum, run Relax/Smooth on the cut boundary loop and add a 2-segment bevel.
+- **[f1-44, f1040-1053 | S01/S22 hook + loop frame] Below the lip line, the chin sits in a hard-edged, dead purple-grey band.**
+  - Measured: luma 68, colour (82,64,69), against cheek 148 and snow 198 just below it.
+  - It reads as a dirty see-through plane over the jaw on frame 1. A face 10 cm above 0.75-albedo sunlit snow should be under-lit bright and warm, not grey. EEVEE is missing the snow bounce, and the skin in shadow has no SSS warmth.
+  - Fix:
+    - For S01/S22, add an area light under the chin, aimed up: 0.4 x 0.2 m, about 5-8 W, 4500 K (warm snow bounce from the gold sun). Exclude it from the snow.
+    - Or bake an irradiance volume around the head.
+    - Check that the Eric skin's subsurface radius is (1.0,0.35,0.2) as in b6 and that its weight is ≥ 0.15.
+- **[f1-60, f145-195, f481-500, f1021-1053 | rifle stock, drcrazzie Mosin wood] The stock reads as saturated orange lacquer.**
+  - Measured at f1 in gold sun: HSV S 0.60, V 0.44.
+  - It covers about 25 % of the hook frame and pulls the eye away from the face and frost. WWII Mosin birch under shellac is a darker red-brown, with handling wear.
+  - Fix:
+    - Hue/Saturation on the stock base colour: Sat 0.70, Value 0.70, hue -0.02 (toward red).
+    - Roughness: Map Range 0.45-0.75 with noise.
+    - Add an edge-wear mask (Bevel-normal vs geometry-normal, or AO inverted) that lightens and roughens corners by about 10 %.
+    - **Verify at full res** whether the grain texture is stretched (at f1 it reads as painted parallel stripes).
+- **[f83-104, f565-601, f655, f1009 | enemy tree line, b2_forest] The far edge reads as a clipped hedge.**
+  - The crowns are evenly spaced and the same height, with a hard dark base line and no gaps (g_enemy.jpg, tile 2). The front row is placed every 2.6-4.6 m at scale 1.0-1.5.
+  - The crowns are dark green with only speckles, though −40 °C Karelian spruce carries heavy snow loads (tykky). The f931 close-up branch is nicely frosted, but the mid and far LODs lose it.
+  - Fixes:
+    - Edge row:
+      - Scale 0.55-1.8, with about 15 % emergents at 1.9-2.2.
+      - Cluster in groups of 3-7 with 6-15 m gaps that show deeper rows.
+      - Push 30 % of the edge trees 3-10 m forward or back.
+      - Make about 10 % of them birches/snags (Poly Haven/Sketchfab winter birch).
+    - Snow load: `add_snow('fir_tree_01_twig')` up 0.15 → 0.05, amount 0.6 → 0.9, only on LOD1/LOD2, so crowns read white-topped from 250 m.
+    - Ground contact: add a drift berm along the tree-line base (a wind-drift bump band).
+- **[f745-793 | S18 wide, MAT_WIDE / b14_wide] The landscape reads as a white sheet with two grey "gravel" smudges and a black rubber hose.**
+  - The forest patches read as grey speckle, and the front line as a black tube.
+  - The plan's "hills, the river, the front line" are not readable. Kollaa is dense taiga, not an open plain.
+  - Fix:
+    - Make forest cover 60-70 % of the land, with clearings as the exception.
+    - Canopy colour: dark spruce (0.05,0.07,0.06) with 25-35 % white snow speckle, so it is not grey.
+    - Add the frozen Kollaa river as a sinuous smooth band (roughness 0.3, slightly blue 0.62,0.68,0.75) with dark banks.
+    - Front line: a zig-zag trench in the snow (0.15 grey floor with a white parapet), not a uniform black tube.
+    - **Verify at full res** whether the speckle resolves into trees.
+- **[f862-927 | S20 hospital, b15_hospital] The room never reads as a 1940 hospital.**
+  - b15 builds an iron bed, a window with snow light and a green dado, but none of them appear on screen. The viewer gets a modern-looking flush white disc lamp (f871-883) and a flat taupe wall with no plaster texture (f889-925).
+  - The hospital bed is in CREDITS.md even though it never appears on screen.
+  - Fix:
+    - Route the whip to the calendar (f880-890) past the iron bed foot-rail in the foreground, and keep the window edge in frame.
+    - Hang the calendar so the green dado line crosses the frame.
+    - Seen straight up, H_LAMP_SHADE reads as an LED disc. Tilt the POV 20-30° so the conical enamel shade and cord read, or swap in a Sketchfab "vintage enamel pendant lamp".
+    - Add plaster bump (noise 2-5 cm, strength 0.15) plus faint hairline cracks on walls and ceiling.
+    - If the bed stays off-screen, drop it from CREDITS.
+- **[f433-447 | S11 "flashes", RIFLE_SCOPE objective] At the brightest beat in the reel, the scope's front end renders as a milky translucent shell with a dark shard inside (s_flash.png).** (taste; **verify at full res**)
+  - It reads as broken geometry. The star-burst card or flash object probably intersects the tube, or a dithered/alpha material is showing through.
+  - Fix:
+    - Keep the tube opaque metal.
+    - Put the flash source as a tiny emissive point just in front of the objective glass, not intersecting the tube.
+    - Build the star rays in the compositor (Glare Streaks, 4 streaks, threshold 1.5) instead of a 3D card.
+- **[f55-73, f85-104, f937-1015 | contact] Both snipers lie ON pristine snow with no sink-in.**
+  - There are no compressed troughs, no snow pushed up at the elbows, and no crawl trail. In S21's high wide view (f937-1015) the field around Simo is untouched, which reads "placed", not "lying there for hours".
+  - Fix:
+    - Sink SIMO_ROOT and ENEMY_ROOT 6-10 cm.
+    - Add a berm and trough to GROUND_NEAR: a VertexWeightProximity to the body plus a Displace (+3 cm rim, −8 cm under the torso).
+    - Add a 2-3 m crawl trench behind Simo's boots.
+    - Add snow on the backs of both.
+
+## Minor
+- **[f397-427 | S11] The objective glass at f421 reads as a flat tan disc, like a lens cap.**
+  - Fix: apply MAT_LENS (b13: 0.10,0.13,0.16, roughness 0.03) to the RIFLE_SCOPE objective and eyepiece glass. Add a faint coating tint: Layer Weight facing → purple-amber, 0.15 mix.
+- **[f735-741 | S18] The crane passes through a fir crown, giving about 6 frames of noisy dark dithered needles.**
+  - Fix: offset the path at least 2 m from that tree, or cull TREE_* within 3 m of the camera for f733-743.
+- **[f320-355 | S09] The canteen tips in from the top edge with no mitten on it, so it floats.**
+  - Fix: let 4-6 cm of white mitten show at the frame edge, gripping the canteen.
+- **[f145-170 | S05] The scooped snow lump and the mitten share an albedo, so "fill your mouth with snow" reads as a white blob on a white blob.**
+  - Fix: give the mitten its own material, a slightly warm grey wool (0.55,0.53,0.50, roughness 0.95, Sheen 0.3). Give SNOW_LUMP a little sparkle and crumble.
+- **[f619-640 | S16] The enemy's face is clean and warm.**
+  - Fix: add the same b6 frost on his brows and lashes at 50 % density, and cold redness on the nose and cheeks (+0.05 R in the skin base colour via a mask).
+- **[f85-104 | S03] Speckled noise on the greatcoat (MAT_GREATCOAT fuzz).**
+  - **Verify at full res.** If it persists, lower the fuzz noise scale so it reads as wool nap, not grain.
+- **[S01/S02/S07 | MAT_SNOW] No sun sparkle on the snow surface at the 6° gold sun.**
+  - **Verify at full res.** If it is absent, add a sparse micro-flake glint on MAT_SNOW (Voronoi 2000/m, threshold 0.995, roughness 0.05 on the flakes, fade beyond 8 m).
+
+## Keep (max 3 lines: what works and must not be lost in fixes)
+- Face frost on the lashes, brows and stubble, the frosted hood fur trim, and the f931 frosted fir branch: genuinely studio grade.
+- The snow ground (snow_02 + b9 anti-tiling, no visible tile repeat), the snow drifts at tree bases in the enemy's forest (f613), and the frosted top-down firs (f741-751).
+- The Finnish tear-off calendar (MAALISKUU 1940, weekday names) is a strong period detail. Keep it crisp.

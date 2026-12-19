@@ -1,0 +1,91 @@
+{
+ "source": "natural/x_h23_b37.wav",
+ "source_sha256": "4ca0ae0d7c54cff0211bc151761c210e019533460c596f62a7dd95cbc40c8141",
+ "N": 1050,
+ "duration_s": 35.0,
+ "speech_end_s": 34.758,
+ "lead_trim_s": 0,
+ "removed_silence_s": 1.805,
+ "pauses": [
+  [
+   "at the cloud.",
+   0.33,
+   0.3
+  ],
+  [
+   "with snow.",
+   0.38,
+   0.22
+  ],
+  [
+   "No cloud.",
+   0.48,
+   0.3
+  ],
+  [
+   "white puff.",
+   0.4,
+   0.3
+  ],
+  [
+   "pour water on it.",
+   0.4,
+   0.22
+  ],
+  [
+   "It freezes.",
+   0.43,
+   0.32
+  ],
+  [
+   "in the sun.",
+   0.38,
+   0.24
+  ],
+  [
+   "head lower.",
+   0.43,
+   0.34
+  ],
+  [
+   "in the trees?",
+   0.4,
+   0.3
+  ],
+  [
+   "hunting you.",
+   0.44,
+   0.24
+  ],
+  [
+   "fire first.",
+   0.37,
+   "kept"
+  ],
+  [
+   "five hundred hits.",
+   0.41,
+   0.34
+  ],
+  [
+   "shatters your jaw.",
+   0.51,
+   0.3
+  ],
+  [
+   "war ends.",
+   0.44,
+   0.4
+  ],
+  [
+   "Simo H\u00e4yh\u00e4.",
+   0.47,
+   0.26
+  ]
+ ],
+ "worst_join_db": -96.1,
+ "I": -15.5,
+ "TP": -1.5,
+ "LRA": 1.6,
+ "limiter_max_db": -5.17
+}

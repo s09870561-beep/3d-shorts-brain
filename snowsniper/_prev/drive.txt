@@ -1,0 +1,18 @@
+08:24:41 chunk 77-135: 30/30 done in 191s, rc 0; 459 left
+08:29:38 chunk 137-195: 30/30 done in 297s, rc 0; 429 left
+08:33:47 chunk 197-255: 30/30 done in 249s, rc 0; 399 left
+08:36:36 chunk 257-315: 30/30 done in 170s, rc 0; 369 left
+08:39:46 chunk 317-375: 30/30 done in 189s, rc 0; 339 left
+08:43:31 chunk 377-435: 30/30 done in 226s, rc 0; 309 left
+08:49:29 chunk 437-495: 30/30 done in 358s, rc 0; 279 left
+08:57:03 chunk 497-555: 30/30 done in 454s, rc 0; 249 left
+09:00:25 chunk 557-615: 30/30 done in 202s, rc 0; 219 left
+09:03:47 chunk 617-675: 30/30 done in 203s, rc 0; 189 left
+09:09:28 chunk 677-735: 30/30 done in 341s, rc 0; 159 left
+09:12:43 chunk 737-795: 30/30 done in 195s, rc 0; 129 left
+09:15:46 chunk 797-855: 30/30 done in 183s, rc 0; 99 left
+09:19:42 chunk 857-915: 30/30 done in 236s, rc 0; 69 left
+09:25:57 chunk 917-975: 30/30 done in 374s, rc 0; 39 left
+09:31:35 chunk 977-1035: 30/30 done in 339s, rc 0; 9 left
+09:32:48 chunk 1037-1053: 9/9 done in 73s, rc 0; 0 left
+DRIVE DONE in 71.3 min; skipped []

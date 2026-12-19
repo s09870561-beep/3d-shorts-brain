@@ -1,0 +1,92 @@
+ℹ️  blendkit: Verbose is enabled [08:05:09.317, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [08:05:09.319, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [08:05:09.321, client_lib.py:164]
+BlenderMCP addon registered
+Created history step 1867f0d8-6846-4abc-a358-7d335e6165ec
+ℹ️  blendkit: Created new search history step [08:05:09.402, search.py:2861]
+ℹ️  blendkit: No temporarily enabled addons to clean up [08:05:09.402, download.py:465]
+00:02.469  blend            | Read blend: "D:\3d shorts\snowsniper\snowsniper.blend"
+ℹ️  blendkit: No temporarily enabled addons to clean up [08:05:10.521, download.py:465]
+00:23.360  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0001.png'
+snow loaded 22 shots
+FRAME 1 19.9 s
+00:31.360  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0003.png'
+FRAME 3 7.8 s
+00:39.563  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0005.png'
+FRAME 5 8.2 s
+00:46.719  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0007.png'
+FRAME 7 7.2 s
+00:53.750  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0009.png'
+FRAME 9 7.0 s
+01:00.907  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0011.png'
+FRAME 11 7.2 s
+01:08.735  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0013.png'
+FRAME 13 7.8 s
+01:16.454  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0015.png'
+FRAME 15 7.8 s
+01:24.579  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0017.png'
+FRAME 17 8.1 s
+01:33.032  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0019.png'
+FRAME 19 8.5 s
+01:41.844  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0021.png'
+FRAME 21 8.8 s
+01:50.969  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0023.png'
+FRAME 23 9.1 s
+02:00.219  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0025.png'
+FRAME 25 9.3 s
+02:09.360  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0027.png'
+FRAME 27 9.3 s
+02:18.860  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0029.png'
+FRAME 29 9.3 s
+02:28.079  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0031.png'
+FRAME 31 9.2 s
+02:35.891  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0033.png'
+FRAME 33 8.0 s
+02:43.969  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0035.png'
+FRAME 35 7.9 s
+02:51.657  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0037.png'
+FRAME 37 7.7 s
+03:01.063  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0039.png'
+FRAME 39 9.6 s
+03:09.094  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0041.png'
+FRAME 41 7.8 s
+03:16.719  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0043.png'
+FRAME 43 7.7 s
+03:25.266  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0045.png'
+FRAME 45 8.5 s
+03:34.735  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0047.png'
+FRAME 47 9.5 s
+03:44.797  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0049.png'
+FRAME 49 10.1 s
+03:55.282  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0051.png'
+FRAME 51 10.4 s
+04:05.860  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0053.png'
+FRAME 53 10.6 s
+04:15.969  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0055.png'
+FRAME 55 10.2 s
+04:26.125  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0057.png'
+FRAME 57 10.1 s
+04:36.469  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0059.png'
+FRAME 59 10.4 s
+04:47.047  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0061.png'
+FRAME 61 10.6 s
+04:58.063  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0063.png'
+FRAME 63 11.0 s
+05:04.125  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0065.png'
+FRAME 65 6.0 s
+05:09.907  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0067.png'
+FRAME 67 5.8 s
+05:15.829  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0069.png'
+FRAME 69 5.9 s
+05:21.141  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0071.png'
+FRAME 71 5.3 s
+05:26.969  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0073.png'
+FRAME 73 5.8 s
+05:54.735  render           | Saved: 'D:\3d shorts\snowsniper\_prev\raw\f0075.png'
+FRAME 75 27.8 s
+Error   : EXCEPTION_ACCESS_VIOLATION
+Address : 0x00007FF7CAFCD580
+Module  : blender.exe
+Thread  : 000034f0
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+Writing: C:\Users\COMPUTER\AppData\Local\Temp\snowsniper.crash.txt

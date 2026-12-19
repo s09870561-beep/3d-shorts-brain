@@ -1,0 +1,25 @@
+ℹ️  blendkit: Verbose is enabled [12:26:58.283, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [12:26:58.284, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [12:26:58.287, client_lib.py:164]
+BlenderMCP addon registered
+Created history step 299c5c9e-0526-4063-a0e0-47268de9e45f
+ℹ️  blendkit: Created new search history step [12:26:58.398, search.py:2861]
+ℹ️  blendkit: No temporarily enabled addons to clean up [12:26:58.399, download.py:465]
+00:02.781  blend            | Read blend: "D:\3d shorts\snowsniper\snowsniper.blend"
+ℹ️  blendkit: No temporarily enabled addons to clean up [12:27:00.376, download.py:465]
+00:37.906  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+00:37.906  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+00:37.906  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+00:37.906  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+00:37.906  gpu.vulkan       | ERROR Vulkan: failed to wait for synchronization timeline [VK_ERROR_DEVICE_LOST]
+00:38.203  render           | Saved: 'D:\3d shorts\_temp\ss_night\f0085.png'
+snow loaded 22 shots
+FRAME 85 33.9 s
+DONE 34.0 s
+ℹ️  blendkit: Unregistering Blendkit add-on [12:27:34.702, __init__.py:3123]
+ℹ️  blendkit: No temporarily enabled addons to clean up [12:27:34.712, download.py:465]
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+Error: Shadow buffer full, may result in missing shadows and lower performance. (814035945 / 4096)
+
+Blender quit

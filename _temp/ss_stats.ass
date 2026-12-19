@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 540
+PlayResY: 960
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,50,&H00FFFFFF,&H00FFFFFF,&H00141414,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0,5,20,20,0,1
+Style: Sh,Montserrat ExtraBold,50,&H70000000,&H70000000,&H70000000,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,5,20,20,0,1
+Style: T,Montserrat ExtraBold,75,&H0020D4FF,&H00FFFFFF,&H00181818,&H70000000,0,0,0,0,100,100,0,0,1,4.5,1.5,5,0,0,0,1
+Style: L,Montserrat ExtraBold,29,&H00F4F4F4,&H00FFFFFF,&H00181818,&H70000000,0,0,0,0,100,100,0,0,1,2.5,1.0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.50,0:00:02.03,T,,0,0,0,,{\an5\pos(270,182)\fs85\fscx160\fscy160\t(0,170,\fscx100\fscy100)\fad(0,120)}−40 °C
+Dialogue: 2,0:00:23.50,0:00:24.53,T,,0,0,0,,{\an5\pos(270,182)\fs75\fscx160\fscy160\t(0,170,\fscx100\fscy100)\fad(0,120)}100 DAYS
+Dialogue: 2,0:00:30.40,0:00:30.90,T,,0,0,0,,{\an5\pos(270,182)\fs59\fscx160\fscy160\t(0,170,\fscx100\fscy100)\fad(0,120)}13 MARCH 1940
+Dialogue: 2,0:00:31.70,0:00:32.93,T,,0,0,0,,{\an5\pos(270,182)\fs66\fscx160\fscy160\t(0,170,\fscx100\fscy100)\fad(0,120)}SIMO HÄYHÄ
+Dialogue: 2,0:00:31.83,0:00:32.93,L,,0,0,0,,{\an5\pos(270,254)\fad(0,120)}1905 – 2002
+Dialogue: 2,0:00:33.07,0:00:34.87,T,,0,0,0,,{\an5\pos(270,182)\fs44\fscx160\fscy160\t(0,170,\fscx100\fscy100)\fad(0,120)}DEADLIEST SNIPER\NIN HISTORY
+Dialogue: 2,0:00:24.77,0:00:24.80,T,,0,0,0,,{\an5\pos(270,182)\fs80}20
+Dialogue: 2,0:00:24.80,0:00:24.83,T,,0,0,0,,{\an5\pos(270,182)\fs80}60
+Dialogue: 2,0:00:24.83,0:00:24.87,T,,0,0,0,,{\an5\pos(270,182)\fs80}110
+Dialogue: 2,0:00:24.87,0:00:24.90,T,,0,0,0,,{\an5\pos(270,182)\fs80}170
+Dialogue: 2,0:00:24.90,0:00:24.93,T,,0,0,0,,{\an5\pos(270,182)\fs80}230
+Dialogue: 2,0:00:24.93,0:00:24.97,T,,0,0,0,,{\an5\pos(270,182)\fs80}290
+Dialogue: 2,0:00:24.97,0:00:25.00,T,,0,0,0,,{\an5\pos(270,182)\fs80}340
+Dialogue: 2,0:00:25.00,0:00:25.03,T,,0,0,0,,{\an5\pos(270,182)\fs80}385
+Dialogue: 2,0:00:25.03,0:00:25.07,T,,0,0,0,,{\an5\pos(270,182)\fs80}420
+Dialogue: 2,0:00:25.07,0:00:25.10,T,,0,0,0,,{\an5\pos(270,182)\fs80}450
+Dialogue: 2,0:00:25.10,0:00:25.13,T,,0,0,0,,{\an5\pos(270,182)\fs80}470
+Dialogue: 2,0:00:25.13,0:00:25.17,T,,0,0,0,,{\an5\pos(270,182)\fs80}485
+Dialogue: 2,0:00:25.17,0:00:25.20,T,,0,0,0,,{\an5\pos(270,182)\fs80}494
+Dialogue: 2,0:00:25.20,0:00:25.23,T,,0,0,0,,{\an5\pos(270,182)\fs80}498
+Dialogue: 2,0:00:25.23,0:00:25.33,T,,0,0,0,,{\an5\pos(270,182)\fs80}500
+Dialogue: 2,0:00:25.33,0:00:26.37,T,,0,0,0,,{\an5\pos(270,182)\fs80\fscx160\fscy160\t(0,170,\fscx100\fscy100)\fad(0,120)}500+
+Dialogue: 2,0:00:25.37,0:00:26.37,L,,0,0,0,,{\an5\pos(270,254)\fad(0,120)}KOLLAA, FINLAND · 1940
