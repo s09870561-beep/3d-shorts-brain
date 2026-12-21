@@ -1,5 +1,5 @@
 #!/bin/bash
-BL="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"; [ -x "$BL" ] || BL="/d/blender/blender-5.3.1-windows-x64/blender.exe"
+BL="/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"; [ -x "$BL" ] || BL="/d/blender/blender-5.2.4-windows-x64/blender.exe"
 # preview: state dump -> fill evens -> post -> assemble (VO only + captions)   run from the project root
 set -e
 P="D:/3d shorts/snowsniper"
