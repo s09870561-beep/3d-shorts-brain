@@ -7,7 +7,9 @@ MODE final  : render_final.py OUT <chunk> [PCT SPP TABLE]  (done marker fNNNN.ok
 FRAMES like 1-1053:2 or 1-1053."""
 import sys, os, subprocess, time, collections, glob
 
-BL = r'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe'
+# Blender 5.3 on either team PC (installed on one, portable in D:/blender on the other)
+BL = next(p for p in (r'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe',
+                      r'D:/blender/blender-5.3.1-windows-x64/blender.exe') if os.path.exists(p))
 BLEND = r'D:/3d shorts/snowsniper/snowsniper.blend'
 S = r'D:/3d shorts/snowsniper/scripts/'
 a = sys.argv[1:]

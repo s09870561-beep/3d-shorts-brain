@@ -42,3 +42,6 @@ _temp/whisper_models/
 **/render_full/
 **/render_*/log.txt
 _temp/hatcher_dl/
+
+# Syncthing transfer folder (heavy files between the two PCs)
+_transfer/**

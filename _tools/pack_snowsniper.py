@@ -7,15 +7,16 @@ or double-click this file.
 It does not change the original .blend: it saves a PACKED COPY (all textures inside),
 then zips that copy + assets\\snowsniper\\ + the snow sniper .wav files into
     <project>\\_transfer\\snowsniper_transfer.zip
-Upload that zip to Google Drive (or copy it with a USB stick) for the render PC.
+_transfer is shared with the render PC by Syncthing, so the zip arrives there by itself.
 """
 import glob, os, subprocess, sys, zipfile, json, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # the project folder
 BLEND = os.path.join(ROOT, 'snowsniper', 'snowsniper.blend')
 OUTD = os.path.join(ROOT, '_transfer')
-STAGE = os.path.join(OUTD, 'stage')
+STAGE = os.path.join(ROOT, '_temp', 'snowsniper_pack')  # outside _transfer, so Syncthing only sees the finished zip
 ZIP = os.path.join(OUTD, 'snowsniper_transfer.zip')
+PART = os.path.join(STAGE, 'snowsniper_transfer.zip.part')
 
 
 def find_blender():
@@ -30,14 +31,22 @@ def main():
     if not os.path.exists(BLEND):
         sys.exit('Not found: ' + BLEND)
     os.makedirs(STAGE, exist_ok=True)
+    os.makedirs(OUTD, exist_ok=True)
     packed = os.path.join(STAGE, 'snowsniper.blend')
     report = os.path.join(STAGE, 'pack_report.json')
     expr = (
         "import bpy, json, os\n"
         "missing=[i.filepath for i in bpy.data.images if i.source=='FILE' and not i.packed_file and not os.path.exists(bpy.path.abspath(i.filepath))]\n"
-        "bpy.ops.file.pack_all()\n"
+        "failed=[]\n"
+        "try:\n bpy.ops.file.pack_all()\n"
+        "except Exception:\n"
+        " for coll in (bpy.data.images, bpy.data.sounds, bpy.data.fonts, bpy.data.volumes):\n"
+        "  for it in coll:\n"
+        "   if getattr(it,'packed_file',None) or not getattr(it,'filepath',''): continue\n"
+        "   try: it.pack()\n"
+        "   except Exception as e: failed.append(it.filepath)\n"
         "libs=[bpy.path.abspath(l.filepath) for l in bpy.data.libraries]\n"
-        "json.dump({'missing_before_pack':missing,'linked_libraries':libs,'blender':bpy.app.version_string,'file_version':'.'.join(map(str,bpy.data.version))}, open(r'%s','w'), indent=1)\n"
+        "json.dump({'missing_before_pack':missing,'not_packed':failed,'linked_libraries':libs,'blender':bpy.app.version_string,'file_version':'.'.join(map(str,bpy.data.version))}, open(r'%s','w'), indent=1)\n"
         "bpy.ops.wm.save_as_mainfile(filepath=r'%s', copy=True, compress=True)\n"
     ) % (report, packed)
     bl = find_blender()
@@ -66,7 +75,7 @@ def main():
 
     seen, n, size = set(), 0, 0
     print('Zipping', len(files), 'files...')
-    with zipfile.ZipFile(ZIP, 'w', zipfile.ZIP_STORED, allowZip64=True) as z:
+    with zipfile.ZipFile(PART, 'w', zipfile.ZIP_STORED, allowZip64=True) as z:
         for src, arc in files:
             arc = arc.replace('\\', '/')
             if arc in seen:
@@ -75,10 +84,13 @@ def main():
             z.write(src, arc)
             n += 1
             size += os.path.getsize(src)
+    os.replace(PART, ZIP)  # appears in _transfer only when complete
     print('\nDONE: %s\n%d files, %.2f GB' % (ZIP, n, size / 1e9))
+    if rep.get('not_packed'):
+        print('WARNING: could not pack (file missing), the render PC will lack these:', *rep['not_packed'], sep='\n  ')
     if rep['missing_before_pack']:
         print('WARNING: these textures were already missing on this PC:', *rep['missing_before_pack'], sep='\n  ')
-    print('\nNext: upload snowsniper_transfer.zip to Google Drive and share it with the render PC.')
+    print('\nNext: Syncthing sends it to the render PC by itself (watch the 3d shorts transfer folder at http://127.0.0.1:8384).')
     if os.name == 'nt':
         os.startfile(OUTD)
     time.sleep(2)
