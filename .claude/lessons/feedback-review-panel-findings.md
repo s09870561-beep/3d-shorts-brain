@@ -38,3 +38,16 @@ The first full panel run (snow sniper preview v2, director score 5.5/10) found t
 10. **Sub-frame blur samples stay inside their shot,** and flash frames use a leading shutter. See [[project-snowsniper-reel]].
 
 Run the panel (`.claude/review/README.md`) at Gate 2 and before upload. Related: [[feedback-hook-needs-action]], [[project-gate7-audio-captions]], [[feedback-readable-bright-world]].
+
+**Second panel run (scope pv1, director 4/10, 2026-12-20). New rules:**
+11. **Story graphics and a temp sound bed go INTO the Gate 2 preview** (clocks, tags, stat pops, captions + bed + key hits). Without them the panel can't judge the beats and every reviewer re-flags the gap.
+12. **Prone/hand IK needs a pole or ground term;** check elbow height above terrain and fingertips on the far side of the wood before any preview.
+13. **Never clone the hero mesh for the antagonist;** audit costume pieces carried over from earlier reels against the period.
+14. **3D graphics must glow above the Fog Glow threshold and be screen-size clamped / hidden within ~15 m of the lens,** and leave the screen after their beat.
+15. **Hook transitions:** view turn ≤ 8°/frame, set swaps only behind a full-frame dark lens, no dot-iris inside the swipe window.
+16. **Every state that switches at a shot boundary is a hidden cut** (DOF, lens, sun, exposure, visibility): ramp it over 8-15 f; diff luma/sharpness frame to frame as well as the camera path.
+17. **Macro focus goes on the payoff surface,** with the DoF computed (4 mm at 50 mm f/4 0.15 m).
+18. **Pushed exposure desaturates in the AgX shoulder:** gate faces on saturation ≥ 0.30, not just luma.
+19. **A story clock has no unit and no precise number** unless a source gives one.
+20. **Dead-zone and path audits run before the render,** not after the panel.
+See [[project-scope-reel]].
