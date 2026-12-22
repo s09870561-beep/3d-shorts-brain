@@ -59,3 +59,65 @@ Score: 6.5/10 against the hits. Frame-1 concept is right: projectile already fly
 - The projectile already acting at you on frame 1 while the camera holds: the sniper's formula, and the right answer to scope's 76.1 %.
 - The biggest event on the key word "first", outside the 2 s motion window. The first cut after 5 s. The ending on "bill" with a 0.23 s tail.
 - The B3 → B7 "whenever you like" word echo, set up and paid off with the same graphic.
+
+---
+
+## Final sign-off (v2), 2026-12-22
+
+Read: `SCRIPT.md` (v2), `SHOT_TABLE_v2.md` (with the S01 build notes), `vo_hook.txt`, `vo_body.txt`, `HANDOFF.md` gates A/B/D, `05_decisions.md`. Every number below is recomputed from the text (35 mm, sensor 36 mm with fit Auto on 1080x1920, so the horizontal sensor is 20.25 mm and the frame width is 0.5786 x depth).
+
+**Verdict: NOT APPROVED, for one blocker. It is a single sentence in the S01 notes. Once it is replaced, I approve with no further conditions.**
+
+### My six must-fixes against the actual text
+
+| # | Must-fix | Status | My arithmetic / evidence |
+|---|---|---|---|
+| B1 | Frame-1 size | **Resolved** | Muzzle at 0.40 m gives a frame 0.231 m wide. Crown at x 0.70 is +0.046 m. A 0.39 m pistol at 32° spans 0.207 m sideways and 0.331 m in depth, so the grip end sits at depth 0.731 m (frame 0.423 m), at x 0.12. The barrel axis covers x 0.12-0.70 (58 %); add the ~23 mm crown (≈ 10 % of the width at 0.40 m) and the grip curve, and the box is about x 0.12-0.75, **~60-63 %**. The gate at ≥ 60 % is marginal but honest; gate A measures it. Ball: 13.5 mm, 7 cm out along a ray to the lens, at depth ≈ 0.33 m: **7.1 %** of the width (≈ 7.6 px on the 108 px tile). It passes ≥ 6 %. |
+| B2 | Cut rate | **Resolved** | Events at f156 (5.2 s), f408/410 (2 f apart; the detector merges anything within 9 f), f660 (22.0 s), f757 (25.2 s). That is **4 in 32.7 s = 1.2 per 10 s**. Busiest 10 s window: **2** (f408 to f757 is 11.6 s, so no three fit inside one window). All whips are gone (eased swing ≤ 8°/f, 1.2 s orbit). Smoke wipe ≥ 15 f, crossfade ≥ 8 f. |
+| B3 | Snap not a cut | **Resolved on paper** | Smoke ≤ 35 % with sky through it, kick ≤ 6°, gate B fallback ≤ 25 % / ≤ 4°. Only the render can prove it. |
+| B4 | Frame 1 not a still | **Resolved** | Flame, smoke ring and embers on a 15x τ clock. The ball grows 7 → 12 % by f30. A rumble is already running at f1. My predicted hook_motion is about 2-5, inside the hits' range. |
+| B5 | Thud closes the loop at 4 s | **Resolved** | Thud and dip deleted. The rewind on "Twenty-four" keeps "does it hit you?" open until f410 (13.7 s). S02 opens on the pistols pointing down. |
+| B6 | Title | **Resolved** | "Why the Winner Let Him Shoot First": 7 words, the sniper's "Why a X does Y" shape. |
+| M1-M3, m1 | Bracket ≤ 12 f, push-in on Dickinson, "1 SHOT" dropped, greyscale flame spec | **Resolved** | |
+
+First cut: f156 = 5.17 s on the detector (index 155), with a hard floor at f154. That passes the "none before 5 s" rule.
+
+### BLOCKER (new, introduced by the v2 ball-path cheat)
+
+- **[SHOT_TABLE_v2.md, S01 build notes, line 27 "Path:" + line 28 "It drifts slowly toward about (0.74, 0.52)…"] Built as written, the ball leaves the frame in the first second.**
+  - The note sends the ball "from the crown to a point 5 cm below-right of the lens". On that line the ball stays about 5 cm right of the lens axis at every depth. Screen x = 0.5 + 0.05 / (0.5786 · z), which passes 0.85 once z < 0.25 m, that is when the ball reaches ~9.4 % of the width, about **f15-20 (0.5-0.7 s)**. Vertically, it is at y ≈ 0.69 by then.
+  - So the threat exits lower-right inside the decisive first second, and a 12 % / 16 % / 22 % ball is impossible on that path.
+  - The same notes also say "drifts toward (0.74, 0.52), x ≤ 0.85". The spec contradicts itself, and the teammate builds without asking.
+  - **Replace line 27 with:** "**Path:** for f1-120 the ball flies toward the lens along the camera's view ray through screen point **(0.72, 0.50)**, *not* along the bore axis, so on screen it stays on that spot just right of the crown and only grows (width schedule below). Its right edge stays ≤ x 0.84 (clear of the Shorts button column). Only the real-speed streak at f121 leaves the frame lower-right, past the lens. From the locked camera the cheat can't be seen, so **never show S01 from another angle**."
+  - **In line 28, replace** "It drifts slowly toward about (0.74, 0.52). Keep the ball at x ≤ 0.85 until the snap." **with** "Its centre stays at about (0.72, 0.50) until the snap."
+  - Check: that ray sits 0.127 · z off axis, which is 0.051 m at the crown's depth (crown 0.046 m), so the ball leaves the crown and then grows in place: 7 % at f1, 22 % (x 0.61-0.83) at f120.
+
+### New-problem check: the rewind before 5 s
+
+No data rule is broken:
+- **No cutaway.** The rewind stays in the same real picture on the same camera.
+- **No cut on the detector.** The smoke inhales gradually. The returning ball is ~2 % of the frame area. The pistol leaves over 12 f.
+- **Calm window untouched.** It is all after the 2-s window.
+- **Reads as a flash-back with the sound off.** This also fixes the jump to the calm wide at 5.2 s.
+
+Two polish notes, not blockers:
+1. The table holds the fired state for only f125-130 (0.2 s) before the rewind starts at f131. Start the rewind on the onset of "Twenty-four" (≈ f136-140) so the boom lands before time reverses. The gate-B fallback "stretch it to 30 f from f124" would remove that hold; prefer stretching it from the "Twenty-four" onset to f152.
+2. The pistol is out of frame by f152, so f152-155 is bare sky for 4 frames before the cut. Let it clear the bottom edge on f155.
+
+### Polish (not a blocker)
+
+- **S01 focus.** At 35 mm, f/11, focus 0.40 m, the lock (depth ≈ 0.61 m) blurs by ≈ 0.10 mm on the sensor, about **5-6 px at full res**. It stays sharp on the 108 px tile. If the fired lock state has to read at full size (fact rule), focus at ≈ 0.47 m: the f1 ball and the lock then blur about equally, ≈ 0.07 mm.
+
+### What only the render can prove (gates A and B)
+
+- Pistol ≥ 60 % of the width. The arithmetic gives ~60-63 %, a thin margin.
+- Ball ≥ 25 luma off the flame and the sky.
+- The flame reads in greyscale.
+- `hook_motion.py` first 2 s ≤ 8 (predicted 2-5).
+- `cut_count.py`: 0 events before f154, with the snap and the rewind both silent.
+- The rewind reads as a rewind, not a glitch.
+- Gate D: exactly 4 events.
+
+**Final verdict (v2, after the ball-path fix): APPROVED.**
+- `SHOT_TABLE_v2.md` S01 Ball notes, lines 27-28, now carry the view-ray path through (0.72, 0.50), right edge ≤ 0.84, centre held until the snap. Nothing in SHOT_TABLE_v2, SCRIPT or HANDOFF contradicts it.
+- One polish leftover, not a blocker: HANDOFF line 69 (gate-B fallback "stretch it to 30 f from f124") conflicts with line 88 ("stretch it from 'Twenty-four', not from f124"). Line 88 governs.

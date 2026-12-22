@@ -11,7 +11,7 @@ You build the reel on your laptop. The owner's PC is busy rendering, so they onl
 
 ## 2. Paste this into Claude
 
-> Read heartbullet/HANDOFF.md, heartbullet/SCRIPT.md, heartbullet/SHOT_TABLE_v2.md and heartbullet/writers_room/05_decisions.md. I am the teammate: this laptop builds the reel, and the owner's PC renders it. Follow the "Teammate's laptop" steps in HANDOFF.md in order. Start with steps 1-3: re-check the two facts, collect the library assets, and make the voice takes. Do not animate anything or place cameras until I tell you the owner has approved SHOT_TABLE_v2.md. Stop at every gate and show me the result. Never lower the quality. Save the .blend after every build script.
+> Read heartbullet/HANDOFF.md, heartbullet/SCRIPT.md, heartbullet/SHOT_TABLE_v2.md and heartbullet/writers_room/05_decisions.md. I am the teammate: this laptop builds the reel, and the owner's PC renders it. Follow the "Teammate's laptop" steps in HANDOFF.md in order. Start with steps 1-3: re-check the two facts, collect the library assets, and make the voice takes. The owner approved SHOT_TABLE_v2.md and the title on 2026-12-22. Do not animate or place cameras until the owner has picked the voice takes and the VO is locked. Stop at every gate and show me the result. Never lower the quality. Save the .blend after every build script.
 
 ## 3. What to send the owner, and when
 Put files in `_transfer\heartbullet\` (git ignores audio, images and video), then message them.

@@ -104,3 +104,53 @@ Fact status is unchanged from the 03_story table. Every line maps to a confirmed
 - The P1 hook line and the P1-S slow-motion shot on frame 1, with the time snap on "first".
 - "Your own friend shoots you down" in the 5-9 s window: the best never-heard, primary-source beat.
 - Ending on "bill" with the ball on the engraved chest matching the f1 ball spot, and the face never shown before the engraving.
+
+---
+
+# Final sign-off (v2), 2026-12-22
+
+**Verdict: APPROVED** on story and script.
+
+I checked the current `heartbullet/SCRIPT.md`, `SHOT_TABLE_v2.md`, `vo_hook.txt`, `vo_body.txt` and `writers_room/05_decisions.md` against the actual text. No blocker is left.
+
+## My must-fix items, checked in the actual text
+| Item | Where it is now | Status |
+|---|---|---|
+| B2 "Shoot early" answered the hook | `vo_body.txt` / SCRIPT B2: "Shoot before the word, and your own friend shoots you down." B3: "At the word fire, shoot whenever you like." | Fixed |
+| Spoken "Two rules" half paid off | Cut from the VO. RULE 1 (S02 f257) and RULE 2 (S03 f316, returns S05 f619) are on screen only | Fixed |
+| B4 Parton-only + crack/cracks clash | "He's an expert shot." (fact row 6, Remini / Miller / LoC) | Fixed |
+| B7 "the rule" had no referent | "Now you shoot whenever you like." (exact echo of B3) | Fixed |
+| 24 FT over the pistol close-up | 24 FT pops only with the S02 bracket, cut on "feet" (f156, never before f154) | Fixed |
+| "doesn't fire" not shown | S06: side macro with finger, trigger and **clean muzzle** in one frame, 8 f total silence, cock start cropped | Fixed |
+| 39 counter landed late | S07: counter f805-837, lands on the onset of "thirty-nine" (f837) | Fixed |
+| Length 101 words | 95 words in both TTS files (hook 16 + body 79); my count matches | Fixed |
+
+## Cold read: once, on a phone, sound on
+- **Who shoots whom:** clear. "This pistol… let **him** fire first": him is the pistol's owner on screen. "**His** bullet cracks **your** ribs": him is the "expert shot" from the line before. "kill **him**": the only enemy. "Your own friend" is the only other person, and he is shown beside you raising his pistol as the line is spoken.
+- **The early-shooting rule:** clear. "Shoot before the word…" is explained by the next line, "At the word fire…", within ~3 s. When "Fire." comes at B5, the viewer already knows it is *the word*, not an order to them. "Early" is no longer heard as "first".
+- **Why going second worked:** clear enough in one hearing. Line 1 planted "**one** shot". At B7 his pistol is empty and smoking (peach outline), Overton sends him back to his peg, and the VO says "Now you shoot whenever you like". That echoes the exact rule from B3, so the viewer gets "he's spent, I have all the time I want" without a lecture. The misfire straight after shows why unlimited time matters (you just pull the hammer back). The one thing left unsaid is "you'd lose a race anyway", and the story doesn't need it.
+
+## Picture coverage and frame ranges
+- **The ranges are contiguous:** S01 1-155 · S02 156-262 · S03 263-409 · S04 410-519 · S05 520-659 · S06 660-785 · S07 786-869 · S08 870-929 · S09 930-980. No gaps, no overlaps.
+- **Every key word falls inside the shot that shows it:**
+  - H1/H2: S01, ending on "first" f121.
+  - B1: "Twenty-four" f140 over the S01 rewind; "feet" f156 on the S02 cut.
+  - B2: S02, f180-257.
+  - B3/B4: S03, f296 / f316 / f372.
+  - B5: "Fire." f401 and the flash f408 in S03; impact cut f410, "cracks" f435 and "heart" f482 in S04.
+  - B6: S04, f514.
+  - B7: S05, f577 / f619.
+  - B8: S06, f660-757.
+  - B9: S07, f790 / f837.
+  - B10: "Jackson" f891 in S08; "bill" f962 in S09, ending at f980 (0.6 s after "bill" *starts*, ≤ 0.3 s after it ends).
+- **Changes since my review that help the story:**
+  - Deleting the thud keeps "did it hit you?" open until the S04 dust puff at ~13.7 s.
+  - The rewind on "Twenty-four" is a clear "back to the start" device, and the reversed boom carries it with the sound off.
+
+## Can only be judged on the voice takes or a render (not blockers)
+1. **Hook take:** "heart" must end by 2.0 s and "first" start at ~3.8-4.2 s, with stress on "one" and "first".
+2. **"Fire." (B5):** it must sound like the word being called in the story, not the narrator ordering you. Use the narrator's word as Overton's shout and don't layer a second shout SFX on top: SCRIPT says the shout is off-frame, so it must be one voice.
+3. **"before the word":** needs a slight stress on "before". If the take stresses "Shoot", the early/first ambiguity creeps back.
+4. **Pause budget:** first 18 s under ~2 s of silence. The cut after "feet" and the boom after "first" carry the gaps.
+5. **Rewind (S01 f131-152) on a phone:** it must read as a rewind, not a glitch or a second shot. Check it on the Gate B contact sheet.
+6. **Fallback:** if the VO is over 34 s, cut "Now" (94 words). B7 still reads, because the echo "shoot whenever you like" is intact.

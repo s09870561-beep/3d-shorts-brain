@@ -1,4 +1,6 @@
-# Why the Winner Let Him Shoot First: shot table v2 (NOT APPROVED)
+# Why the Winner Let Him Shoot First: shot table v2 (APPROVED)
+
+**Approved by the owner on 2026-12-22**, together with the title, on the condition that the reviewers approved. The fact, story and hook reviewers all signed off on this version the same day (`writers_room/reviews_*.md`, "Final sign-off (v2)"). A change of content needs a new approval; re-timing to the locked VO does not.
 
 Supersedes `SHOT_TABLE_v1.md` (the medical draft, kept for history). Timed to the 95-word VO in `SCRIPT.md`: **~980 frames, ~32.7 s at 30 fps, provisional**. All frames get re-timed to the locked WAV (word starts from the spectrogram, not Whisper).
 
@@ -24,8 +26,8 @@ Supersedes `SHOT_TABLE_v1.md` (the medical draft, kept for history). Timed to th
   - focus 0.40 m at f/11. The pistol and the f1 ball must both be sharp on the 108 px tile.
 - **Ball:**
   - Procedural, **13.5 mm**, dull oxidised lead (albedo 0.18-0.25, roughness 0.45-0.6), sprue flat, faint seam, micro dents.
-  - **Path:** the ball travels on the line from the crown to a point 5 cm below-right of the lens, *not* along the bore axis. Along the bore axis it would leave the frame within ~20 frames. From the locked camera the cheat can't be seen, so **never show S01 from another angle**.
-  - **Width schedule:** f1 ~7 % (7 cm out of the crown, a dark disc on the flame tip); f30 ~12 %; f60 ~16 %; f120 ~22 %. It drifts slowly toward about (0.74, 0.52). Keep the ball at x ≤ 0.85 until the snap.
+  - **Path:** for f1-120 the ball flies toward the lens along the camera's view ray through screen point **(0.72, 0.50)**, *not* along the bore axis, so on screen it stays on that spot just right of the crown and only grows (width schedule below). Its right edge stays ≤ x 0.84 (clear of the Shorts button column). Only the real-speed streak at f121 leaves the frame lower-right, past the lens. From the locked camera the cheat can't be seen, so **never show S01 from another angle**.
+  - **Width schedule:** f1 ~7 % (7 cm out of the crown, a dark disc on the flame tip); f30 ~12 %; f60 ~16 %; f120 ~22 %. Its centre stays at about (0.72, 0.50) until the snap.
 - **Time:**
   - One story clock τ(frame) drives the ball and the recoil (pose(frame) code, as in skin tag/scope). The ball and recoil run at ~1200x slow motion, slowing further so the ball never reaches the lens before f121. The 1200x figure is a picture choice and is never captioned.
   - **Flame turbulence, the smoke-ring unfurl and the embers run on their own clock at ~15x τ**, so frame 1 never reads as a still.
@@ -74,4 +76,4 @@ Supersedes `SHOT_TABLE_v1.md` (the medical draft, kept for history). Timed to th
    - FX readability: the dust, arrow, outline, flash and counter in the safe zone and ≥ 25 luma off the background on their words.
 5. **Gate 2 preview** with graphics, captions and a temp sound bed, then the 15-agent review panel.
 
-*Reply 'Approved' to build this in Blender via MCP, or tell me which shots to adjust.*
+*Approved 2026-12-22. Animation starts once the owner has picked the voice takes; the gates in `HANDOFF.md` still apply.*

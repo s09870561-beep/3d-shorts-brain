@@ -11,9 +11,9 @@ Two people, two machines. The **teammate's laptop builds** the reel (Blender 5.3
 ---
 
 ## Owner: 3 decisions before anything is animated
-1. **Shot table:** reply **"Approved"** on `SHOT_TABLE_v2.md`, or name the shots to change. No camera or animation work happens before that (CLAUDE.md §2).
-2. **Title:** "Why the Winner Let Him Shoot First" (or overrule it now, before the thumbnail is made).
-3. **VO by ear** (after teammate step 3): listen in `_transfer/heartbullet/VO_LISTEN/` and pick one hook take and one body take. Your ear beats every metric.
+1. **Shot table: APPROVED 2026-12-22** (`SHOT_TABLE_v2.md`).
+2. **Title: APPROVED 2026-12-22:** "Why the Winner Let Him Shoot First".
+3. **STILL OPEN: VO by ear** (after teammate step 3): listen in `_transfer/heartbullet/VO_LISTEN/` and pick one hook take and one body take. Your ear beats every metric.
 
 ## Teammate's laptop (creation)
 
@@ -66,7 +66,7 @@ Two people, two machines. The **teammate's laptop builds** the reel (Blender 5.3
    - **If it fails:**
      - motion > 8: calm the flame and embers first, then the push;
      - the snap at 4.0 s counts as a cut: smoke ≤ 25 %, kick ≤ 4°;
-     - the rewind counts: stretch it to 30 f from f124.
+     - the rewind counts: stretch it, starting from the first sound of "Twenty-four".
    - The last fallback is P1 as first written: a hammer click on f18, the shot on "first" (`writers_room/02_hooks.md`).
 6. **Build the rest.**
    - Save after every build script. Use context-safe `bpy.data` code only. Characters breathe in every hold.
@@ -80,6 +80,18 @@ Two people, two machines. The **teammate's laptop builds** the reel (Blender 5.3
    - Build the evidence pack (`.claude/review/make_evidence.py`) and run the 15-agent panel (`.claude/review/README.md`).
    - Fix every must-fix in `reviews/00_DIRECTOR_SUMMARY.md`. The owner gives the Gate 2 verdict.
 9. **Pack for the render PC.** Copy `_tools/pack_snowsniper.py` to `_tools/pack_heartbullet.py`, pack the scene and send it through Syncthing `_transfer/`. Push.
+
+## Reviewers' notes from the final sign-off (2026-12-22)
+Full text: the "Final sign-off (v2)" sections in `writers_room/reviews_*.md`.
+
+- **Voice takes:** "Fire." must sound like the word being given, not an order to the viewer; keep it in the same voice. Put the stress on "before" in "Shoot before the word". "heart" ends by 2.0 s and "first" starts at about 4.0 s.
+- **S01, when re-timing to the locked VO:** start the rewind on the first sound of "Twenty-four", so the boom lands before time reverses. Let the pistol clear the bottom edge on the last frame before the cut, so there is no empty sky. If the rewind has to be longer, stretch it from "Twenty-four", not from f124.
+- **S01 focus:** if the fired lock is soft at full size, focus at about 0.47 m instead of 0.40 m.
+- **Check on the renders:**
+  - f1: hammer forward, frizzen open, gun not mirrored;
+  - f482 and S07: a visible gap between the ball and the heart;
+  - S06: the hammer never rests midway, no spark on the misfire, no wound shown on Dickinson;
+  - S08-S09: the ball is right of centre on the portrait; no serial numbers or seals on the note.
 
 ## Owner's PC (render and finish)
 1. **Blender version:** if this is the GPU PC with the Quadro M1200, render with **Blender 5.2.4** (5.3.1 draws only the sky there). Render frame 1 and compare it to the teammate's frame 1 before the full run (`.claude/lessons/project-gpu-pc-blender53.md`).

@@ -73,3 +73,49 @@ I also checked online: Miller Center (Feller), 18 U.S.C. § 504 (Cornell LII, go
 | Picture: dust puff off the coat, left arm across the chest | VERIFIED | Parton p. 299 | Keep |
 | Picture: flintlocks, no percussion caps | VERIFIED period-correct | Forsyth lock patent 1807; caps ~1820s | Keep; hammer forward and frizzen open on the fired gun; right-hand lock |
 | Showing a $20 note in a video | Permitted for film/telecast; stills follow the size and one-sided rule | 18 U.S.C. § 504(3); uscurrency.gov Currency Image Use | Stylised one-sided note; thumbnail under 75 % or over 150 % of real size |
+
+---
+
+## Final sign-off (v2), 2026-12-22
+
+**Verdict: APPROVED on facts.** I checked the current `heartbullet/SCRIPT.md`, `SHOT_TABLE_v2.md`, `vo_hook.txt`, `vo_body.txt` and `writers_room/05_decisions.md` against the primary sources above (*Papers of Andrew Jackson* II, the signed agreement of 24 May 1806, and Parton ch. XXVII).
+
+### My earlier must-fixes, checked against the actual text
+| Item | Where it is now | Status |
+|---|---|---|
+| Overton, not Catlett, orders Dickinson back to the mark | SCRIPT B7; SHOT_TABLE S05 f548-575 ("**Overton** steps in with his hand on his own pistol"; Catlett soft, with a doctor's bag) | RESOLVED. Matches Parton p. 299 |
+| The ball beside the heart, never in or around it | SCRIPT B5/B9; S04 ("against the ribs and breastbone with a visible gap of tissue … outside the pericardium"); S07 ("beside the ball, with a gap"); Gate C | RESOLVED |
+| Fired pistol: cock forward, frizzen open, pan smoke | S01 notes, "Fired state on every slow-motion frame"; Gate A | RESOLVED |
+| Right-hand lock, never mirrored | S01 layout flipped (muzzle at 0.70, lock at 0.40, hand leaving the left edge). Checked the geometry: with the bore 32° off axis toward screen-right, the shooter's right side faces the lens, so the lock and pan are visible. S06 macro from your right. | RESOLVED |
+| Ball on the sitter's left breast (viewer's right) | SCRIPT B10; S09 | RESOLVED |
+| B4 "never needs to aim" | Now "He's an expert shot." Remini "expert shot"; Miller Center "a crack shot"; LoC "formidable marksman" | RESOLVED. Better than my wording; I accept the overrule |
+| Optional "…hammer back anyway" | Overruled by the showrunner | Accepted. It was optional; the line as written is true in both the half-cock and the snap versions |
+
+### New since my review
+- **Title "Why the Winner Let Him Shoot First": VERIFIED.** Jackson chose to let Dickinson fire first (Jackson's own letter: "I reserved my fire"; Parton pp. 296-297) and survived while Dickinson died. "Winner" is a fair word for the survivor of a duel. It is not glorifying, provided the reveal stays neutral (no triumphant sting, which S08 already specifies).
+- **"Shoot before the word, and your own friend shoots you down." VERIFIED (primary)**, and closer to the source than the old line. The agreement says "Should either fire before the word given, we pledge ourselves to shoot him down instantly", signed by both seconds, Overton and Catlett.
+- **"At the word fire, shoot whenever you like." VERIFIED (primary):** "the single word fire, to be given, at which they are to fire as soon as they please".
+- **"Now you shoot whenever you like." VERIFIED.** The rules set no time limit after the word, Dickinson was sent back to his mark, and Jackson "took deliberate aim" (Parton p. 299).
+- **Spoken "Two rules" cut; "1 SHOT" dropped.** Nothing to check.
+- **S01 rewind on "Twenty-four" and no thud:** a picture device, not a claim. Rewinding closes the frizzen and returns the cock, which is mechanically consistent. Fine.
+- **S01 ball path along the view ray:** a cheat that is invisible from the locked camera, and no claim is made. Fine. The 13.5 mm ball is period-plausible (about .53 cal).
+- **S02 "Dickinson's pistol pointed straight down":** VERIFIED ("pistols down perpendicularly"). Overton aiming at the lens illustrates the signed pledge (it is tagged RULE 1 and he lowers the pistol in S03), so it is acceptable as illustration.
+- **S03 Overton's hand rising on "fire" (no shout), then the off-frame shout "Fire." at B5:** consistent with Parton (Overton gave the word by shouting). Keep the hand rise small so it doesn't read as an arm-drop signal.
+- **S06 Dickinson "reels; his friends catch him and seat him":** VERIFIED (Parton p. 299). "No spark, no smoke" on the misfire is neutral across the half-cock and snap versions. The cock entering from above and locking at full cock is geometrically right for a side view of a flintlock.
+- **S07 hair turning white, 1806 → 1845 / 39 YEARS:** VERIFIED (39.0 years). The → glyph exists in Montserrat ExtraBold.
+- **S08/S09 engraving pose from Sully via Welch; stylised one-sided $20:** OK. The Commons link is now correct.
+
+### Blockers
+None.
+
+### Can only be checked on a render (gate owner: fact items, not polish)
+- **Gate A (f1):** cock forward, frizzen open, pan smoke; lock and pan facing the lens; not mirrored.
+- **Gate C (f482):** a visible tissue gap between the ball and the heart, with the ball outside the pericardium. Recheck it in S07.
+- **S06 f660-736:** the cock is never seen resting midway at half-cock, and there is no spark or flash on the failed pull.
+- **S06 f758-775:** no visible wound on Dickinson, and nothing that marks the abdomen or the chest.
+- **S08-S09:**
+  - the engraved face is recognisably the current $20 pose;
+  - the ball sits right of centre from the viewer's side;
+  - the note has no serial numbers, seals, signatures or security features.
+- **Thumbnail or any still of the note:** one-sided, and under 75 % or over 150 % of real size (uscurrency.gov / 31 CFR 411). Delete any scans of a real note after final use.
+- **Posting day:** re-check that Jackson is still on the $20, and re-check saturation.
