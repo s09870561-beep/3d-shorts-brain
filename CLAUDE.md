@@ -19,7 +19,7 @@
 
 ## 7. @youmadeit3d Reference Benchmark (Beat the Visuals, Match the Structure)
 - Always consult `reference/STUDY.md` and `reference/MEASUREMENTS.md` when planning a cutaway short.
-- **Zero Hard Cuts:** Use ONE continuous camera (80–94% of frames moving, ~5 eased moves per 10s, 0.9–1.5s per move). Use motivated fly-throughs or whip-ups for transitions—never `CONSTANT` snap-cuts.
+- **Held opening, then free cutting (our data, 2026-12-22):** the first ~5 s are ONE held shot (the object acts, camera calm, `hook_motion.py` ≤ 8, no cut and no cutaway; none of our hits cut before 5.0 s, while scope/rip/free-fall cut at 1.1-2.4 s and stalled). After 5 s, use whatever reads best for each beat: hard cuts, motivated fly-throughs or whips (hits cut 0-2.5 times per 10 s: stitches 0, splinter 0.8, sniper 2.5; the three choppiest reels, scope 4.2, rip 4.6 and free-fall 4.9, all stalled, so stay ≤ ~2.5 per 10 s). Check with `reference/channel_analytics/cut_count.py`. This replaces the old youmadeit3d "zero hard cuts" rule.
 - **Visual Language:** Build-on animations land on the key noun; add white/pale-blue 3D flow arrows, a peach/orange (`#F5B88A`) highlight outline on `"This is a ___"`, and a bold yellow stat pop for scale beats.
 - **Captions & Audio:** Single-word Title Case white rounded bold captions at 52% height (hard swap). Target ~4.0 words/s, continuous music/ambience bed (no dead silence), mastered to −15.5 LUFS (LRA < 2 LU).
 - **Quality Upgrade:** Match their clarity and warm-vs-cool readability (luma ~65–73, <1% crushed blacks), but beat their fidelity with layered soil strata, overhanging roots, scattered grass, real rigged characters, rim lighting, and subtle DoF on push-ins.
