@@ -2,6 +2,8 @@
 
 Two people, two machines. The **teammate's laptop builds** the reel (Blender 5.3). The **owner** approves, picks the VO by ear and **renders on their own PC**. Quality first: never lower resolution, samples or asset quality because of a PC limit. Pull before every step and push after it.
 
+**Git carries text only** (plans, scripts, json). Models, .blend files, voice takes, stills and preview videos are ignored by git: put them in the Syncthing folder `_transfer/heartbullet/` instead. New here? Start with `START_HERE_TEAMMATE.md`.
+
 **Read first:** `SCRIPT.md` (title, VO, beats, facts, data checklist), `SHOT_TABLE_v2.md` (the shots and the S01 build notes), and `writers_room/05_decisions.md` (what was chosen and why).
 
 **Superseded, kept for history (do not use, do not delete):** `SHOT_TABLE_v1.md` and `vo_tts_v1.txt` belong to the old medical draft "Why Doctors Leave the Bullet In". The VO text is now **`vo_hook.txt` + `vo_body.txt`**. The old `SCRIPT.md` is in git history.
@@ -11,7 +13,7 @@ Two people, two machines. The **teammate's laptop builds** the reel (Blender 5.3
 ## Owner: 3 decisions before anything is animated
 1. **Shot table:** reply **"Approved"** on `SHOT_TABLE_v2.md`, or name the shots to change. No camera or animation work happens before that (CLAUDE.md §2).
 2. **Title:** "Why the Winner Let Him Shoot First" (or overrule it now, before the thumbnail is made).
-3. **VO by ear** (after teammate step 3): listen in `heartbullet/VO_LISTEN/` and pick one hook take and one body take. Your ear beats every metric.
+3. **VO by ear** (after teammate step 3): listen in `_transfer/heartbullet/VO_LISTEN/` and pick one hook take and one body take. Your ear beats every metric.
 
 ## Teammate's laptop (creation)
 
@@ -43,7 +45,7 @@ Two people, two machines. The **teammate's laptop builds** the reel (Blender 5.3
    - **Body:** 2-3 seeds from `vo_body.txt` at stability **0.75**.
    - Splice with `meteor/vo_takes/splice.py` (the cut must sit below -75 dB in the pause after "first"), then finish with `meteor/vo_takes/finish.py`.
    - Trim pauses only (0.17-0.32 s); the first 18 s must hold under ~2 s of silence. No speed-up past 1.10x. Whisper must return all 95 words.
-   - Put the listening copies in `heartbullet/VO_LISTEN/` and push. **Wait for the owner's pick.**
+   - Put the listening copies in `heartbullet/VO_LISTEN/` and copy them to `_transfer/heartbullet/VO_LISTEN/` (git ignores audio). **Wait for the owner's pick.**
    - Lock the pick as `heartbullet/heartbullet_vo_LOCKED.wav` (read-only, never overwritten).
    - Place word starts on the spectrogram (`dragon/vo_takes/master_A/spec_a.py`, `stamps_A.py`) and write `heartbullet_timestamps.json`.
    - Re-time the frames into `SHOT_TABLE_v3.md`, headed "retime of approved v2, no shot changes". A change of content needs a new "Approved".
@@ -54,7 +56,7 @@ Two people, two machines. The **teammate's laptop builds** the reel (Blender 5.3
      - ball **≥ 6 %** of the width and **≥ 25 luma** off what's behind it;
      - flame readable in greyscale.
    - **Lock state:** cock forward, flint down, frizzen open, pan smoke; lock facing the camera, not mirrored.
-   - Push the stills; the owner checks them.
+   - Copy the stills to `_transfer/heartbullet/gateA/` (git ignores images); the owner checks them.
 5. **Gate B, hook blocking** (after "Approved").
    - Build S01 as `pose(frame)` code. Block S02's opening, and render **f1-200** at final resolution with EEVEE (preview samples are fine for this gate only), captions burned in, as `heartbullet/previews/hook_block_v1.mp4`.
    - From the project root, run:
